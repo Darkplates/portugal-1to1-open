@@ -34,6 +34,7 @@ export function createHud({ mock, selectPlace, changeTime, changeDate }) {
   const searchStatus = byId('search-status'), debug = byId('debug'), boot = byId('boot-state');
   const location = byId('place-name'), coordinates = byId('coordinates'), modeName = byId('mode'), speedName = byId('speed');
   const statsText = byId('stats');
+  const clockGlyph = byId('clock-glyph');
   const passes = byId('frame-stats');
   let pending = null, timer = null, current = [], groundMessage;
 
@@ -75,6 +76,8 @@ export function createHud({ mock, selectPlace, changeTime, changeDate }) {
   }
 
   byId('open-search').addEventListener('click', openSearch);
+  // The map pill in the top-right row opens the same dialog as the mini-map card.
+  byId('open-map-button')?.addEventListener('click', () => byId('open-map')?.click());
   dialog.addEventListener('close', () => {
     pending?.abort();
     clearTimeout(timer);
@@ -109,6 +112,8 @@ export function createHud({ mock, selectPlace, changeTime, changeDate }) {
       time.value = minutes;
       clock.textContent = `${Math.floor(minutes / 60).toString().padStart(2, '0')}:${(minutes % 60).toString().padStart(2, '0')}`;
       date.value = day;
+      // Sun or moon glyph in the time pill; a fixed civil-time split is enough for an icon.
+      clockGlyph?.setAttribute?.('data-phase', minutes >= 6 * 60 + 30 && minutes < 20 * 60 + 30 ? 'day' : 'night');
     },
     ready(message = '') {
       message = groundMessage ?? message;

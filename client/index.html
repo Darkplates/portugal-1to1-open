@@ -3,9 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172725">
+  <meta name="theme-color" content="#0b1a2c">
   <title>Portugal 1:1</title>
   <link rel="icon" href="data:,">
+  <script>
+    // Capture tooling (manual=1) and the self-test (selftest=1) must never see the loading screen,
+    // not even for the first paint, so this is decided here rather than in a module.
+    (function () {
+      var query = new URLSearchParams(location.search);
+      if (query.get('manual') === '1' || query.get('selftest') === '1') {
+        document.documentElement.classList.add('no-loading-screen');
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="/client/engine/hud.css">
   <script type="importmap">
     {
@@ -17,6 +27,31 @@
   </script>
 </head>
 <body>
+  <div id="loading-screen" class="loading-screen" aria-busy="true" aria-labelledby="loading-title">
+    <div class="loading-pattern" aria-hidden="true"></div>
+    <div class="loading-card">
+      <h1 id="loading-title" class="loading-mark">Portugal <span>1:1</span></h1>
+      <p class="loading-tagline">Mainland Portugal, Madeira and the Azores at real scale</p>
+      <div class="loading-progress" role="progressbar" aria-label="Loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="loading-fill" class="loading-fill"></div>
+      </div>
+      <div class="loading-status" aria-live="polite">
+        <span id="loading-stage">Loading the game code…</span>
+        <span id="loading-percent" class="loading-percent" aria-hidden="true"></span>
+      </div>
+      <p class="loading-tips" aria-hidden="true">
+        <span style="--tip: 0"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, <kbd>Shift</kbd> to sprint</span>
+        <span style="--tip: 1"><kbd>F</kbd> to switch between walking, driving and flying</span>
+        <span style="--tip: 2"><kbd>T</kbd> to find a place anywhere in Portugal</span>
+        <span style="--tip: 3"><kbd>M</kbd> to open the map and travel</span>
+        <span style="--tip: 4"><kbd>Esc</kbd> for settings, quality and time of day</span>
+      </p>
+      <p class="loading-note">The first visit compiles shaders and can take a minute or two.</p>
+      <p id="loading-error" class="loading-error" role="alert" hidden></p>
+      <button id="loading-enter" type="button" class="loading-enter" hidden>Enter now</button>
+    </div>
+    <p class="loading-credits">© OpenStreetMap contributors (ODbL) · Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA.</p>
+  </div>
   <main id="viewport" aria-label="Portugal 1:1 world"></main>
   <div id="player-labels" aria-hidden="true"></div>
   <div class="overlay">
@@ -26,13 +61,31 @@
       <div id="coordinates" class="coordinates">38.71070° N · 9.14320° W</div>
     </header>
     <div class="actions">
-      <button id="open-search" type="button" class="search-trigger" aria-haspopup="dialog">Find a place <kbd>T</kbd></button>
-      <button id="open-settings" type="button" class="search-trigger" aria-haspopup="dialog">Settings <kbd>Esc</kbd></button>
+      <nav class="action-row" aria-label="Game menu">
+        <button id="open-search" type="button" class="pill-button search-trigger" aria-haspopup="dialog" aria-label="Find a place (T)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <span class="pill-label">Find a place</span><kbd>T</kbd>
+        </button>
+        <button id="open-map-button" type="button" class="pill-button" aria-haspopup="dialog" aria-label="Open map (M)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5-5.5 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+          <span class="pill-label">Map</span><kbd>M</kbd>
+        </button>
+        <button id="open-settings" type="button" class="pill-button search-trigger" aria-haspopup="dialog" aria-label="Settings (Esc)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+          <span class="pill-label">Settings</span><kbd>Esc</kbd>
+        </button>
+        <a class="pill-button download-link" href="https://github.com/Darkplates/portugal-1to1-open#run" target="_blank" rel="noopener" title="Download the game and the map (open source)" aria-label="Download the game and the map (open source)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7 10.5l5 5 5-5"/><path d="M4.5 16.5v2.5a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2.5"/></svg>
+          <span class="pill-label">Download</span>
+        </a>
+      </nav>
       <div class="clock">
-        <div class="clock-head">
-          <label for="time-of-day">Local time</label>
-          <output id="local-time" for="time-of-day"></output>
-        </div>
+        <span id="clock-glyph" class="clock-glyph" data-phase="day" aria-hidden="true">
+          <svg class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+          <svg class="icon moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </span>
+        <label for="time-of-day" class="visually-hidden">Local time</label>
+        <output id="local-time" for="time-of-day"></output>
         <input id="time-of-day" type="range" min="0" max="1439" aria-label="Time of day">
         <input id="sky-date" type="date" aria-label="Date">
       </div>
@@ -44,16 +97,19 @@
       <pre id="frame-stats"></pre>
       <div class="levels"><span>L0</span><span>L1</span><span>L2</span><span>L3</span></div>
     </aside>
-    <button id="open-map" class="map-trigger" type="button" aria-haspopup="dialog" aria-label="Open map (M)">
-      <canvas id="mini-map" aria-hidden="true"></canvas>
-      <span>Map <kbd>M</kbd></span>
-    </button>
     <div class="bottom">
-      <div class="movement">
-        <div><span id="mode">Walk</span> <kbd>F</kbd></div>
-        <div id="speed">0.0 km/h</div>
+      <div class="bottom-left">
+        <div class="movement">
+          <span class="movement-mode"><span id="mode">Walk</span> <kbd>F</kbd></span>
+          <span class="movement-divider" aria-hidden="true"></span>
+          <span id="speed">0.0 km/h</span>
+        </div>
+        <div class="controls"><kbd>W A S D</kbd> Move <span>·</span> Click to look <span>·</span> <kbd>F3</kbd> Tiles</div>
       </div>
-      <div class="controls"><kbd>W A S D</kbd> Move <span>·</span> Click to look <span>·</span> <kbd>F3</kbd> Tiles</div>
+      <button id="open-map" class="map-trigger" type="button" aria-haspopup="dialog" aria-label="Open map (M)">
+        <canvas id="mini-map" aria-hidden="true"></canvas>
+        <span>Map <kbd>M</kbd></span>
+      </button>
       <div class="credits">© OpenStreetMap contributors (ODbL) · Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA.</div>
     </div>
   </div>
@@ -152,5 +208,17 @@
     <p class="map-help">Drag to pan · Scroll to zoom · Click to travel</p>
   </dialog>
   <script type="module" src="/client/main.js"></script>
+  <script>
+    // If the game code cannot even be fetched, say so on the loading screen instead of waiting forever.
+    document.querySelector('script[src="/client/main.js"]').addEventListener('error', function () {
+      var message = 'The world could not start. Check the browser console for details.';
+      var error = document.getElementById('loading-error');
+      document.getElementById('boot-state').textContent = message;
+      document.getElementById('loading-stage').textContent = 'Could not start';
+      error.textContent = message;
+      error.hidden = false;
+      document.getElementById('loading-screen').classList.add('has-failed');
+    });
+  </script>
 </body>
 </html>

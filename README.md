@@ -36,7 +36,9 @@ This is a map first. Gameplay is not the point yet.
 3. Open <http://localhost:8080/>.
 
 Server options: `--port` (default 8080), `--host` (default `localhost`), `--tiles DIR` (repeatable),
-`--root DIR` (default `.`), `--open` (open the browser).
+`--root DIR` (default `.`), `--open` (open the browser), `--preload` (add a `modulepreload` link
+for every module the page can reach to `index.html`; it is meant for serving over a network, not while
+editing files, because the list is computed once at startup).
 
 The first start compiles large shaders and can sit on a simplified facade for a minute or more.
 

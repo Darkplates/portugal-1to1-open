@@ -2,6 +2,7 @@ import { project, unproject, zoneForLonLat } from '../shared/geo.js';
 import { sampleBenchPath, tileAnchor, timingSummary } from './engine/bench.js';
 import { createFrameRenderer } from './engine/frame.js';
 import { createHud } from './engine/hud.js';
+import { createLoadingScreen } from './engine/loading-screen.js';
 import { createMap } from './engine/map.js';
 import { MOCK_PLACES, START } from './engine/mock.js';
 import { Multiplayer } from './engine/multiplayer.js';
@@ -19,6 +20,9 @@ import { civilTime, goldenHour, localTimeToUtc, timeZoneFor } from './engine/sol
 import { World } from './engine/world.js';
 import { createProgramCompiler } from './render/programs.js';
 import { LOOKS, resolveLook, defaultLookFor } from './render/looks.js';
+
+// Takes over the static loading screen as soon as the game code has arrived.
+const loading = createLoadingScreen();
 
 async function main() {
   const THREE = await import('three');
@@ -43,6 +47,7 @@ async function main() {
   if (firstRun) {
     if (!manual && !preview) {
       document.getElementById('boot-state').textContent = 'Choosing graphics settings…';
+      loading.enter('benchmark');
       await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     }
     preferences.quality = manual || preview ? 'high' : benchmarkQuality(THREE, renderer);
@@ -63,6 +68,7 @@ async function main() {
   const serviceWarnings = new Set();
   let plugins, sky, currentLook = null, lookChosen = false, lookChoice = 'auto';
   let intro = firstRun && !manual ? 0 : null;
+  loading.enter('modules');
   const adapter = await createTileAdapter(ctx, mock, () => plugins);
   const world = new World({
     adapter, origin, mock, quality: settings.quality, profile,
@@ -334,6 +340,7 @@ async function main() {
   syncTime(true);
   teleport(START.lat, START.lon, true);
   bootProgramsPending = warmPrograms && Boolean(services.render?.hdr);
+  loading.enter(bootProgramsPending ? 'shaders' : 'map');
 
   function changeFlightZone(lat, lon) {
     const zone = zoneForLonLat(lon, lat);
@@ -455,6 +462,9 @@ async function main() {
     }
     hud.update({ lat, lon, name, player, metrics });
     hud.ready(player.spawning ? (metrics.pending ? 'Loading ground…' : 'No dry ground here · F to change mode') : '');
+    if (loading.active) {
+      loading.update({ programsPending: bootProgramsPending, programs: services.programs?.pending, startup: metrics.startup });
+    }
     map.schedule();
     profile?.record('hud.update', started);
   }
@@ -615,6 +625,8 @@ async function main() {
 }
 
 main().catch(error => {
-  document.getElementById('boot-state').textContent = 'The world could not start. Check the browser console for details.';
+  const message = 'The world could not start. Check the browser console for details.';
+  document.getElementById('boot-state').textContent = message;
+  loading.fail(message);
   console.error('Portugal 1:1:', error);
 });

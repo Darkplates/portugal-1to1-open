@@ -7,8 +7,9 @@ import { performance } from 'node:perf_hooks';
 import { pipeline } from 'node:stream/promises';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { createGzip } from 'node:zlib';
+import { createGzip, gzipSync } from 'node:zlib';
 import { TILE_SIZE, ZONE } from '../shared/enums.js';
+import { moduleGraph, preloadLinks } from './module-graph.mjs';
 import { createMultiplayer } from './multiplayer.mjs';
 import { createPlaceSearch, MAP_PLACE_LIMIT, placeFilters, readTileMetadata } from './places.mjs';
 import { TileBodyCache } from './tile-cache.mjs';
@@ -178,7 +179,29 @@ async function serveTile(request, response, pathname, directories, bodies, tileP
   });
 }
 
-async function serveStatic(request, response, target, root) {
+// index.html with one modulepreload link per statically reachable module, inserted
+// before </head>. The page is small, so the finished bytes are kept per file version.
+async function sendPreloadPage(request, response, file, headers, compress, preload) {
+  let page;
+  try {
+    const { dev, ino, mtimeNs, ctimeNs, size } = file.stat;
+    const version = [dev, ino, mtimeNs, ctimeNs, size].join(':');
+    if (preload.version !== version) {
+      const html = (await file.handle.readFile('utf8'));
+      const end = html.search(/<\/head\s*>/i);
+      const plain = Buffer.from(end === -1 ? html : html.slice(0, end) + preloadLinks(preload.urls) + html.slice(end));
+      Object.assign(preload, { version, plain, gzip: gzipSync(plain) });
+    }
+    page = preload;
+  } finally {
+    await file.handle.close();
+  }
+  const body = compress ? page.gzip : page.plain;
+  response.writeHead(200, { ...headers, 'Content-Length': String(body.length) });
+  response.end(request.method === 'HEAD' ? undefined : body);
+}
+
+async function serveStatic(request, response, target, root, preload) {
   const { pathname, parts } = target;
   const folder = parts[0] === 'shared' ? 'shared' : 'client';
   const asset = pathname === '/' || pathname === '/client/' || pathname === '/client'
@@ -195,15 +218,25 @@ async function serveStatic(request, response, target, root) {
   const headers = { 'Content-Type': type };
   if (textAsset) headers.Vary = 'Accept-Encoding';
   if (compress) headers['Content-Encoding'] = 'gzip';
+  if (preload && folder === 'client' && asset.length === 1 && name === 'index.html') {
+    await sendPreloadPage(request, response, file, headers, compress, preload);
+    return;
+  }
   await sendFile(request, response, file, headers, compress);
 }
 
 export async function createGameServer({
-  root = '.', tiles = ['data/tiles'], idleMs = 30_000, logger = console, tileProfile,
+  root = '.', tiles = ['data/tiles'], idleMs = 30_000, logger = console, tileProfile, preload = false,
 } = {}) {
   const started = performance.now();
   const canonicalRoot = await realpath(resolve(root));
   const directories = tiles.map((directory) => resolve(directory));
+  let preloadPage = null;
+  if (preload) {
+    const urls = await moduleGraph(canonicalRoot);
+    preloadPage = { urls, version: null, plain: null, gzip: null };
+    logger.log(`preload: ${urls.length} modules`);
+  }
   const warn = (message) => logger.warn(message);
   const [manifests, lists] = await Promise.all([
     Promise.all(directories.map((directory) => readTileMetadata(directory, 'manifest.json', warn))),
@@ -258,7 +291,7 @@ export async function createGameServer({
     } else if (target.pathname.startsWith('/api/')) {
       textResponse(request, response, 404, 'API route not found\n');
     } else {
-      await serveStatic(request, response, target, canonicalRoot);
+      await serveStatic(request, response, target, canonicalRoot, preloadPage);
     }
   }
 
@@ -325,7 +358,7 @@ async function main() {
     options: {
       port: { type: 'string', default: '8080' }, host: { type: 'string', default: 'localhost' },
       root: { type: 'string', default: '.' }, tiles: { type: 'string', multiple: true },
-      open: { type: 'boolean', default: false },
+      open: { type: 'boolean', default: false }, preload: { type: 'boolean', default: false },
     },
   });
   const port = Number(values.port);
@@ -339,7 +372,7 @@ async function main() {
       console.warn(`No map data in ${resolve(directory)}: the world will be empty. See the README section "Map data".`);
     }
   }
-  const game = await createGameServer({ root: values.root, tiles: values.tiles });
+  const game = await createGameServer({ root: values.root, tiles: values.tiles, preload: values.preload });
   try {
     await new Promise((resolveListen, reject) => {
       game.server.once('error', reject);
