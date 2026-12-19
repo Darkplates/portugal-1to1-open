@@ -1,0 +1,80 @@
+[
+  {
+    "name": "museu-nacional-dos-coches",
+    "lat": 38.695589058514024,
+    "lon": -9.19776090328049,
+    "h": 20.567547160623622,
+    "yaw": 0.3782848224469654,
+    "pitch": -0.048173675298168614,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "pavilhao-do-conhecimento",
+    "lat": 38.762609944263716,
+    "lon": -9.096857726628023,
+    "h": 23.83410167190401,
+    "yaw": -1.8645729359819205,
+    "pitch": -0.06992216008273534,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "cinema-sao-jorge",
+    "lat": 38.71999119493271,
+    "lon": -9.146189429996808,
+    "h": 58.620264986456064,
+    "yaw": 0.4299046681711265,
+    "pitch": -0.3607000732052683,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "casino-estoril",
+    "lat": 38.705721059192605,
+    "lon": -9.39807999325598,
+    "h": 44.459833436827836,
+    "yaw": -0.4440483522015285,
+    "pitch": -0.03527778550665055,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "casa-das-historias-paula-rego",
+    "lat": 38.6954585757328,
+    "lon": -9.423419086791712,
+    "h": 34.48638202058876,
+    "yaw": 2.074163436630293,
+    "pitch": -0.2698892788733661,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "pavilhao-carlos-lopes",
+    "lat": 38.72850411387639,
+    "lon": -9.152539422736677,
+    "h": 104.80597319875602,
+    "yaw": -1.002906718371905,
+    "pitch": -0.0471099935346568,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  }
+]

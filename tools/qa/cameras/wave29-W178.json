@@ -1,0 +1,54 @@
+[
+  {
+    "name": "ria-formosa-shore",
+    "lat": 37.009,
+    "lon": -7.923,
+    "h": 1.25,
+    "yaw": 0.4,
+    "pitch": -0.07,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "ria-formosa-marsh-aerial",
+    "lat": 37.009,
+    "lon": -7.923,
+    "h": 150,
+    "yaw": 2.8,
+    "pitch": -1.02,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "tejo-samouco-marsh-eye",
+    "lat": 38.73061517,
+    "lon": -9.00687405,
+    "h": 3.06,
+    "yaw": 2.45,
+    "pitch": -0.07,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "paul-do-boquilobo-reeds-eye",
+    "lat": 39.39,
+    "lon": -8.532,
+    "h": 11.2,
+    "yaw": 0,
+    "pitch": -0.07,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  }
+]

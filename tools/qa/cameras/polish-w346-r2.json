@@ -1,0 +1,80 @@
+[
+  {
+    "name": "teatro-baltazar-dias",
+    "lat": 32.64730117027481,
+    "lon": -16.911662439825527,
+    "h": 23.96,
+    "yaw": -2.5604063416834264,
+    "pitch": 0.0016537949534572323,
+    "time": 14,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "forte-de-sao-bras",
+    "lat": 37.73670454686789,
+    "lon": -25.673292229696226,
+    "h": 16.7,
+    "yaw": -2.312876890798835,
+    "pitch": -0.13245533062332504,
+    "time": 14,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "hotel-monte-palace-sete-cidades",
+    "lat": 37.839350893524454,
+    "lon": -25.793867475553093,
+    "h": 584.88,
+    "yaw": 2.377477185481901,
+    "pitch": -0.1489293941045743,
+    "time": 14,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "mercado-da-graca",
+    "lat": 37.74233349045295,
+    "lon": -25.664408863790065,
+    "h": 30.95,
+    "yaw": -2.7539557768545815,
+    "pitch": -0.0745835647151792,
+    "time": 14,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "quinta-vigia",
+    "lat": 32.64497458030133,
+    "lon": -16.91540695061263,
+    "h": 52.11,
+    "yaw": 1.9919321091290414,
+    "pitch": -0.06311227131947891,
+    "time": 9,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "palacio-de-santana",
+    "lat": 37.74759056604525,
+    "lon": -25.671646678443654,
+    "h": 66.69,
+    "yaw": 0.5499191593226769,
+    "pitch": -0.04006043945358709,
+    "time": 14,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {"name":"amadora-rua-macau-facades-street","lat":38.757145085911105,"lon":-9.229459986354861,"h":122.79480793,"yaw":-2.602574084,"pitch":0.31170319,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-facades-street","lat":38.793542085,"lon":-9.177909135,"h":55.196322,"yaw":1.6060661,"pitch":0.49467394,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"benfica-facades-street","lat":38.7514736544,"lon":-9.2026987933,"h":83.678611,"yaw":2.107039176,"pitch":0.351346033,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"porto-ramalde-facades-street","lat":41.166522286,"lon":-8.632124454,"h":94.750003,"yaw":2.21931021,"pitch":0.2183332,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"faro-alto-rodes-facades-street","lat":37.024694627,"lon":-7.924691848,"h":17.394725,"yaw":1.68164668,"pitch":0.45611278,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-bombeiros-pharmacy-street","lat":38.7883841508,"lon":-9.1766352363,"h":27.766821433,"yaw":1.559482183,"pitch":0.110762275,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"ramalde-exercito-libertador-cafe-street","lat":41.1669564101,"lon":-8.6253868674,"h":101.04383104,"yaw":-2.14,"pitch":0.08524779,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"ovar-alexandre-herculano-street","lat":40.861537675,"lon":-8.624369179,"h":14.332883415,"yaw":1.041124315,"pitch":0.302202477,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"aveiro-beira-mar-street","lat":40.641605636,"lon":-8.653964819,"h":7.319319916,"yaw":0.810484292,"pitch":0.27209497,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"porto-bonfim-street","lat":41.149367248,"lon":-8.596706214,"h":109.908500448,"yaw":-0.008309008,"pitch":0.182255609,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"lisboa-graca-street","lat":38.715296051,"lon":-9.131174443,"h":74.14302283,"yaw":2.916462029,"pitch":0.012902011,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-rainha-maria-street","lat":41.44277975,"lon":-8.292870862,"h":197.338191605,"yaw":1.20494052,"pitch":0.289177257,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"tavira-candido-dos-reis-street","lat":37.128089974,"lon":-7.649123586,"h":9.997434707,"yaw":0.270913449,"pitch":0.21603711,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"setubal-bela-vista-estate-street","lat":38.522615556,"lon":-8.869547376,"h":53.189962195,"yaw":-0.059997171,"pitch":0.082219499,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

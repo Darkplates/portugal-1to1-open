@@ -1,0 +1,7 @@
+[
+  {"name":"praia-marinha","lat":37.088,"lon":-8.411,"h":70,"yaw":-1.2,"pitch":-0.2,"time":14,"wait":30,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"marinha-west-stack","lat":37.08788356,"lon":-8.41022212,"h":13,"yaw":0.285,"pitch":-0.11,"time":14,"wait":30,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"benagil","lat":37.0857613,"lon":-8.42371236,"h":22,"yaw":0,"pitch":-0.1,"time":13,"wait":30,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"carvoeiro","lat":37.0918,"lon":-8.4714,"h":54,"yaw":0,"pitch":-0.12,"time":13,"wait":30,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"peniche-cabo-carvoeiro","lat":39.362,"lon":-9.412,"h":68,"yaw":-1.57,"pitch":-0.18,"time":13,"wait":30,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

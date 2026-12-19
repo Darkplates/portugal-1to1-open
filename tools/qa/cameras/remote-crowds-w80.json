@@ -1,0 +1,28 @@
+[
+ {
+  "name": "k-laurisilva-fanal",
+  "lat": 32.80949351817062,
+  "lon": -17.14421933425536,
+  "yaw": -0.34906585039886584,
+  "pitch": 0.1,
+  "time": 15,
+  "eye": 3,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-laurisilva-ribeiro-frio",
+  "lat": 32.734281351060005,
+  "lon": -16.886,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": 0.05,
+  "time": 15,
+  "eye": 4,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ }
+]

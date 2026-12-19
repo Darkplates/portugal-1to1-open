@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  font: 15px/1.45 system-ui, sans-serif;
+  background: #d7d1bd;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main, #viewport { position: fixed; inset: 0; }
+#viewport canvas { display: block; width: 100%; height: 100%; }
+
+header {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  width: min(22rem, calc(100vw - 2.5rem));
+  padding: 1rem 1.2rem;
+  background: #242927f2;
+  color: #faf6ea;
+  border: 1px solid #ffffff30;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.3rem 1.5rem #181f2138;
+}
+
+h1 {
+  font: 400 clamp(1.55rem, 3vw, 2rem)/1.1 Georgia, serif;
+  margin: 0 0 1rem;
+}
+
+select, button {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.3rem;
+  border: 1px solid #ffffff44;
+  background: #36413c;
+  color: inherit;
+  font: inherit;
+}
+
+button { cursor: pointer; margin-left: auto; }
+button[aria-pressed="true"] { background: #d4ae6a; color: #222727; }
+#landmark { display: block; width: 100%; margin-top: 0.3rem; }
+.controls { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.6rem; }
+#metrics, #tile-status { display: block; margin-top: 0.65rem; color: #e4d8b8; font-size: 0.83rem; }
+#tile-status[hidden] { display: none; }
+#failure { color: #ffba97; margin-top: 0.65rem; }
+
+footer {
+  position: absolute;
+  inset: auto 1.25rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  pointer-events: none;
+  color: #fff7e2;
+  text-shadow: 0 1px 5px #18201d, 0 1px 3px #18201d;
+  font-size: 0.76rem;
+}

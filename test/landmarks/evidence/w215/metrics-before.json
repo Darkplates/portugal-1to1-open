@@ -1,0 +1,84 @@
+{
+  "mosteiro-dos-jeronimos": {
+    "levels": [
+      {
+        "triangles": 33336,
+        "draws": 47,
+        "p50BuildMs": 2.977300000000014
+      }
+    ],
+    "p50RootBuildMs": 2.977300000000014,
+    "church": {
+      "iou": 0.4771389521640091,
+      "centroidErrorM": 15.912941628681558,
+      "modelCentroid": [
+        77.05721842641879,
+        2.2578522972199266
+      ],
+      "osmCentroid": [
+        90.83853673464674,
+        -5.698087431380806
+      ]
+    },
+    "monastery": {
+      "iou": 0.18121239540478717,
+      "centroidErrorM": 39.38126913785809,
+      "modelCentroid": [
+        3.093198048732784,
+        2.8565994360258387
+      ],
+      "osmCentroid": [
+        -20.169573019876623,
+        34.63281445792363
+      ]
+    },
+    "garth": 1,
+    "bellTowerTopM": null,
+    "bellTowerPositionErrorM": null,
+    "portalCrownM": null,
+    "churchMassingTopM": null,
+    "nonCrossTopOutsideTowerM": 31.000000044703484
+  },
+  "cristo-rei": {
+    "levels": [
+      {
+        "triangles": 744,
+        "draws": 5,
+        "p50BuildMs": 0.070699999999988
+      }
+    ],
+    "p50RootBuildMs": 0.070699999999988,
+    "base": {
+      "iou": 0.8879437869822485,
+      "centroidErrorM": 0,
+      "modelCentroid": [
+        0,
+        0
+      ],
+      "osmCentroid": [
+        0,
+        0
+      ]
+    },
+    "armSpanM": 27.95487094045029,
+    "overallHeightM": 110.00000143051147,
+    "parapetTopM": null,
+    "skyFraction": {
+      "south": 0.8048780487804879,
+      "north": 0.8048780487804879,
+      "west": 0.8048780487804879,
+      "east": 0.8048780487804879
+    }
+  },
+  "castelo-dos-mouros": {
+    "levels": [
+      {
+        "triangles": 8760,
+        "draws": 2,
+        "p50BuildMs": 0.5706000000000131
+      }
+    ],
+    "p50RootBuildMs": 0.5706000000000131,
+    "towers": {}
+  }
+}

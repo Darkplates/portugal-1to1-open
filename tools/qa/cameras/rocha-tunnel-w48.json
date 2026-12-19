@@ -1,0 +1,57 @@
+{
+ "note": "Yaw: 0 north, +pi/2 west. Tunnel mouths backed off 12/40 m from the W300 mouth poses.",
+ "cameras": [
+  {
+   "name": "rocha-tunnel-east-out-12",
+   "lat": 37.0966919,
+   "lon": -8.3861591,
+   "yaw": 1.6544,
+   "pitch": 0.05,
+   "time": 15,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "rocha-tunnel-east-out-40",
+   "lat": 37.0967129,
+   "lon": -8.3858449,
+   "yaw": 1.6544,
+   "pitch": 0.05,
+   "time": 15,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "rocha-tunnel-west-out-12",
+   "lat": 37.0962199,
+   "lon": -8.3869101,
+   "yaw": -1.4872,
+   "pitch": 0.05,
+   "time": 15,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "rocha-tunnel-west-out-40",
+   "lat": 37.0961989,
+   "lon": -8.3872244,
+   "yaw": -1.4872,
+   "pitch": 0.05,
+   "time": 15,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  }
+ ]
+}

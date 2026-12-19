@@ -1,0 +1,102 @@
+{
+  "quinta-da-regaleira": {
+    "baseline": {
+      "triangles": 10348,
+      "draws": 32
+    },
+    "after": [
+      {
+        "triangles": 7312,
+        "draws": 17
+      },
+      {
+        "triangles": 2580,
+        "draws": 15
+      },
+      {
+        "triangles": 1408,
+        "draws": 14
+      }
+    ]
+  },
+  "farol-do-cabo-da-roca": {
+    "baseline": {
+      "triangles": 1086,
+      "draws": 7
+    },
+    "after": [
+      {
+        "triangles": 5032,
+        "draws": 16
+      },
+      {
+        "triangles": 3136,
+        "draws": 16
+      },
+      {
+        "triangles": 1060,
+        "draws": 13
+      }
+    ]
+  },
+  "convento-da-arrabida": {
+    "baseline": {
+      "triangles": 666,
+      "draws": 2
+    },
+    "after": [
+      {
+        "triangles": 3002,
+        "draws": 8
+      },
+      {
+        "triangles": 1370,
+        "draws": 7
+      },
+      {
+        "triangles": 770,
+        "draws": 5
+      }
+    ]
+  },
+  "convento-velho-da-arrabida": {
+    "baseline": {
+      "triangles": 394,
+      "draws": 2
+    },
+    "after": [
+      {
+        "triangles": 1256,
+        "draws": 9
+      },
+      {
+        "triangles": 1160,
+        "draws": 9
+      },
+      {
+        "triangles": 1016,
+        "draws": 7
+      }
+    ]
+  },
+  "portinho-da-arrabida": {
+    "baseline": {
+      "triangles": 345,
+      "draws": 2
+    },
+    "after": [
+      {
+        "triangles": 2500,
+        "draws": 10
+      },
+      {
+        "triangles": 724,
+        "draws": 10
+      },
+      {
+        "triangles": 520,
+        "draws": 7
+      }
+    ]
+  }
+}

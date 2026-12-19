@@ -1,0 +1,642 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier and scene bounds. The control uses accepted tiers1 foliage and omits the new Faro placements. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "ultra",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2504 ms",
+    "afterScrub OK 2172 ms",
+    "before OK 2428 ms",
+    "beforeScrub OK 2089 ms",
+    "greenery OK 36 ms",
+    "ground OK 5658 ms",
+    "leaf-greenery OK 35 ms",
+    "aveiro-beira-mar-street: GPU ms p50/p95 before 1.152/1.165, after 1.148/1.156, paired delta p50/p95 -0.004/0.003",
+    "guimaraes-rainha-maria-street: GPU ms p50/p95 before 1.786/1.937, after 1.806/1.899, paired delta p50/p95 0.012/0.108",
+    "lisboa-graca-street: GPU ms p50/p95 before 2.324/2.424, after 2.323/2.650, paired delta p50/p95 0.005/0.215",
+    "ovar-alexandre-herculano-street: GPU ms p50/p95 before 1.397/1.568, after 1.406/1.548, paired delta p50/p95 -0.005/0.217",
+    "porto-bonfim-street: GPU ms p50/p95 before 2.064/2.100, after 2.075/2.128, paired delta p50/p95 0.006/0.090",
+    "tavira-candido-dos-reis-street: GPU ms p50/p95 before 1.128/1.282, after 1.129/1.205, paired delta p50/p95 -0.015/0.124"
+  ],
+  "cameras": [
+    {
+      "name": "ovar-alexandre-herculano-street",
+      "changed": 0,
+      "count": 1,
+      "triangles": 10,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 1
+      },
+      "before": {
+        "count": 1,
+        "triangles": 10,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 1
+        }
+      },
+      "staticDraws": [
+        206,
+        206
+      ],
+      "staticTriangles": [
+        630049,
+        630049
+      ],
+      "terrainDraws": 16,
+      "scatter": [
+        {
+          "draws": 7,
+          "triangles": 86853,
+          "walls": 0
+        },
+        {
+          "draws": 7,
+          "triangles": 86853,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "bus-regional": 4,
+          "broadleaf": 29,
+          "lamp-modern": 457,
+          "hatchback": 260,
+          "saloon": 41,
+          "estate": 76,
+          "crossover": 120,
+          "ecoponto": 1,
+          "van": 67,
+          "bench": 13,
+          "waste-basket": 10,
+          "tree-grate": 1
+        },
+        {
+          "bus-regional": 4,
+          "broadleaf": 29,
+          "lamp-modern": 457,
+          "hatchback": 260,
+          "saloon": 41,
+          "estate": 76,
+          "crossover": 120,
+          "ecoponto": 1,
+          "van": 67,
+          "bench": 13,
+          "waste-basket": 10,
+          "tree-grate": 1
+        }
+      ]
+    },
+    {
+      "name": "aveiro-beira-mar-street",
+      "changed": 0,
+      "count": 18,
+      "triangles": 214,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 16,
+        "8": 2
+      },
+      "before": {
+        "count": 18,
+        "triangles": 214,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 16,
+          "8": 2
+        }
+      },
+      "staticDraws": [
+        205,
+        205
+      ],
+      "staticTriangles": [
+        753558,
+        753558
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 5,
+          "triangles": 4090,
+          "walls": 0
+        },
+        {
+          "draws": 5,
+          "triangles": 4090,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "lamp-ornate": 156,
+          "lamp-modern": 63,
+          "estate": 35,
+          "crossover": 44,
+          "van": 32,
+          "hatchback": 85,
+          "statue": 4,
+          "dock-cleat": 6,
+          "life-ring": 3,
+          "fountain": 1,
+          "waste-basket": 15,
+          "bench": 42,
+          "plane": 135,
+          "bollard": 1,
+          "lamp-wall": 53,
+          "drinking-fountain": 2,
+          "tree-grate": 16,
+          "public-wc": 1,
+          "hydrant": 1,
+          "charge-post": 1,
+          "dock-bollard": 9,
+          "saloon": 16
+        },
+        {
+          "lamp-ornate": 156,
+          "lamp-modern": 63,
+          "estate": 35,
+          "crossover": 44,
+          "van": 32,
+          "hatchback": 85,
+          "statue": 4,
+          "dock-cleat": 6,
+          "life-ring": 3,
+          "fountain": 1,
+          "waste-basket": 15,
+          "bench": 42,
+          "plane": 135,
+          "bollard": 1,
+          "lamp-wall": 53,
+          "drinking-fountain": 2,
+          "tree-grate": 16,
+          "public-wc": 1,
+          "hydrant": 1,
+          "charge-post": 1,
+          "dock-bollard": 9,
+          "saloon": 16
+        }
+      ]
+    },
+    {
+      "name": "porto-bonfim-street",
+      "changed": 0,
+      "count": 37,
+      "triangles": 404,
+      "draws": 2,
+      "nearGrass": 10,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 35,
+        "8": 2
+      },
+      "before": {
+        "count": 37,
+        "triangles": 404,
+        "draws": 2,
+        "nearGrass": 10,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 35,
+          "8": 2
+        }
+      },
+      "staticDraws": [
+        280,
+        280
+      ],
+      "staticTriangles": [
+        1785989,
+        1785989
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 3,
+          "triangles": 4752,
+          "walls": 0
+        },
+        {
+          "draws": 3,
+          "triangles": 4752,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 548,
+          "jacaranda": 5,
+          "oak": 19,
+          "plane": 257,
+          "traffic-signals": 32,
+          "bus-stcp": 9,
+          "bus-pole": 6,
+          "lamp-modern": 514,
+          "tree-planter": 8,
+          "van": 26,
+          "crossover": 51,
+          "hatchback": 79,
+          "estate": 38,
+          "saloon": 27,
+          "waste-basket": 17,
+          "tree-grate": 13,
+          "crossing-signals": 8,
+          "cork-oak": 2,
+          "cypress": 85,
+          "conifer": 18,
+          "orange": 4,
+          "palm": 4,
+          "olive": 1,
+          "poplar": 1,
+          "pharmacy-cross": 3,
+          "statue": 2,
+          "fountain": 1,
+          "lamp-wall": 1,
+          "hydrant": 1,
+          "play-slide": 1,
+          "ecoponto": 2,
+          "post-box": 1,
+          "fuel": 1,
+          "kiosk": 1,
+          "lookout-rail": 1,
+          "no-entry": 1
+        },
+        {
+          "broadleaf": 548,
+          "jacaranda": 5,
+          "oak": 19,
+          "plane": 257,
+          "traffic-signals": 32,
+          "bus-stcp": 9,
+          "bus-pole": 6,
+          "lamp-modern": 514,
+          "tree-planter": 8,
+          "van": 26,
+          "crossover": 51,
+          "hatchback": 79,
+          "estate": 38,
+          "saloon": 27,
+          "waste-basket": 17,
+          "tree-grate": 13,
+          "crossing-signals": 8,
+          "cork-oak": 2,
+          "cypress": 85,
+          "conifer": 18,
+          "orange": 4,
+          "palm": 4,
+          "olive": 1,
+          "poplar": 1,
+          "pharmacy-cross": 3,
+          "statue": 2,
+          "fountain": 1,
+          "lamp-wall": 1,
+          "hydrant": 1,
+          "play-slide": 1,
+          "ecoponto": 2,
+          "post-box": 1,
+          "fuel": 1,
+          "kiosk": 1,
+          "lookout-rail": 1,
+          "no-entry": 1
+        }
+      ]
+    },
+    {
+      "name": "lisboa-graca-street",
+      "changed": 0,
+      "count": 2,
+      "triangles": 37,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 1,
+        "7": 1
+      },
+      "before": {
+        "count": 2,
+        "triangles": 37,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 1,
+          "7": 1
+        }
+      },
+      "staticDraws": [
+        258,
+        258
+      ],
+      "staticTriangles": [
+        1753936,
+        1753936
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 1,
+          "triangles": 4932,
+          "walls": 0
+        },
+        {
+          "draws": 1,
+          "triangles": 4932,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "olive": 128,
+          "broadleaf": 414,
+          "oak": 1,
+          "stone-pine": 75,
+          "cork-oak": 16,
+          "cypress": 44,
+          "conifer": 5,
+          "orange": 36,
+          "traffic-signals": 19,
+          "lisbon-post": 14,
+          "tram-stop": 20,
+          "pharmacy-cross": 5,
+          "lookout-rail": 10,
+          "bench": 25,
+          "bus-pole": 12,
+          "bus-shelter": 13,
+          "post-box": 5,
+          "statue": 26,
+          "plane": 219,
+          "waste-basket": 36,
+          "lamp-ornate": 242,
+          "lamp-wall": 267,
+          "lamp-modern": 35,
+          "drinking-fountain": 4,
+          "wall-prata": 1,
+          "tree-planter": 1,
+          "terrace-set": 3,
+          "hydrant": 9,
+          "crossing-signals": 13,
+          "crossover": 88,
+          "hatchback": 172,
+          "estate": 51,
+          "van": 39,
+          "saloon": 38,
+          "poplar": 11,
+          "palm": 3,
+          "bench-garden": 2,
+          "tree-grate": 8,
+          "laurel": 1,
+          "life-ring": 1
+        },
+        {
+          "olive": 128,
+          "broadleaf": 414,
+          "oak": 1,
+          "stone-pine": 75,
+          "cork-oak": 16,
+          "cypress": 44,
+          "conifer": 5,
+          "orange": 36,
+          "traffic-signals": 19,
+          "lisbon-post": 14,
+          "tram-stop": 20,
+          "pharmacy-cross": 5,
+          "lookout-rail": 10,
+          "bench": 25,
+          "bus-pole": 12,
+          "bus-shelter": 13,
+          "post-box": 5,
+          "statue": 26,
+          "plane": 219,
+          "waste-basket": 36,
+          "lamp-ornate": 242,
+          "lamp-wall": 267,
+          "lamp-modern": 35,
+          "drinking-fountain": 4,
+          "wall-prata": 1,
+          "tree-planter": 1,
+          "terrace-set": 3,
+          "hydrant": 9,
+          "crossing-signals": 13,
+          "crossover": 88,
+          "hatchback": 172,
+          "estate": 51,
+          "van": 39,
+          "saloon": 38,
+          "poplar": 11,
+          "palm": 3,
+          "bench-garden": 2,
+          "tree-grate": 8,
+          "laurel": 1,
+          "life-ring": 1
+        }
+      ]
+    },
+    {
+      "name": "guimaraes-rainha-maria-street",
+      "changed": 0,
+      "count": 801,
+      "triangles": 10202,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "2": 785,
+        "11": 1,
+        "12": 15
+      },
+      "before": {
+        "count": 801,
+        "triangles": 8666,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "2": 785,
+          "11": 1,
+          "12": 15
+        }
+      },
+      "staticDraws": [
+        248,
+        248
+      ],
+      "staticTriangles": [
+        891233,
+        892769
+      ],
+      "terrainDraws": 16,
+      "scatter": [
+        {
+          "draws": 4,
+          "triangles": 15418,
+          "walls": 0
+        },
+        {
+          "draws": 4,
+          "triangles": 15418,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "pharmacy-cross": 5,
+          "broadleaf": 370,
+          "fountain-wall": 3,
+          "kiosk": 6,
+          "bus-regional": 19,
+          "waste-basket": 33,
+          "lamp-modern": 438,
+          "lamp-wall": 43,
+          "charge-post": 6,
+          "saloon": 36,
+          "hatchback": 137,
+          "crossover": 76,
+          "estate": 66,
+          "van": 44,
+          "fuel": 1,
+          "ecoponto": 2,
+          "fountain": 1,
+          "post-box": 1,
+          "bench": 7,
+          "bollard-stone": 32,
+          "statue": 6,
+          "lamp-ornate": 57,
+          "traffic-signals": 2
+        },
+        {
+          "pharmacy-cross": 5,
+          "broadleaf": 370,
+          "fountain-wall": 3,
+          "kiosk": 6,
+          "bus-regional": 19,
+          "waste-basket": 33,
+          "lamp-modern": 438,
+          "lamp-wall": 43,
+          "charge-post": 6,
+          "saloon": 36,
+          "hatchback": 137,
+          "crossover": 76,
+          "estate": 66,
+          "van": 44,
+          "fuel": 1,
+          "ecoponto": 2,
+          "fountain": 1,
+          "post-box": 1,
+          "bench": 7,
+          "bollard-stone": 32,
+          "statue": 6,
+          "lamp-ornate": 57,
+          "traffic-signals": 2
+        }
+      ]
+    },
+    {
+      "name": "tavira-candido-dos-reis-street",
+      "changed": 0.002170138888888889,
+      "count": 205,
+      "triangles": 4927,
+      "draws": 2,
+      "nearGrass": 28,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "4": 184,
+        "9": 18,
+        "10": 3
+      },
+      "before": {
+        "count": 205,
+        "triangles": 2911,
+        "draws": 2,
+        "nearGrass": 28,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "4": 184,
+          "9": 18,
+          "10": 3
+        }
+      },
+      "staticDraws": [
+        226,
+        226
+      ],
+      "staticTriangles": [
+        857264,
+        859280
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 27639,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 27639,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "palm": 245,
+          "lamp-modern": 331,
+          "hatchback": 165,
+          "saloon": 40,
+          "estate": 53,
+          "crossover": 92,
+          "van": 41,
+          "waste-basket": 15,
+          "bench": 5,
+          "bus-regional": 3,
+          "tree-grate": 2,
+          "bollard": 1,
+          "orange-laden": 38,
+          "rail-seat": 1,
+          "rail-times": 1
+        },
+        {
+          "palm": 245,
+          "lamp-modern": 331,
+          "hatchback": 165,
+          "saloon": 40,
+          "estate": 53,
+          "crossover": 92,
+          "van": 41,
+          "waste-basket": 15,
+          "bench": 5,
+          "bus-regional": 3,
+          "tree-grate": 2,
+          "bollard": 1,
+          "orange-laden": 38,
+          "rail-seat": 1,
+          "rail-times": 1
+        }
+      ]
+    }
+  ]
+}

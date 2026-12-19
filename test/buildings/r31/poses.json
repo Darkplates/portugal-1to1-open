@@ -1,0 +1,46 @@
+[
+  {
+    "name": "lisboa-alfama-sao-miguel",
+    "lat": 38.711527,
+    "lon": -9.129171,
+    "yaw": -0.962,
+    "time": 11
+  },
+  {
+    "name": "faro-cidade-velha",
+    "lat": 37.014584,
+    "lon": -7.935418,
+    "yaw": 2.416,
+    "time": 16
+  },
+  {
+    "name": "ponta-delgada-portas",
+    "lat": 37.739618,
+    "lon": -25.668623,
+    "yaw": -0.932,
+    "time": 11
+  },
+  {
+    "lon": -7.935433321909066,
+    "lat": 37.01450482415686,
+    "h": 5.3287392242382285,
+    "yaw": 2.9897134574486177,
+    "pitch": -0.049583923663430736,
+    "name": "faro-cidade-velha-nine-metres",
+    "time": 16
+  },
+  {
+    "name": "porto-cais-ribeira",
+    "lat": 41.140457,
+    "lon": -8.612489,
+    "yaw": -1.385,
+    "time": 16
+  },
+  {
+    "name": "braga-rua-souto",
+    "lat": 41.550685,
+    "lon": -8.425078,
+    "yaw": -1.431,
+    "time": 11
+  }
+]

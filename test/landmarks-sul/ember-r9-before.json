@@ -1,0 +1,202 @@
+[
+  {
+    "id": "igreja-matriz-de-cacela-velha",
+    "area": 544.5,
+    "density": 6.771,
+    "budget": [
+      {
+        "triangles": 3687,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 742
+      },
+      {
+        "triangles": 2563,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 490
+      },
+      {
+        "triangles": 1261,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 136
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-albufeira",
+    "area": 685.69,
+    "density": 6.955,
+    "budget": [
+      {
+        "triangles": 4769,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1311
+      },
+      {
+        "triangles": 2643,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 879
+      },
+      {
+        "triangles": 82,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 62
+      }
+    ]
+  },
+  {
+    "id": "teatro-bernardim-ribeiro",
+    "area": 567.56,
+    "density": 7.108,
+    "budget": [
+      {
+        "triangles": 4034,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 931
+      },
+      {
+        "triangles": 1828,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 536
+      },
+      {
+        "triangles": 78,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 60
+      }
+    ]
+  },
+  {
+    "id": "camara-municipal-de-silves",
+    "area": 859.5,
+    "density": 7.398,
+    "budget": [
+      {
+        "triangles": 6359,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 2113
+      },
+      {
+        "triangles": 3280,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1142
+      },
+      {
+        "triangles": 26,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 20
+      }
+    ]
+  },
+  {
+    "id": "palacio-de-estoi",
+    "area": 793.13,
+    "density": 7.443,
+    "budget": [
+      {
+        "triangles": 5903,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 4828
+      },
+      {
+        "triangles": 1635,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 928
+      },
+      {
+        "triangles": 130,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 12
+      }
+    ]
+  },
+  {
+    "id": "matriz-de-reguengos-de-monsaraz",
+    "area": 664.88,
+    "density": 7.902,
+    "budget": [
+      {
+        "triangles": 5254,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 1740
+      },
+      {
+        "triangles": 3678,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 1328
+      },
+      {
+        "triangles": 248,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 84
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-alvor",
+    "area": 609.19,
+    "density": 7.976,
+    "budget": [
+      {
+        "triangles": 4859,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 1012
+      },
+      {
+        "triangles": 3139,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 646
+      },
+      {
+        "triangles": 1433,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 184
+      }
+    ]
+  },
+  {
+    "id": "ermida-de-nossa-senhora-de-guadalupe",
+    "area": 212.63,
+    "density": 8.127,
+    "budget": [
+      {
+        "triangles": 1728,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 486
+      },
+      {
+        "triangles": 1078,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 362
+      },
+      {
+        "triangles": 118,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 78
+      }
+    ]
+  }
+]

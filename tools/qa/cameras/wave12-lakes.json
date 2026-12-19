@@ -1,0 +1,7 @@
+[
+{"name":"setecidades-bridge","lat":37.855,"lon":-25.794,"h":525,"yaw":-1.44,"pitch":-0.42,"time":13,"wait":35},
+{"name":"setecidades-brief","lat":37.859,"lon":-25.792,"h":350,"yaw":3.1416,"pitch":-0.35,"time":13,"wait":15},
+{"name":"fogo","lat":37.764,"lon":-25.473,"h":690,"yaw":1.23,"pitch":-0.18,"time":13,"wait":30},
+{"name":"alqueva","lat":38.25,"lon":-7.45,"h":240,"yaw":3.09,"pitch":-0.51,"time":13,"wait":30},
+{"name":"coimbra","lat":40.2075193,"lon":-8.4260339,"h":119,"yaw":0.8876,"pitch":-0.0205,"time":13,"wait":30}
+]

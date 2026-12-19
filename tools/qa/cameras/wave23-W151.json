@@ -1,0 +1,8 @@
+[
+  {"name":"monsanto","lat":40.039,"lon":-7.115,"h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsanto-tors-eye","lat":40.03758666,"lon":-7.11415533,"h":709.82,"yaw":1.57079633,"pitch":0.16,"time":12,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lagoa-do-fogo","lat":37.764,"lon":-25.473,"h":690,"yaw":1.23,"pitch":-0.18,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"fanal","lat":32.815,"lon":-17.144,"h":1250,"yaw":0,"pitch":-0.43,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"madeira-north-sea-cliffs","lat":32.836,"lon":-17.112,"h":235,"yaw":3.14,"pitch":-0.02,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

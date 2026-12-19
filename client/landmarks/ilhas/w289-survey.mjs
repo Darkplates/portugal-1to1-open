@@ -1,0 +1,97 @@
+import { writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { project, tileOf, unproject } from '../../../shared/geo.js';
+import { sampleTerrain } from '../../engine/collision.js';
+import { longAxis } from '../audit/geometry.mjs';
+import { boundsAround, centerOf, features } from './survey.mjs';
+import { tileReader } from './w248-survey.mjs';
+
+const zone = 4;
+
+// Edge indices run counterclockwise in east/north coordinates. The church
+// of Passos has a convex west front, so its bearing uses the end-to-end chord.
+const definitions = [
+  ['capela-de-nossa-senhora-das-vitorias', 'Capela de Nossa Senhora das Vitórias', [37.75018, -25.33063],
+    185272669, [7, 0], 24, ['l/542721477', 'l/542721479']],
+  ['pacos-do-concelho-da-ribeira-grande', 'Paços do Concelho da Ribeira Grande', [37.823, -25.5205],
+    543399556, [1, 2], 17.8, ['l/51301501']],
+  ['igreja-matriz-da-ribeira-grande', 'Igreja de Nossa Senhora da Estrela', [37.824, -25.519],
+    185489940, [6, 7], 27.1, ['l/1537681090', 'l/1537681092', 'a/1093174616']],
+  ['igreja-da-misericordia-da-ribeira-grande', 'Igreja da Misericórdia da Ribeira Grande', [37.822, -25.5195],
+    1350378199, [3, 0], 12.5, ['b/204771545', 'l/87555839']],
+];
+
+export const surveySites = definitions.map(([id, , seed, osmId, , , refs]) =>
+  ({ id, region: 'ilhas', zone, seed, radius: 400, method: 'centroid', refs: [`b/${osmId}`, ...refs] }));
+
+const round = value => +value.toFixed(3) || 0;
+
+export async function collectW289Survey({ featuresDir = 'data/features-v4', tilesDir } = {}) {
+  const root = pathToFileURL(resolve(featuresDir) + '/');
+  const tileAt = tileReader(tilesDir);
+  const records = new Map(), wanted = new Set(surveySites.flatMap(site => site.refs));
+  const cells = new Map();
+  for (const { seed: [lat, lon], radius } of surveySites) {
+    const [[west, south], [east, north]] = boundsAround(...project(zone, lon, lat), radius);
+    for (let x = west; x <= east; x++) for (let y = south; y <= north; y++) cells.set(`${x}/${y}`, [x, y]);
+  }
+  for (const cell of cells.values()) {
+    for await (const feature of features(zone, [cell, cell], root)) {
+      const ref = `${feature.t}/${feature.id}`;
+      if (wanted.has(ref)) records.set(ref, feature);
+    }
+  }
+  function record(ref) {
+    const feature = records.get(ref);
+    if (!feature) throw new Error(`Missing W289 survey reference ${ref}`);
+    return feature;
+  }
+  async function ground(e, n) {
+    const tile = await tileAt(zone, e, n);
+    return sampleTerrain(tile.terrain, tile.size, e - tile.originX, n - tile.originY);
+  }
+
+  const registry = [], layouts = {};
+  for (const [id, name, , osmId, edge, heightM, refs] of definitions) {
+    const building = record(`b/${osmId}`), ring = building.rings[0];
+    const [e, n] = centerOf(building), [lon, lat] = unproject(zone, e, n);
+    const [a, b] = edge.map(i => ring[i]);
+    const angle = Math.atan2(a[1] - b[1], b[0] - a[0]);
+    const c = Math.cos(angle), s = Math.sin(angle);
+    const local = ([x, y]) => [round(c * (x - e) - s * (y - n)), round(-s * (x - e) - c * (y - n))];
+    const groundM = round(await ground(e, n));
+    const rings = building.rings.map(points => points.map(local));
+    const [x0, x1] = [Math.min(...rings[0].map(p => p[0])), Math.max(...rings[0].map(p => p[0]))];
+    const [z0, z1] = [Math.min(...rings[0].map(p => p[1])), Math.max(...rings[0].map(p => p[1]))];
+    const grades = await Promise.all(ring.map(async p => round(await ground(...p) - groundM)));
+    const controls = [];
+    for (const ref of refs) {
+      const feature = record(ref);
+      if (!feature.pts) continue;
+      const near = feature.pts.filter(([x, y]) => Math.hypot(x - e, y - n) < 70);
+      controls.push([ref, await Promise.all(near.map(async p => [...local(p), round(await ground(...p) - groundM)]))]);
+    }
+    const rotationDeg = round(angle * 180 / Math.PI);
+    const owner = tileOf(2, (Math.min(...ring.map(p => p[0])) + Math.max(...ring.map(p => p[0]))) / 2,
+      (Math.min(...ring.map(p => p[1])) + Math.max(...ring.map(p => p[1]))) / 2);
+    layouts[id] = { groundM, axis: round(longAxis(ring).bearing), box: [x0, z0, x1, z1], rings, grades, edge, controls };
+    registry.push({ id, name, lat: +lat.toFixed(9), lon: +lon.toFixed(9), zone, rotationDeg, groundM, heightM,
+      widthM: round(x1 - x0), depthM: round(z1 - z0), radius: Math.ceil(Math.hypot(x1 - x0, z1 - z0) / 2 + 20),
+      mode: 'replace', heightRef: 'ground', osmIds: [osmId], match: { names: [name] },
+      sourceRefs: [['b', osmId], ...refs.map(ref => [ref[0], Number(ref.slice(2))])],
+      rebakeCells: [`${zone}/${owner.join('/')}`],
+    });
+  }
+  return { registry, layouts };
+}
+
+if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
+  const { registry, layouts } = await collectW289Survey();
+  const header = '// OSM footprints and v10 grade samples. Generated by w289-survey.mjs.\n';
+  await writeFile(new URL('./w289-registry.js', import.meta.url),
+    header + 'export const entries = [\n' + registry.map(row => '  ' + JSON.stringify(row)).join(',\n') + '\n];\n');
+  await writeFile(new URL('./w289-layouts.js', import.meta.url),
+    header + 'export const layouts = {\n' + Object.entries(layouts).map(([id, layout]) =>
+      `  ${JSON.stringify(id)}: ${JSON.stringify(layout)}`).join(',\n') + '\n};\n');
+}

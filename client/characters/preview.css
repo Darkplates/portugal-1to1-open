@@ -1,0 +1,42 @@
+:root {
+  color-scheme: dark;
+  background: #10191c;
+  color: #f5f0e2;
+  font: 16px/1.35 system-ui, sans-serif;
+}
+body { margin: 0; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) min(33vw, 22rem); min-height: 100dvh; }
+#stage { position: sticky; top: 0; height: 100dvh; isolation: isolate; overflow: hidden; background: #7999a2; }
+#stage canvas { position: absolute; inset: 0; z-index: -1; display: block; width: 100%; height: 100%; touch-action: none; }
+.stage-title { position: absolute; top: clamp(1rem, 3vw, 2.5rem); left: clamp(1rem, 4vw, 3rem); color: #16272a; pointer-events: none; }
+.stage-title span { font-size: .85rem; font-weight: 650; }
+h1 { margin: .15rem 0 0; font-size: clamp(1.65rem, 4vw, 3.2rem); line-height: 1.05; letter-spacing: -.05em; }
+.stage-help, #status {
+  position: absolute; bottom: 1rem; margin: 0; background: #102127ed;
+  border: 1px solid #ffffff25; padding: .5rem .75rem; border-radius: .35rem; font-size: .8rem; pointer-events: none;
+}
+.stage-help { left: 1rem; }
+#status { right: 1rem; }
+aside { background: #152227; border-left: 1px solid #ffffff20; padding: 1.15rem; min-width: 0; }
+h2 { font-size: 1rem; margin: 0 0 .7rem; }
+aside section + section { border-top: 1px solid #ffffff25; margin-top: 1rem; padding-top: 1rem; }
+input:not([type=range],[type=checkbox]), select, button {
+  border: 1px solid #74868a80; border-radius: .32rem; background: #24373c; color: #f5f0e2;
+  min-height: 2rem; padding: .25rem .4rem;
+}
+button { cursor: pointer; }
+.motion { display: grid; gap: .55rem; }
+.motion h2 { margin-bottom: .15rem; }
+.motion label { display: grid; grid-template-columns: 1fr 1.5fr; align-items: center; gap: .35rem; font-size: .85rem; }
+.motion .checkbox { display: flex; padding: .15rem 0; }
+.motion-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; }
+@media (max-width: 720px) {
+  main { display: block; }
+  #stage { position: relative; height: 61dvh; min-height: 21rem; }
+  aside { border-left: 0; }
+}
+@media (max-width: 380px) {
+  .stage-help, #status { font-size: .7rem; padding: .3rem .4rem; }
+  .stage-help { left: .4rem; }
+  #status { right: .4rem; }
+}

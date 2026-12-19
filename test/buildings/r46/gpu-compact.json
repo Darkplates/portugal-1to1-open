@@ -1,0 +1,107 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0872,
+      "p95": 0.1052
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0881,
+      "p95": 0.1066
+    },
+    "deltaP95": 0.0014
+  },
+  "curral-freiras-150m": {
+    "baseline": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 0.0421,
+      "p95": 0.1497
+    },
+    "candidate": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 0.0443,
+      "p95": 0.1311
+    },
+    "deltaP95": -0.0186
+  },
+  "feitosa-street": {
+    "baseline": {
+      "draws": 29,
+      "frames": 120,
+      "p50": 0.0322,
+      "p95": 0.0462
+    },
+    "candidate": {
+      "draws": 29,
+      "frames": 120,
+      "p50": 0.0336,
+      "p95": 0.0448
+    },
+    "deltaP95": -0.0014
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0837,
+      "p95": 0.1006
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.086,
+      "p95": 0.1053
+    },
+    "deltaP95": 0.0047
+  },
+  "moncarapacho-street": {
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0449,
+      "p95": 0.0637
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0462,
+      "p95": 0.066
+    },
+    "deltaP95": 0.0023
+  },
+  "montesinho-150m": {
+    "baseline": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0482,
+      "p95": 0.0611
+    },
+    "candidate": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0483,
+      "p95": 0.0612
+    },
+    "deltaP95": 0.0001
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1148,
+      "p95": 0.1288
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1173,
+      "p95": 0.1325
+    },
+    "deltaP95": 0.0037
+  }
+}

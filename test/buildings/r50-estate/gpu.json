@@ -1,0 +1,436 @@
+{
+  "amadora-suburb-200": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.4055,
+          "p95": 8.6863
+        },
+        "candidate": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.4364,
+          "p95": 8.9155
+        },
+        "deltaP95": 0.2292
+      },
+      {
+        "baseline": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.384,
+          "p95": 9.1587
+        },
+        "candidate": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.4344,
+          "p95": 9.0516
+        },
+        "deltaP95": -0.1071
+      },
+      {
+        "baseline": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.4031,
+          "p95": 8.5645
+        },
+        "candidate": {
+          "draws": 51,
+          "frames": 120,
+          "p50": 2.437,
+          "p95": 8.7823
+        },
+        "deltaP95": 0.2178
+      }
+    ],
+    "baseline": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 2.4031,
+      "p95": 8.5645
+    },
+    "candidate": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 2.437,
+      "p95": 8.7823
+    },
+    "deltaP95": 0.2178
+  },
+  "aveiro-beira-mar-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.1235,
+          "p95": 10.3149
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.2328,
+          "p95": 10.5051
+        },
+        "deltaP95": 0.1902
+      },
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.56,
+          "p95": 11.3052
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.6085,
+          "p95": 10.8832
+        },
+        "deltaP95": -0.422
+      },
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.6259,
+          "p95": 11.7246
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.6662,
+          "p95": 11.3004
+        },
+        "deltaP95": -0.4242
+      }
+    ],
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 4.56,
+      "p95": 11.3052
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 4.6085,
+      "p95": 10.8832
+    },
+    "deltaP95": -0.422
+  },
+  "lisboa-graca-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 5.1492,
+          "p95": 12.4869
+        },
+        "candidate": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 5.2004,
+          "p95": 12.6504
+        },
+        "deltaP95": 0.1635
+      },
+      {
+        "baseline": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 4.9486,
+          "p95": 12.5076
+        },
+        "candidate": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 5.0665,
+          "p95": 12.4159
+        },
+        "deltaP95": -0.0917
+      },
+      {
+        "baseline": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 4.8958,
+          "p95": 11.4924
+        },
+        "candidate": {
+          "draws": 66,
+          "frames": 120,
+          "p50": 4.7983,
+          "p95": 11.2911
+        },
+        "deltaP95": -0.2013
+      }
+    ],
+    "baseline": {
+      "draws": 66,
+      "frames": 120,
+      "p50": 4.9486,
+      "p95": 12.5076
+    },
+    "candidate": {
+      "draws": 66,
+      "frames": 120,
+      "p50": 5.0665,
+      "p95": 12.4159
+    },
+    "deltaP95": -0.0917
+  },
+  "lisboa-rua-augusta-200": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 6.2163,
+          "p95": 12.0225
+        },
+        "candidate": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 6.1902,
+          "p95": 11.3381
+        },
+        "deltaP95": -0.6844
+      },
+      {
+        "baseline": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 6.2146,
+          "p95": 12.7382
+        },
+        "candidate": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 6.0117,
+          "p95": 12.6315
+        },
+        "deltaP95": -0.1067
+      },
+      {
+        "baseline": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 5.8137,
+          "p95": 13.113
+        },
+        "candidate": {
+          "draws": 58,
+          "frames": 120,
+          "p50": 5.7796,
+          "p95": 13.1913
+        },
+        "deltaP95": 0.0783
+      }
+    ],
+    "baseline": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 6.2146,
+      "p95": 12.7382
+    },
+    "candidate": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 6.0117,
+      "p95": 12.6315
+    },
+    "deltaP95": -0.1067
+  },
+  "porto-santa-catarina-200": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.133,
+          "p95": 14.4624
+        },
+        "candidate": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.1239,
+          "p95": 14.6628
+        },
+        "deltaP95": 0.2004
+      },
+      {
+        "baseline": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.2311,
+          "p95": 14.5508
+        },
+        "candidate": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.1522,
+          "p95": 14.3073
+        },
+        "deltaP95": -0.2435
+      },
+      {
+        "baseline": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.2076,
+          "p95": 14.1514
+        },
+        "candidate": {
+          "draws": 61,
+          "frames": 120,
+          "p50": 7.197,
+          "p95": 14.4503
+        },
+        "deltaP95": 0.2989
+      }
+    ],
+    "baseline": {
+      "draws": 61,
+      "frames": 120,
+      "p50": 7.133,
+      "p95": 14.4624
+    },
+    "candidate": {
+      "draws": 61,
+      "frames": 120,
+      "p50": 7.1239,
+      "p95": 14.6628
+    },
+    "deltaP95": 0.2004
+  },
+  "setubal-bela-vista-estate-150m": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 32,
+          "frames": 120,
+          "p50": 1.1552,
+          "p95": 8.4658
+        },
+        "candidate": {
+          "draws": 31,
+          "frames": 120,
+          "p50": 1.1434,
+          "p95": 1.7936
+        },
+        "deltaP95": -6.6722
+      },
+      {
+        "baseline": {
+          "draws": 32,
+          "frames": 120,
+          "p50": 1.1529,
+          "p95": 8.77
+        },
+        "candidate": {
+          "draws": 31,
+          "frames": 120,
+          "p50": 1.1382,
+          "p95": 1.7313
+        },
+        "deltaP95": -7.0387
+      },
+      {
+        "baseline": {
+          "draws": 32,
+          "frames": 120,
+          "p50": 1.2229,
+          "p95": 2.1372
+        },
+        "candidate": {
+          "draws": 31,
+          "frames": 120,
+          "p50": 1.122,
+          "p95": 8.3347
+        },
+        "deltaP95": 6.1975
+      }
+    ],
+    "baseline": {
+      "draws": 32,
+      "frames": 120,
+      "p50": 1.1552,
+      "p95": 8.4658
+    },
+    "candidate": {
+      "draws": 31,
+      "frames": 120,
+      "p50": 1.1434,
+      "p95": 1.7936
+    },
+    "deltaP95": -6.6722
+  },
+  "setubal-bela-vista-estate-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 2.646,
+          "p95": 10.0303
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4371,
+          "p95": 1.1786
+        },
+        "deltaP95": -8.8517
+      },
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 2.6971,
+          "p95": 10.137
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4354,
+          "p95": 0.8407
+        },
+        "deltaP95": -9.2963
+      },
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 2.5979,
+          "p95": 10.3631
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4369,
+          "p95": 1.2677
+        },
+        "deltaP95": -9.0954
+      }
+    ],
+    "baseline": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 2.5979,
+      "p95": 10.3631
+    },
+    "candidate": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 0.4369,
+      "p95": 1.2677
+    },
+    "deltaP95": -9.0954
+  }
+}

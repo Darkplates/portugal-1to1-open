@@ -1,0 +1,12 @@
+[
+  {"name":"conceicao-28e","lat":38.70940743899258,"lon":-9.138076184980324,"yaw":2.1112158270654806,"pitch":-0.11947723961808049,"h":23.5,"mode":"fly","time":11.016666666666667,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"porto-tram-1","lat":41.14050477079893,"lon":-8.61606691266954,"yaw":0.9097531579442097,"pitch":-0.20746520976785554,"h":19,"mode":"fly","time":11.233333333333333,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"lisbon-bus-stop","lat":38.723664684739724,"lon":-9.197894825648293,"yaw":-1.845,"pitch":-0.208,"h":158.43,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"sodre-train","lat":38.70589020444312,"lon":-9.146320123506811,"yaw":-0.8960553845713439,"pitch":-0.20529796480081977,"h":11,"mode":"fly","time":11.116666666666667,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"cacilhas-ferry","lat":38.6884,"lon":-9.14734,"yaw":-0.04,"pitch":-0.12,"h":8,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"aveiro-moliceiro","lat":40.64127808842708,"lon":-8.653202045549419,"yaw":-0.395,"pitch":-0.136,"h":2.65,"mode":"fly","time":11.016666666666667,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"nazare-boats","lat":39.596739084137006,"lon":-9.072670408130266,"yaw":-2.0344439357957027,"pitch":-0.18422614293346104,"h":11.5,"mode":"fly","time":12.5,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"belem-cycle-lane","lat":38.69496242847,"lon":-9.20421046436,"yaw":1.28,"pitch":-0.1,"h":7.504,"mode":"fly","time":11.283333333333333,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"belem-15e","lat":38.697059893214046,"lon":-9.206132206029297,"yaw":-2.279422598922567,"pitch":-0.18234274821895383,"h":9,"mode":"fly","time":11.083333333333334,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"porto-stcp","lat":41.157151845537086,"lon":-8.583303441922077,"yaw":-2.486,"pitch":-0.231,"h":86.875,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90}
+]

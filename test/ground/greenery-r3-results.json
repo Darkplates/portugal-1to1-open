@@ -1,0 +1,71 @@
+{
+  "timing": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)\r\nafter OK 6218 ms\r\nbefore OK 6077 ms\r\ngeres-meadow-early-august: GPU ms p50/p95 before 0.214/0.220, after 0.276/0.280, paired delta p50/p95 0.062/0.063\r\ngeres-meadow-late-august: GPU ms p50/p95 before 0.216/0.221, after 0.279/0.280, paired delta p50/p95 0.062/0.064\r\ngeres-meadow: GPU ms p50/p95 before 0.217/0.218, after 0.279/0.280, paired delta p50/p95 0.062/0.063\r\n",
+  "frames": [
+    {
+      "name": "geres-meadow",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.011794928511995425,
+      "redMinusGreen": -0.05560251434644063,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.2859743001892641,
+          "green": 0.02291398008664449,
+          "saturation": 0.29788391655368146
+        },
+        {
+          "light": 0.2872085177640997,
+          "green": 0.05560251434644063,
+          "saturation": 0.3782544357779668
+        }
+      ]
+    },
+    {
+      "name": "geres-meadow-early-august",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.011850025941258386,
+      "redMinusGreen": -0.05553634325663249,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.2865247893178456,
+          "green": 0.022574378252029417,
+          "saturation": 0.2999597884436034
+        },
+        {
+          "light": 0.2872893942724019,
+          "green": 0.05553634325663249,
+          "saturation": 0.37859118709110967
+        }
+      ]
+    },
+    {
+      "name": "geres-meadow-late-august",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.011991101803675299,
+      "redMinusGreen": -0.030507741769154866,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.2865247893178456,
+          "green": 0.022574378252029417,
+          "saturation": 0.2999597884436034
+        },
+        {
+          "light": 0.29817762652955065,
+          "green": 0.030507741769154866,
+          "saturation": 0.3605832614663749
+        }
+      ]
+    }
+  ]
+}

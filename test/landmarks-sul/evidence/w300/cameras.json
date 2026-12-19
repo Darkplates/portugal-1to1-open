@@ -1,0 +1,73 @@
+[
+  {
+    "name": "rocha-air",
+    "lat": 37.09584517,
+    "lon": -8.38493884,
+    "h": 78,
+    "yaw": 1.3992,
+    "pitch": -0.4218,
+    "time": 15,
+    "mode": "fly",
+    "wait": 25,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "eye": 78,
+    "clear": 0,
+    "clearMargin": 78
+  },
+  {
+    "name": "rocha-porch-eye",
+    "lat": 37.09613684,
+    "lon": -8.3864731,
+    "h": 27.18,
+    "yaw": -3.0437,
+    "pitch": 0.0271,
+    "time": 15,
+    "mode": "fly",
+    "wait": 25,
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "rocha-beach-eye",
+    "lat": 37.09710969,
+    "lon": -8.38587698,
+    "h": 5.02,
+    "yaw": 2.7648,
+    "pitch": 0.1637,
+    "time": 15,
+    "mode": "fly",
+    "wait": 25,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "eye": 1.7,
+    "clear": 0,
+    "clearMargin": 1.7
+  },
+  {
+    "name": "rocha-tunnel-east",
+    "lat": 37.09668287,
+    "lon": -8.38629382,
+    "h": 2.45,
+    "yaw": 1.6544,
+    "pitch": 0,
+    "time": 15,
+    "mode": "fly",
+    "wait": 25,
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "rocha-tunnel-west",
+    "lat": 37.09622894,
+    "lon": -8.38677547,
+    "h": 2.45,
+    "yaw": -1.4872,
+    "pitch": 0,
+    "time": 15,
+    "mode": "fly",
+    "wait": 25,
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

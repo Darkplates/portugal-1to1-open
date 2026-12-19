@@ -1,0 +1,113 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier and scene bounds. The control uses accepted tiers1 foliage and omits the new Faro placements. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "ultra",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2391 ms",
+    "afterScrub OK 1950 ms",
+    "before OK 2478 ms",
+    "beforeScrub OK 1874 ms",
+    "greenery OK 33 ms",
+    "ground OK 5482 ms",
+    "leaf-greenery OK 33 ms",
+    "faro-avenida-hayward-inspection: GPU ms p50/p95 before 1.454/1.558, after 1.490/1.572, paired delta p50/p95 0.035/0.120"
+  ],
+  "cameras": [
+    {
+      "name": "faro-avenida-hayward-inspection",
+      "changed": 0.8831380208333334,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 0,
+        "triangles": 0,
+        "draws": 0,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {}
+      },
+      "staticDraws": [
+        183,
+        186
+      ],
+      "staticTriangles": [
+        915663,
+        917823
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 141596,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 141596,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "palm": 355,
+          "traffic-signals": 4,
+          "bus-regional": 9,
+          "waste-basket": 25,
+          "lamp-modern": 464,
+          "saloon": 38,
+          "estate": 44,
+          "hatchback": 172,
+          "crossover": 77,
+          "van": 44,
+          "post-box": 1,
+          "kiosk": 1,
+          "pharmacy-cross": 2,
+          "bench": 22,
+          "fountain": 1,
+          "no-entry": 1,
+          "tree-grate": 7,
+          "charge-post": 2,
+          "public-phone": 3,
+          "ecoponto": 1,
+          "play-slide": 1,
+          "play-swings": 1
+        },
+        {
+          "palm": 358,
+          "traffic-signals": 4,
+          "bus-regional": 9,
+          "waste-basket": 26,
+          "lamp-modern": 464,
+          "saloon": 38,
+          "estate": 44,
+          "hatchback": 172,
+          "crossover": 77,
+          "van": 44,
+          "post-box": 1,
+          "kiosk": 1,
+          "pharmacy-cross": 2,
+          "bench": 22,
+          "fountain": 1,
+          "no-entry": 1,
+          "tree-grate": 7,
+          "charge-post": 2,
+          "public-phone": 3,
+          "ecoponto": 1,
+          "play-slide": 1,
+          "play-swings": 1,
+          "tree-planter": 2
+        }
+      ]
+    }
+  ]
+}

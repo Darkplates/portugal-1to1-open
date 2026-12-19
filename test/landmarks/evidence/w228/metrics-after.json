@@ -1,0 +1,1105 @@
+{
+  "se-de-evora": {
+    "levels": [
+      {
+        "triangles": 9752,
+        "draws": 38
+      },
+      {
+        "triangles": 6392,
+        "draws": 33
+      },
+      {
+        "triangles": 2192,
+        "draws": 17
+      }
+    ],
+    "plan": {
+      "iou": 0.954539927036887,
+      "centroidErrorM": 0.5302438973120509,
+      "modelCentroid": [
+        -3.9814195807375405,
+        1.298187069310491
+      ],
+      "osmCentroid": [
+        -3.4718129647133225,
+        1.4446783234556377
+      ]
+    }
+  },
+  "igreja-do-monte": {
+    "levels": [
+      {
+        "triangles": 3608,
+        "draws": 24
+      },
+      {
+        "triangles": 2464,
+        "draws": 21
+      },
+      {
+        "triangles": 656,
+        "draws": 13
+      }
+    ],
+    "mappedStepsWidth": 1.8,
+    "samples": [
+      {
+        "segment": 0,
+        "offset": -0.45,
+        "x": -7.98,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 572.27,
+        "road": 572.425,
+        "mappedSteps": 572.425,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 0.6,
+        "x": -6.93,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 572.236,
+        "road": 572.425,
+        "mappedSteps": 572.425,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 2,
+        "x": -5.53,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 572.19,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 4,
+        "x": -3.53,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 572.116,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6,
+        "x": -1.53,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 572.024,
+        "road": 572.074,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6.85,
+        "x": -0.68,
+        "z": 58.73,
+        "walk": 572.257,
+        "terrain": 571.986,
+        "road": 572.036,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": -0.45,
+        "x": -7.71,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 573.1,
+        "road": 573.251,
+        "mappedSteps": 573.251,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 0.6,
+        "x": -6.66,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 573.065,
+        "road": 573.251,
+        "mappedSteps": 573.251,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 2,
+        "x": -5.26,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 573.027,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 4,
+        "x": -3.26,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 572.944,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6,
+        "x": -1.26,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 572.854,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6.85,
+        "x": -0.41,
+        "z": 56.418,
+        "walk": 573.199,
+        "terrain": 572.815,
+        "road": 572.865,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": -0.45,
+        "x": -7.451,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.914,
+        "road": 574.064,
+        "mappedSteps": 574.064,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 0.6,
+        "x": -6.401,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.888,
+        "road": 574.064,
+        "mappedSteps": 574.064,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 2,
+        "x": -5.001,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.855,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 4,
+        "x": -3.001,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.775,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6,
+        "x": -1.001,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.699,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6.85,
+        "x": -0.151,
+        "z": 54.198,
+        "walk": 573.952,
+        "terrain": 573.652,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": -0.45,
+        "x": -7.181,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.76,
+        "road": 574.858,
+        "mappedSteps": 574.858,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 0.6,
+        "x": -6.131,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.758,
+        "road": 575.017,
+        "mappedSteps": 575.017,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 2,
+        "x": -4.731,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.74,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 4,
+        "x": -2.731,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.664,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6,
+        "x": -0.731,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.598,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 0,
+        "offset": 6.85,
+        "x": 0.119,
+        "z": 51.885,
+        "walk": 574.705,
+        "terrain": 574.549,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": -0.45,
+        "x": -6.899,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.775,
+        "road": 576.002,
+        "mappedSteps": 576.002,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 0.6,
+        "x": -5.849,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.776,
+        "road": 576.002,
+        "mappedSteps": 576.002,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 2,
+        "x": -4.449,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.764,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 4,
+        "x": -2.449,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.712,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6,
+        "x": -0.449,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.632,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6.85,
+        "x": 0.401,
+        "z": 49.272,
+        "walk": 575.85,
+        "terrain": 575.583,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": -0.45,
+        "x": -6.627,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.864,
+        "road": 577.003,
+        "mappedSteps": 577.003,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 0.6,
+        "x": -5.577,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.889,
+        "road": 577.003,
+        "mappedSteps": 577.003,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 2,
+        "x": -4.177,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.862,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 4,
+        "x": -2.177,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.839,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6,
+        "x": -0.177,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.749,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6.85,
+        "x": 0.673,
+        "z": 46.527,
+        "walk": 577.01,
+        "terrain": 576.701,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": -0.45,
+        "x": -6.365,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.916,
+        "road": 577.988,
+        "mappedSteps": 577.988,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 0.6,
+        "x": -5.315,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.938,
+        "road": 578.15,
+        "mappedSteps": 578.15,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 2,
+        "x": -3.915,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.924,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 4,
+        "x": -1.915,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.931,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6,
+        "x": 0.085,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.824,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6.85,
+        "x": 0.935,
+        "z": 43.892,
+        "walk": 577.976,
+        "terrain": 577.777,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": -0.45,
+        "x": -6.093,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 579.055,
+        "road": 579.12,
+        "mappedSteps": 579.12,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 0.6,
+        "x": -5.043,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 579.062,
+        "road": 579.281,
+        "mappedSteps": 579.281,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 2,
+        "x": -3.643,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 579.07,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 4,
+        "x": -1.643,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 579.06,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6,
+        "x": 0.357,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 578.943,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 1,
+        "offset": 6.85,
+        "x": 1.207,
+        "z": 41.147,
+        "walk": 579.136,
+        "terrain": 578.894,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": -0.45,
+        "x": -5.882,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.891,
+        "road": 580.078,
+        "mappedSteps": 580.078,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 0.6,
+        "x": -4.832,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.897,
+        "road": 580.078,
+        "mappedSteps": 580.078,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 2,
+        "x": -3.432,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.923,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 4,
+        "x": -1.432,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.902,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6,
+        "x": 0.568,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.785,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6.85,
+        "x": 1.418,
+        "z": 39.201,
+        "walk": 579.716,
+        "terrain": 579.736,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": -0.45,
+        "x": -5.762,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.257,
+        "road": 580.389,
+        "mappedSteps": 580.389,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 0.6,
+        "x": -4.712,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.277,
+        "road": 580.389,
+        "mappedSteps": 580.389,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 2,
+        "x": -3.312,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.306,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 4,
+        "x": -1.312,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.269,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6,
+        "x": 0.688,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.152,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6.85,
+        "x": 1.538,
+        "z": 38.348,
+        "walk": 580.106,
+        "terrain": 580.103,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": -0.45,
+        "x": -5.647,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.622,
+        "road": 580.857,
+        "mappedSteps": 580.857,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 0.6,
+        "x": -4.597,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.644,
+        "road": 580.857,
+        "mappedSteps": 580.857,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 2,
+        "x": -3.197,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.672,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 4,
+        "x": -1.197,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.621,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6,
+        "x": 0.803,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.505,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6.85,
+        "x": 1.653,
+        "z": 37.53,
+        "walk": 580.496,
+        "terrain": 580.455,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": -0.45,
+        "x": -5.527,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 581.005,
+        "road": 581.168,
+        "mappedSteps": 581.168,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 0.6,
+        "x": -4.477,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 581.026,
+        "road": 581.168,
+        "mappedSteps": 581.168,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 2,
+        "x": -3.077,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 581.059,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 4,
+        "x": -1.077,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 581.002,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6,
+        "x": 0.923,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 580.882,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 2,
+        "offset": 6.85,
+        "x": 1.773,
+        "z": 36.677,
+        "walk": 581.08,
+        "terrain": 580.82,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": -0.45,
+        "x": -5.557,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.681,
+        "road": 581.811,
+        "mappedSteps": 581.811,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 0.6,
+        "x": -4.507,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.714,
+        "road": 581.811,
+        "mappedSteps": 581.811,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 2,
+        "x": -3.107,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.769,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 4,
+        "x": -1.107,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.703,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6,
+        "x": 0.893,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.586,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6.85,
+        "x": 1.743,
+        "z": 35.157,
+        "walk": 581.465,
+        "terrain": 581.519,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": -0.45,
+        "x": -5.76,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.645,
+        "road": 582.785,
+        "mappedSteps": 582.785,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 0.6,
+        "x": -4.71,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.691,
+        "road": 582.785,
+        "mappedSteps": 582.785,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 2,
+        "x": -3.31,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.752,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 4,
+        "x": -1.31,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.706,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6,
+        "x": 0.69,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.597,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6.85,
+        "x": 1.54,
+        "z": 32.985,
+        "walk": 582.417,
+        "terrain": 582.528,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": -0.45,
+        "x": -5.954,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.508,
+        "road": 583.773,
+        "mappedSteps": 583.773,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 0.6,
+        "x": -4.904,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.569,
+        "road": 583.773,
+        "mappedSteps": 583.773,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 2,
+        "x": -3.504,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.653,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 4,
+        "x": -1.504,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.61,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6,
+        "x": 0.496,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.501,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6.85,
+        "x": 1.346,
+        "z": 30.899,
+        "walk": 583.368,
+        "terrain": 583.434,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": -0.45,
+        "x": -6.157,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.344,
+        "road": 584.61,
+        "mappedSteps": 584.61,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 0.6,
+        "x": -5.107,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.417,
+        "road": 584.61,
+        "mappedSteps": 584.61,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 2,
+        "x": -3.707,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.515,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 4,
+        "x": -1.707,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.494,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6,
+        "x": 0.293,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.4,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      },
+      {
+        "segment": 3,
+        "offset": 6.85,
+        "x": 1.143,
+        "z": 28.727,
+        "walk": 584.32,
+        "terrain": 584.338,
+        "road": null,
+        "mappedSteps": null,
+        "area": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "teatro-das-figuras",
+    "area": 2193.75,
+    "density": 0.885,
+    "budget": [
+      {
+        "triangles": 1941,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 474
+      },
+      {
+        "triangles": 947,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 154
+      },
+      {
+        "triangles": 36,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 0
+      }
+    ]
+  },
+  {
+    "id": "casino-de-troia",
+    "area": 5089.5,
+    "density": 1.004,
+    "budget": [
+      {
+        "triangles": 5110,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 5110
+      },
+      {
+        "triangles": 2400,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 2400
+      },
+      {
+        "triangles": 52,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 52
+      }
+    ]
+  },
+  {
+    "id": "teatro-garcia-de-resende",
+    "area": 1631.81,
+    "density": 1.384,
+    "budget": [
+      {
+        "triangles": 2259,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 458
+      },
+      {
+        "triangles": 1153,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 428
+      },
+      {
+        "triangles": 385,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 116
+      }
+    ]
+  },
+  {
+    "id": "teatro-pax-julia",
+    "area": 1516.5,
+    "density": 1.459,
+    "budget": [
+      {
+        "triangles": 2212,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1432
+      },
+      {
+        "triangles": 1136,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 590
+      },
+      {
+        "triangles": 374,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 134
+      }
+    ]
+  },
+  {
+    "id": "casino-de-monte-gordo",
+    "area": 1570.5,
+    "density": 1.747,
+    "budget": [
+      {
+        "triangles": 2744,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 1897
+      },
+      {
+        "triangles": 1092,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 865
+      },
+      {
+        "triangles": 96,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 84
+      }
+    ]
+  },
+  {
+    "id": "mercado-de-loule",
+    "area": 3530.25,
+    "density": 2.099,
+    "budget": [
+      {
+        "triangles": 7411,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 2133
+      },
+      {
+        "triangles": 4905,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 1581
+      },
+      {
+        "triangles": 1008,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 248
+      }
+    ]
+  },
+  {
+    "id": "convento-do-espinheiro",
+    "area": 2836.69,
+    "density": 2.353,
+    "budget": [
+      {
+        "triangles": 6675,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 2807
+      },
+      {
+        "triangles": 3499,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1529
+      },
+      {
+        "triangles": 202,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 168
+      }
+    ]
+  },
+  {
+    "id": "cine-teatro-curvo-semedo",
+    "area": 1356.19,
+    "density": 2.374,
+    "budget": [
+      {
+        "triangles": 3220,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1034
+      },
+      {
+        "triangles": 1785,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 663
+      },
+      {
+        "triangles": 84,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 74
+      }
+    ]
+  }
+]

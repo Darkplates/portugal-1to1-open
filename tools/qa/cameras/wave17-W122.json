@@ -1,0 +1,28 @@
+[
+  {
+    "name": "ponta-da-piedade",
+    "lat": 37.07645423,
+    "lon": -8.66896449,
+    "mode": "fly",
+    "h": 60,
+    "yaw": 0,
+    "pitch": -0.15,
+    "time": 13,
+    "wait": 30,
+    "date": "2026-12-04",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ponta-da-piedade-crests",
+    "lat": 37.07839825,
+    "lon": -8.66740613,
+    "mode": "fly",
+    "h": 45,
+    "yaw": 0.06,
+    "pitch": -0.21,
+    "time": 13,
+    "wait": 30,
+    "date": "2026-12-04",
+    "weather": "clear_nortada"
+  }
+]

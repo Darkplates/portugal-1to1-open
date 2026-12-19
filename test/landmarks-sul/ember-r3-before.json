@@ -1,0 +1,32 @@
+[
+  {
+    "id": "estacao-ferroviaria-de-faro",
+    "area": 396.56,
+    "density": 15.082,
+    "budget": [
+      { "triangles": 5981, "draws": 5, "materials": 4, "untextured": 5963 },
+      { "triangles": 3091, "draws": 4, "materials": 4, "untextured": 3073 },
+      { "triangles": 66, "draws": 2, "materials": 2, "untextured": 48 }
+    ]
+  },
+  {
+    "id": "torre-do-esporao",
+    "area": 129.38,
+    "density": 31.443,
+    "budget": [
+      { "triangles": 4068, "draws": 4, "materials": 4, "untextured": 1180 },
+      { "triangles": 1661, "draws": 4, "materials": 4, "untextured": 579 },
+      { "triangles": 492, "draws": 2, "materials": 2, "untextured": 252 }
+    ]
+  },
+  {
+    "id": "coreto-manuel-bivar",
+    "area": 28.13,
+    "density": 84.764,
+    "budget": [
+      { "triangles": 2384, "draws": 13, "materials": 4, "untextured": 2280 },
+      { "triangles": 1572, "draws": 12, "materials": 4, "untextured": 1468 },
+      { "triangles": 724, "draws": 11, "materials": 4, "untextured": 620 }
+    ]
+  }
+]

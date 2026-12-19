@@ -1,0 +1,82 @@
+[
+  {
+    "name": "alfama-roofs",
+    "face": "slope",
+    "rect": [
+      484,
+      226,
+      91,
+      36
+    ],
+    "R33": {
+      "mean": 115.17,
+      "sigma": 12.96,
+      "twoPixelVerticalRMS": 5.15
+    },
+    "R34": {
+      "mean": 113.07,
+      "sigma": 13.18,
+      "twoPixelVerticalRMS": 5.81
+    }
+  },
+  {
+    "name": "funchal-roofs",
+    "face": "front slope",
+    "rect": [
+      208,
+      366,
+      140,
+      51
+    ],
+    "R33": {
+      "mean": 100.67,
+      "sigma": 4.61,
+      "twoPixelVerticalRMS": 3.29
+    },
+    "R34": {
+      "mean": 100.05,
+      "sigma": 3.95,
+      "twoPixelVerticalRMS": 1.51
+    }
+  },
+  {
+    "name": "funchal-roofs",
+    "face": "dark slope",
+    "rect": [
+      252,
+      201,
+      133,
+      33
+    ],
+    "R33": {
+      "mean": 71.57,
+      "sigma": 4.58,
+      "twoPixelVerticalRMS": 4.17
+    },
+    "R34": {
+      "mean": 71.88,
+      "sigma": 2.54,
+      "twoPixelVerticalRMS": 1.17
+    }
+  },
+  {
+    "name": "ribeira-roofs",
+    "face": "quay slope",
+    "rect": [
+      10,
+      318,
+      33,
+      66
+    ],
+    "R33": {
+      "mean": 88,
+      "sigma": 6.8,
+      "twoPixelVerticalRMS": 8.8
+    },
+    "R34": {
+      "mean": 88.37,
+      "sigma": 5.39,
+      "twoPixelVerticalRMS": 2.73
+    }
+  }
+]

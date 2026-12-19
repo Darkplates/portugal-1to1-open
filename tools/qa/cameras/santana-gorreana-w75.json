@@ -1,0 +1,54 @@
+[
+ {
+  "name": "k-santana-eye",
+  "lat": 32.8051145522662,
+  "lon": -16.882737938375,
+  "yaw": -0.34906585039886584,
+  "pitch": 0.03,
+  "time": 15,
+  "eye": 2,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-santana-air",
+  "lat": 32.804650277255924,
+  "lon": -16.88228101560714,
+  "yaw": 0.34906585039886606,
+  "pitch": -0.35,
+  "time": 15,
+  "eye": 40,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-girao-skywalk",
+  "lat": 32.652403676665884,
+  "lon": -17.003851531280873,
+  "yaw": 0.1745329251994329,
+  "pitch": 0.25,
+  "time": 15,
+  "eye": 30,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-gorreana-rows",
+  "lat": 37.81522348353486,
+  "lon": -25.406161687535747,
+  "yaw": -1.2217304763960308,
+  "pitch": -0.15,
+  "time": 15,
+  "eye": 12,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ }
+]

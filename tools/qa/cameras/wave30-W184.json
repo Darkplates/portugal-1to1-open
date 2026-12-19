@@ -1,0 +1,6 @@
+[
+  { "name": "coimbra-400-1000", "lat": 40.208, "lon": -8.429, "h": 445.06, "yaw": 1.2, "pitch": -0.4, "time": 10, "wait": 25, "date": "2026-06-21", "weather": "clear_nortada" },
+  { "name": "coimbra-400-1500", "lat": 40.208, "lon": -8.429, "h": 445.06, "yaw": 1.2, "pitch": -0.4, "time": 15, "wait": 25, "date": "2026-06-21", "weather": "clear_nortada" },
+  { "name": "madeira-inland-cliff-eye", "lat": 32.7352065, "lon": -17.0670126, "h": 1368.45, "yaw": 1.9026, "pitch": -0.93, "time": 15, "wait": 25, "date": "2026-06-21", "weather": "clear_nortada" },
+  { "name": "douro-international-cliff-eye", "lat": 41.5403633, "lon": -6.2181092, "h": 628.96, "yaw": 0.6634, "pitch": -0.87, "time": 15, "wait": 25, "date": "2026-06-21", "weather": "clear_nortada" }
+]

@@ -1,0 +1,111 @@
+[
+ {
+  "name": "lisboa-rua-augusta",
+  "lat": 38.709703,
+  "lon": -9.136801,
+  "yaw": 1.859,
+  "time": 11
+ },
+ {
+  "name": "lisboa-alfama-sao-miguel",
+  "lat": 38.711527,
+  "lon": -9.129171,
+  "yaw": -0.962,
+  "time": 11
+ },
+ {
+  "name": "porto-santa-catarina",
+  "lat": 41.148923,
+  "lon": -8.606105,
+  "yaw": 2.859,
+  "time": 16
+ },
+ {
+  "name": "porto-cais-ribeira",
+  "lat": 41.140457,
+  "lon": -8.612489,
+  "yaw": -1.385,
+  "time": 16
+ },
+ {
+  "name": "coimbra-ferreira-borges",
+  "lat": 40.209291,
+  "lon": -8.429601,
+  "yaw": -1.411,
+  "time": 11
+ },
+ {
+  "name": "setubal-bocage",
+  "lat": 38.524291,
+  "lon": -8.892333,
+  "yaw": 1.466,
+  "time": 11
+ },
+ {
+  "name": "faro-cidade-velha",
+  "lat": 37.014584,
+  "lon": -7.935418,
+  "yaw": 2.416,
+  "time": 16
+ },
+ {
+  "name": "funchal-santa-maria",
+  "lat": 32.647793,
+  "lon": -16.903589,
+  "yaw": -1.62,
+  "time": 11
+ },
+ {
+  "name": "aveiro-canal",
+  "lat": 40.641245,
+  "lon": -8.653824,
+  "yaw": -2.621,
+  "time": 16
+ },
+ {
+  "name": "braga-rua-souto",
+  "lat": 41.550685,
+  "lon": -8.425078,
+  "yaw": -1.431,
+  "time": 11
+ },
+ {
+  "name": "ponta-delgada-portas",
+  "lat": 37.739618,
+  "lon": -25.668623,
+  "yaw": -0.932,
+  "time": 11
+ },
+ {
+  "name": "tavira-ponte",
+  "lat": 37.12652,
+  "lon": -7.650028,
+  "yaw": -0.54,
+  "time": 16
+ },
+ {
+  "name": "amadora-suburb",
+  "lat": 38.7536,
+  "lon": -9.2302,
+  "yaw": 0.8,
+  "time": 11
+ },
+ {
+  "name": "lisboa-campo-ourique-air",
+  "lat": 38.7172,
+  "lon": -9.165,
+  "h": 130,
+  "yaw": 0.5,
+  "pitch": -0.35,
+  "time": 11
+ },
+ {
+  "name": "porto-bonfim-air",
+  "lat": 41.146,
+  "lon": -8.596,
+  "h": 160,
+  "yaw": 2.2,
+  "pitch": -0.35,
+  "time": 11
+ }
+]

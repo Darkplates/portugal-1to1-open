@@ -1,0 +1,80 @@
+[
+  {
+    "name": "torre-solmar",
+    "lat": 37.7387737816224,
+    "lon": -25.66353573425086,
+    "h": 72.503,
+    "yaw": 0.3232141732176422,
+    "pitch": 0.03588164943190947,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "torre-do-relogio-da-horta",
+    "lat": 38.54108539829267,
+    "lon": -28.62561940304334,
+    "h": 29.417,
+    "yaw": 0.2881810797099076,
+    "pitch": -0.013517353919784212,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "farol-da-ponta-garca",
+    "lat": 37.71404007246457,
+    "lon": -25.369747776218468,
+    "h": 81.683,
+    "yaw": 0.5830966740175774,
+    "pitch": -0.03708261899715271,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-inglesa-do-funchal",
+    "lat": 32.649083376438526,
+    "lon": -16.913919739438565,
+    "h": 36.714,
+    "yaw": -0.1587993877335955,
+    "pitch": -0.07064802131600853,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "museu-da-electricidade-casa-da-luz",
+    "lat": 32.646997687855944,
+    "lon": -16.903633073364414,
+    "h": 20.454,
+    "yaw": 0.6137056178748506,
+    "pitch": -0.009021037807445821,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "teatro-angrense",
+    "lat": 38.6558910854157,
+    "lon": -27.221403846863,
+    "h": 42.059,
+    "yaw": 0.07597906829365417,
+    "pitch": -0.03718015745294709,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

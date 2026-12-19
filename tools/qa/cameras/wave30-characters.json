@@ -1,0 +1,5 @@
+[
+{"name":"rossio-crowd-close-shadows","lat":38.7140,"lon":-9.1395,"eye":1.7,"yaw":0.0,"pitch":-0.05,"time":17,"date":"2026-05-15","weather":"clear_nortada","wait":60},
+{"name":"rossio-faces-3m","lat":38.7141,"lon":-9.1395,"eye":1.65,"yaw":0.0,"pitch":-0.10,"time":11,"date":"2026-05-15","weather":"clear_nortada","wait":60},
+{"name":"porto-santa-catarina-winter","lat":41.1490,"lon":-8.6060,"eye":1.7,"yaw":0.0,"pitch":-0.03,"time":11,"date":"2026-12-20","weather":"clear_nortada","wait":60}
+]

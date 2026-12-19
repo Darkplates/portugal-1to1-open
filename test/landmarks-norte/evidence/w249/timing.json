@@ -1,0 +1,119 @@
+{
+  "baselineCommit": "e1d00f5",
+  "results": {
+    "santuario-da-peneda": [
+      {
+        "key": "0/0/-15/500",
+        "pairs": 40,
+        "meanCpuMs": {
+          "baseline": {
+            "worker": 41.45,
+            "mount": 0,
+            "cpu": 41.45
+          },
+          "candidate": {
+            "worker": 42.175,
+            "mount": 2.725,
+            "cpu": 44.9
+          }
+        },
+        "wallP50P95": {
+          "baseline": [
+            49.861,
+            67.542
+          ],
+          "candidate": [
+            48.803,
+            63.933
+          ]
+        },
+        "ratio": 1.083
+      },
+      {
+        "key": "0/0/-15/499",
+        "pairs": 40,
+        "meanCpuMs": {
+          "baseline": {
+            "worker": 38.15,
+            "mount": 0,
+            "cpu": 38.15
+          },
+          "candidate": {
+            "worker": 35.65,
+            "mount": 0,
+            "cpu": 35.65
+          }
+        },
+        "wallP50P95": {
+          "baseline": [
+            57,
+            86.492
+          ],
+          "candidate": [
+            47.775,
+            84.423
+          ]
+        },
+        "ratio": 0.934
+      }
+    ],
+    "mosteiro-de-tibaes": [
+      {
+        "key": "0/0/-57/409",
+        "pairs": 40,
+        "meanCpuMs": {
+          "baseline": {
+            "worker": 29.325,
+            "mount": 1.55,
+            "cpu": 30.875
+          },
+          "candidate": {
+            "worker": 28.1,
+            "mount": 2.75,
+            "cpu": 30.85
+          }
+        },
+        "wallP50P95": {
+          "baseline": [
+            35.613,
+            45.999
+          ],
+          "candidate": [
+            40.343,
+            53.01
+          ]
+        },
+        "ratio": 0.999
+      }
+    ],
+    "ponte-de-lima": [
+      {
+        "key": "0/0/-74/455",
+        "pairs": 40,
+        "meanCpuMs": {
+          "baseline": {
+            "worker": 139.5,
+            "mount": 2.375,
+            "cpu": 141.875
+          },
+          "candidate": {
+            "worker": 128.125,
+            "mount": 1.9,
+            "cpu": 130.025
+          }
+        },
+        "wallP50P95": {
+          "baseline": [
+            175.737,
+            270.503
+          ],
+          "candidate": [
+            171.259,
+            262.037
+          ]
+        },
+        "ratio": 0.916
+      }
+    ]
+  }
+}

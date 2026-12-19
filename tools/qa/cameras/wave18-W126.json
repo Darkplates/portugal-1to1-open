@@ -1,0 +1,11 @@
+[
+  {"name":"espichel-platform","lat":38.415,"lon":-9.2222,"mode":"fly","h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"espichel-waterline","lat":38.4155,"lon":-9.2227,"mode":"fly","h":18,"yaw":-0.8,"pitch":-0.24,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"peniche-shelf","lat":39.3602,"lon":-9.4135,"mode":"fly","h":42,"yaw":-1.38,"pitch":-0.34,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piedade-shore-platforms","lat":37.07645423,"lon":-8.66896449,"mode":"fly","h":60,"yaw":0,"pitch":-0.15,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piedade-needle-waterline","lat":37.07839825,"lon":-8.66740613,"mode":"fly","h":45,"yaw":0.06,"pitch":-0.21,"time":13,"wait":30,"date":"2026-12-04","weather":"clear_nortada"},
+  {"name":"arrabida-rock-and-beach","lat":38.4678,"lon":-8.9838,"mode":"fly","h":36,"yaw":0,"pitch":-0.16,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela","lat":40.323,"lon":-7.608,"mode":"fly","h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsanto-control","lat":40.039,"lon":-7.115,"mode":"fly","h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":35,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"pinhao-control","lat":41.19,"lon":-7.546,"mode":"fly","h":350,"yaw":0,"pitch":-0.25,"time":20.05,"wait":35,"date":"2026-06-21","weather":"clear_nortada"}
+]

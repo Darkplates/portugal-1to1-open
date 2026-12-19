@@ -1,0 +1,511 @@
+{
+  "pose": "amarante-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 11,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R24",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R25",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    }
+  ],
+  "visible": [
+    {
+      "panel": "170648686/13",
+      "variants": [
+        {
+          "pixels": 426157,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 426157,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 426157,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 2746,
+            "frame": 52965
+          }
+        }
+      ]
+    },
+    {
+      "panel": "170648686/7",
+      "variants": [
+        {
+          "pixels": 118873,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 92026,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 92026,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 3621,
+            "frame": 10983
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184238213/7",
+      "variants": [
+        {
+          "pixels": 36623,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 26933,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 26933,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 696,
+            "frame": 4310
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184238232/8",
+      "variants": [
+        {
+          "pixels": 6542,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 4245,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 4245,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 121,
+            "frame": 668
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184239081/20",
+      "variants": [
+        {
+          "pixels": 134493,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 122867,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 122867,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 4407,
+            "frame": 15396
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184239087/14",
+      "variants": [
+        {
+          "pixels": 25225,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 26435,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 26435,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184239087/20",
+      "variants": [
+        {
+          "pixels": 9222,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 9222,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 9222,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184239090/19",
+      "variants": [
+        {
+          "pixels": 1137231,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 1137231,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 1137231,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 29150,
+            "frame": 179567
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184239092/20",
+      "variants": [
+        {
+          "pixels": 20981,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 20981,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 20981,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 702,
+            "frame": 3006
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184240185/9",
+      "variants": [
+        {
+          "pixels": 2454,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 2454,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 2454,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 105,
+            "frame": 294
+          }
+        }
+      ]
+    },
+    {
+      "panel": "184240192/9",
+      "variants": [
+        {
+          "pixels": 1270,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 1985,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        },
+        {
+          "pixels": 1985,
+          "base": "none",
+          "frame": "none",
+          "marble": {
+            "base": 0,
+            "frame": 0
+          },
+          "granite": {
+            "base": 0,
+            "frame": 0
+          }
+        }
+      ]
+    }
+  ]
+}

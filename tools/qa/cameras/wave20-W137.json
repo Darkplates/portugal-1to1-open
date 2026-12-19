@@ -1,0 +1,5 @@
+[
+  {"name":"monsanto-walk-landing","lat":40.0385280751,"lon":-7.1148896653,"h":665.37175,"yaw":-2.94002,"pitch":0,"time":15,"wait":35,"mode":"walk","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piodao-walk-landing","lat":40.2292663424,"lon":-7.8242067261,"h":696.98170,"yaw":0.73209,"pitch":0,"time":15,"wait":35,"mode":"walk","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"funchal-walk-landing","lat":32.6477393292,"lon":-16.9083856192,"h":15.85256,"yaw":-1.37391,"pitch":0,"time":15,"wait":35,"mode":"walk","date":"2026-06-21","weather":"clear_nortada"}
+]

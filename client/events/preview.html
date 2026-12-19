@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seasons and festivities · Portugal 1:1</title>
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+  </script>
+  <style>
+    :root { color-scheme: dark; font: 14px/1.35 system-ui, sans-serif; color: #f5efe5; background: #202630; }
+    body { margin: 0; }
+    main { position: fixed; inset: 0; }
+    canvas { width: 100%; height: 100%; display: block; }
+    form, output { position: fixed; left: 16px; max-width: calc(100vw - 54px); padding: 10px 13px;
+      border: 1px solid #59605e; border-radius: 6px; background: #21262beb; }
+    form { top: 16px; display: flex; flex-wrap: wrap; align-items: end; gap: 7px 12px; }
+    label { display: grid; gap: 3px; }
+    select, input { font: inherit; color: inherit; background: #2f363c; border: 1px solid #7d8582;
+      border-radius: 3px; padding: 4px; }
+    output { bottom: 16px; }
+  </style>
+</head>
+<body>
+  <main id="view" aria-label="Interactive Portuguese festivities preview"></main>
+  <form>
+    <label>Scene <select id="scene">
+      <option value="santos">Santo António · Alfama</option>
+      <option value="christmas">Christmas · Lisbon</option>
+      <option value="porto">Christmas · Porto</option>
+      <option value="carnival">Carnival · Ovar</option>
+      <option value="bloom">Jacaranda bloom · Lisbon</option>
+      <option value="village">Village windows · Beira</option>
+      <option value="fireworks">New Year's Eve · Funchal</option>
+    </select></label>
+    <label>Date <input id="date" type="date" required></label>
+    <label>Local time <input id="time" type="time" required></label>
+    <label>Quality <select id="quality"><option>low</option><option>medium</option><option selected>high</option><option>ultra</option></select></label>
+  </form>
+  <output id="status">Loading scene…</output>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

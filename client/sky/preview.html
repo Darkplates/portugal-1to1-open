@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Sky and weather</title>
+  <style>
+    :root { color-scheme: dark; font: 14px/1.45 system-ui, sans-serif; background: #111a22; color: #f9f4e8; }
+    body { margin: 0; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100dvh; cursor: grab; touch-action: none; }
+    canvas:active { cursor: grabbing; }
+    .panel { position: fixed; top: clamp(12px, 3vw, 32px); left: clamp(12px, 3vw, 32px); z-index: 1;
+      box-sizing: border-box; width: min(320px, calc(100vw - 24px)); padding: 18px 20px;
+      background: #101923ed; border: 1px solid #ffffff36; border-radius: 14px; }
+    h1 { margin: 0; font-size: 19px; font-weight: 650; letter-spacing: -.025em; }
+    .place { margin: 2px 0 15px; color: #c6d3dd; }
+    .field { display: grid; grid-template-columns: 78px 1fr; gap: 8px; align-items: center; margin: 8px 0; }
+    .clock { display: grid; grid-template-columns: 1fr 42px; gap: 9px; align-items: center; }
+    input, select { font: inherit; min-width: 0; }
+    input[type="date"], select { border: 1px solid #ffffff36; border-radius: 5px; background: #222f3b; color: inherit; padding: 3px 6px; }
+    input[type="range"] { margin: 0; width: 100%; accent-color: #efb980; }
+    output { font-variant-numeric: tabular-nums; text-align: right; }
+    .help, #status { font-size: 12px; color: #c6d3dd; margin: 11px 0 0; }
+    #status { color: #ffe2b7; }
+    #status:empty { display: none; }
+    footer { position: fixed; bottom: 10px; right: 12px; max-width: min(390px, calc(100vw - 42px));
+      color: #fff; background: #111a22dd; border-radius: 4px; padding: 4px 8px; font-size: 11px; }
+    footer p { margin: 4px 0; }
+    a { color: inherit; }
+  </style>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main>
+    <canvas id="view" aria-label="Interactive sky panorama over Lisbon"></canvas>
+    <section class="panel" aria-labelledby="heading">
+      <h1 id="heading">Sky and weather</h1>
+      <p class="place">Miradouro de São Pedro de Alcântara</p>
+      <label class="field" for="time">Local time <span class="clock">
+        <input id="time" type="range" min="0" max="1439" step="1" value="1160"><output id="hour" for="time">19:20</output>
+      </span></label>
+      <label class="field" for="date">Date <input id="date" type="date" min="1900-01-01" max="2100-12-31" value="2026-06-21"></label>
+      <label class="field" for="weather">Weather <select id="weather">
+        <option value="auto">Seasonal weather</option>
+        <option value="clear_nortada" selected>Clear nortada</option>
+        <option value="atlantic_front">Atlantic front</option>
+        <option value="fog_sintra">Sintra fog</option>
+        <option value="morning_mist_douro">Douro morning mist</option>
+        <option value="alentejo_heat">Alentejo heat</option>
+        <option value="levante">Levante</option>
+        <option value="storm">Storm</option>
+      </select></label>
+      <label class="field" for="quality">Quality <select id="quality">
+        <option value="low">Low</option><option value="medium">Medium</option>
+        <option value="high" selected>High</option><option value="ultra">Ultra</option>
+      </select></label>
+      <p class="help">Drag to look around. Scroll to zoom.</p>
+      <p id="status" role="status">Preparing sky…</p>
+    </section>
+  </main>
+  <footer>
+    <details>
+      <summary>Source credits</summary>
+      <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · ODbL</p>
+      <p>Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH
+        2014–2018 provided under COPERNICUS by the European Union and ESA.</p>
+    </details>
+  </footer>
+  <script type="module">
+    import('./preview.js').catch(error => {
+      document.querySelector('#status').textContent = error.message || 'The preview could not start.';
+      console.error(new URLSearchParams(location.search).has('selftest') ? 'SELFTEST FAILED' : 'Preview failed', error);
+    });
+  </script>
+</body>
+</html>

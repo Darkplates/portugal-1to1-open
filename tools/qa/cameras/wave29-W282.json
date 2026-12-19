@@ -1,0 +1,54 @@
+[
+  {
+    "name": "sao-jorge-faja-santo-cristo-low",
+    "lat": 38.636,
+    "lon": -27.94,
+    "h": 40,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ericeira-open-sea-5m",
+    "lat": 38.967,
+    "lon": -9.453,
+    "h": 5,
+    "yaw": 2.05,
+    "pitch": -0.30,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "d52-espichel",
+    "lat": 38.415,
+    "lon": -9.2222,
+    "h": 79,
+    "yaw": -1.05,
+    "pitch": -0.06,
+    "time": 13,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "nazare-winter-storm",
+    "lat": 39.6063,
+    "lon": -9.0759,
+    "h": 180,
+    "yaw": 2.87,
+    "pitch": -0.28,
+    "time": 12.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-12-21",
+    "weather": "storm"
+  }
+]

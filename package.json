@@ -1,0 +1,14 @@
+{
+  "name": "portugal-1to1",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Portugal at 1:1 scale as a streamed browser game world (OSM + Copernicus DEM, three.js).",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "serve": "node server/server.mjs --port 8080 --tiles data/tiles-v10",
+    "get-map": "node tools/get-map-data.mjs"
+  }
+}

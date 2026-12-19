@@ -1,0 +1,109 @@
+{
+ "note": "Night city tour w54 (exact tool). Yaw: 0 north, +pi/2 west.",
+ "cameras": [
+  {
+   "name": "n-baixa-augusta",
+   "lat": 38.706254,
+   "lon": -9.1367,
+   "yaw": 0.0,
+   "pitch": -0.2,
+   "time": 21.5,
+   "eye": 60,
+   "clear": 125.0,
+   "clearMargin": 30.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-porto-ribeira",
+   "lat": 41.137404,
+   "lon": -8.613725,
+   "yaw": -0.175,
+   "pitch": -0.08,
+   "time": 21.5,
+   "eye": 40,
+   "clear": 175.0,
+   "clearMargin": 20.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-funchal",
+   "lat": 32.640038,
+   "lon": -16.906333,
+   "yaw": 0.175,
+   "pitch": -0.12,
+   "time": 21.5,
+   "eye": 120,
+   "clear": 450.0,
+   "clearMargin": 60.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-ponta-delgada",
+   "lat": 37.733307,
+   "lon": -25.669381,
+   "yaw": -0.175,
+   "pitch": -0.1,
+   "time": 21.5,
+   "eye": 80,
+   "clear": 350.0,
+   "clearMargin": 40.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-coimbra",
+   "lat": 40.203871,
+   "lon": -8.432536,
+   "yaw": -0.698,
+   "pitch": -0.1,
+   "time": 21.5,
+   "eye": 80,
+   "clear": 300.0,
+   "clearMargin": 40.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-evora",
+   "lat": 38.567279,
+   "lon": -7.909965,
+   "yaw": -0.349,
+   "pitch": -0.15,
+   "time": 21.5,
+   "eye": 80,
+   "clear": 250.0,
+   "clearMargin": 40.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-alfama-eye",
+   "lat": 38.710662,
+   "lon": -9.130157,
+   "yaw": -0.349,
+   "pitch": 0.05,
+   "time": 21.5,
+   "eye": 1.7,
+   "clear": 60,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "n-lagos-marina",
+   "lat": 37.101623,
+   "lon": -8.672459,
+   "yaw": 0.349,
+   "pitch": -0.08,
+   "time": 21.5,
+   "eye": 40,
+   "clear": 200.0,
+   "clearMargin": 20.0,
+   "wait": 30,
+   "mode": "fly"
+  }
+ ]
+}

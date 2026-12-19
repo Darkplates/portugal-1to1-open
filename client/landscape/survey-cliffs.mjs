@@ -1,0 +1,110 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import { tileOf } from '../../shared/geo.js';
+import { decodeTile } from '../../shared/tilecodec.js';
+import { terrainSampler } from '../ground/terrain.js';
+import { pointInPolygon } from '../../pipeline/bake/geometry.js';
+
+// Indices are vertex indices in the directed features-v4 OSM coastline ways.
+// The corridors end at beaches and omit the existing Benagil and Camilo portals.
+const controls = [
+  ['piedade', '-6_-36', 1075199868, [[686, 706], [739, 779], [838, 925]]],
+  ['camilo', '-6_-35', 1075199868, [[1036, 1063], [1075, 1089], [1098, 1108]]],
+  ['benagil', '-4_-35', 1252844828, [[777, 788], [802, 809]]],
+  ['marinha', '-4_-35', 1254570615, [[166, 193], [206, 214]]],
+  ['albandeira', '-3_-35', 1254570615, [[379, 395], [451, 480]]],
+];
+const shelfCliffs = {
+  piedade: [93278488, 1253743828, 1253743829, 1253743830, 1253743831, 1253743826],
+};
+const root = new URL('../../', import.meta.url);
+const read = path => readFileSync(new URL(path, root));
+const bucket = path => gunzipSync(read(path)).toString().trim().split('\n').map(line => JSON.parse(line));
+const round = value => Math.round(value * 100) / 100;
+const { feet, beachEdges, beaches } = JSON.parse(read('data/terrain-v5/shore-cuts.json'));
+const samplers = new Map();
+const tileDirectory = process.argv.find(arg => arg.startsWith('--tiles='))?.slice(8) ?? 'data/tiles-v7';
+function elevation(e, n) {
+  const [x, y] = tileOf(0, e, n);
+  const key = `${x}/${y}`;
+  if (!samplers.has(key)) {
+    samplers.set(key, terrainSampler(decodeTile(gunzipSync(read(`${tileDirectory}/0/0/${key}.bin.gz`)))));
+  }
+  return samplers.get(key)(e - x * 512, n - y * 512);
+}
+
+function onSection(section, x, y) {
+  const dx = x - section.x, dy = y - section.y;
+  const along = dx * section.ux + dy * section.uy;
+  return along >= -0.02 && along <= section.span + 0.02 &&
+    Math.abs(dx * section.uy - dy * section.ux) < 0.025;
+}
+
+function shelfLine(points) {
+  const support = points.slice(1).map(([bx, by], i) => {
+    const [ax, ay] = points[i];
+    const length = Math.hypot(bx - ax, by - ay);
+    if (length < 0.05) return null;
+    const x = (ax + bx) / 2, y = (ay + by) / 2;
+    const u = (ay - by) / length, v = (bx - ax) / length;
+    const height = d => elevation(x + d * u, y + d * v);
+    const median = samples => samples.sort((a, b) => a - b)[1];
+    const crest = median([6, 9, 12].map(height));
+    const toe = median([-6, -9, -12].map(height));
+    return crest >= 8 && crest - toe >= 4 ? [crest, toe] : null;
+  });
+  return points.map(([x, y], i) => {
+    const a = support[i - 1], b = support[i];
+    if (!a && !b) return [x, y, 0, 0];
+    const [ac, at] = a ?? b, [bc, bt] = b ?? a;
+    return [x, y, round((ac + bc) / 2), round((at + bt) / 2)];
+  });
+}
+
+const sites = controls.map(([id, cell, way, ranges]) => {
+  const source = bucket(`data/features-v4/0/${cell}.ndjson.gz`);
+  const { pts } = source.find(row => row.id === way && row.tags.natural === 'coastline');
+  const inSite = ({ zone, x, y }) => zone === 0 && ranges.some(([first, last]) =>
+    pts.slice(first, last + 1).some(([e, n]) => Math.hypot(x - e, y - n) < 35));
+  const cuts = feet.filter(inSite);
+  const protectedEdges = beachEdges.filter(inSite);
+  const sand = beaches.filter(b => b.zone === 0 && b.rings.some(ring =>
+    ring.some(([x, y]) => inSite({ zone: 0, x, y }))));
+  const lines = ranges.map(([first, last]) => {
+    const points = pts.slice(first, last + 1);
+    const crests = points.slice(1).map(([bx, by], i) => {
+      const [ax, ay] = points[i];
+      const length = Math.hypot(bx - ax, by - ay);
+      if (length < 0.05) return null;
+      const x = (ax + bx) / 2, y = (ay + by) / 2;
+      const u = (ay - by) / length, v = (bx - ax) / length;
+      if (protectedEdges.some(edge => onSection(edge, x, y)) ||
+          [0, 3, 7].some(d => sand.some(b => pointInPolygon(b.rings, x + d * u, y + d * v)))) return null;
+      const samples = [4, 6, 8, 10, 12].map(d => elevation(x + d * u, y + d * v)).sort((a, b) => a - b);
+      const cut = cuts.find(section => onSection(section, x, y));
+      if (!cut && (samples[2] < 11 || elevation(x - 9 * u, y - 9 * v) > 3)) return null;
+      if (samples[2] < 7) return null; // No plateau behind a narrow, detached rock.
+      return round(samples[2]);
+    });
+    return points.map(([x, y], i) => {
+      const a = crests[i - 1], b = crests[i];
+      // An unsupported adjacent section tapers the break into the original raster.
+      return [x, y, a != null && b != null ? round((a + b) / 2) : 0];
+    });
+  });
+  const shelfWays = shelfCliffs[id] ?? [];
+  for (const shelfWay of shelfWays) {
+    const { pts: crest } = source.find(row => row.id === shelfWay && row.tags.natural === 'cliff');
+    lines.push(shelfLine(crest));
+  }
+  return { id, way, shelfWays, lines };
+});
+
+const output = '// Generated by survey-cliffs.mjs from OSM features-v4 and the terrain-v5 shore cuts.\n' +
+  '// OSM contributors, ODbL. Crest elevations from Copernicus-derived L0 tiles, in PT-TM06 metres.\n' +
+  'export const CLIFF_SITES = [\n' + sites.map(({ id, way, shelfWays, lines }) =>
+    `  { id: '${id}', way: ${way}, shelfWays: ${JSON.stringify(shelfWays)}, lines: [\n` +
+    lines.map(line => '    ' + JSON.stringify(line)).join(',\n') + '\n  ] }').join(',\n') +
+  '\n];\n';
+if (process.argv.includes('--write')) writeFileSync(new URL('cliff-survey.js', import.meta.url), output);
+else process.stdout.write(output);

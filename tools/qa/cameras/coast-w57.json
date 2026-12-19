@@ -1,0 +1,109 @@
+{
+ "note": "Coast tour w57 (exact tool).",
+ "cameras": [
+  {
+   "name": "c-nazare-sitio",
+   "lat": 39.598935,
+   "lon": -9.070607,
+   "yaw": 0.349,
+   "pitch": -0.12,
+   "time": 17,
+   "eye": 90,
+   "clear": 60,
+   "clearMargin": 27.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-ericeira",
+   "lat": 38.958779,
+   "lon": -9.419976,
+   "yaw": -0.349,
+   "pitch": -0.08,
+   "time": 17,
+   "eye": 50,
+   "clear": 60,
+   "clearMargin": 15.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-peniche-papoa",
+   "lat": 39.367305,
+   "lon": -9.403962,
+   "yaw": 1.047,
+   "pitch": -0.08,
+   "time": 17,
+   "eye": 60,
+   "clear": 60,
+   "clearMargin": 18.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-costa-nova",
+   "lat": 40.611653,
+   "lon": -8.754074,
+   "yaw": -1.047,
+   "pitch": -0.05,
+   "time": 17,
+   "eye": 20,
+   "clear": 60,
+   "clearMargin": 6.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-benagil",
+   "lat": 37.083623,
+   "lon": -8.427541,
+   "yaw": -0.349,
+   "pitch": -0.12,
+   "time": 17,
+   "eye": 60,
+   "clear": 60,
+   "clearMargin": 18.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-ponta-piedade",
+   "lat": 37.076779,
+   "lon": -8.667074,
+   "yaw": 0.349,
+   "pitch": -0.12,
+   "time": 17,
+   "eye": 70,
+   "clear": 60,
+   "clearMargin": 21.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-porto-moniz-pools",
+   "lat": 32.866055,
+   "lon": -17.168663,
+   "yaw": 0.524,
+   "pitch": -0.15,
+   "time": 17,
+   "eye": 30,
+   "clear": 60,
+   "clearMargin": 9.0,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "c-mosteiros-azores",
+   "lat": 37.892,
+   "lon": -25.810894,
+   "yaw": 1.571,
+   "pitch": -0.08,
+   "time": 17,
+   "eye": 80,
+   "clear": 60,
+   "clearMargin": 24.0,
+   "wait": 30,
+   "mode": "fly"
+  }
+ ]
+}

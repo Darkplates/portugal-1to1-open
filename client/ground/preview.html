@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 — Ground preview</title>
+  <style>
+    :root { color-scheme: dark; font: 15px/1.4 system-ui, sans-serif; background: #182529; }
+    body { margin: 0; }
+    canvas { display: block; position: fixed; inset: 0; }
+    header {
+      position: fixed; z-index: 1; inset: 20px auto auto 20px; max-width: min(320px, calc(100vw - 76px));
+      background: #172528ed; color: #f4efdf; padding: 18px; border: 1px solid #6c837b;
+      border-radius: 12px;
+    }
+    h1 { margin: 0 0 12px; font-size: 19px; }
+    label { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+    input { flex: 1; min-width: 48px; accent-color: #e7bd77; }
+    output { font-variant-numeric: tabular-nums; }
+    p { margin: 9px 0 0; color: #d3ddd4; }
+    #status:empty { display: none; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Ground preview</h1>
+    <label for="time">Time of day <input type="range" min="0" max="23.75" step="0.25" value="15" id="time"><output for="time">15:00</output></label>
+    <p>Drag to orbit · Scroll to zoom · Right-drag to pan</p>
+    <p id="status" role="status">Loading preview…</p>
+  </header>
+  <script type="module">
+    import('./preview.js').catch(error => {
+      document.querySelector('#status').textContent = 'Preview could not start. Serve this page over HTTP and make Three.js 0.170.0 available to the browser.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

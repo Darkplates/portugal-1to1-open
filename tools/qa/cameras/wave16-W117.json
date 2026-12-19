@@ -1,0 +1,11 @@
+[
+  {"name":"praia-marinha","lat":37.088,"lon":-8.411,"h":70,"yaw":-1.2,"pitch":-0.2,"time":14,"wait":30},
+  {"name":"marinha-west-stack","lat":37.08788356,"lon":-8.41022212,"h":13,"yaw":0.285,"pitch":-0.11,"time":14,"wait":30},
+  {"name":"marinha-east-stack","lat":37.08814831,"lon":-8.40570611,"h":13,"yaw":0.285,"pitch":-0.12,"time":14,"wait":30},
+  {"name":"ponta-da-piedade","lat":37.07645423,"lon":-8.66896449,"h":60,"yaw":0,"pitch":-0.15,"time":13,"wait":30},
+  {"name":"benagil","lat":37.0857613,"lon":-8.42371236,"h":22,"yaw":0,"pitch":-0.1,"time":13,"wait":30},
+  {"name":"carvoeiro","lat":37.0918,"lon":-8.4714,"h":54,"yaw":0,"pitch":-0.12,"time":13,"wait":30},
+  {"name":"peniche-cabo-carvoeiro","lat":39.362,"lon":-9.412,"h":68,"yaw":-1.57,"pitch":-0.18,"time":13,"wait":30},
+  {"name":"cabo-espichel","lat":38.415,"lon":-9.2222,"h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":30},
+  {"name":"cabo-girao","lat":32.650,"lon":-17.005,"h":260,"yaw":0,"pitch":0.1,"time":13,"wait":30}
+]

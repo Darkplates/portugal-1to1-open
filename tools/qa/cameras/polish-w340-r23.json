@@ -1,0 +1,80 @@
+[
+  {
+    "name": "viana-do-castelo-street",
+    "lon": -8.83203114190331,
+    "lat": 41.694003501728474,
+    "h": 15.849,
+    "yaw": 0.6361197163310368,
+    "pitch": 0.4170254518673721,
+    "mode": "fly",
+    "time": 11,
+    "wait": 50,
+    "date": "2026-06-14",
+    "weather": "clear"
+  },
+  {
+    "name": "fafe-campo-da-feira",
+    "lat": 41.45071223987741,
+    "lon": -8.17012389730952,
+    "yaw": -0.412,
+    "pitch": 0.1,
+    "mode": "fly",
+    "time": 11,
+    "wait": 50,
+    "date": "2026-06-14",
+    "weather": "clear",
+    "h": 350.522
+  },
+  {
+    "name": "evora-street",
+    "lon": -7.9091700696261595,
+    "lat": 38.57052630789446,
+    "h": 297.276,
+    "yaw": 2.5300538023500767,
+    "pitch": 0.19052939887218212,
+    "mode": "fly",
+    "time": 11,
+    "wait": 50,
+    "date": "2026-06-14",
+    "weather": "clear"
+  },
+  {
+    "name": "tavira-street",
+    "lon": -7.653277956369857,
+    "lat": 37.126958586166914,
+    "h": 7.17600871895986,
+    "yaw": 2.1933955019235176,
+    "pitch": -0.03636163382405452,
+    "mode": "fly",
+    "time": 11,
+    "wait": 50,
+    "date": "2026-06-14",
+    "weather": "clear"
+  },
+  {
+    "name": "faro-street",
+    "lat": 37.012505,
+    "lon": -7.935035,
+    "yaw": -0.349,
+    "pitch": -0.25,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear",
+    "wait": 50,
+    "h": 22.233
+  },
+  {
+    "name": "guimaraes-oliveira-street",
+    "lat": 41.4425,
+    "lon": -8.2955,
+    "yaw": 0.8,
+    "pitch": 0.11,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear",
+    "wait": 50,
+    "h": 193.429
+  }
+]

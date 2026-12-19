@@ -1,0 +1,92 @@
+[
+  {
+    "name": "amadora-20m",
+    "owner": 813667487,
+    "distance": 20,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 360272,
+    "changedFive": 38052,
+    "fractionFive": 0.1056,
+    "lumaRms": 2.856
+  },
+  {
+    "name": "amadora-50m",
+    "owner": 813667487,
+    "distance": 50,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 267862,
+    "changedFive": 58745,
+    "fractionFive": 0.2193,
+    "lumaRms": 5.544
+  },
+  {
+    "name": "amadora-80m",
+    "owner": 813667487,
+    "distance": 80,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 213324,
+    "changedFive": 33222,
+    "fractionFive": 0.1557,
+    "lumaRms": 4.665
+  },
+  {
+    "name": "reboleira-20m",
+    "owner": 813435272,
+    "distance": 20,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 344128,
+    "changedFive": 39663,
+    "fractionFive": 0.1153,
+    "lumaRms": 3.954
+  },
+  {
+    "name": "reboleira-50m",
+    "owner": 813435272,
+    "distance": 50,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 201670,
+    "changedFive": 44555,
+    "fractionFive": 0.2209,
+    "lumaRms": 5.991
+  },
+  {
+    "name": "reboleira-80m",
+    "owner": 813435272,
+    "distance": 80,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 175779,
+    "changedFive": 22933,
+    "fractionFive": 0.1305,
+    "lumaRms": 4.669
+  }
+]

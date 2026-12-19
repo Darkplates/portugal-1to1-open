@@ -1,0 +1,150 @@
+{
+  "width": 320,
+  "height": 180,
+  "views": [
+    {
+      "name": "estadio-cidade-de-coimbra-approach",
+      "h": 44.07,
+      "rangeM": 25.69,
+      "clear": true,
+      "centreLayer": "repair zone landmark.glass",
+      "repairPixels": {
+        "before": 7406,
+        "after": 7386
+      },
+      "skyUnderRepair": {
+        "before": 0,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 2030
+    },
+    {
+      "name": "castelo-de-torres-novas-approach",
+      "h": 67.21,
+      "rangeM": 26.06,
+      "clear": true,
+      "centreLayer": "repair zone landmark.sandstone",
+      "repairPixels": {
+        "before": 13321,
+        "after": 13217
+      },
+      "skyUnderRepair": {
+        "before": 1,
+        "after": 1
+      },
+      "repairMaterialPixelDelta": 538
+    },
+    {
+      "name": "fabrica-da-vista-alegre-approach",
+      "h": 14.97,
+      "rangeM": 26.21,
+      "clear": true,
+      "centreLayer": "repair zone landmarks-centro.whitewash",
+      "repairPixels": {
+        "before": 13264,
+        "after": 13264
+      },
+      "skyUnderRepair": {
+        "before": 0,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 456
+    },
+    {
+      "name": "museu-nacional-de-machado-de-castro-approach",
+      "h": 97.04,
+      "rangeM": 25.32,
+      "clear": true,
+      "centreLayer": "repair zone landmark.lioz",
+      "repairPixels": {
+        "before": 6921,
+        "after": 7040
+      },
+      "skyUnderRepair": {
+        "before": 0,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 477
+    },
+    {
+      "name": "mosteiro-santa-clara-a-nova-approach",
+      "h": 65.97,
+      "rangeM": 28.06,
+      "clear": true,
+      "centreLayer": "repair zone landmarks-centro.whitewash",
+      "repairPixels": {
+        "before": 23224,
+        "after": 23224
+      },
+      "skyUnderRepair": {
+        "before": 0,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 422
+    },
+    {
+      "name": "castelo-de-almourol-approach",
+      "h": 29.56,
+      "rangeM": 22.3,
+      "clear": true,
+      "centreLayer": "repair zone landmark.granite",
+      "repairPixels": {
+        "before": 8263,
+        "after": 8263
+      },
+      "skyUnderRepair": {
+        "before": 14,
+        "after": 14
+      },
+      "repairMaterialPixelDelta": 32
+    },
+    {
+      "name": "praca-da-republica-tomar-approach",
+      "h": 58.02,
+      "rangeM": 26.24,
+      "clear": true,
+      "centreLayer": "repair zone landmark.lioz",
+      "repairPixels": {
+        "before": 8666,
+        "after": 7502
+      },
+      "skyUnderRepair": {
+        "before": 0,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 2428
+    },
+    {
+      "name": "se-nova-de-coimbra-approach",
+      "h": 100.33,
+      "rangeM": 29.34,
+      "clear": true,
+      "centreLayer": "repair zone landmark.dark",
+      "repairPixels": {
+        "before": 15537,
+        "after": 15529
+      },
+      "skyUnderRepair": {
+        "before": 10,
+        "after": 7
+      },
+      "repairMaterialPixelDelta": 188
+    },
+    {
+      "name": "castelo-de-penela-approach",
+      "h": 282.94,
+      "rangeM": 28.14,
+      "clear": true,
+      "centreLayer": "repair zone landmark.sandstone",
+      "repairPixels": {
+        "before": 2618,
+        "after": 2564
+      },
+      "skyUnderRepair": {
+        "before": 1,
+        "after": 0
+      },
+      "repairMaterialPixelDelta": 78
+    }
+  ]
+}

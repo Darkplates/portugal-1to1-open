@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Portugal 1:1 • Landmarks</title>
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Portugal 1:1 <span>Landmarks</span></h1>
+      <div class="controls">
+        <label for="landmark">Landmark</label>
+        <select id="landmark" autocomplete="off"></select>
+        <button id="night" type="button" aria-pressed="false">Night</button>
+      </div>
+    </header>
+    <section id="viewport" aria-label="Interactive landmark model">
+      <p id="status" role="status">Loading 3D viewer…</p>
+      <dl>
+        <div><dt>Triangles</dt><dd id="triangles">—</dd></div>
+        <div><dt>Model height</dt><dd id="height">—</dd></div>
+        <div><dt><i class="swatch"></i> Scale figure</dt><dd>1.8 m</dd></div>
+      </dl>
+    </section>
+    <footer>
+      <p id="reference"></p>
+      <p>Drag to orbit · Scroll or pinch to zoom · Right-drag to pan</p>
+    </footer>
+  </main>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

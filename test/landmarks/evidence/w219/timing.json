@@ -1,0 +1,50 @@
+{
+  "sao-francisco-porto": {
+    "batchSize": 96,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.1647000000002663,
+      "cpu": 0.16666666666666666
+    },
+    "after": {
+      "wall": 1.8747999999995955,
+      "cpu": 2.1145833333333335
+    },
+    "candidateToBaseline": {
+      "wall": 11.383120825722916,
+      "cpu": 12.687500000000002
+    }
+  },
+  "palacio-da-bolsa": {
+    "batchSize": 96,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.23130000000037398,
+      "cpu": 0.3229166666666667
+    },
+    "after": {
+      "wall": 2.0784999999996217,
+      "cpu": 2.2708333333333335
+    },
+    "candidateToBaseline": {
+      "wall": 8.986165153464164,
+      "cpu": 7.032258064516129
+    }
+  },
+  "se-de-braga": {
+    "batchSize": 96,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.21130000000084692,
+      "cpu": 0.3229166666666667
+    },
+    "after": {
+      "wall": 2.3590000000003783,
+      "cpu": 2.4375
+    },
+    "candidateToBaseline": {
+      "wall": 11.16422148599585,
+      "cpu": 7.548387096774193
+    }
+  }
+}

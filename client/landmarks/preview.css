@@ -1,0 +1,58 @@
+* { box-sizing: border-box; }
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #e8eee8;
+  background: #10191e;
+}
+body { margin: 0; }
+main { min-height: 100svh; display: grid; grid-template-rows: auto minmax(390px, 1fr) auto; }
+header, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 16px clamp(16px, 4vw, 52px);
+}
+h1 { margin: 0; font-size: clamp(20px, 2.6vw, 32px); font-weight: 650; }
+h1 span { color: #a9bebc; font-weight: 400; margin-left: .35em; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.controls label { font-size: .88rem; color: #c6d4d1; }
+select, button {
+  min-height: 44px;
+  border: 1px solid #6b8286;
+  border-radius: 6px;
+  padding: 6px 12px;
+  background: #233039;
+  color: #f1f5f1;
+  font: inherit;
+}
+select { max-width: min(57vw, 415px); }
+button { cursor: pointer; }
+button[aria-pressed="true"] { background: #d3e2dd; color: #112128; }
+select:focus-visible, button:focus-visible { outline: 2px solid #e6b968; outline-offset: 3px; }
+#viewport { position: relative; overflow: hidden; background: #c5d6d8; }
+#viewport canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+#status, dl {
+  position: absolute;
+  z-index: 1;
+  margin: 0;
+  background: #10191eef;
+  border: 1px solid #526469;
+  border-radius: 7px;
+  padding: 10px 14px;
+}
+#status { inset: 18px auto auto 18px; max-width: calc(100% - 36px); }
+dl { right: 16px; bottom: 16px; font-size: .81rem; pointer-events: none; }
+dl div { display: flex; justify-content: space-between; gap: 16px; }
+dt { color: #c6d4d1; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+.swatch { display: inline-block; width: .62rem; height: .62rem; border-radius: 50%; background: #eab650; }
+footer p { margin: 0; font-size: .83rem; color: #c6d4d1; }
+footer p:first-child { max-width: 76ch; }
+@media (max-width: 540px) {
+  header, footer { padding-block: 11px; }
+  .controls { width: 100%; }
+  .controls label { position: absolute; clip-path: inset(50%); }
+  select { flex: 1; min-width: 0; max-width: none; }
+}

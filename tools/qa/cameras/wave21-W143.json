@@ -1,0 +1,8 @@
+[
+  {"name":"ribeira-quay","lat":41.1398,"lon":-8.6130,"h":14,"yaw":0,"pitch":-0.10,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-giraldo","lat":38.570845,"lon":-7.90954,"h":295.94,"yaw":1.8,"pitch":0,"time":14,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-rua-joao-de-deus","lat":38.5718,"lon":-7.91032,"h":298.36,"yaw":-1.2,"pitch":-0.04,"time":14,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora","lat":38.5714,"lon":-7.9070,"h":330,"yaw":0.5,"pitch":-0.3,"time":20,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsaraz","lat":38.44315,"lon":-7.3815,"h":347,"yaw":-1.2,"pitch":-0.19,"time":14,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"alfama-control","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

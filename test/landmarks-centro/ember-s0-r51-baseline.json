@@ -1,0 +1,177 @@
+[
+  {
+    "id": "capela-da-vista-alegre",
+    "area": 279.882,
+    "density": 28.919,
+    "lat": 40.58899958,
+    "lon": -8.68415393,
+    "rotationDeg": -113.57,
+    "heightM": 21,
+    "heightRef": "ground",
+    "footprint": "d2f2ce9639837184d948208ef85e21b7a7fd053bbee1393ce15a53e688436141",
+    "score": 5.328,
+    "tier": [
+      {
+        "triangles": 8094,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2873733629849271,
+        "digest": "266e2c8f1041632c7ac7e59491056c11b015eda7e40f092c662386e2b4bd538c"
+      },
+      {
+        "triangles": 5982,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.26446004680708796,
+        "digest": "5e8e808f31aef85421bd7d16cd29d1a7a71c61688b53e831be70305683f53c3d"
+      },
+      {
+        "triangles": 3258,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48189073050951503,
+        "digest": "a0aa44b74933140bd52fba0e2f55d82acb561ab25fb45e208e497a164566f8fc"
+      }
+    ]
+  },
+  {
+    "id": "capela-de-sao-goncalinho",
+    "area": 136.28,
+    "density": 25.271,
+    "lat": 40.64328755,
+    "lon": -8.65516793,
+    "rotationDeg": 7.52,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "2fd56c3c6c24cea06d18256fd083e211d570e641112fb259ab8ebedecd348d3b",
+    "score": 5.347,
+    "tier": [
+      {
+        "triangles": 3444,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1840882694541231,
+        "digest": "c14571361572e64b854def936db67bd4eaf6ab8641ff4c861bc8aece76dc64c0"
+      },
+      {
+        "triangles": 2024,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.22430830039525693,
+        "digest": "4158bf9bce2e16215f9cd917101b288e5a5d0231817c4c2314e6204b7c18a9fa"
+      },
+      {
+        "triangles": 1248,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.36378205128205127,
+        "digest": "3a8851712b105cf8d5d3613444129e9233b0c182d2c78644498625641021ad61"
+      }
+    ]
+  },
+  {
+    "id": "castelo-mendo",
+    "area": 232.158,
+    "density": 25.362,
+    "lat": 40.592211869,
+    "lon": -6.949471672,
+    "rotationDeg": 0,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "d5c2cbfe9ae832954c7430e60844313f3b5fc02c03f4701209720ba60ea4c2c8",
+    "score": 5.461,
+    "tier": [
+      {
+        "triangles": 5888,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.004755434782608696,
+        "digest": "d5dc84485063f5e760b692785fe44a9a2e4dde0a606acdc3891ad581d8106ef6"
+      },
+      {
+        "triangles": 5312,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.005271084337349397,
+        "digest": "42df05d3b8947c6d8c909d94e2526a6450676f75175421e2e8c82ef95f3502cd"
+      },
+      {
+        "triangles": 5264,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.005319148936170213,
+        "digest": "5c7f1dcdaae2959a0e98c3ca9584a7f5f8d7fd8a0b0e01ff5176a239a95c9401"
+      }
+    ]
+  },
+  {
+    "id": "torre-das-cabacas",
+    "area": 118.418,
+    "density": 60.05,
+    "lat": 39.23571467,
+    "lon": -8.68011932,
+    "rotationDeg": -3.13,
+    "heightM": 31.4,
+    "heightRef": "ground",
+    "footprint": "37f66340482b10e9aea177b4866a4af0ed68b2ef9e5fb530dd78d91f92713085",
+    "score": 5.967,
+    "tier": [
+      {
+        "triangles": 7111,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.35747433553649277,
+        "digest": "17e787eae7a17ef3b20935b1cc9dc4e1f8ee38f9d5a52d909a823b8c9786226a"
+      },
+      {
+        "triangles": 5235,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.3870105062082139,
+        "digest": "6a42bfaa92855b61eb82b6d2782aff52225d870a66e0637960ebae235e21b663"
+      },
+      {
+        "triangles": 3147,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 0.598029869717191,
+        "digest": "56216cfedf3dbbeec7ba185604b52f7872a9d38e3281927fb45bf791be6d25aa"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-rodao",
+    "area": 81.245,
+    "density": 49.505,
+    "lat": 39.647414,
+    "lon": -7.690237,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "e6aec70a5c69c3502a32bb1644f915ca68790b7aa03b0a7b9c836f98f96311a2",
+    "score": 6.189,
+    "tier": [
+      {
+        "triangles": 4022,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.10989557434112382,
+        "digest": "82be1b3410840054b74ca68f37a94864e0c888e62acafdd11a977e32f6bc27ae"
+      },
+      {
+        "triangles": 2438,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.09269893355209188,
+        "digest": "e3314b4c8df21ae4d5901b0c4819b9d07f7a35cc60206ad21bdea93298f9e757"
+      },
+      {
+        "triangles": 594,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3602693602693603,
+        "digest": "93f9f1b0c3d1661cfb8a13a81876d7bebd163c47e4d40a212da3ce591667c548"
+      }
+    ]
+  }
+]

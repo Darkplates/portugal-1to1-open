@@ -1,0 +1,7 @@
+[
+  {"name":"corvo-shrub-hedges-july","lat":39.7087,"lon":-31.1060,"h":458.92,"yaw":0.75,"pitch":-0.56,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"flores-lajedo-enclosures-july","lat":39.39086,"lon":-31.24806,"h":228.18,"yaw":-0.8,"pitch":-0.53,"time":12.5,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"faial-roadside-hydrangeas-july","lat":38.595827,"lon":-28.679596,"h":500.57,"yaw":0.64224,"pitch":-0.21183,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sete-cidades-shrub-hedges-july","lat":37.85611,"lon":-25.79271,"h":316.83,"yaw":-1.10,"pitch":-0.52,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sete-cidades-shrub-hedges-december","lat":37.85611,"lon":-25.79271,"h":316.83,"yaw":-1.10,"pitch":-0.52,"time":13,"wait":65,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"}
+]

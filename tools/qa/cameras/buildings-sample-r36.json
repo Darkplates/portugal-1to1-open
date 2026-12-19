@@ -1,0 +1,60 @@
+[
+ {
+  "name": "evora-giraldo",
+  "lat": 38.571,
+  "lon": -7.9095,
+  "yaw": 0.6,
+  "time": 11
+ },
+ {
+  "name": "guimaraes-oliveira",
+  "lat": 41.443,
+  "lon": -8.293,
+  "yaw": 2.0,
+  "time": 11
+ },
+ {
+  "name": "viseu-centro",
+  "lat": 40.6575,
+  "lon": -7.913,
+  "yaw": 1.0,
+  "time": 11
+ },
+ {
+  "name": "lagos-centro",
+  "lat": 37.102,
+  "lon": -8.674,
+  "yaw": 0.4,
+  "time": 11
+ },
+ {
+  "name": "odivelas-air",
+  "lat": 38.793,
+  "lon": -9.183,
+  "h": 140,
+  "yaw": 1.0,
+  "pitch": -0.3,
+  "time": 11
+ },
+ {
+  "name": "matosinhos-street",
+  "lat": 41.184,
+  "lon": -8.69,
+  "yaw": 1.5,
+  "time": 11
+ },
+ {
+  "name": "obidos-street",
+  "lat": 39.3605,
+  "lon": -9.157,
+  "yaw": 0.2,
+  "time": 11
+ },
+ {
+  "name": "angra-street",
+  "lat": 38.655,
+  "lon": -27.219,
+  "yaw": 1.2,
+  "time": 11
+ }
+]

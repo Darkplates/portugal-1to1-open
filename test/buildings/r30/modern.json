@@ -1,0 +1,32 @@
+[
+  {
+    "name": "amadora-50m",
+    "owner": 813667487,
+    "distance": 50,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 267862,
+    "changedFive": 0,
+    "fractionFive": 0,
+    "lumaRms": 0
+  },
+  {
+    "name": "reboleira-50m",
+    "owner": 813435272,
+    "distance": 50,
+    "rect": [
+      900,
+      480,
+      760,
+      480
+    ],
+    "samples": 201670,
+    "changedFive": 0,
+    "fractionFive": 0,
+    "lumaRms": 0
+  }
+]

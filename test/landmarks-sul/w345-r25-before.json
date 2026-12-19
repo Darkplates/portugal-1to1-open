@@ -1,0 +1,10 @@
+[
+  {"id":"teatro-das-figuras","area":2193.75,"density":0.881,"budget":[{"triangles":1932,"draws":4,"materials":4,"untextured":714},{"triangles":888,"draws":4,"materials":4,"untextured":404},{"triangles":36,"draws":2,"materials":2,"untextured":22}]},
+  {"id":"casino-de-troia","area":5089.5,"density":0.89,"budget":[{"triangles":4530,"draws":3,"materials":3,"untextured":4530},{"triangles":2400,"draws":3,"materials":3,"untextured":2400},{"triangles":52,"draws":2,"materials":2,"untextured":52}]},
+  {"id":"colegio-do-espirito-santo","area":10177.88,"density":1.357,"budget":[{"triangles":13816,"draws":12,"materials":4,"untextured":3550},{"triangles":7160,"draws":12,"materials":4,"untextured":2254},{"triangles":1560,"draws":10,"materials":4,"untextured":360}]},
+  {"id":"casino-de-monte-gordo","area":1570.5,"density":1.743,"budget":[{"triangles":2737,"draws":5,"materials":4,"untextured":1827},{"triangles":965,"draws":4,"materials":4,"untextured":795},{"triangles":96,"draws":2,"materials":2,"untextured":84}]},
+  {"id":"teatro-garcia-de-resende","area":1632.38,"density":1.807,"budget":[{"triangles":2950,"draws":6,"materials":4,"untextured":676},{"triangles":1666,"draws":6,"materials":4,"untextured":544},{"triangles":898,"draws":6,"materials":4,"untextured":232}]},
+  {"id":"mercado-de-loule","area":3530.25,"density":2.09,"budget":[{"triangles":7379,"draws":13,"materials":4,"untextured":2059},{"triangles":4869,"draws":13,"materials":4,"untextured":1529},{"triangles":1008,"draws":12,"materials":3,"untextured":248}]},
+  {"id":"convento-do-espinheiro","area":2836.69,"density":2.402,"budget":[{"triangles":6813,"draws":4,"materials":4,"untextured":2771},{"triangles":3475,"draws":4,"materials":4,"untextured":1497},{"triangles":202,"draws":2,"materials":2,"untextured":168}]},
+  {"id":"teatro-pax-julia","area":1516.5,"density":2.402,"budget":[{"triangles":3642,"draws":7,"materials":4,"untextured":1752},{"triangles":2142,"draws":7,"materials":4,"untextured":828},{"triangles":474,"draws":4,"materials":4,"untextured":132}]}
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "igreja-do-colegio-do-funchal",
+    "lat": 32.649580045199194,
+    "lon": -16.90867268679115,
+    "h": 35.61,
+    "yaw": 0.7545517337391885,
+    "pitch": 0.165231318368834,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-jose-ponta-delgada",
+    "lat": 37.73766256981495,
+    "lon": -25.673257039359367,
+    "h": 16.39,
+    "yaw": 2.0730479005522735,
+    "pitch": 0.1408806279686663,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-nicolau",
+    "lat": 37.86283816588983,
+    "lon": -25.79768383249074,
+    "h": 274.41,
+    "yaw": 1.736420367144424,
+    "pitch": 0.1684228798280652,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "vila-do-corvo-matriz",
+    "lat": 39.67190792284357,
+    "lon": -31.11118106601519,
+    "h": 17.52,
+    "yaw": 1.2898471030673702,
+    "pitch": 0.14719306732050605,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-bento-ribeira-brava",
+    "lat": 32.67128076820741,
+    "lon": -17.06504298893161,
+    "h": 17.11,
+    "yaw": -1.772880388067181,
+    "pitch": 0.15123191345270545,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-miguel-arcanjo",
+    "lat": 37.71579725690694,
+    "lon": -25.436809893648118,
+    "h": 34.1,
+    "yaw": -1.079201197249723,
+    "pitch": 0.14721727756467015,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

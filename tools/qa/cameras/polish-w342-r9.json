@@ -1,0 +1,93 @@
+[
+  {
+    "name": "palacio-de-sao-bento",
+    "lat": 38.71210055033932,
+    "lon": -9.152732936607945,
+    "h": 60.900972390349736,
+    "yaw": 1.0976347345633928,
+    "pitch": -0.06327258907986162,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "mercado-do-livramento",
+    "lat": 38.52160674974316,
+    "lon": -8.894258116681101,
+    "h": 14.119664733324178,
+    "yaw": 0.06381456863669556,
+    "pitch": -0.0626088224215235,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "coliseu-dos-recreios",
+    "lat": 38.71622707900427,
+    "lon": -9.13967607603712,
+    "h": 47.25323153170332,
+    "yaw": 0.7158875352351544,
+    "pitch": -0.4116950991931275,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "coliseu-dos-recreios-cupula",
+    "lat": 38.716528542591945,
+    "lon": -9.139203460805543,
+    "h": 89.25323153170332,
+    "yaw": 1.3820176413038077,
+    "pitch": -0.44924324741218075,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "mae-de-agua-das-amoreiras",
+    "lat": 38.72164503146702,
+    "lon": -9.156287323449078,
+    "h": 96.95524469861562,
+    "yaw": -2.253263469999273,
+    "pitch": -0.10344186236112243,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-do-fado",
+    "lat": 38.71127689154009,
+    "lon": -9.127954316354717,
+    "h": 14.51,
+    "yaw": -2.044484862571629,
+    "pitch": -0.06658840899599415,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-nacional-do-traje",
+    "lat": 38.77459291769943,
+    "lon": -9.164701030113811,
+    "h": 100.25,
+    "yaw": 0.5393160768110549,
+    "pitch": -0.10457006652177303,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "name": "pico-criacao-velha-40",
+  "lat": 38.519,
+  "lon": -28.5385,
+  "eye": 40,
+  "yaw": -2.4,
+  "pitch": -0.35,
+  "time": 12,
+  "date": "2026-09-10"
+ },
+ {
+  "name": "pico-criacao-velha-eye",
+  "lat": 38.519,
+  "lon": -28.5385,
+  "eye": 1.7,
+  "yaw": -2.4,
+  "pitch": -0.05,
+  "time": 12,
+  "date": "2026-09-10"
+ },
+ {
+  "name": "furnas-caldeiras-east-30",
+  "lat": 37.77304,
+  "lon": -25.3054,
+  "eye": 30,
+  "yaw": -1.54,
+  "pitch": -0.22,
+  "time": 12,
+  "date": "2026-03-10"
+ },
+ {
+  "name": "furnas-caldeiras-eye",
+  "lat": 37.77304,
+  "lon": -25.3044,
+  "eye": 1.7,
+  "yaw": -1.54,
+  "pitch": 0.06,
+  "time": 9,
+  "date": "2026-01-20"
+ }
+]

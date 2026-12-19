@@ -1,0 +1,402 @@
+{
+  "lisboa-rua-augusta-0": {
+    "tracked": 3522,
+    "common": 0,
+    "surfaceDepth": [
+      5.95,
+      116.46000000000001
+    ],
+    "since": null,
+    "p95MotionResidual": null
+  },
+  "lisboa-rua-augusta-20": {
+    "tracked": 3211,
+    "common": 3211,
+    "surfaceDepth": [
+      25.92486661990527,
+      136.43486661990528
+    ],
+    "since": 0,
+    "p95MotionResidual": 0.07219999999999516
+  },
+  "lisboa-rua-augusta-27": {
+    "tracked": 2153,
+    "common": 2093,
+    "surfaceDepth": [
+      32.91519861807861,
+      126.1851986180786
+    ],
+    "since": 20,
+    "p95MotionResidual": 0.7151999999999958
+  },
+  "lisboa-rua-augusta-28": {
+    "tracked": 2031,
+    "common": 1665,
+    "surfaceDepth": [
+      33.91360208567152,
+      144.42360208567155
+    ],
+    "since": 27,
+    "p95MotionResidual": 0.212600000000009
+  },
+  "lisboa-rua-augusta-29": {
+    "tracked": 1837,
+    "common": 1451,
+    "surfaceDepth": [
+      34.91183209958085,
+      128.18183209958087
+    ],
+    "since": 28,
+    "p95MotionResidual": 0.6429999999999865
+  },
+  "lisboa-rua-augusta-39": {
+    "tracked": 2306,
+    "common": 1281,
+    "surfaceDepth": [
+      44.89198708630875,
+      138.16198708630876
+    ],
+    "since": 29,
+    "p95MotionResidual": 1.7151999999999958
+  },
+  "lisboa-rua-augusta-40": {
+    "tracked": 2120,
+    "common": 1533,
+    "surfaceDepth": [
+      45.890195611494725,
+      118.11019561149473
+    ],
+    "since": 39,
+    "p95MotionResidual": 0.71520000000001
+  },
+  "lisboa-rua-augusta-41": {
+    "tracked": 2416,
+    "common": 1705,
+    "surfaceDepth": [
+      46.88840413668067,
+      157.39840413668068
+    ],
+    "since": 40,
+    "p95MotionResidual": 0.71520000000001
+  },
+  "lisboa-rua-augusta-75": {
+    "tracked": 1167,
+    "common": 950,
+    "surfaceDepth": [
+      81.15223367606967,
+      191.3422336760697
+    ],
+    "since": 41,
+    "p95MotionResidual": 2.3529999999999944
+  },
+  "lisboa-rua-augusta-76": {
+    "tracked": 1083,
+    "common": 786,
+    "surfaceDepth": [
+      82.15024860864978,
+      153.7002486086498
+    ],
+    "since": 75,
+    "p95MotionResidual": 0.9277999999999906
+  },
+  "lisboa-rua-augusta-77": {
+    "tracked": 1343,
+    "common": 882,
+    "surfaceDepth": [
+      83.14826855004314,
+      154.69826855004317
+    ],
+    "since": 76,
+    "p95MotionResidual": 0.7874000000000194
+  },
+  "lisboa-rua-augusta-107": {
+    "tracked": 1018,
+    "common": 485,
+    "surfaceDepth": [
+      113.05072496091859,
+      184.6907249609186
+    ],
+    "since": 77,
+    "p95MotionResidual": 0.9278000000000048
+  },
+  "lisboa-rua-augusta-108": {
+    "tracked": 634,
+    "common": 30,
+    "surfaceDepth": [
+      114.10501563311924,
+      185.69501563311925
+    ],
+    "since": 107,
+    "p95MotionResidual": 0
+  },
+  "lisboa-rua-augusta-109": {
+    "tracked": 963,
+    "common": 57,
+    "surfaceDepth": [
+      114.82964293197307,
+      186.69964293197307
+    ],
+    "since": 108,
+    "p95MotionResidual": 14.068200000000004
+  },
+  "lisboa-rua-augusta-149": {
+    "tracked": 699,
+    "common": 133,
+    "surfaceDepth": [
+      155.106195541882,
+      234.776195541882
+    ],
+    "since": 109,
+    "p95MotionResidual": 0.9278000000000475
+  },
+  "lisboa-rua-augusta-150": {
+    "tracked": 850,
+    "common": 80,
+    "surfaceDepth": [
+      156.10579179679274,
+      227.69579179679278
+    ],
+    "since": 149,
+    "p95MotionResidual": 0.787399999999991
+  },
+  "lisboa-rua-augusta-151": {
+    "tracked": 493,
+    "common": 43,
+    "surfaceDepth": [
+      156.82628109745852,
+      228.69628109745852
+    ],
+    "since": 150,
+    "p95MotionResidual": 0.9277999999999906
+  },
+  "lisboa-rua-augusta-200": {
+    "tracked": 487,
+    "common": 72,
+    "surfaceDepth": [
+      206.7775591771953,
+      277.59755917719525
+    ],
+    "since": 151,
+    "p95MotionResidual": 0.71520000000001
+  },
+  "lisboa-rua-augusta-250": {
+    "tracked": 332,
+    "common": 64,
+    "surfaceDepth": [
+      259.17813096981985,
+      327.5781309698198
+    ],
+    "since": 200,
+    "p95MotionResidual": 0.7152000000000385
+  },
+  "lisboa-rua-augusta-300": {
+    "tracked": 220,
+    "common": 30,
+    "surfaceDepth": [
+      308.79898697981866,
+      399.0289869798186
+    ],
+    "since": 250,
+    "p95MotionResidual": 3.927800000000019
+  },
+  "porto-santa-catarina-0": {
+    "tracked": 3719,
+    "common": 0,
+    "surfaceDepth": [
+      6.76,
+      98.28
+    ],
+    "since": null,
+    "p95MotionResidual": null
+  },
+  "porto-santa-catarina-20": {
+    "tracked": 3414,
+    "common": 3414,
+    "surfaceDepth": [
+      26.679679288431117,
+      118.19967928843111
+    ],
+    "since": 0,
+    "p95MotionResidual": 0.212600000000009
+  },
+  "porto-santa-catarina-27": {
+    "tracked": 3271,
+    "common": 3132,
+    "surfaceDepth": [
+      33.626771830400635,
+      125.14677183040062
+    ],
+    "since": 20,
+    "p95MotionResidual": 0.574799999999982
+  },
+  "porto-santa-catarina-28": {
+    "tracked": 3166,
+    "common": 3028,
+    "surfaceDepth": [
+      34.618600618209626,
+      112.94860061820964
+    ],
+    "since": 27,
+    "p95MotionResidual": 0.7151999999999958
+  },
+  "porto-santa-catarina-29": {
+    "tracked": 3098,
+    "common": 2894,
+    "surfaceDepth": [
+      35.61049085013573,
+      127.13049085013573
+    ],
+    "since": 28,
+    "p95MotionResidual": 0.7151999999999816
+  },
+  "porto-santa-catarina-39": {
+    "tracked": 2786,
+    "common": 2495,
+    "surfaceDepth": [
+      45.56249199307489,
+      137.0824919930749
+    ],
+    "since": 29,
+    "p95MotionResidual": 0.9999999999999716
+  },
+  "porto-santa-catarina-40": {
+    "tracked": 2715,
+    "common": 2296,
+    "surfaceDepth": [
+      46.56264482497515,
+      121.14264482497515
+    ],
+    "since": 39,
+    "p95MotionResidual": 0.787399999999991
+  },
+  "porto-santa-catarina-41": {
+    "tracked": 2650,
+    "common": 2223,
+    "surfaceDepth": [
+      47.562628644507704,
+      122.14262864450771
+    ],
+    "since": 40,
+    "p95MotionResidual": 0.7874000000000052
+  },
+  "porto-santa-catarina-75": {
+    "tracked": 1351,
+    "common": 1145,
+    "surfaceDepth": [
+      81.90270411233662,
+      156.01270411233662
+    ],
+    "since": 41,
+    "p95MotionResidual": 2.787400000000005
+  },
+  "porto-santa-catarina-76": {
+    "tracked": 1374,
+    "common": 897,
+    "surfaceDepth": [
+      82.7617646701565,
+      157.01176467015648
+    ],
+    "since": 75,
+    "p95MotionResidual": 0.7874000000000052
+  },
+  "porto-santa-catarina-77": {
+    "tracked": 1360,
+    "common": 1022,
+    "surfaceDepth": [
+      83.63113554218647,
+      175.02113554218647
+    ],
+    "since": 76,
+    "p95MotionResidual": 0.9277999999999906
+  },
+  "porto-santa-catarina-107": {
+    "tracked": 823,
+    "common": 363,
+    "surfaceDepth": [
+      113.4606780503894,
+      188.0406780503894
+    ],
+    "since": 77,
+    "p95MotionResidual": 0.9278000000000048
+  },
+  "porto-santa-catarina-108": {
+    "tracked": 910,
+    "common": 57,
+    "surfaceDepth": [
+      114.85938869564896,
+      189.03938869564897
+    ],
+    "since": 107,
+    "p95MotionResidual": 2.9277999999999906
+  },
+  "porto-santa-catarina-109": {
+    "tracked": 764,
+    "common": 53,
+    "surfaceDepth": [
+      116.64843912214417,
+      206.97843912214418
+    ],
+    "since": 108,
+    "p95MotionResidual": 3.212600000000009
+  },
+  "porto-santa-catarina-149": {
+    "tracked": 652,
+    "common": 202,
+    "surfaceDepth": [
+      155.21857932652082,
+      229.79857932652084
+    ],
+    "since": 109,
+    "p95MotionResidual": 0.9278000000000048
+  },
+  "porto-santa-catarina-150": {
+    "tracked": 525,
+    "common": 64,
+    "surfaceDepth": [
+      158.36963129920804,
+      230.78963129920805
+    ],
+    "since": 149,
+    "p95MotionResidual": 0.9277999999999764
+  },
+  "porto-santa-catarina-151": {
+    "tracked": 727,
+    "common": 51,
+    "surfaceDepth": [
+      157.96091580343383,
+      231.78091580343383
+    ],
+    "since": 150,
+    "p95MotionResidual": 1
+  },
+  "porto-santa-catarina-200": {
+    "tracked": 422,
+    "common": 102,
+    "surfaceDepth": [
+      207.65703764044318,
+      280.48703764044313
+    ],
+    "since": 151,
+    "p95MotionResidual": 1
+  },
+  "porto-santa-catarina-250": {
+    "tracked": 250,
+    "common": 119,
+    "surfaceDepth": [
+      260.1422802515125,
+      330.1722802515125
+    ],
+    "since": 200,
+    "p95MotionResidual": 0.927800000000019
+  },
+  "porto-santa-catarina-300": {
+    "tracked": 243,
+    "common": 42,
+    "surfaceDepth": [
+      308.19911026648924,
+      396.87911026648925
+    ],
+    "since": 250,
+    "p95MotionResidual": 1.0721999999999952
+  }
+}

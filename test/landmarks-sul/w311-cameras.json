@@ -1,0 +1,6 @@
+[
+  {"name":"rocha-tunnel-west-out-12","lat":37.09627156,"lon":-8.38671682,"h":2.87,"yaw":-1.85034,"pitch":0,"time":15,"date":"2026-06-21","weather":"clear_nortada","mode":"fly","wait":30},
+  {"name":"rocha-tunnel-west-out-40","lat":37.09634053,"lon":-8.38701978,"h":2.87,"yaw":-1.85034,"pitch":0,"time":15,"date":"2026-06-21","weather":"clear_nortada","mode":"fly","wait":30},
+  {"name":"rocha-tunnel-east-out-12","lat":37.0967361,"lon":-8.38638837,"h":2.87,"yaw":2.23777,"pitch":0,"time":15,"date":"2026-06-21","weather":"clear_nortada","mode":"fly","wait":30},
+  {"name":"rocha-tunnel-east-out-40","lat":37.09689271,"lon":-8.38614142,"h":2.87,"yaw":2.23777,"pitch":0,"time":15,"date":"2026-06-21","weather":"clear_nortada","mode":"fly","wait":30}
+]

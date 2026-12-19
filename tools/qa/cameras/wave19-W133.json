@@ -1,0 +1,14 @@
+[
+  {"name":"marinha","lat":37.088,"lon":-8.411,"h":70,"yaw":-1.2,"pitch":-0.2,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"benagil","lat":37.0857613,"lon":-8.42371236,"h":22,"yaw":0,"pitch":-0.1,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"peniche","lat":39.3659,"lon":-9.4000,"h":65,"yaw":2.58,"pitch":-0.21,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piedade","lat":37.07645423,"lon":-8.66896449,"h":60,"yaw":0,"pitch":-0.15,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-girao","lat":32.6422,"lon":-17.005,"h":300,"yaw":0,"pitch":0,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-girao-distant","lat":32.594,"lon":-17.005,"h":360,"yaw":0,"pitch":-0.02,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-girao-l3","lat":32.416,"lon":-17.005,"h":900,"yaw":0,"pitch":-0.02,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades","lat":37.855,"lon":-25.794,"h":525,"yaw":-1.44,"pitch":-0.42,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades-outer-coast-distant","lat":37.855,"lon":-25.933,"h":330,"yaw":-1.57,"pitch":-0.04,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades-l3","lat":37.855,"lon":-26.152,"h":850,"yaw":-1.57,"pitch":-0.02,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"flores-west-coast-distant","lat":39.445,"lon":-31.338,"h":330,"yaw":-1.57,"pitch":-0.02,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"pico-south-slope-distant","lat":38.373,"lon":-28.351,"h":490,"yaw":0.28,"pitch":0.03,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

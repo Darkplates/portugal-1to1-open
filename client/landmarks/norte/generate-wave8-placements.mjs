@@ -1,0 +1,115 @@
+import { writeFileSync } from 'node:fs';
+import { l2CellOf, project, unproject } from '../../../shared/geo.js';
+import { openTerrainStore } from '../../../pipeline/dem/terrain-store.js';
+import { featureCenter, readNearby } from './inspect-osm.mjs';
+import { WAVE8_SURVEY } from './wave8-survey.mjs';
+
+const rad = Math.PI / 180;
+const wrap = angle => ((angle + 540) % 360) - 180;
+const cm = value => Math.round(value * 100) / 100;
+const bounds = points => [
+  Math.min(...points.map(p => p[0])), Math.min(...points.map(p => p[1])),
+  Math.max(...points.map(p => p[0])), Math.max(...points.map(p => p[1])),
+];
+
+function ringContains([x, y], ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [ax, ay] = ring[i], [bx, by] = ring[j];
+    if ((ay > y) !== (by > y) && x < (bx - ax) * (y - ay) / (by - ay) + ax) inside = !inside;
+  }
+  return inside;
+}
+
+function interiorPoint(feature) {
+  const { rings: [outer, ...holes] } = feature;
+  const [minX, minY, maxX, maxY] = bounds(outer);
+  const contains = p => ringContains(p, outer) && !holes.some(ring => ringContains(p, ring));
+  const edges = feature.rings.flatMap(ring => ring.map((a, i) => [a, ring[(i + 1) % ring.length]]));
+  let best, clearance = 0;
+  const consider = p => {
+    if (!contains(p)) return;
+    let distance = Infinity;
+    for (const [[x, y], [nx, ny]] of edges) {
+      const dx = nx - x, dy = ny - y;
+      const t = Math.max(0, Math.min(1, ((p[0] - x) * dx + (p[1] - y) * dy) / (dx * dx + dy * dy || 1)));
+      distance = Math.min(distance, Math.hypot(p[0] - x - dx * t, p[1] - y - dy * t));
+    }
+    if (distance > clearance) [best, clearance] = [p, distance];
+  };
+  consider(featureCenter(feature));
+  for (let j = 0; j < 32; j++) {
+    for (let i = 0; i < 32; i++) {
+      consider([minX + (maxX - minX) * (i + .5) / 32, minY + (maxY - minY) * (j + .5) / 32]);
+    }
+  }
+  if (!best) throw new RangeError(`No interior anchor for OSM ${feature.id}`);
+  return best;
+}
+
+function frontage(ring, preferred) {
+  const edges = ring.map(([x, y], i) => {
+    const [nx, ny] = ring[(i + 1) % ring.length];
+    return [wrap(Math.atan2(ny - y, x - nx) / rad), Math.hypot(nx - x, ny - y)];
+  });
+  const longest = Math.max(...edges.map(([, length]) => length));
+  return edges.filter(([, length]) => length >= Math.max(2, longest * .18))
+    .sort(([a, al], [b, bl]) => Math.abs(wrap(a - preferred)) - Math.abs(wrap(b - preferred)) + (bl - al) * .1)
+    [0]?.[0] ?? preferred;
+}
+
+function frame([e, n], rotation) {
+  const c = Math.cos(rotation * rad), s = Math.sin(rotation * rad);
+  return ([x, y]) => [cm((x - e) * c - (y - n) * s), cm(-(x - e) * s - (y - n) * c)];
+}
+
+const [features = 'data/features-v4', terrainDirectory = 'data/terrain-v4'] = process.argv.slice(2);
+const terrain = openTerrainStore(terrainDirectory);
+const elevation = p => terrain.sample(0, ...p, 'open');
+const cache = new Map(), rows = [];
+
+for (const [id, , , lat, lon, preferred, buildingIds, lineIds = []] of WAVE8_SURVEY) {
+  const nearby = readNearby(features, ...project(0, lon, lat), 250, cache);
+  const resolve = (type, osmId) => {
+    const feature = nearby.find(f => f.t === type && f.id === osmId);
+    if (!feature) throw new RangeError(`${id}: missing OSM ${type}/${osmId}`);
+    return feature;
+  };
+  const buildings = buildingIds.map(osmId => resolve('b', osmId));
+  const first = buildings[0];
+  const anchor = interiorPoint(first);
+  const rotationDeg = cm(wrap(frontage(first.rings[0], preferred) - 180));
+  const local = frame(anchor, rotationDeg);
+  const groundM = cm(elevation(anchor));
+  const parts = buildings.map(feature => {
+    const center = feature === first ? anchor : interiorPoint(feature);
+    const [x, z] = local(center);
+    const rings = feature.rings.map(ring => ring.map(local));
+    const heading = frontage(feature.rings[0], rotationDeg + 180);
+    const [minX, minY, maxX, maxY] = bounds(feature.rings[0]);
+    return {
+      id: feature.id, type: 'b', at: [x, cm(elevation(center) - groundM), z], rings,
+      bounds: bounds(rings.flat()),
+      partBounds: bounds(feature.rings[0].map(frame(center, wrap(heading - 180)))),
+      yaw: cm(wrap(rotationDeg + 180 - heading)),
+      cell: l2CellOf((minX + maxX) / 2, (minY + maxY) / 2),
+    };
+  });
+  for (const osmId of lineIds) {
+    const { pts } = resolve('l', osmId);
+    parts.push({ id: osmId, type: 'l', line: pts.map(local) });
+  }
+  const envelope = bounds(parts.flatMap(part => part.rings?.flat() ?? part.line));
+  const [left, back, right, front] = envelope;
+  const radius = Math.ceil(Math.hypot(Math.max(-left, right), Math.max(-back, front))) + 5;
+  const [outLon, outLat] = unproject(0, ...anchor);
+  rows.push(`  ${JSON.stringify(id)}: ${JSON.stringify({
+    lat: +outLat.toFixed(7), lon: +outLon.toFixed(7), rotationDeg, radius,
+    bounds: envelope, groundM, datumM: null, parts,
+  })},`);
+}
+
+writeFileSync(new URL('./placements-wave8.js', import.meta.url),
+  '// Generated by generate-wave8-placements.mjs from OSM features-v4 and terrain-v4.\n'
+  + 'export const WAVE8_PLACEMENTS = {\n' + rows.join('\n') + '\n};\n');
+console.log(`Generated ${rows.length} Norte Wave 8 placements`);

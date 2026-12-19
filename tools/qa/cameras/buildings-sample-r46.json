@@ -1,0 +1,16 @@
+[
+  {"name":"feitosa-street","lat":41.749462563,"lon":-8.573260823,"h":128.241637999,"yaw":-3.08361033,"pitch":0.148901049,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"feitosa-150m","lat":41.75049542,"lon":-8.573347967,"h":194.676779087,"yaw":-3.08361033,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"montesinho-street","lat":41.93775087,"lon":-6.763079948,"h":1020.859960897,"yaw":-1.302209218,"pitch":0.166018631,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"montesinho-150m","lat":41.937489816,"lon":-6.764434459,"h":1087.482960213,"yaw":-1.302209218,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"evora-monte-street","lat":38.526788419,"lon":-7.991397206,"h":231.594466915,"yaw":2.768891654,"pitch":0.067086705,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"evora-monte-150m","lat":38.527761513,"lon":-7.990910677,"h":296.211845015,"yaw":2.768891654,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"moncarapacho-street","lat":37.086033631,"lon":-7.786050309,"h":47.49356697,"yaw":-2.931840582,"pitch":0.038952949,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"moncarapacho-150m","lat":37.087052545,"lon":-7.786316207,"h":111.56871711,"yaw":-2.931840582,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"brejos-azeitao-street","lat":38.537616151,"lon":-9.010653718,"h":83.705279566,"yaw":-1.050611119,"pitch":0.058620105,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"brejos-azeitao-150m","lat":38.537091312,"lon":-9.011794884,"h":148.196891107,"yaw":-1.050611119,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"sete-cidades-street","lat":37.858925308,"lon":-25.796767908,"h":278.79542308,"yaw":-3.131376301,"pitch":0.102816382,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"sete-cidades-150m","lat":37.859951020,"lon":-25.796786625,"h":344.35686055,"yaw":-3.131376301,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"curral-freiras-street","lat":32.721890632,"lon":-16.963853717,"h":683.97081832,"yaw":-2.510247261,"pitch":0.227236469,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"curral-freiras-150m","lat":32.722742109,"lon":-16.964592623,"h":751.615738284,"yaw":-2.510247261,"pitch":-0.435482357,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

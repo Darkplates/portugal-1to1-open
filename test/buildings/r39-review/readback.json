@@ -1,0 +1,213 @@
+{
+  "amadora-resident-roofs": {
+    "facadePixels": 223513,
+    "meanDelta": -0.373714923069345,
+    "meanAbsoluteDelta": 2.6804418982341347,
+    "p95Delta": 18,
+    "roofPixels": 215878,
+    "roofChanged": 2861,
+    "roofMoreThan20": 2427,
+    "equipmentInFrustum": {
+      "antenna": 163,
+      "bulkhead": 19,
+      "solar": 81,
+      "dish": 11,
+      "ac": 24,
+      "render": 11,
+      "skylight": 5
+    },
+    "changed": 53626,
+    "moreThan20": 12399,
+    "framePercent": 1.3453776041666667,
+    "changedSurfaces": {
+      "32": 50741,
+      "64": 2779,
+      "96": 24,
+      "128": 82
+    }
+  },
+  "odivelas-resident-roofs": {
+    "facadePixels": 233594,
+    "meanDelta": 0.4643547642490879,
+    "meanAbsoluteDelta": 3.0708917934536455,
+    "p95Delta": 21,
+    "roofPixels": 212387,
+    "roofChanged": 3611,
+    "roofMoreThan20": 3071,
+    "equipmentInFrustum": {
+      "antenna": 229,
+      "solar": 127,
+      "dish": 24,
+      "ac": 63,
+      "bulkhead": 11,
+      "skylight": 7,
+      "render": 49
+    },
+    "changed": 61907,
+    "moreThan20": 15373,
+    "framePercent": 1.6680772569444444,
+    "changedSurfaces": {
+      "32": 58296,
+      "64": 3091,
+      "128": 520
+    }
+  },
+  "benfica-resident-roofs": {
+    "facadePixels": 275450,
+    "meanDelta": -0.2366941905972025,
+    "meanAbsoluteDelta": 3.569854104919361,
+    "p95Delta": 26,
+    "roofPixels": 204866,
+    "roofChanged": 3206,
+    "roofMoreThan20": 2706,
+    "equipmentInFrustum": {
+      "antenna": 92,
+      "bulkhead": 23,
+      "solar": 46,
+      "ac": 3,
+      "render": 24,
+      "skylight": 1,
+      "dish": 3
+    },
+    "changed": 64042,
+    "moreThan20": 21203,
+    "framePercent": 2.3006727430555554,
+    "changedSurfaces": {
+      "32": 60834,
+      "64": 2859,
+      "96": 2,
+      "128": 347
+    }
+  },
+  "olhao-resident-roofs": {
+    "facadePixels": 283108,
+    "meanDelta": -0.9360997880666794,
+    "meanAbsoluteDelta": 1.4484470689630748,
+    "p95Delta": 7,
+    "roofPixels": 519858,
+    "roofChanged": 12306,
+    "roofMoreThan20": 9102,
+    "equipmentInFrustum": {
+      "antenna": 33,
+      "solar": 143,
+      "ac": 2,
+      "tank": 674,
+      "algarve": 12,
+      "bulkhead": 4,
+      "skylight": 2
+    },
+    "changed": 34713,
+    "moreThan20": 16621,
+    "framePercent": 1.8034939236111112,
+    "changedSurfaces": {
+      "32": 22407,
+      "64": 12256,
+      "128": 50
+    }
+  },
+  "guimaraes-old-town-roofs": {
+    "facadePixels": 248598,
+    "meanDelta": 0.06402811687945807,
+    "meanAbsoluteDelta": 2.516867774479213,
+    "p95Delta": 19,
+    "roofPixels": 418569,
+    "roofChanged": 851,
+    "roofMoreThan20": 645,
+    "equipmentInFrustum": {
+      "bulkhead": 4,
+      "antenna": 120,
+      "solar": 49,
+      "dish": 8,
+      "ac": 18,
+      "granite": 79,
+      "skylight": 19
+    },
+    "changed": 24757,
+    "moreThan20": 12759,
+    "framePercent": 1.3844401041666667,
+    "changedSurfaces": {
+      "32": 23906,
+      "64": 292,
+      "128": 559
+    }
+  },
+  "ponta-delgada-resident-roofs": {
+    "facadePixels": 207772,
+    "meanDelta": 1.1504934793909034,
+    "meanAbsoluteDelta": 3.714347858229241,
+    "p95Delta": 27,
+    "roofPixels": 281372,
+    "roofChanged": 15433,
+    "roofMoreThan20": 8195,
+    "equipmentInFrustum": {
+      "bulkhead": 10,
+      "antenna": 70,
+      "solar": 59,
+      "ac": 9,
+      "dish": 4,
+      "render": 31,
+      "skylight": 9
+    },
+    "changed": 51533,
+    "moreThan20": 20998,
+    "framePercent": 2.2784288194444446,
+    "changedSurfaces": {
+      "32": 36089,
+      "64": 9084,
+      "96": 11,
+      "128": 6349
+    }
+  },
+  "amadora-marquises-street": {
+    "facadePixels": 268288,
+    "meanDelta": 0.06218529714344656,
+    "meanAbsoluteDelta": 5.163290880696312,
+    "p95Delta": 35,
+    "roofPixels": 1483,
+    "roofChanged": 140,
+    "roofMoreThan20": 118,
+    "equipmentInFrustum": {
+      "bulkhead": 32,
+      "antenna": 312,
+      "solar": 158,
+      "dish": 18,
+      "ac": 51,
+      "render": 28,
+      "skylight": 4
+    },
+    "changed": 66918,
+    "moreThan20": 25442,
+    "framePercent": 2.7606336805555554,
+    "changedSurfaces": {
+      "32": 66778,
+      "64": 98,
+      "128": 42
+    }
+  },
+  "guimaraes-chimneys-street": {
+    "facadePixels": 436334,
+    "meanDelta": 0.3401614533821133,
+    "meanAbsoluteDelta": 4.737606100830655,
+    "p95Delta": 44,
+    "roofPixels": 4952,
+    "roofChanged": 1176,
+    "roofMoreThan20": 1169,
+    "equipmentInFrustum": {
+      "antenna": 133,
+      "bulkhead": 5,
+      "solar": 54,
+      "ac": 26,
+      "dish": 9,
+      "granite": 93,
+      "skylight": 22
+    },
+    "changed": 57664,
+    "moreThan20": 33716,
+    "framePercent": 3.658420138888889,
+    "changedSurfaces": {
+      "32": 56488,
+      "64": 3,
+      "128": 1173
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {"name":"cabo-espichel","lat":38.415,"lon":-9.2222,"mode":"fly","h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"espichel-waterline","lat":38.4155,"lon":-9.2227,"mode":"fly","h":18,"yaw":-0.8,"pitch":-0.24,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"peniche-shelf","lat":39.3602,"lon":-9.4135,"mode":"fly","h":42,"yaw":-1.38,"pitch":-0.34,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"arrabida-rock-and-beach","lat":38.4678,"lon":-8.9838,"mode":"fly","h":36,"yaw":0,"pitch":-0.16,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piedade-shore-platforms","lat":37.07645423,"lon":-8.66896449,"mode":"fly","h":60,"yaw":0,"pitch":-0.15,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-moniz-shelf","lat":32.872,"lon":-17.169,"mode":"fly","h":48,"yaw":-2.45,"pitch":-0.22,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sao-miguel-northeast","lat":37.864,"lon":-25.257,"mode":"fly","h":54,"yaw":3.04,"pitch":-0.15,"time":13,"wait":30,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-quay-control","lat":41.1398,"lon":-8.6130,"mode":"fly","h":14,"yaw":0,"pitch":-0.10,"time":15,"wait":30,"date":"2026-06-21","weather":"clear_nortada"}
+]

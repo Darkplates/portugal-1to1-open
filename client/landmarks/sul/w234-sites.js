@@ -1,0 +1,71 @@
+// Feature IDs refer to the local OSM features-v4 extract.
+export const w234Sites = [
+  {
+    id: 'muralhas-seiscentistas-de-elvas', name: 'Muralhas Seiscentistas de Elvas', kind: 'city',
+    seed: [38.8805, -7.164], primary: 'trace', heightM: 52, lod: [680, 1100],
+    parts: {
+      trace: 'l741062184',
+      westGlacis: 'l163994419', southGlacis: 'l163994415', eastGlacis: 'l163994416',
+      eastCounterscarp: 'l741777252', southeastCounterscarp: 'l741777253',
+      southCounterscarp: 'l742148009', eastRavelin: 'l157180405', southeastRavelin: 'l741063353',
+      westRavelin: 'l1156136475', southwestRavelin: 'l1156136485', southReturn: 'l1051151965',
+      southBridgeWing: 'l741740057', southOutwork: 'l742142170',
+      southwestCurtain: 'l1157887848', southwestScarp: 'l866477685', southwestFace: 'l743180649',
+      esqGate: 'p5218625308', oliGate: 'p1756520187', vicGate: 'p6946775816',
+      esqApproach: 'l163988954', oliApproach: 'l163989040', vicApproach: 'l159171749',
+      santaBarbara: 'p6950058046', principe: 'p6956514660',
+      conceicao: 'p6950058045', joaoDeDeus: 'p6950058043',
+      olivenca: 'p6950058042', pracaDeArmas: 'p6946775817', casarao: 'p6946775819',
+    },
+  },
+  {
+    id: 'fortaleza-de-santa-catarina', name: 'Fortaleza de Santa Catarina de Ribamar', kind: 'fort',
+    seed: [37.11651, -8.52963], primary: 'trace', heightM: 12, lod: [170, 470],
+    parts: { trace: 'l1144636066', court: 'a1144636068', chapel: 'b100509664',
+      eastRange: 'b100509651', entrance: 'l1144636049' },
+  },
+  {
+    id: 'rochedos-da-praia-da-rocha', name: 'Rochedos da Praia da Rocha e Três Castelos', kind: 'rocks',
+    seed: [37.1172, -8.545], primary: 'castle', heightM: 19, lod: [160, 420], rockProfile: 'faceted',
+    parts: { beach: 'a98687797', westBeach: 'a1246173354', castle: 'a1246173352', spur: 'a1527654327' },
+    rocks: { castle: [16.4, 'stack'], spur: [11.8, 'stack'] },
+  },
+  {
+    id: 'rochedos-dos-tres-irmaos', name: 'Rochedos de Três Irmãos e da Prainha', kind: 'rocks',
+    seed: [37.1188, -8.5799], primary: 'arch', heightM: 20, lod: [165, 450], rockProfile: 'faceted',
+    parts: { beach: 'a1245711193', prainha: 'a1326145039',
+      arch: 'a799801610', brother: 'a799801608', east: 'a799801614', outer: 'a799801616' },
+    rocks: { arch: [14.2, 'arch'], brother: [13.7, 'stack'], east: [10.8, 'stack'], outer: [16.1, 'stack'] },
+  },
+  {
+    id: 'arribas-das-belharucas', name: 'Arribas do Barranco das Belharucas', kind: 'cliff',
+    seed: [37.0907, -8.1806], primary: 'beach', lod: [270, 720],
+    parts: { beach: 'a129584051', west: 'l402792840', east: 'l281433169',
+      coast: 'l1330672500' },
+  },
+  {
+    id: 'arribas-da-falesia-acoteias', name: 'Arribas da Falésia — Açoteias e Alfamar', kind: 'cliff',
+    seed: [37.0864, -8.1687], primary: 'beach', lod: [300, 760],
+    parts: { beach: 'a677024792', alfamar: 'a129584057', west: 'l281597876', east: 'l241240563',
+      coast: 'l1254991137', westCoast: 'l1330672500' },
+  },
+  {
+    id: 'arribas-da-praia-da-falesia', name: 'Arribas da Praia da Falésia — Rocha Baixinha', kind: 'cliff',
+    seed: [37.0809, -8.1492], primary: 'beach', lod: [300, 760],
+    parts: { beach: 'a675161585', west: 'l116066230', east: 'l116066231', coast: 'l1254991137' },
+  },
+  {
+    id: 'rochedos-da-dona-ana', name: 'Rochedos da Praia de Dona Ana', kind: 'rocks',
+    seed: [37.0918, -8.6682], primary: 'viewpoint', heightM: 19, lod: [175, 450],
+    parts: { viewpoint: 'p1904336139', beach: 'a29437665', offshore: 'a157865076', arch: 'a1245077040' },
+    rocks: { offshore: [16.3, 'stack'], arch: [15.8, 'arch'] },
+  },
+  {
+    id: 'leixoes-dos-arrifes', name: 'Leixões da Praia dos Arrifes', kind: 'rocks',
+    seed: [37.0758, -8.2774], primary: 'beach', heightM: 19, lod: [165, 430], rockProfile: 'faceted',
+    parts: { beach: 'a1252144318', west: 'l93245856', center: 'l93245885', east: 'l93245863',
+      skerry: 'l93245867', outer: 'l93245831' },
+    rocks: { west: [13.4, 'stack'], center: [12.0, 'stack'], east: [16.2, 'stack'],
+      skerry: [3.4, 'stack'], outer: [5.8, 'stack'] },
+  },
+];

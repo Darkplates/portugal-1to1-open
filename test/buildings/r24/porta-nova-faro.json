@@ -1,0 +1,127 @@
+{
+  "pose": "porta-nova-faro",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 5,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 4,
+      "frame": 3,
+      "both": 2
+    },
+    {
+      "tag": "R23",
+      "base": 3,
+      "frame": 2,
+      "both": 1
+    },
+    {
+      "tag": "R24",
+      "base": 4,
+      "frame": 3,
+      "both": 2
+    }
+  ],
+  "visible": [
+    {
+      "panel": "182974691/10",
+      "variants": [
+        {
+          "pixels": 377914,
+          "base": "blue",
+          "frame": "none"
+        },
+        {
+          "pixels": 377914,
+          "base": "blue",
+          "frame": "none"
+        },
+        {
+          "pixels": 377914,
+          "base": "blue",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "182974691/5",
+      "variants": [
+        {
+          "pixels": 356502,
+          "base": "ochre",
+          "frame": "none"
+        },
+        {
+          "pixels": 356502,
+          "base": "ochre",
+          "frame": "none"
+        },
+        {
+          "pixels": 356502,
+          "base": "ochre",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "942912299/16",
+      "variants": [
+        {
+          "pixels": 6883,
+          "base": "none",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 6883,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 6883,
+          "base": "none",
+          "frame": "ochre"
+        }
+      ]
+    },
+    {
+      "panel": "942912300/10",
+      "variants": [
+        {
+          "pixels": 664700,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 664700,
+          "base": "green",
+          "frame": "green"
+        },
+        {
+          "pixels": 664700,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "942912300/16",
+      "variants": [
+        {
+          "pixels": 65601,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 65601,
+          "base": "none",
+          "frame": "green"
+        },
+        {
+          "pixels": 65601,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    }
+  ]
+}

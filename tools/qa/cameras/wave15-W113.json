@@ -1,0 +1,6 @@
+[
+  {"name":"rossio","lat":38.7139,"lon":-9.1394,"mode":"fly","h":40,"yaw":0,"pitch":-0.9,"time":12,"wait":30},
+  {"name":"liberdade","lat":38.7195,"lon":-9.1452,"mode":"fly","h":54,"yaw":-2.52,"pitch":-0.26,"time":12,"wait":25},
+  {"name":"boavista","lat":41.1591,"lon":-8.6388,"mode":"fly","h":95,"yaw":-1.48,"pitch":-0.32,"time":12,"wait":30},
+  {"name":"boavista-bark","lat":41.1591,"lon":-8.6388,"mode":"fly","h":82.7,"yaw":-1.488,"pitch":0.1,"time":12,"wait":15}
+]

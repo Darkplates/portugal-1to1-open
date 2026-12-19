@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portugal 1:1 — COS cell preview</title>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+<style>
+  body { margin: 0; padding: 2rem; background: #192620; color: #f4f3e8; font: 16px system-ui, sans-serif; }
+  main { max-width: 46rem; margin: auto; }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
+  canvas { display: block; width: min(100%, 32rem); margin-block: 1rem; image-rendering: pixelated; }
+  label { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+  ul { display: flex; flex-wrap: wrap; gap: .45rem 1rem; padding: 0; list-style: none; }
+  li { display: flex; align-items: center; gap: .35rem; }
+  .swatch { display: inline-block; width: .9rem; height: .9rem; border: 1px solid #9aab9e; }
+</style>
+<main>
+  <h1>COS land-cover overrides</h1>
+  <label>Open an L2 override file <input type="file" accept=".bin"></label>
+  <canvas width="128" height="128" aria-label="Land-cover grid oriented north-up"></canvas>
+  <p id="status" role="status"></p>
+  <ul id="legend" aria-label="Land-cover legend"></ul>
+</main>
+<script>
+  const n = 128;
+  const colours = [
+    '#89847c', '#2f5574', '#5082a3', '#aa7562', '#be9784', '#9caa73', '#325840', '#4b724c',
+    '#658359', '#80906a', '#bca36a', '#ad7440', '#809454', '#6b834c', '#d2bd8e', '#aba89f',
+    '#718e80', '#83a278', '#96726a', '#b7a09d', '#a2b18a', '#a1a1b5', '#686579', '#aa9e8d',
+    '#446947', '#ccbca9', '#547f73', '#d1caaf', '#565863',
+  ];
+  const names = [
+    'Default', 'Sea', 'Water', 'Built-up', 'Residential', 'Grass', 'Conifer forest', 'Broadleaf forest',
+    'Mixed forest', 'Scrub', 'Farmland', 'Vineyard', 'Orchard', 'Olive grove', 'Sand', 'Rock', 'Wetland',
+    'Park', 'Industrial', 'Cemetery', 'Sports', 'Airport', 'Railway', 'Quarry', 'Cork oak', 'Plaza',
+    'Eucalyptus', 'Salt pan', 'Road surface',
+  ];
+  colours[255] = '#25362b';
+  names[255] = 'No override';
+  const ctx = document.querySelector('canvas').getContext('2d');
+  const status = document.querySelector('#status');
+  const legend = document.querySelector('#legend');
+  const fixture = new Uint8Array(n * n).fill(255);
+  for (let row = 10; row < 110; row++) {
+    fixture.fill(24, row * n + 4, row * n + 55);
+    fixture.fill(row < 65 ? 11 : 26, row * n + 55, row * n + 90);
+    fixture.fill(2, row * n + 90, row * n + 119);
+  }
+  fixture[0] = 4;
+
+  function draw(grid, label) {
+    if (grid.length !== n * n) throw new Error('Expected exactly 16,384 land-cover bytes.');
+    const classes = [...new Set(grid)].sort((a, b) => a - b);
+    if (classes.some(value => !colours[value])) throw new Error('File contains an unknown land-cover class.');
+    for (let j = 0; j < n; j++) {
+      for (let i = 0; i < n; i++) {
+        ctx.fillStyle = colours[grid[j * n + i]];
+        ctx.fillRect(i, n - 1 - j, 1, 1);
+      }
+    }
+    legend.replaceChildren(...classes.map(value => {
+      const item = document.createElement('li');
+      const swatch = document.createElement('span');
+      swatch.className = 'swatch';
+      swatch.style.backgroundColor = colours[value];
+      item.append(swatch, names[value]);
+      return item;
+    }));
+    status.textContent = label + ' · 128 × 128 cells · 64 m per cell · North up';
+  }
+
+  document.querySelector('input').addEventListener('change', async event => {
+    try {
+      const file = event.target.files[0];
+      if (file) draw(new Uint8Array(await file.arrayBuffer()), file.name);
+    } catch (error) {
+      status.textContent = error.message;
+    }
+  });
+  draw(fixture, 'Synthetic cell');
+  if (new URLSearchParams(location.search).get('selftest') === '1') {
+    let remaining = 3;
+    function frame() {
+      try {
+        draw(fixture, 'Synthetic cell');
+        const [r, g, b] = ctx.getImageData(0, n - 1, 1, 1).data;
+        if (r !== 190 || g !== 151 || b !== 132 || !legend.textContent.includes('Vineyard')) {
+          throw new Error('Land-cover palette or north-up orientation differs from the fixture.');
+        }
+        if (--remaining) requestAnimationFrame(frame);
+        else console.log('SELFTEST OK');
+      } catch (error) {
+        console.error(error);
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+</script>
+</html>

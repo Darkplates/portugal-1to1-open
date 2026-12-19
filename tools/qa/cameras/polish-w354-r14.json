@@ -1,0 +1,128 @@
+[
+  {
+    "name": "r14-matosinhos",
+    "lon": -8.6913,
+    "lat": 41.1767,
+    "h": 290,
+    "yaw": 1.0791956601366113,
+    "pitch": -0.4778000147146531,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.6972,
+      "lat": 41.17905,
+      "h": 2.7
+    }
+  },
+  {
+    "name": "r14-matosinhos-low-south",
+    "lon": -8.6916,
+    "lat": 41.1773,
+    "h": 22,
+    "yaw": 0.765922471981797,
+    "pitch": -0.07301940520078475,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.69405,
+      "lat": 41.1792,
+      "h": 0.45
+    }
+  },
+  {
+    "name": "r14-matosinhos-low-sea",
+    "lon": -8.6963,
+    "lat": 41.18065,
+    "h": 11,
+    "yaw": -1.8667041828392428,
+    "pitch": -0.05534064651628406,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 20,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.6943,
+      "lat": 41.1802,
+      "h": 40.3
+    }
+  },
+  {
+    "name": "r14-vilamoura",
+    "lon": -8.1129,
+    "lat": 37.0746,
+    "h": 218,
+    "yaw": 2.283151966807131,
+    "pitch": -0.38864067977380834,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.1173653,
+      "lat": 37.0715111,
+      "h": 3.2
+    }
+  },
+  {
+    "name": "r14-povoa-redonda",
+    "lon": -8.76408,
+    "lat": 41.37915,
+    "h": 203,
+    "yaw": 2.182937806720579,
+    "pitch": -0.40797872828591775,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.768579,
+      "lat": 41.3767336,
+      "h": 3.2
+    }
+  },
+  {
+    "name": "r14-cascais-ribeira",
+    "lon": -9.4166,
+    "lat": 38.6993,
+    "h": 184,
+    "yaw": 2.3571870920669755,
+    "pitch": -0.39702296044823254,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.4200514,
+      "lat": 38.6965128,
+      "h": 3.2
+    }
+  },
+  {
+    "name": "r14-figueira-claridade",
+    "lon": -8.86842,
+    "lat": 40.16195,
+    "h": 226,
+    "yaw": 2.2892456545306237,
+    "pitch": -0.46635867960397365,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.87230238,
+      "lat": 40.15930166,
+      "h": 3.2
+    }
+  }
+]

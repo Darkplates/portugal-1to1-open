@@ -1,0 +1,292 @@
+{
+  "viseu-marzovelos-street": {
+    "facadePixels": 336597,
+    "meanDelta": -7.177910861950749,
+    "meanAbsoluteDelta": 7.9772069733251305,
+    "p95Delta": 45,
+    "roofPixels": 93,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 106,
+      "skylight": 12,
+      "bulkhead": 22,
+      "antenna": 141,
+      "solar": 66,
+      "ac": 17,
+      "dish": 6
+    },
+    "changed": 124299,
+    "moreThan20": 50159,
+    "framePercent": 5.442599826388889,
+    "changedSurfaces": {
+      "32": 124299
+    }
+  },
+  "viseu-marzovelos-60m": {
+    "facadePixels": 277861,
+    "meanDelta": -0.07389933311975896,
+    "meanAbsoluteDelta": 1.1154663338862063,
+    "p95Delta": 7,
+    "roofPixels": 140903,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 104,
+      "skylight": 12,
+      "antenna": 115,
+      "solar": 66,
+      "dish": 4,
+      "bulkhead": 17,
+      "ac": 8
+    },
+    "changed": 38533,
+    "moreThan20": 3757,
+    "framePercent": 0.4076605902777778,
+    "changedSurfaces": {
+      "32": 38533
+    }
+  },
+  "braganca-rainha-santa-isabel-street": {
+    "facadePixels": 739392,
+    "meanDelta": 1.7222881421532827,
+    "meanAbsoluteDelta": 3.978833180777964,
+    "p95Delta": 16,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 32,
+      "antenna": 130,
+      "solar": 75,
+      "dish": 15,
+      "ac": 55,
+      "granite": 125,
+      "skylight": 23
+    },
+    "changed": 222210,
+    "moreThan20": 23801,
+    "framePercent": 2.5825737847222223,
+    "changedSurfaces": {
+      "32": 222210
+    }
+  },
+  "braganca-rainha-santa-isabel-60m": {
+    "facadePixels": 256489,
+    "meanDelta": 0.18153690411675294,
+    "meanAbsoluteDelta": 1.121099261956588,
+    "p95Delta": 9,
+    "roofPixels": 231189,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 37,
+      "antenna": 133,
+      "solar": 72,
+      "dish": 12,
+      "ac": 52,
+      "granite": 87,
+      "skylight": 12
+    },
+    "changed": 28804,
+    "moreThan20": 3111,
+    "framePercent": 0.3375651041666667,
+    "changedSurfaces": {
+      "32": 28804
+    }
+  },
+  "evora-malagueira-street": {
+    "facadePixels": 243737,
+    "meanDelta": -2.908135615847686,
+    "meanAbsoluteDelta": 3.281119413958071,
+    "p95Delta": 16,
+    "roofPixels": 12365,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 37,
+      "antenna": 166,
+      "solar": 163,
+      "ac": 55,
+      "render": 98,
+      "skylight": 11,
+      "dish": 17
+    },
+    "changed": 71988,
+    "moreThan20": 10236,
+    "framePercent": 1.1106770833333333,
+    "changedSurfaces": {
+      "32": 71988
+    }
+  },
+  "evora-malagueira-60m": {
+    "facadePixels": 257393,
+    "meanDelta": -0.1494804575105,
+    "meanAbsoluteDelta": 0.2592220837396554,
+    "p95Delta": 0,
+    "roofPixels": 248979,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 93,
+      "bulkhead": 22,
+      "antenna": 107,
+      "solar": 96,
+      "ac": 38,
+      "dish": 8,
+      "skylight": 15
+    },
+    "changed": 9761,
+    "moreThan20": 1077,
+    "framePercent": 0.11686197916666667,
+    "changedSurfaces": {
+      "32": 9761
+    }
+  },
+  "beja-25-abril-street": {
+    "facadePixels": 233706,
+    "meanDelta": -0.5504916553272624,
+    "meanAbsoluteDelta": 5.829357805103128,
+    "p95Delta": 37,
+    "roofPixels": 12560,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "solar": 211,
+      "bulkhead": 45,
+      "antenna": 212,
+      "render": 89,
+      "ac": 46,
+      "dish": 18,
+      "skylight": 12
+    },
+    "changed": 83639,
+    "moreThan20": 22484,
+    "framePercent": 2.439670138888889,
+    "changedSurfaces": {
+      "32": 83639
+    }
+  },
+  "beja-25-abril-60m": {
+    "facadePixels": 295991,
+    "meanDelta": -0.23426709528330553,
+    "meanAbsoluteDelta": 0.8961117175860336,
+    "p95Delta": 4,
+    "roofPixels": 253090,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 45,
+      "antenna": 216,
+      "solar": 211,
+      "ac": 51,
+      "render": 70,
+      "skylight": 11,
+      "dish": 19
+    },
+    "changed": 27210,
+    "moreThan20": 3977,
+    "framePercent": 0.4315321180555556,
+    "changedSurfaces": {
+      "32": 27210
+    }
+  },
+  "portimao-alto-quintao-street": {
+    "facadePixels": 328220,
+    "meanDelta": 2.8959808774605755,
+    "meanAbsoluteDelta": 5.08969381390555,
+    "p95Delta": 20,
+    "roofPixels": 1839,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 253,
+      "solar": 280,
+      "ac": 64,
+      "dish": 20,
+      "bulkhead": 12,
+      "tank": 109,
+      "algarve": 114,
+      "skylight": 20
+    },
+    "changed": 79300,
+    "moreThan20": 16429,
+    "framePercent": 1.7826605902777777,
+    "changedSurfaces": {
+      "32": 79300
+    }
+  },
+  "portimao-alto-quintao-60m": {
+    "facadePixels": 191672,
+    "meanDelta": 1.0939986852539954,
+    "meanAbsoluteDelta": 1.7469190032972794,
+    "p95Delta": 10,
+    "roofPixels": 194790,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 105,
+      "solar": 111,
+      "ac": 18,
+      "dish": 6,
+      "bulkhead": 2,
+      "tank": 39,
+      "algarve": 40,
+      "skylight": 3
+    },
+    "changed": 18304,
+    "moreThan20": 6002,
+    "framePercent": 0.6512586805555556,
+    "changedSurfaces": {
+      "32": 18304
+    }
+  },
+  "funchal-sao-martinho-street": {
+    "facadePixels": 231443,
+    "meanDelta": 2.5717552909344534,
+    "meanAbsoluteDelta": 4.777179951003771,
+    "p95Delta": 41,
+    "roofPixels": 106,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 11,
+      "antenna": 156,
+      "solar": 163,
+      "dish": 19,
+      "ac": 56,
+      "render": 155,
+      "skylight": 15
+    },
+    "changed": 64548,
+    "moreThan20": 15449,
+    "framePercent": 1.6763237847222223,
+    "changedSurfaces": {
+      "32": 64548
+    }
+  },
+  "funchal-sao-martinho-60m": {
+    "facadePixels": 205364,
+    "meanDelta": 0.4072720320991048,
+    "meanAbsoluteDelta": 0.5869574842718288,
+    "p95Delta": 0,
+    "roofPixels": 221350,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 11,
+      "antenna": 180,
+      "solar": 184,
+      "dish": 21,
+      "ac": 63,
+      "render": 163,
+      "skylight": 20
+    },
+    "changed": 9632,
+    "moreThan20": 1914,
+    "framePercent": 0.20768229166666666,
+    "changedSurfaces": {
+      "32": 9632
+    }
+  }
+}

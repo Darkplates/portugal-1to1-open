@@ -1,0 +1,203 @@
+{
+  "timing": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)\r\nafter OK 5458 ms\r\nbefore OK 4895 ms\r\nalentejo-montado: GPU ms p50/p95 before 0.175/0.176, after 0.221/0.222, paired delta p50/p95 0.045/0.046\r\nalentejo-wheat-air: GPU ms p50/p95 before 0.143/0.146, after 0.186/0.188, paired delta p50/p95 0.043/0.045\r\nalgarve-pasture-april: GPU ms p50/p95 before 0.131/0.132, after 0.168/0.169, paired delta p50/p95 0.037/0.040\r\nalgarve-pasture-june: GPU ms p50/p95 before 0.130/0.132, after 0.167/0.170, paired delta p50/p95 0.037/0.039\r\nalgarve-roadside: GPU ms p50/p95 before 0.092/0.094, after 0.103/0.105, paired delta p50/p95 0.012/0.014\r\nazores-pasture: GPU ms p50/p95 before 0.212/0.214, after 0.268/0.268, paired delta p50/p95 0.055/0.057\r\ncalibration-0: GPU ms p50/p95 before 0.150/0.150, after 0.190/0.192, paired delta p50/p95 0.041/0.042\r\ncalibration-1: GPU ms p50/p95 before 0.150/0.151, after 0.191/0.193, paired delta p50/p95 0.041/0.043\r\ncoimbra-botanico: GPU ms p50/p95 before 0.147/0.148, after 0.191/0.192, paired delta p50/p95 0.044/0.045\r\ndouro-vineyards-air: GPU ms p50/p95 before 0.300/0.303, after 0.353/0.356, paired delta p50/p95 0.052/0.055\r\ngeres-meadow: GPU ms p50/p95 before 0.298/0.298, after 0.319/0.320, paired delta p50/p95 0.021/0.022\r\njaneiro-de-baixo-ground: GPU ms p50/p95 before 0.181/0.182, after 0.189/0.190, paired delta p50/p95 0.008/0.010\r\njaneiro-de-baixo-schist: GPU ms p50/p95 before 0.213/0.214, after 0.225/0.227, paired delta p50/p95 0.013/0.014\r\nlisboa-estrela-garden: GPU ms p50/p95 before 0.136/0.137, after 0.173/0.175, paired delta p50/p95 0.037/0.039\r\nlisboa-parque-eduardo-vii: GPU ms p50/p95 before 0.069/0.071, after 0.093/0.095, paired delta p50/p95 0.024/0.026\r\nmadeira-levada: GPU ms p50/p95 before 0.176/0.177, after 0.197/0.198, paired delta p50/p95 0.021/0.022\r\nminho-fields: GPU ms p50/p95 before 0.061/0.064, after 0.071/0.075, paired delta p50/p95 0.010/0.014\r\nporto-serralves: GPU ms p50/p95 before 0.117/0.118, after 0.152/0.154, paired delta p50/p95 0.035/0.036\r\nsintra-pena-woods: GPU ms p50/p95 before 0.220/0.222, after 0.236/0.236, paired delta p50/p95 0.016/0.019\r\n",
+  "frames": [
+    {
+      "name": "lisboa-parque-eduardo-vii",
+      "count": 307200,
+      "changed": 84371,
+      "changedFraction": 0.2746451822916667,
+      "lumaSD": 0.05974251480207332,
+      "redMinusGreen": 0.006946110725402832,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "lisboa-estrela-garden",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.02290742698337886,
+      "redMinusGreen": -0.0012077097098032634,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "porto-serralves",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.024124498926070454,
+      "redMinusGreen": -0.010562979380289713,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "coimbra-botanico",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.022804486647348982,
+      "redMinusGreen": -0.011433822313944499,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "sintra-pena-woods",
+      "count": 307200,
+      "changed": 0,
+      "changedFraction": 0,
+      "lumaSD": 0.0153212976543534,
+      "redMinusGreen": 0.03308549960454305,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "geres-meadow",
+      "count": 307200,
+      "changed": 0,
+      "changedFraction": 0,
+      "lumaSD": 0.01249123794894461,
+      "redMinusGreen": 0.03619854927062988,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "minho-fields",
+      "count": 307200,
+      "changed": 0,
+      "changedFraction": 0,
+      "lumaSD": 0.0006992294762989423,
+      "redMinusGreen": 0.01876912037531535,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "alentejo-montado",
+      "count": 307200,
+      "changed": 306391,
+      "changedFraction": 0.9973665364583333,
+      "lumaSD": 0.031859448671070545,
+      "redMinusGreen": 0.02384169022242228,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "alentejo-wheat-air",
+      "count": 307200,
+      "changed": 301843,
+      "changedFraction": 0.9825618489583333,
+      "lumaSD": 0.010254885925121986,
+      "redMinusGreen": 0.02410580396652222,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "algarve-roadside",
+      "count": 307200,
+      "changed": 0,
+      "changedFraction": 0,
+      "lumaSD": 0.036079771046293764,
+      "redMinusGreen": 0.01855172316233317,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "azores-pasture",
+      "count": 307200,
+      "changed": 285498,
+      "changedFraction": 0.92935546875,
+      "lumaSD": 0.03232742828799692,
+      "redMinusGreen": -0.03989800771077474,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "madeira-levada",
+      "count": 246551,
+      "changed": 13405,
+      "changedFraction": 0.05437008975830558,
+      "lumaSD": 0.029902011187064086,
+      "redMinusGreen": 0.006271550137731392,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "douro-vineyards-air",
+      "count": 307200,
+      "changed": 113225,
+      "changedFraction": 0.3685709635416667,
+      "lumaSD": 0.037913575954319864,
+      "redMinusGreen": 0.016377650499343872,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "janeiro-de-baixo-ground",
+      "count": 307200,
+      "changed": 281427,
+      "changedFraction": 0.916103515625,
+      "lumaSD": 0.018661461710338747,
+      "redMinusGreen": 0.015465019941329957,
+      "orangeBefore": 21976,
+      "orangeAfter": 0
+    },
+    {
+      "name": "janeiro-de-baixo-schist",
+      "count": 307200,
+      "changed": 261505,
+      "changedFraction": 0.8512532552083333,
+      "lumaSD": 0.019325914321406203,
+      "redMinusGreen": 0.01243594209353129,
+      "orangeBefore": 22286,
+      "orangeAfter": 0
+    },
+    {
+      "name": "algarve-pasture-june",
+      "count": 307200,
+      "changed": 306372,
+      "changedFraction": 0.9973046875,
+      "lumaSD": 0.031115149183845007,
+      "redMinusGreen": 0.020776807467142742,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "algarve-pasture-april",
+      "count": 307200,
+      "changed": 262875,
+      "changedFraction": 0.855712890625,
+      "lumaSD": 0.04517496123614298,
+      "redMinusGreen": -0.038812369505564374,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "calibration-0",
+      "count": 307200,
+      "changed": 307192,
+      "changedFraction": 0.9999739583333334,
+      "lumaSD": 0.03135643338918004,
+      "redMinusGreen": -0.034140657583872476,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    },
+    {
+      "name": "calibration-1",
+      "count": 307200,
+      "changed": 307192,
+      "changedFraction": 0.9999739583333334,
+      "lumaSD": 0.029333223276403378,
+      "redMinusGreen": -0.027732544740041096,
+      "orangeBefore": 0,
+      "orangeAfter": 0
+    }
+  ],
+  "repeat": {
+    "periodM": 512,
+    "correlation": -0.010915101904742161,
+    "rms": [
+      0.021514136169594925,
+      0.020947738597962656
+    ]
+  }
+}

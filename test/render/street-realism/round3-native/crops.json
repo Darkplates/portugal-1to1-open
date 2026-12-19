@@ -1,0 +1,24 @@
+{
+  "amorosa-window": {
+    "rect": [
+      0,
+      0,
+      490,
+      540
+    ],
+    "pixels": 264600,
+    "changed": 47934,
+    "contrast": 24007
+  },
+  "odivelas-white-window": {
+    "rect": [
+      433,
+      203,
+      626,
+      512
+    ],
+    "pixels": 320512,
+    "changed": 48008,
+    "contrast": 25836
+  }
+}

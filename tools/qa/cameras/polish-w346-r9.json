@@ -1,0 +1,80 @@
+[
+  {
+    "name": "igreja-do-socorro",
+    "lat": 32.647072147711256,
+    "lon": -16.898173428282522,
+    "h": 31.68,
+    "yaw": -1.3684935361760047,
+    "pitch": -0.05613752667065416,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-salvador-santa-cruz",
+    "lat": 32.68801509808215,
+    "lon": -16.793073829629172,
+    "h": 24.92,
+    "yaw": -0.9162174102831728,
+    "pitch": -0.06952352038280302,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-matriz-de-machico",
+    "lat": 32.71847691225727,
+    "lon": -16.76655441827068,
+    "h": 22.92,
+    "yaw": -0.9437044481708848,
+    "pitch": 0.13142099801227441,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-matriz-de-sao-jorge-madeira",
+    "lat": 32.827293655253854,
+    "lon": -16.907842243051707,
+    "h": 314.32,
+    "yaw": -1.65268575533751,
+    "pitch": -0.06667987868913645,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-do-santissimo-salvador-horta",
+    "lat": 38.53725822549855,
+    "lon": -28.625925358206967,
+    "h": 35.19,
+    "yaw": 1.5087781514290197,
+    "pitch": -0.06718563058110652,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-pedro-ponta-delgada",
+    "lat": 37.74005266706999,
+    "lon": -25.66310569903819,
+    "h": 28.58,
+    "yaw": -0.47406998737956085,
+    "pitch": -0.06415741716717965,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 Engine Preview</title>
+  <style>body { margin: 0; background: #172725; } iframe { display: block; width: 100vw; height: 100dvh; border: 0; }</style>
+</head>
+<body>
+  <iframe id="preview" title="Portugal 1:1 game"></iframe>
+  <script type="module">
+    const query = new URLSearchParams(location.search);
+    query.set('preview', '1');
+    if (query.get('tiles') !== '1') query.set('mock', '1');
+    document.getElementById('preview').src = `../index.html?${query}`;
+  </script>
+</body>
+</html>

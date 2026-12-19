@@ -1,0 +1,80 @@
+[
+ {
+  "name": "a-pico-mountain",
+  "lat": 38.428075997125404,
+  "lon": -28.48892640199215,
+  "yaw": -1.0471975511965974,
+  "pitch": 0.06,
+  "time": 15,
+  "eye": 600,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ },
+ {
+  "name": "a-pico-vineyards",
+  "lat": 38.52762345447076,
+  "lon": -28.530571017852836,
+  "yaw": -0.34906585039886584,
+  "pitch": -0.12,
+  "time": 15,
+  "eye": 60,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ },
+ {
+  "name": "a-furnas-lake",
+  "lat": 37.7538703634123,
+  "lon": -25.32266375692727,
+  "yaw": -0.34906585039886584,
+  "pitch": -0.08,
+  "time": 15,
+  "eye": 250,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ },
+ {
+  "name": "a-flores-falls",
+  "lat": 39.41,
+  "lon": -31.21755983648493,
+  "yaw": 1.5707963267948968,
+  "pitch": -0.05,
+  "time": 15,
+  "eye": 300,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ },
+ {
+  "name": "a-corvo-caldeirao",
+  "lat": 39.68683039885016,
+  "lon": -31.108,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": -0.15,
+  "time": 15,
+  "eye": 700,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ },
+ {
+  "name": "a-sao-jorge-fajas",
+  "lat": 38.662457779374776,
+  "lon": -28.02,
+  "yaw": 3.141592653589793,
+  "pitch": -0.06,
+  "time": 15,
+  "eye": 400,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 45,
+  "mode": "fly"
+ }
+]

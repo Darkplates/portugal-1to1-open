@@ -1,0 +1,8 @@
+[
+  {"name":"braga-se-eye","lat":41.55051,"lon":-8.42710,"h":191.37,"yaw":-1.42,"pitch":0.07,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"braga-aerial-clear","lat":41.5490,"lon":-8.4289,"h":275,"yaw":-0.77,"pitch":-0.38,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"},
+  {"name":"braga-rain","lat":41.5510,"lon":-8.4280,"h":245,"yaw":1.48,"pitch":-0.36,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"atlantic_front"},
+  {"name":"guimaraes-oliveira-eye","lat":41.44302,"lon":-8.29279,"h":196.21,"yaw":0.8,"pitch":0.1,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guimaraes-aerial","lat":41.4420,"lon":-8.2921,"h":270,"yaw":0.53,"pitch":-0.47,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ponte-de-lima-eye","lat":41.76725,"lon":-8.58382,"h":18.01,"yaw":-2.28,"pitch":0.09,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

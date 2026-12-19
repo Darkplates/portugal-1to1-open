@@ -1,0 +1,4 @@
+[{"name":"torre-summit-eye","lat":40.3216,"lon":-7.6130,"eye":1.7,"yaw":1.2,"pitch":-0.03,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21"},
+{"name":"torre-summit-30m","lat":40.3225,"lon":-7.6100,"eye":30,"yaw":2.4,"pitch":-0.2,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21"},
+{"name":"estrela-plateau-eye","lat":40.3310,"lon":-7.6050,"eye":1.7,"yaw":0.5,"pitch":-0.02,"time":11,"wait":35,"mode":"fly","date":"2026-06-21"},
+{"name":"monsanto-tors-eye","lat":40.0388,"lon":-7.1145,"eye":1.7,"yaw":0.4,"pitch":0.0,"time":11,"wait":35,"mode":"fly","date":"2026-06-21"}]

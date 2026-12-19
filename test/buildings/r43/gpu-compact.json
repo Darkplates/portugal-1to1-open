@@ -1,0 +1,107 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "baseline": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.0638,
+      "p95": 0.0779
+    },
+    "candidate": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.064,
+      "p95": 0.2224
+    },
+    "deltaP95": 0.1445
+  },
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0869,
+      "p95": 0.1058
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0869,
+      "p95": 0.2905
+    },
+    "deltaP95": 0.1847
+  },
+  "benfica-facades-street": {
+    "baseline": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.0662,
+      "p95": 0.1577
+    },
+    "candidate": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.0664,
+      "p95": 0.2826
+    },
+    "deltaP95": 0.1249
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0828,
+      "p95": 0.0973
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0829,
+      "p95": 0.1038
+    },
+    "deltaP95": 0.0065
+  },
+  "odivelas-bombeiros-pharmacy-street": {
+    "baseline": {
+      "draws": 40,
+      "frames": 120,
+      "p50": 0.0509,
+      "p95": 0.2071
+    },
+    "candidate": {
+      "draws": 40,
+      "frames": 120,
+      "p50": 0.0514,
+      "p95": 0.2205
+    },
+    "deltaP95": 0.0134
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1146,
+      "p95": 0.3783
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1142,
+      "p95": 0.1321
+    },
+    "deltaP95": -0.2462
+  },
+  "ramalde-exercito-libertador-cafe-street": {
+    "baseline": {
+      "draws": 36,
+      "frames": 120,
+      "p50": 0.047,
+      "p95": 0.2042
+    },
+    "candidate": {
+      "draws": 36,
+      "frames": 120,
+      "p50": 0.0473,
+      "p95": 0.1234
+    },
+    "deltaP95": -0.0808
+  }
+}

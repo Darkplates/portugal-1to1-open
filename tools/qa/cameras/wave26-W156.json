@@ -1,0 +1,6 @@
+[
+  {"name":"aveiro-junction-aerial","lat":40.64124,"lon":-8.65382,"h":30,"yaw":-2.621,"pitch":-0.9,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"rossio-eye","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"time":12,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"setubal-bocage","lat":38.524291,"lon":-8.892333,"h":8.01,"yaw":1.466,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"faro-cidade-velha","lat":37.014584,"lon":-7.935418,"h":5.66,"yaw":2.416,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

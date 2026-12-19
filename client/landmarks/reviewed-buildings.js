@@ -1,0 +1,73 @@
+// Additional components confirmed in the features-v4 and tiles-v5 placement
+// audit. The original survey remains the source of the model geometry.
+const additions = {
+  'cordoaria-nacional': [1334311196, 1334311197],
+  'palacio-de-sao-bento': [-21570052, 1566332175, 1566332176, 1566332178, 1566332184, 1566332185,
+    1566332189, 1570044503, 1571587396],
+  'sao-vicente-de-fora': [246699977, 246699978, 246699988],
+  'coliseu-dos-recreios': [1561006349, 1561006350, 1561006351, 1561006352],
+  'campo-pequeno': [683006891, 1268291335, 1268291336, 1268291337],
+  'biblioteca-nacional-de-portugal': [244936539, 244936566],
+  'gare-do-oriente': [39735033, 759763392, 1069599990, 1069599991, 1433747980, 1433747981, 1433747982, 1433747983],
+  'palacio-de-monserrate': [175811091, 175811093, 175811095, 175811097],
+
+  'serra-do-pilar': [98835889, 1431136435, 1431136436, 1431136437],
+  'palacio-da-bolsa': [226919392],
+  'sao-francisco-porto': [1038770627, 1499793856],
+  'mercado-ferreira-borges': [1434651965, 1434651966, 1434651967, 1434651968],
+  'sao-bento': [385795745, 385795746],
+  'congregados-porto': [395125610, 673147201, 673147202, 673147203, 1584611734],
+  'hospital-de-santo-antonio': [1560552259, 1560552260, 1560552261, 1560552262, 1560552263, 1560552264,
+    1560552265, 1560552266, 1560552267, 1560552268, 1560552269, 1560552270, 1560552271, 1560552272,
+    1560552273, 1560552274, 1560552275, 1560552276, 1560552277, 1560552278, 1560552279, 1560552280,
+    1560552281, 1560552282],
+  'estacao-de-campanha': [125513778, 125513780, 125513781, 1362066460],
+  'mercado-do-bolhao': [1094734109, 1094734110, 1094734111, 1094734114, 1094734116, 1094734117, 1094734118, 1094734119],
+  'camara-porto': [396800618],
+  'mercado-do-bom-sucesso': [1038322383, 1038322384, 1038322385, 1038322386],
+  'igreja-da-lapa-porto': [1452661429, 1452661430, 1452661431, 1452661432],
+  'estadio-do-dragao': [1427108120, 1427108121, 1427108122, 1427108123, 1427108126, 1427108127],
+  'estacao-do-pinhao': [1216924709, 1216924710, 1216924711],
+  'matriz-vila-do-conde': [397633056, 445237335, 445237336, 445237337, 445237338, 445237339, 445237340, 445237341,
+    445237342, 445237343, 445237344, 445237345, 445237346, 445237347, 1431954133],
+  'se-de-braga': [953084306],
+
+  'castelo-e-muralhas-de-obidos': [1275468648, 1275468649],
+  'forte-de-sao-miguel-arcanjo': [758131656],
+  'castelo-de-leiria': [-10486872, -10483227, -10483226, -10483225, -10483224, -10483223, -10483228,
+    -10482692, -10482691, -10482690, -10482689, -10482688, -10482687, -10482686, -10482685, -10482684, -10482683],
+  'castelo-de-pombal': [1343864727],
+  'mosteiro-santa-clara-a-nova': [1067045035, 1067045036, 1067045037, 1067045038, 1067045039, 1067045042,
+    1067045043, 1067045044, 1067045045, 1067045046],
+  'mosteiro-de-santa-cruz': [1575137019, 1575137021],
+  'castelo-do-sabugal': [816451091, 816451092],
+  'palace-hotel-do-bucaco': [622679723],
+  'se-de-aveiro': [1308519397],
+  'antiga-estacao-de-aveiro': [1349880912, 1349880913, 1349880914, 1349880915, 1349880916],
+  'se-de-viseu': [616359883, 616359884],
+
+  'mercados-de-olhao': [1367293659, 1367293660, 1367293661, 1367293662],
+  'muralhas-de-lagos': [93158518, 766531698],
+  'igrejas-do-castelo-de-tavira': [1578263110],
+  'mercado-de-loule': [304951869, 304951871, 304951874, 304951876],
+  'forte-de-cacela-velha': [1369706107, 1369706108],
+  'castelo-de-silves': [810164986, 810164987, 810164988, 810164989, 810164990],
+  'monsaraz': [135078085],
+  'forte-de-santa-luzia': [612300131, 1157657264, 1157657265],
+  'se-de-portalegre': [1230166616, 1230166617, 1230166622],
+
+  'teatro-baltazar-dias': [1501558739, 1501558740, 1501558741],
+  'camara-municipal-do-funchal': [546446458],
+  'farol-dos-capelinhos': [1410189627, 1410189628, 1410189629, 1410189630, 1410189631],
+  'igreja-de-sao-miguel-arcanjo': [1210597131],
+};
+
+export function withReviewedBuildings(entry) {
+  const extra = additions[entry.id]?.filter(id => !entry.osmIds.includes(id));
+  if (!extra?.length) return entry;
+  return Object.freeze({ ...entry, mode: 'replace',
+    reviewedBuildingIds: Object.freeze(extra),
+    osmIds: Object.freeze([...entry.osmIds, ...extra]),
+    ...(entry.buildingIds && { buildingIds: Object.freeze([...entry.buildingIds, ...extra]) }),
+  });
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "santuario-da-peneda-aerial",
+    "lat": 41.97246264,
+    "lon": -8.2227385,
+    "h": 711.508,
+    "yaw": 0.3409,
+    "pitch": -0.2747,
+    "time": 13,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "santuario-da-peneda-eye",
+    "lat": 41.97385201,
+    "lon": -8.22320485,
+    "h": 672.412,
+    "yaw": -0.0553,
+    "pitch": 0.3168,
+    "time": 13,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "mosteiro-de-tibaes-aerial",
+    "lat": 41.55649814,
+    "lon": -8.48002231,
+    "h": 170.121,
+    "yaw": -2.333,
+    "pitch": -0.3181,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "mosteiro-de-tibaes-eye",
+    "lat": 41.55605903,
+    "lon": -8.47895397,
+    "h": 114.589,
+    "yaw": -2.18,
+    "pitch": 0.382,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ponte-de-lima-aerial",
+    "lat": 41.76771449,
+    "lon": -8.58627557,
+    "h": 67.438,
+    "yaw": 0.2867,
+    "pitch": -0.3259,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ponte-de-lima-eye",
+    "lat": 41.76816792,
+    "lon": -8.58574267,
+    "h": 5.498,
+    "yaw": 0.1353,
+    "pitch": -0.0145,
+    "time": 15,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

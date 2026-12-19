@@ -1,0 +1,392 @@
+[
+  {
+    "name": "alfama-arraial",
+    "lon": -9.127447905696625,
+    "lat": 38.71027883322119,
+    "h": 4.53655317054274,
+    "yaw": 1.4398966328959018,
+    "pitch": 0.0006863997090301544,
+    "time": 22,
+    "date": "2026-06-12",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.127550625335456,
+      "lat": 38.71028854149442,
+      "h": 4.5427307688941925
+    },
+    "festival": {
+      "place": "alfama",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 4166122239,
+      "tile": "0/-169/-207",
+      "source": 1046916428
+    }
+  },
+  {
+    "name": "mouraria-arraial",
+    "lon": -9.133794212937467,
+    "lat": 38.7159095975238,
+    "h": 32.583763302682726,
+    "yaw": -2.487094184091544,
+    "pitch": -0.009020985649062821,
+    "time": 22.5,
+    "date": "2026-06-12",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.133744526253308,
+      "lat": 38.71585999771631,
+      "h": 32.5206146901569
+    },
+    "festival": {
+      "place": "mouraria",
+      "kind": "gathering",
+      "mode": "grill",
+      "id": 2838091051,
+      "tile": "0/-170/-206",
+      "source": 98118324
+    }
+  },
+  {
+    "name": "bica-arraial",
+    "lon": -9.147357342180118,
+    "lat": 38.70915737841727,
+    "h": 32.739225674332545,
+    "yaw": 1.8325957145944967,
+    "pitch": -0.09104071197450136,
+    "time": 22,
+    "date": "2026-06-13",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.147456976422832,
+      "lat": 38.70913553134138,
+      "h": 31.917587987566566
+    },
+    "festival": {
+      "place": "bica",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 3073195436,
+      "tile": "0/-173/-208",
+      "source": 23686764
+    }
+  },
+  {
+    "name": "madragoa-arraial",
+    "lon": -9.157460713396276,
+    "lat": 38.70717194110668,
+    "h": 29.786291668574798,
+    "yaw": 0.6544984694982066,
+    "pitch": 0.15787280881108565,
+    "time": 22,
+    "date": "2026-06-13",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.15752460917006,
+      "lat": 38.707235699235774,
+      "h": 31.219070213537844
+    },
+    "festival": {
+      "place": "madragoa",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 917493546,
+      "tile": "0/-175/-208",
+      "source": 1049561542
+    }
+  },
+  {
+    "name": "alfama-garlands",
+    "lon": -9.127510685796217,
+    "lat": 38.710365029389266,
+    "h": 5.215404354865722,
+    "yaw": 2.7488935718918794,
+    "pitch": -0.055323462013908656,
+    "time": 23,
+    "date": "2026-06-12",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.127546669693016,
+      "lat": 38.71029481672065,
+      "h": 4.750212575176448
+    },
+    "festival": {
+      "place": "alfama",
+      "kind": "gathering",
+      "mode": "garland",
+      "id": 4166122239,
+      "tile": "0/-169/-207",
+      "source": 1046916428
+    }
+  },
+  {
+    "name": "ribeira-sao-joao",
+    "lon": -8.613070784335289,
+    "lat": 41.14068491341952,
+    "h": 5.72,
+    "yaw": 3.0106929596902754,
+    "pitch": -0.07186829303483173,
+    "time": 23,
+    "date": "2026-06-23",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.613085679915825,
+      "lat": 41.14059557797065,
+      "h": 5.000077163123259
+    },
+    "festival": {
+      "place": "ribeira",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 1660151954,
+      "tile": "0/-79/319",
+      "source": 211122347
+    }
+  },
+  {
+    "name": "fontainhas-sao-joao",
+    "lon": -8.601117062853202,
+    "lat": 41.1429004558822,
+    "h": 70.79576525982945,
+    "yaw": 2.748893571891372,
+    "pitch": -0.24764317351749562,
+    "time": 22.5,
+    "date": "2026-06-23",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.601157553813398,
+      "lat": 41.14282542078495,
+      "h": 68.52026883500852
+    },
+    "festival": {
+      "place": "fontainhas",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 172511014,
+      "tile": "0/-77/320",
+      "source": 617739682
+    }
+  },
+  {
+    "name": "miragaia-sao-joao",
+    "lon": -8.62164110839017,
+    "lat": 41.14263476137963,
+    "h": 2.5893090544638833,
+    "yaw": -1.5707963267948966,
+    "pitch": -0.015254464684507826,
+    "time": 22,
+    "date": "2026-06-24",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.6215219992383,
+      "lat": 41.142635266449886,
+      "h": 2.4367525742040503
+    },
+    "festival": {
+      "place": "miragaia",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 1989910287,
+      "tile": "0/-81/319",
+      "source": -3302858
+    }
+  },
+  {
+    "name": "ribeira-balloon",
+    "lon": -8.613128919059246,
+    "lat": 41.14052996505859,
+    "h": 6.050518541425145,
+    "yaw": -0.5010474794952245,
+    "pitch": 0.9578723274789559,
+    "time": 23,
+    "date": "2026-06-23",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.613082809588148,
+      "lat": 41.14059445420798,
+      "h": 20.506001788982303
+    },
+    "festival": {
+      "place": "ribeira",
+      "kind": "gathering",
+      "mode": "balloon",
+      "id": 1660151954,
+      "tile": "0/-79/319",
+      "source": 211122347
+    }
+  },
+  {
+    "name": "douro-ribeira-fireworks",
+    "lon": -8.613982406722922,
+    "lat": 41.137628915332485,
+    "h": 5.72,
+    "yaw": -0.1308996938995414,
+    "pitch": 0.36287266963282666,
+    "time": 0.025,
+    "date": "2026-06-24",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.61378431690025,
+      "lat": 41.138817078565815,
+      "h": 56.21824832927435
+    },
+    "festival": {
+      "place": "douro",
+      "kind": "fireworks",
+      "mode": "fireworks",
+      "id": 1552429813,
+      "tile": "0/-79/319",
+      "source": 0
+    }
+  },
+  {
+    "name": "douro-miragaia-fireworks",
+    "lon": -8.619665440033897,
+    "lat": 41.14234165515501,
+    "h": 12.513026617008292,
+    "yaw": -3.010692959690216,
+    "pitch": 0.3066927969017624,
+    "time": 0.0625,
+    "date": "2026-06-24",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.619459619815615,
+      "lat": 41.14120875267379,
+      "h": 52.73199578374004
+    },
+    "festival": {
+      "place": "douro",
+      "kind": "fireworks",
+      "mode": "fireworks",
+      "id": 1557122450,
+      "tile": "0/-80/319",
+      "source": 2
+    }
+  },
+  {
+    "name": "viana-romaria",
+    "lon": -8.828442178333937,
+    "lat": 41.693243440323165,
+    "h": 14.676000304921521,
+    "yaw": 1.3089969389942708,
+    "pitch": -0.15950895331420883,
+    "time": 15,
+    "date": "2026-08-20",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.828523569474763,
+      "lat": 41.69325925972323,
+      "h": 13.549870646834135
+    },
+    "festival": {
+      "place": "viana",
+      "kind": "gathering",
+      "mode": "street",
+      "id": 2865341520,
+      "tile": "0/-114/439",
+      "source": 1097840527
+    }
+  },
+  {
+    "name": "viana-carpet",
+    "lon": -8.828456131098156,
+    "lat": 41.69324615222444,
+    "h": 15.24938970460455,
+    "yaw": 1.308996938997613,
+    "pitch": -0.2850413725292782,
+    "time": 15,
+    "date": "2026-08-20",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.828523569474763,
+      "lat": 41.69325925972323,
+      "h": 13.549870646834135
+    },
+    "festival": {
+      "place": "viana",
+      "kind": "gathering",
+      "mode": "carpet",
+      "id": 2865341520,
+      "tile": "0/-114/439",
+      "source": 1097840527
+    }
+  },
+  {
+    "name": "tomar-procession",
+    "lon": -8.417622301826531,
+    "lat": 39.603246934624174,
+    "h": 120.6627662250082,
+    "yaw": 2.617993877991485,
+    "pitch": -0.04079245732179154,
+    "time": 16.25,
+    "date": "2027-07-11",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.417668619213162,
+      "lat": 39.60318442028638,
+      "h": 120.33624543346521
+    },
+    "festival": {
+      "place": "tomar",
+      "kind": "procession",
+      "mode": "street",
+      "id": 3832862064,
+      "tile": "0/-48/-15",
+      "source": 945800310
+    }
+  },
+  {
+    "name": "tomar-gathering",
+    "lon": -8.415255407813481,
+    "lat": 39.603703941295464,
+    "h": 58.318958818531364,
+    "yaw": 1.3089969389956941,
+    "pitch": 0.019160666698357434,
+    "time": 15.75,
+    "date": "2027-07-11",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.415356711829565,
+      "lat": 39.60372467542189,
+      "h": 58.491425925348835
+    },
+    "festival": {
+      "place": "tomar",
+      "kind": "procession",
+      "mode": "street",
+      "id": 3365434830,
+      "tile": "0/-48/-14",
+      "source": 94828995
+    }
+  }
+]

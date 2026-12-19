@@ -1,0 +1,74 @@
+[
+  {
+    "name": "forte-de-santo-alberto-do-pessegueiro-aerial",
+    "tile": "0/0/-114/-398",
+    "ground": 0,
+    "height": 68
+  },
+  {
+    "name": "forte-de-santo-alberto-do-pessegueiro-eye",
+    "tile": "0/0/-115/-398",
+    "ground": 15.41,
+    "height": 1.7
+  },
+  {
+    "name": "forte-de-nossa-senhora-da-queimada-aerial",
+    "tile": "0/0/-113/-399",
+    "ground": 29.81,
+    "height": 58
+  },
+  {
+    "name": "forte-de-nossa-senhora-da-queimada-eye",
+    "tile": "0/0/-114/-399",
+    "ground": 24.51,
+    "height": 1.7
+  },
+  {
+    "name": "castelo-de-silves-aerial",
+    "tile": "0/0/-53/-538",
+    "ground": 19.58,
+    "height": 75
+  },
+  {
+    "name": "castelo-de-silves-eye",
+    "tile": "0/0/-53/-538",
+    "ground": 45.91,
+    "height": 1.7
+  },
+  {
+    "name": "se-de-silves-aerial",
+    "tile": "0/0/-54/-538",
+    "ground": 34.99,
+    "height": 54
+  },
+  {
+    "name": "se-de-silves-eye",
+    "tile": "0/0/-54/-538",
+    "ground": 41.05,
+    "height": 1.7
+  },
+  {
+    "name": "ponte-antiga-de-tavira-aerial",
+    "tile": "0/0/83/-551",
+    "ground": -1.65,
+    "height": 55
+  },
+  {
+    "name": "ponte-antiga-de-tavira-eye",
+    "tile": "0/0/83/-551",
+    "ground": 4,
+    "height": 1.7
+  },
+  {
+    "name": "farol-do-cabo-de-sao-vicente-aerial",
+    "tile": "0/0/-151/-573",
+    "ground": -2,
+    "height": 117
+  },
+  {
+    "name": "farol-do-cabo-de-sao-vicente-eye",
+    "tile": "0/0/-150/-573",
+    "ground": 60.25,
+    "height": 1.7
+  }
+]

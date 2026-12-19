@@ -1,0 +1,282 @@
+[
+  {
+    "id": "farol-do-penedo-da-saudade",
+    "area": 397.658,
+    "density": 23.324,
+    "lat": 39.76402612,
+    "lon": -9.03105905,
+    "rotationDeg": -77.32,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "a0a252f769ca74d33f172ef188a86c62e77a5996b8712cb4ff1c815f5b739324",
+    "score": 4.382,
+    "tier": [
+      {
+        "triangles": 9275,
+        "draws": 21,
+        "materials": 4,
+        "untextured": 0.6109973045822102,
+        "digest": "fc8221b75fd7823b0f88c354130aed45883c0dbc208775a8b47b11b12af67303"
+      },
+      {
+        "triangles": 5615,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.7528049866429207,
+        "digest": "1ab5bf2a5dda055c092b0cee82507347071db1c7648115d09593b3a947051ba2"
+      },
+      {
+        "triangles": 2687,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.903237811685895,
+        "digest": "c0085a642755660973c0e5a4d6031fe2ddfaaeeba91bd86c7248959c113897ed"
+      }
+    ]
+  },
+  {
+    "id": "casa-do-passal",
+    "area": 454.67,
+    "density": 16.46,
+    "lat": 40.475492114,
+    "lon": -7.972976321,
+    "rotationDeg": 0,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "a3d8139a2d0ed8ecb71f3f23d1f2b3005d692d08816df0df3f0478c6d58a256d",
+    "score": 4.429,
+    "tier": [
+      {
+        "triangles": 7484,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.34874398717263494,
+        "digest": "abba1992e85cb6d8cd1320daeff0ab63588db1a69a315efa833ee55f2b101f25"
+      },
+      {
+        "triangles": 5144,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3067651632970451,
+        "digest": "db79d31d7ce69fb9a1c88adc72dbf47cfd0ae941ddf7d86651feaa2ef508c61a"
+      },
+      {
+        "triangles": 2444,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6456628477905073,
+        "digest": "41da62cf72c43d3e1fae25dc64426cd746cbffed42b772080127012c5d6c5144"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-dos-olivais-tomar",
+    "area": 861.356,
+    "density": 13.511,
+    "lat": 39.601500425,
+    "lon": -8.407115512,
+    "rotationDeg": 0,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "7b2c2107565fa38b04dca37c2733d4aead69503f77e162a0982ec75bd2922008",
+    "score": 4.432,
+    "tier": [
+      {
+        "triangles": 11638,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.21361058601134217,
+        "digest": "560cf64ee828f5bf87e841a3e3f37d0d7fb074c3c06724d4a597ec84349c5ff9"
+      },
+      {
+        "triangles": 7298,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2485612496574404,
+        "digest": "f348c910a85fc46f306438786eced97ec32f3a5d451c8e588756a8fbd0e3c567"
+      },
+      {
+        "triangles": 4172,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4319271332694152,
+        "digest": "a2be6ce1215dc7bdf562665b000ea5abec76e679e4224a384e1210e2425a15c1"
+      }
+    ]
+  },
+  {
+    "id": "hotel-astoria-coimbra",
+    "area": 607.377,
+    "density": 17.465,
+    "lat": 40.207747382,
+    "lon": -8.430416885,
+    "rotationDeg": 0,
+    "heightM": 25.5,
+    "heightRef": "ground",
+    "footprint": "9967eebe0699699e93131b71157707254cfa3c725f3bd98df8eb65c7f65e2851",
+    "score": 4.447,
+    "tier": [
+      {
+        "triangles": 10608,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.38009049773755654,
+        "digest": "2b3f18f438bb0c456da7e25b1882043f76f96f9f23e3001cfe5daf42ba3108c9"
+      },
+      {
+        "triangles": 7056,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.336734693877551,
+        "digest": "2204431ed5f6dc83536378ac9eed2730f7ce7774a8ecf4dea8b9ed8bd55f479e"
+      },
+      {
+        "triangles": 5280,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.34545454545454546,
+        "digest": "dba4602b94059b42033da8a4b0a3c3cddb83913587a966e34283228a8e6b02aa"
+      }
+    ]
+  },
+  {
+    "id": "santuario-da-encarnacao-leiria",
+    "area": 715.236,
+    "density": 14.801,
+    "lat": 39.738772773,
+    "lon": -8.799757887,
+    "rotationDeg": 0,
+    "heightM": 15.2,
+    "heightRef": "ground",
+    "footprint": "d1886bc971068e108ab89382e8dc22e87e4949fffbf8c0a22db891433d06db58",
+    "score": 4.451,
+    "tier": [
+      {
+        "triangles": 10586,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2656338560362743,
+        "digest": "f663f62189bedbc15234b7fea7f8f87d80c097f6c5f92247a74ad86a73870d19"
+      },
+      {
+        "triangles": 5826,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.33230346721592857,
+        "digest": "324674a2d86d25a5bfc8b72e4d1d0842339267316a1bf24edb4df83179adce5e"
+      },
+      {
+        "triangles": 2738,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7070854638422206,
+        "digest": "e711fe4b0b63fbe1a6074e890d00c03766a87caf51cac75b6eec0b23d1b254df"
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-misericordia-de-viseu",
+    "area": 821.675,
+    "density": 15.382,
+    "lat": 40.66015538,
+    "lon": -7.91189984,
+    "rotationDeg": -64.16,
+    "heightM": 25,
+    "heightRef": "ground",
+    "footprint": "e184645a209e49a6aa9832df69f0d0221d5b3e20df52356530f20c05b8601984",
+    "score": 4.472,
+    "tier": [
+      {
+        "triangles": 12639,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.28103489200094944,
+        "digest": "fdd0cbb95ce240d4fd1e73f07d6be5ea040e7fbf65215e9b4cbaee2409f2ced6"
+      },
+      {
+        "triangles": 7523,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.32061677522265053,
+        "digest": "60edb2c141194b34b7ce551c9f8d76cc1f4acf7017ce0ba8fb214508521eb4f9"
+      },
+      {
+        "triangles": 4053,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5951147298297558,
+        "digest": "11f8d6d4bc570f3d9f510ccb18fe29416889a41018d090f5700301c6ab0cd16a"
+      }
+    ]
+  },
+  {
+    "id": "se-de-aveiro",
+    "area": 779.038,
+    "density": 14.04,
+    "lat": 40.63973445,
+    "lon": -8.65012064,
+    "rotationDeg": 136.38,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "14bdb7f11cdc9a7151ca1c4b5715b19cea7c652b9847bcf09208b410499b43fc",
+    "score": 4.473,
+    "tier": [
+      {
+        "triangles": 10938,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2186871457304809,
+        "digest": "aede6dbbfd156b054d2a81c804f1c428cad7a5c257ccf5763958d4c9b9ecd67d"
+      },
+      {
+        "triangles": 6286,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.275532930321349,
+        "digest": "91ff9c6889aa5ef1d7aea83ecff86c8057ae9618d36c3ba89f301792e5e4bb3a"
+      },
+      {
+        "triangles": 3288,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5267639902676399,
+        "digest": "bbe091f11e468ca6b9cdf9a6a0d2ecbf5bcd908a093c39c4b7399ee68df9c8df"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-da-golega",
+    "area": 721.578,
+    "density": 14.643,
+    "lat": 39.40165714,
+    "lon": -8.486580772,
+    "rotationDeg": 0,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "2e88c6fd87d6692563a10a0bb9e3d6920a9623028746b8cac4e715065fb7ebc8",
+    "score": 4.491,
+    "tier": [
+      {
+        "triangles": 10566,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.23812227900813931,
+        "digest": "596ea7301396c1b7e45deff3573fc066136b900f6e0c4a0552fed76f69a84139"
+      },
+      {
+        "triangles": 5938,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.31256315257662515,
+        "digest": "af55e1ef938f223dd2a4c244968381426f3a1cc5d040e6047c06acb430754379"
+      },
+      {
+        "triangles": 2944,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6304347826086957,
+        "digest": "824b556e78a884789b85e336788749308e5c5a3132813bb6611b89b54770f3a3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "santuario-da-nazare",
+    "area": 1267.38,
+    "density": 13.733,
+    "lat": 39.60545836,
+    "lon": -9.07692406,
+    "rotationDeg": -88.03,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "5478c59ff86d9f9e3bb9c8d3eefd0a24512b8401eccfb46700530bb01917e10a",
+    "score": 4.148,
+    "tier": [
+      {
+        "triangles": 17405,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.3666762424590635,
+        "digest": "fcb04653c249e76448c0f5a92256608a11f6d36c34762666e563d4a65a548f98"
+      },
+      {
+        "triangles": 12421,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3911118267450286,
+        "digest": "e171e272cf5987495f3d0eb6b477c55e0e9369ecca322714474366e9190b1250"
+      },
+      {
+        "triangles": 6521,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5683177426775035,
+        "digest": "65aa77d8e0d1722e16a2838f848b0b2ed4786a1fb8b4df1f1d6b00e83da3edd4"
+      }
+    ]
+  },
+  {
+    "id": "sinagoga-de-tomar",
+    "area": 261.943,
+    "density": 10.399,
+    "lat": 39.60318325,
+    "lon": -8.41377764,
+    "rotationDeg": 75.22,
+    "heightM": 8.6,
+    "heightRef": "ground",
+    "footprint": "9488f9a51c2c85ee9af5fec7c54213b25ab8a24cf0222fff874e9218da74deba",
+    "score": 4.178,
+    "tier": [
+      {
+        "triangles": 2724,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.16666666666666666,
+        "digest": "bfde2604089f0ac86984042fc6b3e0c738590b0461b0a8ebbc1f1f4c07cbf1a0"
+      },
+      {
+        "triangles": 1064,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.325187969924812,
+        "digest": "96b91472e4c642e92e1d8150226efca6f5d680fd3a6ecd02ae5e4c5dad13b855"
+      },
+      {
+        "triangles": 640,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.446875,
+        "digest": "0ec97b871bb05945033246195380fdf3708af39d85a7b46c7709d42949414ca7"
+      }
+    ]
+  },
+  {
+    "id": "santuario-do-senhor-jesus-dos-milagres",
+    "area": 1173.741,
+    "density": 12.665,
+    "lat": 39.7903,
+    "lon": -8.79474,
+    "rotationDeg": 0,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "b84459ee01fd03f7b1bceeb71d485f202b57e13aa460ba368c184cf4c12ce641",
+    "score": 4.204,
+    "tier": [
+      {
+        "triangles": 14865,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.2842919609821729,
+        "digest": "137cb163a4bf4c0527b5207f6f6059c982b801979b6e269d14bb0bbbd3e56686"
+      },
+      {
+        "triangles": 10561,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3535650033140801,
+        "digest": "1b22bb87b976e6758e72460afb75d6791dfaf40a6df6db5e8646ca981fc38ae4"
+      },
+      {
+        "triangles": 6359,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.40603868532788173,
+        "digest": "0dbf13d77e2a8a418043a2d6be48b5124e9d637daf9152b1c58097ccd491ea83"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-cortegaca",
+    "area": 801.169,
+    "density": 11.916,
+    "lat": 40.943044527,
+    "lon": -8.624870495,
+    "rotationDeg": 0,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "b4edc5cb6f26ecf73ed89e6294f6ced357322968cfe39ee03395e57c299476fb",
+    "score": 4.217,
+    "tier": [
+      {
+        "triangles": 9547,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2371425578715827,
+        "digest": "6934aabe02de8771f9ee927a698ed9f11ffb93b76fe57c3bf1ae6a061f6aa109"
+      },
+      {
+        "triangles": 7027,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.23680091077273374,
+        "digest": "dbee18c59bcfee1915a815cc602cf0eda9563a0d413cd00d90a6c1d4efac9b6c"
+      },
+      {
+        "triangles": 3937,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.41960883921767844,
+        "digest": "c4f3d0fb1087b85619611982b4c577fa87a3a46f43d1015068b9f954acaabc02"
+      }
+    ]
+  },
+  {
+    "id": "igreja-sao-joao-baptista-tomar",
+    "area": 1106.037,
+    "density": 11.613,
+    "lat": 39.60372528,
+    "lon": -8.41445226,
+    "rotationDeg": 73.65,
+    "heightM": 34,
+    "heightRef": "ground",
+    "footprint": "50fc1777202a87eea8e755a228fabdfac6485820a58a9c06ee2b9ff9090829ea",
+    "score": 4.217,
+    "tier": [
+      {
+        "triangles": 12844,
+        "draws": 22,
+        "materials": 4,
+        "untextured": 0.21971348489567114,
+        "digest": "0bdd17726207138616d53c68ccc78a7c7e749ecc92d6d39033d3b6f021865824"
+      },
+      {
+        "triangles": 10808,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.19670614359733532,
+        "digest": "6cf0c2a3f70cb5564b40f6e5a33a9088b9091ce6195867ed49bf4342bb00f998"
+      },
+      {
+        "triangles": 7570,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.26023778071334214,
+        "digest": "036a353156f2a5c6b0140523427aad0b9524a3502998a2625735a76968e1775d"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-maior-covilha",
+    "area": 742.8,
+    "density": 13.574,
+    "lat": 40.28033851,
+    "lon": -7.50574005,
+    "rotationDeg": -99.48,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "b56d10e850b350f19dc0849540ac691143307a71565c7d9ae63f8880f31fb49f",
+    "score": 4.287,
+    "tier": [
+      {
+        "triangles": 9843,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.2891996429634037,
+        "digest": "cf8eb0a879518d605b5fe45577bc0be8ad5ba4449512ec6b16fee8a7767b7700"
+      },
+      {
+        "triangles": 6287,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.37319234955683406,
+        "digest": "9b083f3e21ae8d34d37c3511465740fdb32bb5730cfb5b6ebf0f33a5f7588d6a"
+      },
+      {
+        "triangles": 3309,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5282363162467419,
+        "digest": "eef097f1feeba4cc033f44151aef58793e1fb0f3a2d32095dde9b0ec8ea77ed5"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-seia",
+    "area": 691.097,
+    "density": 14.541,
+    "lat": 40.42038946,
+    "lon": -7.70308412,
+    "rotationDeg": 53.16,
+    "heightM": 21,
+    "heightRef": "ground",
+    "footprint": "d71af8ba8b185ebd551cb8c025290ffc8813101970992e7b6180caa51be6f8e2",
+    "score": 4.355,
+    "tier": [
+      {
+        "triangles": 10049,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.3013235147775898,
+        "digest": "a56b1a1cae7318b51662b21e1eaf86d8381f07acc4afd440f2dcc2e2460da203"
+      },
+      {
+        "triangles": 7405,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.31006076975016883,
+        "digest": "5a45af31e77c3d51cfb5c59f7eb222e8b6abe791b7befb6056629a8e51336e56"
+      },
+      {
+        "triangles": 4049,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.49592491973326747,
+        "digest": "3769366ae31bd2156f0c073144a0f60d9558a18c93ba5cf4655730e78fc3fc2e"
+      }
+    ]
+  },
+  {
+    "id": "biblioteca-joanina",
+    "area": 641.674,
+    "density": 13.778,
+    "lat": 40.20712739,
+    "lon": -8.42652329,
+    "rotationDeg": -102.17,
+    "heightM": 18,
+    "heightRef": "ground",
+    "footprint": "b6f73bf29486946ff598e1634ddc11d176f05d2e7059ddd97b5c376747a5e296",
+    "score": 4.366,
+    "tier": [
+      {
+        "triangles": 8841,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2596991290577989,
+        "digest": "ea387ef1cc990e7d11c0a38b93d70fbc1e30239c988409ed21a6e0a3e772f69f"
+      },
+      {
+        "triangles": 4841,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.29828547820698204,
+        "digest": "d2b34cd37ac49bb25fa3a69096fa953f1696c653c2fbe2ae094dce32e311e264"
+      },
+      {
+        "triangles": 2305,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6264642082429501,
+        "digest": "bab8988116b8836d9ac05b5d0f908437283bc616f88a8c771179f84f8b0cbaae"
+      }
+    ]
+  }
+]

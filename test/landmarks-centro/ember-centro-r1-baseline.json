@@ -1,0 +1,282 @@
+[
+  {
+    "id": "hospital-termal-caldas",
+    "area": 2551.378,
+    "density": 5.64,
+    "lat": 39.40323169,
+    "lon": -9.13236252,
+    "rotationDeg": 68.72,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "bec80e15e332d94bbe032906b715aa0749d7bbc157022ebd6ce472a9aaa9ac57",
+    "score": 3.294,
+    "tier": [
+      {
+        "triangles": 14390,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2186240444753301,
+        "digest": "92bb38855b704b1126185d2c8a93d368acd6175490f652a5115f2f222c107e5b"
+      },
+      {
+        "triangles": 9874,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2614948349199919,
+        "digest": "c6266c7a0ae5c8bf6c0633e4e574d437c06cf455d10f5f39b3d674d0c6f97cc2"
+      },
+      {
+        "triangles": 4994,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5146175410492592,
+        "digest": "db5a93394b6587277e998ddfde5cd15a5edb339bdd9d121d01ba89ea1c2c852f"
+      }
+    ]
+  },
+  {
+    "id": "convento-de-sao-francisco-coimbra",
+    "area": 4285.952,
+    "density": 6.036,
+    "lat": 40.20347708,
+    "lon": -8.43619489,
+    "rotationDeg": -96.1,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "3df9394cb74d08651282532c95d43c52901ff2f73a376d905b5ccaf9537c9065",
+    "score": 3.31,
+    "tier": [
+      {
+        "triangles": 25872,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2526283240568955,
+        "digest": "b0827714150a30b74bd57820115a0bf6b9336644596d264bb48dcff7a54c3f12"
+      },
+      {
+        "triangles": 16512,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.32679263565891475,
+        "digest": "29476c3a72304d8237cfc1fbb6b0c52b8936545f20e3363a659a565180dbbee3"
+      },
+      {
+        "triangles": 7616,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7085084033613446,
+        "digest": "0eb8bb309e20bfcf82ea7d4f86863e697886111ccc9a434ea3df261e4395e30e"
+      }
+    ]
+  },
+  {
+    "id": "teatro-viriato",
+    "area": 997.175,
+    "density": 5.983,
+    "lat": 40.660904,
+    "lon": -7.90808,
+    "rotationDeg": 0,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "8e323629bc2c40f6ab122ff7871e9b762d0aac378f9a3956ea8d72c825a7fe49",
+    "score": 3.322,
+    "tier": [
+      {
+        "triangles": 5966,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.24103251759973182,
+        "digest": "9c1157f2af5bc3a21245cbbf823f8446e7165e1421f65acc20aeb7e15d1e7f42"
+      },
+      {
+        "triangles": 3854,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2828230409963674,
+        "digest": "21c82f4ac4460788158dade0bdfc737534fb6f40787280de3e9265d1bb8be27d"
+      },
+      {
+        "triangles": 2086,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5225311601150527,
+        "digest": "ec618b45a1ae1381e686c9e7582b67530c1c159fe203680b02b4ec48933d1155"
+      }
+    ]
+  },
+  {
+    "id": "jardim-do-paco-episcopal",
+    "area": 6278.174,
+    "density": 4.188,
+    "lat": 39.82782094,
+    "lon": -7.4941549,
+    "rotationDeg": -29.35,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "772fcf3c1dccff072446fa1a557b041be8b21b5390f009bc3fd86dfacbd244e6",
+    "score": 3.368,
+    "tier": [
+      {
+        "triangles": 26292,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.003651300775901415,
+        "digest": "bc144189d4ee01c600ac6d9b9b8151c1806ddc4024780cdfcf3f67891c4add19"
+      },
+      {
+        "triangles": 26292,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.003651300775901415,
+        "digest": "bc144189d4ee01c600ac6d9b9b8151c1806ddc4024780cdfcf3f67891c4add19"
+      },
+      {
+        "triangles": 26292,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.003651300775901415,
+        "digest": "bc144189d4ee01c600ac6d9b9b8151c1806ddc4024780cdfcf3f67891c4add19"
+      }
+    ]
+  },
+  {
+    "id": "se-de-viseu",
+    "area": 1093.021,
+    "density": 9.374,
+    "lat": 40.65979357,
+    "lon": -7.9107355,
+    "rotationDeg": 29.36,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "e38e6b6d91378a05c062b29e45ff8046b6a3c642c74e02d2d963cbc0794a0e17",
+    "score": 3.39,
+    "tier": [
+      {
+        "triangles": 10246,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.4924848721452274,
+        "digest": "7f58bc403c0730d257dfd03ebd2ab9d5cadf479a2452c52a1775a894b8182880"
+      },
+      {
+        "triangles": 7000,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.29542857142857143,
+        "digest": "72a7fbe0ec92794074783d1316f493aa0f6dc530511133b28818590a0f22cc66"
+      },
+      {
+        "triangles": 4236,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4825306893295562,
+        "digest": "bebc68930427abdbdfd920a8166765ac61cd4724193ae02865ccea4d4c5d2cd2"
+      }
+    ]
+  },
+  {
+    "id": "coliseu-figueirense",
+    "area": 2107.134,
+    "density": 7.148,
+    "lat": 40.15382971,
+    "lon": -8.865256597,
+    "rotationDeg": 0,
+    "heightM": 12.5,
+    "heightRef": "ground",
+    "footprint": "886b3556c9ab5493c5f03412aca54753b1f718a9109e3e477f00833a48aa2a99",
+    "score": 3.399,
+    "tier": [
+      {
+        "triangles": 15062,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.31390253618377373,
+        "digest": "28b63911f20fe51b4aec9a557cc099c49c1e7cab56467ce6495d841c2230c080"
+      },
+      {
+        "triangles": 14002,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2982431081274104,
+        "digest": "d14fbdfd3ea27bb74a9f6f005138749b674dee3ef8f82ee68389a48cebde3a53"
+      },
+      {
+        "triangles": 6042,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6137040714995035,
+        "digest": "b891dc2bea4b3793904b645765fc3f2b42df332b4cf98d04e4da9bc2f205ae1f"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-santa-cruz",
+    "area": 2732.624,
+    "density": 6.6,
+    "lat": 40.2109397,
+    "lon": -8.42874018,
+    "rotationDeg": 81.33,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "ca087ccac3870ab460391d294e8753bcc3fa916e10690fa26a858cf180e796ef",
+    "score": 3.417,
+    "tier": [
+      {
+        "triangles": 18035,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2542833379539784,
+        "digest": "e482f280b4581571adf8d64eca341ae1666ecd8d452116d493c6c37fcd73572f"
+      },
+      {
+        "triangles": 13327,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.27027838223156,
+        "digest": "2d3cbfc8353fbc54a522c5e76136d1b40a35c15eb2038613627cc66340ff0f9c"
+      },
+      {
+        "triangles": 6631,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5413964711204946,
+        "digest": "a5bfd25ddd74a658c6617b31e328bb1b91f96cf8f2701018946b29df28f093cc"
+      }
+    ]
+  },
+  {
+    "id": "farol-da-barra",
+    "area": 546.906,
+    "density": 17.636,
+    "lat": 40.64282697,
+    "lon": -8.74788569,
+    "rotationDeg": -0.74,
+    "heightM": 62,
+    "heightRef": "ground",
+    "footprint": "b7bcb037b8a0d17e64f618c7607d88140761a09329e36d6e8bd2f35ebc77bb9d",
+    "score": 3.432,
+    "tier": [
+      {
+        "triangles": 9645,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.8938310005184034,
+        "digest": "404fd80ddeac8befd16bda51d228eddff1858b8e1e59a9dfd9df866f50de09da"
+      },
+      {
+        "triangles": 8225,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.8755015197568389,
+        "digest": "629b7a1f0dbee544667960da215f9d148ce4a97a79cfa6f85eb6bb6c2a71701e"
+      },
+      {
+        "triangles": 6137,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.8331432295910054,
+        "digest": "25dec8c5a106251793c359fb26657ff7a65f4e78fd920c107a3f0affe289aa35"
+      }
+    ]
+  }
+]

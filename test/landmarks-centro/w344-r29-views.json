@@ -1,0 +1,94 @@
+{
+  "width": 320,
+  "height": 180,
+  "views": [
+    {
+      "name": "mosteiro-de-lorvao-approach",
+      "h": 177.33,
+      "distanceM": 25.39,
+      "centre": "repair zone landmark.lioz",
+      "visibleNearTargetBefore": 16205,
+      "visibleNearTargetAfter": 16154,
+      "labelCountDifference": 1563,
+      "skyBelowBefore": 1,
+      "skyBelowAfter": 2
+    },
+    {
+      "name": "igreja-matriz-de-valega-approach",
+      "h": 40.88,
+      "distanceM": 19.8,
+      "centre": "repair zone landmark.dark",
+      "visibleNearTargetBefore": 13906,
+      "visibleNearTargetAfter": 13906,
+      "labelCountDifference": 966,
+      "skyBelowBefore": 36,
+      "skyBelowAfter": 36
+    },
+    {
+      "name": "capelinha-das-aparicoes-approach",
+      "h": 343.62,
+      "distanceM": 25.12,
+      "centre": "repair zone landmark.concrete",
+      "visibleNearTargetBefore": 8151,
+      "visibleNearTargetAfter": 8151,
+      "labelCountDifference": 164,
+      "skyBelowBefore": 78,
+      "skyBelowAfter": 78
+    },
+    {
+      "name": "torre-de-centum-cellas-approach",
+      "h": 493.37,
+      "distanceM": 18.54,
+      "centre": "repair zone landmarks-centro.centumAshlar",
+      "visibleNearTargetBefore": 21651,
+      "visibleNearTargetAfter": 21661,
+      "labelCountDifference": 10,
+      "skyBelowBefore": 23,
+      "skyBelowAfter": 13
+    },
+    {
+      "name": "biblioteca-universidade-aveiro-approach",
+      "h": 9.2,
+      "distanceM": 19.2,
+      "centre": "repair zone landmarks-centro.brick",
+      "visibleNearTargetBefore": 23488,
+      "visibleNearTargetAfter": 19534,
+      "labelCountDifference": 16144,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "castelo-de-castelo-novo-approach",
+      "h": 639.49,
+      "distanceM": 20.31,
+      "centre": "repair zone landmark.sandstone",
+      "visibleNearTargetBefore": 7817,
+      "visibleNearTargetAfter": 7701,
+      "labelCountDifference": 896,
+      "skyBelowBefore": 2,
+      "skyBelowAfter": 16
+    },
+    {
+      "name": "forte-de-santa-catarina-figueira-approach",
+      "h": 8.81,
+      "distanceM": 18.65,
+      "centre": "repair zone landmark.sandstone",
+      "visibleNearTargetBefore": 6858,
+      "visibleNearTargetAfter": 6858,
+      "labelCountDifference": 8,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "fortaleza-de-almeida-approach",
+      "h": 747.71,
+      "distanceM": 22.47,
+      "centre": "repair zone landmark.sandstone",
+      "visibleNearTargetBefore": 7722,
+      "visibleNearTargetAfter": 7723,
+      "labelCountDifference": 33,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    }
+  ]
+}

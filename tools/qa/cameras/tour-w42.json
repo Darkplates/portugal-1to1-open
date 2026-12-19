@@ -1,0 +1,172 @@
+{
+ "note": "Yaw: 0 north, +pi/2 west.",
+ "cameras": [
+  {
+   "name": "alfama-portas-sol-eye",
+   "lat": 38.71165,
+   "lon": -9.13005,
+   "yaw": -2.36,
+   "pitch": -0.05,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "rossio-eye",
+   "lat": 38.7139,
+   "lon": -9.1394,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "avenida-liberdade-eye",
+   "lat": 38.719,
+   "lon": -9.144,
+   "yaw": 0.35,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "gaia-ribeira-eye",
+   "lat": 41.1375,
+   "lon": -8.613,
+   "yaw": 0.0,
+   "pitch": 0.08,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "praia-da-rocha-eye",
+   "lat": 37.117,
+   "lon": -8.537,
+   "yaw": 3.14,
+   "pitch": -0.02,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "tavira-ponte-eye",
+   "lat": 37.1265,
+   "lon": -7.649,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "funchal-monte-eye",
+   "lat": 32.676,
+   "lon": -16.901,
+   "yaw": 3.14,
+   "pitch": -0.15,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "sete-cidades-eye",
+   "lat": 37.84,
+   "lon": -25.795,
+   "yaw": 0.0,
+   "pitch": -0.1,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "marvao-street-eye",
+   "lat": 39.394,
+   "lon": -7.377,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "evora-giraldo-eye",
+   "lat": 38.5713,
+   "lon": -7.9093,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "alentejo-monte-eye",
+   "lat": 38.4,
+   "lon": -7.9,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "sistelo-eye",
+   "lat": 41.97,
+   "lon": -8.37,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "nazare-beach-eye",
+   "lat": 39.602,
+   "lon": -9.07,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "costa-nova-eye",
+   "lat": 40.6115,
+   "lon": -8.751,
+   "yaw": 0.0,
+   "pitch": 0.04,
+   "time": 15,
+   "eye": 1.7,
+   "wait": 20,
+   "mode": "fly"
+  },
+  {
+   "name": "alfama-night-air",
+   "lat": 38.7116,
+   "lon": -9.13,
+   "yaw": -2.36,
+   "pitch": -0.35,
+   "time": 22,
+   "eye": 180,
+   "clear": 300,
+   "clearMargin": 108.0,
+   "wait": 25,
+   "mode": "fly"
+  }
+ ]
+}

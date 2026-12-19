@@ -1,0 +1,282 @@
+[
+  {
+    "id": "fortaleza-de-peniche",
+    "area": 2117.936,
+    "density": 6.644,
+    "lat": 39.35319763,
+    "lon": -9.38127818,
+    "rotationDeg": 124.15,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "7e808e8433b838cce5572d9aed196f9a20ddc6b12477ed15db8b633593ab633a",
+    "score": 3.745,
+    "tier": [
+      {
+        "triangles": 14072,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.0946560545764639,
+        "digest": "265abcbfe70f0d5294b9b91efc4f1676f630323ec43f9a9d0bb356aa1a9e223a"
+      },
+      {
+        "triangles": 10220,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.1232876712328767,
+        "digest": "d7e3808cad1834b3fce72652231b3f470bc1271e76dd8a7753b51f98239736ee"
+      },
+      {
+        "triangles": 7652,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.16466283324621014,
+        "digest": "36a471691e9978752ce65d42ffde63ac04f9c69230e6a9b85c5a89a188f5e83a"
+      }
+    ]
+  },
+  {
+    "id": "casa-museu-egas-moniz",
+    "area": 862.398,
+    "density": 9.506,
+    "lat": 40.806412218,
+    "lon": -8.589047988,
+    "rotationDeg": 0,
+    "heightM": 13.6,
+    "heightRef": "ground",
+    "footprint": "283fa104af8ce77660657ee0cc73c34a0bbad4a74d7b55364316037eae3b0b7e",
+    "score": 3.784,
+    "tier": [
+      {
+        "triangles": 8198,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.30446450353744814,
+        "digest": "2d314c6a0e21fa6c21cbb3d185c458f433353ed900d65b1471edcfed1b49fffc"
+      },
+      {
+        "triangles": 6158,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2806105878531991,
+        "digest": "89e89e01425ceac04fdad4cfd69788f31a391df8cd15dc6e01194fbd8b67f833"
+      },
+      {
+        "triangles": 3170,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5451104100946372,
+        "digest": "86d7da9a55f88354d0862cc045d78138421b6c647b5725a1f756a38edb736386"
+      }
+    ]
+  },
+  {
+    "id": "termas-de-luso",
+    "area": 820.584,
+    "density": 10.227,
+    "lat": 40.38400011,
+    "lon": -8.377044,
+    "rotationDeg": -103.83,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "9725842b975ae696bc567b2bcceb0f1453afe4a6487f998b45f357a709a92188",
+    "score": 3.803,
+    "tier": [
+      {
+        "triangles": 8392,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.34318398474737843,
+        "digest": "a6d6ddb28a3d9fe85a0b13021c133470c97cb9df8cccabfe3780fa02734d0172"
+      },
+      {
+        "triangles": 5308,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3278070836473248,
+        "digest": "6bfb751e03119945e09db27a832386e17ae683417927148931c064b0585bccfc"
+      },
+      {
+        "triangles": 2236,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.778175313059034,
+        "digest": "3753ab4fa0d2eb98f4b1042fd31ac4a492099aae497377a4c689f844bbd5e6d2"
+      }
+    ]
+  },
+  {
+    "id": "mercado-santana-leiria",
+    "area": 1446.409,
+    "density": 10.773,
+    "lat": 39.742869901,
+    "lon": -8.80728099,
+    "rotationDeg": 0,
+    "heightM": 13.8,
+    "heightRef": "ground",
+    "footprint": "207c4701134cfd1ec6f89fc5804eec78476958323babd9295bd980be6817989d",
+    "score": 3.83,
+    "tier": [
+      {
+        "triangles": 15582,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3638814016172507,
+        "digest": "ff29b7382c2bb905e1b02fdf8bc42f3337af3b059632f8e37c1fac848848aff9"
+      },
+      {
+        "triangles": 10986,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2976515565264883,
+        "digest": "861dd4f60cdd0ff940b499794a09c51aa053611e1d04b9bb83ca2e55058e6af3"
+      },
+      {
+        "triangles": 5094,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6419316843345112,
+        "digest": "5857f39a2848192130768293bc3343379ffa0049d7ae5c1dcdd88c3b8b95c600"
+      }
+    ]
+  },
+  {
+    "id": "castelo-do-sabugal",
+    "area": 1262.691,
+    "density": 9.987,
+    "lat": 40.35139239,
+    "lon": -7.09425527,
+    "rotationDeg": 28.32,
+    "heightM": 36,
+    "heightRef": "ground",
+    "footprint": "cf8654bc415799fc2c2dfdf3041e40706a3df8595a97e14de71e34408043e40a",
+    "score": 3.901,
+    "tier": [
+      {
+        "triangles": 12610,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.1535289452815226,
+        "digest": "683a433c0979cdc43cc1a40e2b78b4af2391df48f60b961e9174bfac6e05e72e"
+      },
+      {
+        "triangles": 11170,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.16902417188898836,
+        "digest": "1c8e086c39c548302711378d267ecf05496c5a10e360644cde3fe10b859f2d33"
+      },
+      {
+        "triangles": 7594,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.24545693968922833,
+        "digest": "18bec1a4c327ae006267c250167a6260eb9aa81d44cda5917895907ffac9c723"
+      }
+    ]
+  },
+  {
+    "id": "se-de-castelo-branco",
+    "area": 1410.642,
+    "density": 10.445,
+    "lat": 39.826725619,
+    "lon": -7.491013912,
+    "rotationDeg": 0,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "e3bf9acd27533fa4a88ffa3d1f0afbd691a5064cdaa556d1b3920c92edca6d71",
+    "score": 3.966,
+    "tier": [
+      {
+        "triangles": 14734,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.27541740192751457,
+        "digest": "e1ca929bef1ced18c0a2d1a2d908121f6892ac3cec59e9e07ba474c90085155c"
+      },
+      {
+        "triangles": 10606,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2717329813313219,
+        "digest": "7e5e67d4d2e71db6eaed68e42e960c3d3e96e7500ff1255b2e5d0d0df1400623"
+      },
+      {
+        "triangles": 5580,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.514336917562724,
+        "digest": "a319f8010eed50f5b865247203e7e7279698471ad5356e93ff58d8312215b3b5"
+      }
+    ]
+  },
+  {
+    "id": "museu-de-leiria",
+    "area": 2586.976,
+    "density": 10.57,
+    "lat": 39.74177705,
+    "lon": -8.80225498,
+    "rotationDeg": -80,
+    "heightM": 25,
+    "heightRef": "ground",
+    "footprint": "84841054793b9b78b305281cbb066a1f15bc6f179c92d8fb7c40bf8dd624e394",
+    "score": 3.981,
+    "tier": [
+      {
+        "triangles": 27345,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2756628268422015,
+        "digest": "ac2fc3527f0b54073dde265f2875194e1b553da44f860da3b244c8cefb693262"
+      },
+      {
+        "triangles": 14665,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.32744630071599046,
+        "digest": "679a52da0abd900f5116c9cab061e25714c6e954bfeeb23b2b831d6629fc140c"
+      },
+      {
+        "triangles": 6365,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7544383346425766,
+        "digest": "2321fa898a3351d119dfddf243531807d3aeb85d16898f0c22cc8324e64c28a7"
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-graca-santarem",
+    "area": 1371.744,
+    "density": 9.403,
+    "lat": 39.23478761,
+    "lon": -8.6801574,
+    "rotationDeg": 106.8,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "037d331fef82d19452016bf35501481f05afdf6cd454a722635842f2524a2a64",
+    "score": 3.993,
+    "tier": [
+      {
+        "triangles": 12898,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.19274306093968058,
+        "digest": "558243bbe4bf75f5779b3aa6c1ac6cb3b70c2221ad0b0216b58b67326a697a33"
+      },
+      {
+        "triangles": 8750,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2073142857142857,
+        "digest": "a86e80fde28251607a8811892f658121045e0805b595febd0d50cc842d3189bd"
+      },
+      {
+        "triangles": 3804,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4737118822292324,
+        "digest": "be80be5cd043cbad23510567570ec80ab2d6a322c14a1ad64b29d9d9264d35d0"
+      }
+    ]
+  }
+]

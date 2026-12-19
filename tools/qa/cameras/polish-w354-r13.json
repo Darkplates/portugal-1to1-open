@@ -1,0 +1,145 @@
+[
+  {
+    "name": "r13-odeceixe",
+    "lon": -8.801981325676477,
+    "lat": 37.439191497216996,
+    "h": 300,
+    "yaw": -1.18,
+    "pitch": -0.9923704456282634,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "target": {
+      "lon": -8.800477157407206,
+      "lat": 37.43969559945476,
+      "h": 78.84
+    }
+  },
+  {
+    "name": "r13-matosinhos",
+    "lon": -8.6913,
+    "lat": 41.1767,
+    "h": 290,
+    "yaw": 1.0791956601366113,
+    "pitch": -0.4778000147146531,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.6972,
+      "lat": 41.17905,
+      "h": 2.7
+    }
+  },
+  {
+    "name": "r13-figueira",
+    "lon": -8.8672,
+    "lat": 40.1472,
+    "h": 280,
+    "yaw": 1.1690030064655617,
+    "pitch": -0.4926052153928175,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.87285,
+      "lat": 40.149,
+      "h": 0.2
+    }
+  },
+  {
+    "name": "r13-nazare",
+    "lon": -9.0799,
+    "lat": 39.60695,
+    "h": 275,
+    "yaw": 2.381835922077211,
+    "pitch": -0.4072097165236958,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -9.08495,
+      "lat": 39.60275,
+      "h": 0.3
+    }
+  },
+  {
+    "name": "r13-matosinhos-low-south",
+    "lon": -8.6916,
+    "lat": 41.1773,
+    "h": 22,
+    "yaw": 0.765922471981797,
+    "pitch": -0.07301940520078475,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.69405,
+      "lat": 41.1792,
+      "h": 0.45
+    }
+  },
+  {
+    "name": "r13-matosinhos-low-sea",
+    "lon": -8.6963,
+    "lat": 41.18065,
+    "h": 11,
+    "yaw": -1.8667041828392428,
+    "pitch": -0.05534064651628406,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 20,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.6943,
+      "lat": 41.1802,
+      "h": 40.3
+    }
+  },
+  {
+    "name": "r13-odeceixe-low-sea",
+    "lon": -8.8016,
+    "lat": 37.43944,
+    "h": 18,
+    "yaw": -1.551760130218434,
+    "pitch": -0.1379586205199607,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 15,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.80016,
+      "lat": 37.43947,
+      "h": 8.3
+    }
+  },
+  {
+    "name": "r13-odeceixe-low-adegas",
+    "lon": -8.80163,
+    "lat": 37.43921,
+    "h": 10,
+    "yaw": -1.9267888475329311,
+    "pitch": -0.07846396242996395,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "time": 20,
+    "wait": 38,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.80032,
+      "lat": 37.43883,
+      "h": 14.3
+    }
+  }
+]

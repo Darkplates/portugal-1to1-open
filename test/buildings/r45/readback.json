@@ -1,0 +1,313 @@
+{
+  "viseu-marzovelos-street": {
+    "facadePixels": 336597,
+    "meanDelta": 1.8899579627862757,
+    "meanAbsoluteDelta": 2.963849658790929,
+    "p95Delta": 20,
+    "roofPixels": 93,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 106,
+      "skylight": 12,
+      "bulkhead": 22,
+      "antenna": 141,
+      "solar": 66,
+      "ac": 17,
+      "dish": 6
+    },
+    "changed": 61016,
+    "moreThan20": 16774,
+    "framePercent": 1.8200954861111112,
+    "changedSurfaces": {
+      "32": 61016
+    }
+  },
+  "braganca-rainha-santa-isabel-street": {
+    "facadePixels": 739392,
+    "meanDelta": 2.32459079621957,
+    "meanAbsoluteDelta": 5.875453617027731,
+    "p95Delta": 35,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 32,
+      "antenna": 130,
+      "solar": 75,
+      "dish": 15,
+      "ac": 55,
+      "granite": 125,
+      "skylight": 23
+    },
+    "changed": 172424,
+    "moreThan20": 115340,
+    "framePercent": 12.515190972222221,
+    "changedSurfaces": {
+      "32": 172424
+    }
+  },
+  "evora-malagueira-street": {
+    "facadePixels": 243737,
+    "meanDelta": 0.326000491513378,
+    "meanAbsoluteDelta": 2.2861394068193883,
+    "p95Delta": 17,
+    "roofPixels": 12365,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 37,
+      "antenna": 166,
+      "solar": 163,
+      "ac": 55,
+      "render": 98,
+      "skylight": 11,
+      "dish": 17
+    },
+    "changed": 61263,
+    "moreThan20": 11116,
+    "framePercent": 1.2061631944444444,
+    "changedSurfaces": {
+      "32": 61263
+    }
+  },
+  "beja-25-abril-street": {
+    "facadePixels": 233706,
+    "meanDelta": 5.878830027469876,
+    "meanAbsoluteDelta": 7.953372935224709,
+    "p95Delta": 58,
+    "roofPixels": 12560,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "solar": 211,
+      "bulkhead": 45,
+      "antenna": 212,
+      "render": 89,
+      "ac": 46,
+      "dish": 18,
+      "skylight": 12
+    },
+    "changed": 56977,
+    "moreThan20": 31314,
+    "framePercent": 3.3977864583333335,
+    "changedSurfaces": {
+      "32": 56977
+    }
+  },
+  "portimao-alto-quintao-street": {
+    "facadePixels": 328220,
+    "meanDelta": 20.30345128511883,
+    "meanAbsoluteDelta": 20.311967730186137,
+    "p95Delta": 83,
+    "roofPixels": 1839,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 253,
+      "solar": 280,
+      "ac": 64,
+      "dish": 20,
+      "bulkhead": 12,
+      "tank": 109,
+      "algarve": 114,
+      "skylight": 20
+    },
+    "changed": 167304,
+    "moreThan20": 107107,
+    "framePercent": 11.62185329861111,
+    "changedSurfaces": {
+      "32": 167304
+    }
+  },
+  "funchal-sao-martinho-street": {
+    "facadePixels": 231443,
+    "meanDelta": -0.005709416141339337,
+    "meanAbsoluteDelta": 0.010493422570568144,
+    "p95Delta": 0,
+    "roofPixels": 106,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 11,
+      "antenna": 156,
+      "solar": 163,
+      "dish": 19,
+      "ac": 56,
+      "render": 155,
+      "skylight": 15
+    },
+    "changed": 460,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "changedSurfaces": {
+      "32": 460
+    }
+  },
+  "leiria-quinta-santo-antonio-street": {
+    "facadePixels": 278363,
+    "meanDelta": -5.142808835945743,
+    "meanAbsoluteDelta": 6.837826133502037,
+    "p95Delta": 24,
+    "roofPixels": 5534,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 32,
+      "solar": 16,
+      "dish": 3,
+      "ac": 9,
+      "render": 21,
+      "skylight": 1
+    },
+    "changed": 128743,
+    "moreThan20": 24609,
+    "framePercent": 2.6702473958333335,
+    "changedSurfaces": {
+      "32": 128743
+    }
+  },
+  "santarem-vale-de-estacas-street": {
+    "facadePixels": 257904,
+    "meanDelta": -0.7692206332592149,
+    "meanAbsoluteDelta": 4.649411634561891,
+    "p95Delta": 18,
+    "roofPixels": 2294,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 69,
+      "solar": 48,
+      "render": 38,
+      "dish": 11,
+      "ac": 34,
+      "bulkhead": 9,
+      "skylight": 2
+    },
+    "changed": 88588,
+    "moreThan20": 11436,
+    "framePercent": 1.2408854166666667,
+    "changedSurfaces": {
+      "32": 88588
+    }
+  },
+  "castelo-branco-o-raposinho-street": {
+    "facadePixels": 261384,
+    "meanDelta": -3.3983462744478525,
+    "meanAbsoluteDelta": 17.393099775804522,
+    "p95Delta": 62,
+    "roofPixels": 8321,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 57,
+      "antenna": 265,
+      "solar": 233,
+      "ac": 44,
+      "dish": 17,
+      "render": 66,
+      "skylight": 17
+    },
+    "changed": 159341,
+    "moreThan20": 90341,
+    "framePercent": 9.802625868055555,
+    "changedSurfaces": {
+      "32": 159341
+    }
+  },
+  "setubal-bela-vista-street": {
+    "facadePixels": 246000,
+    "meanDelta": -0.1841246154475386,
+    "meanAbsoluteDelta": 3.2885248105680702,
+    "p95Delta": 13,
+    "roofPixels": 18436,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 4,
+      "antenna": 19,
+      "solar": 15,
+      "ac": 7,
+      "dish": 2,
+      "render": 96,
+      "skylight": 11
+    },
+    "changed": 92072,
+    "moreThan20": 730,
+    "framePercent": 0.07921006944444445,
+    "changedSurfaces": {
+      "32": 92072
+    }
+  },
+  "aveiro-forca-street": {
+    "facadePixels": 486480,
+    "meanDelta": -4.530381490300543,
+    "meanAbsoluteDelta": 5.390214123914447,
+    "p95Delta": 22,
+    "roofPixels": 547,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 115,
+      "bulkhead": 6,
+      "solar": 53,
+      "dish": 13,
+      "ac": 38,
+      "render": 46,
+      "skylight": 11
+    },
+    "changed": 225605,
+    "moreThan20": 38932,
+    "framePercent": 4.224392361111111,
+    "changedSurfaces": {
+      "32": 225605
+    }
+  },
+  "braga-picoto-street": {
+    "facadePixels": 475709,
+    "meanDelta": -0.2827065697729685,
+    "meanAbsoluteDelta": 10.90130216750727,
+    "p95Delta": 47,
+    "roofPixels": 4526,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 237,
+      "solar": 101,
+      "ac": 72,
+      "dish": 22,
+      "granite": 85,
+      "skylight": 15,
+      "bulkhead": 14
+    },
+    "changed": 253868,
+    "moreThan20": 104384,
+    "framePercent": 11.32638888888889,
+    "changedSurfaces": {
+      "32": 253868
+    }
+  },
+  "guimaraes-suburbs-street": {
+    "facadePixels": 108523,
+    "meanDelta": -0.937732823456719,
+    "meanAbsoluteDelta": 7.534519005188394,
+    "p95Delta": 37,
+    "roofPixels": 2018,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 6,
+      "antenna": 84,
+      "solar": 40,
+      "dish": 2,
+      "ac": 6,
+      "granite": 18
+    },
+    "changed": 43725,
+    "moreThan20": 13764,
+    "framePercent": 1.4934895833333333,
+    "changedSurfaces": {
+      "32": 43725
+    }
+  }
+}

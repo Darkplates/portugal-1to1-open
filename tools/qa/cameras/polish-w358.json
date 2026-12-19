@@ -1,0 +1,10 @@
+[
+  {"name":"conceicao-28e","lat":38.7095272,"lon":-9.1375855,"yaw":1.88,"pitch":-0.045,"h":21.95,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"porto-tram-1","lat":41.14057,"lon":-8.61617,"yaw":0.86,"pitch":-0.05,"h":16.338640836451678,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"lisbon-bus-stop","lat":38.7082511,"lon":-9.1363335,"yaw":1.32,"pitch":-0.055,"h":5.1,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"sodre-train","lat":38.70589,"lon":-9.14617,"yaw":1.6,"pitch":-0.15,"h":11,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"cacilhas-ferry","lat":38.6884,"lon":-9.14734,"yaw":-0.04,"pitch":-0.12,"h":8,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"aveiro-moliceiro","lat":40.64129,"lon":-8.65269,"yaw":1.05,"pitch":-0.21,"h":6,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"nazare-boats","lat":39.58866,"lon":-9.07689,"yaw":1.82,"pitch":-0.18,"h":10,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"belem-cycle-lane","lat":38.6944757,"lon":-9.2062312,"yaw":-0.46,"pitch":-0.08,"h":5.15,"mode":"fly","time":15,"date":"2026-06-22","weather":"clear_nortada","wait":90}
+]

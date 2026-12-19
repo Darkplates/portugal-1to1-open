@@ -1,0 +1,114 @@
+diff --git a/materials.js b/materials.js
+index fc8f619..05f2d28 100644
+--- a/materials.js
++++ b/materials.js
+@@ -82,6 +82,7 @@ ${facadeVaryings}
+ ${buildingHashGLSL}
+ ${nightWindowsGLSL}
+ ${patternFilterGLSL}
++${regionalGLSL.functions}
+ ${townSashGLSL}
+ ${schistSurfaceGLSL}
+ #ifdef BLD_CURTAIN
+diff --git a/regional-finish.js b/regional-finish.js
+index 568bb32..0b1ba5e 100644
+--- a/regional-finish.js
++++ b/regional-finish.js
+@@ -5,6 +5,19 @@ import { PORCH } from './house-details.js';
+ // Keep the existing wall, bay count, pavement and party-wall masks. The
+ // coloured reveals use the same opening as the night and shutter passes.
+ export const regionalGLSL = {
++  functions: `
++vec3 bldSouthernPigment(float seed) {
++  return seed < .46 ? vec3(.018,.096,.313) : seed < .80 ?
++    vec3(.63,.258,.026) : seed < .91 ? vec3(.31,.052,.025) : vec3(.031,.153,.127);
++}
++
++float bldPlatibanda(float crown, float along, vec2 footprint) {
++  float cornice = bldLine(crown-.112,.112,footprint.y);
++  float panel = bldLine(crown-.36,.145,footprint.y);
++  float diamond = abs(fract(along/.68)-.5)+abs(crown-.36)/.49;
++  float hole = bldLess(diamond,.26,(footprint.x+footprint.y)/.49);
++  return max(max(cornice,panel*(1.0-hole)),bldLine(crown-.57,.042,footprint.y));
++}`,
+   paint: `
+   bool cottage = (vBldSurface.x < 48.0 || vBldSurface.x >= 64.0) && (arch == ${ARCH.DETACHED_HOUSE} || arch == ${ARCH.TERRACED_HOUSE} ||
+     arch == ${ARCH.RURAL_HOUSE} || arch == ${ARCH.HISTORIC_TOWNHOUSE}) &&
+@@ -26,18 +39,10 @@ export const regionalGLSL = {
+     float quoin = bldLess(buildingEdge,southern ? .225 : .31+.19*tooth,footprint.x);
+     float crown = roofline-v;
+     if (southern) {
+-      localStone = seed < .46 ? vec3(.018,.096,.313) : seed < .80 ?
+-        vec3(.63,.258,.026) : seed < .91 ? vec3(.31,.052,.025) : vec3(.031,.153,.127);
++      localStone = bldSouthernPigment(seed);
+       float stripe = bldLine(abovePavement-skirting-.081,.024,pavementPx);
+-      float cornice = bldLine(crown-.112,.112,footprint.y);
+-      if (style == ${STYLE.ALGARVE}) {
+-        // Moulded platibanda with a coloured inset and white lozenges.
+-        float panel = bldLine(crown-.36,.145,footprint.y);
+-        float diamond = abs(fract(buildingU/.68)-.5)+abs(crown-.36)/.49;
+-        float hole = bldLess(diamond,.26,(footprint.x+footprint.y)/.49);
+-        cornice = max(cornice,panel*(1.0-hole));
+-        cornice = max(cornice,bldLine(crown-.57,.042,footprint.y));
+-      }
++      float cornice = style == ${STYLE.ALGARVE} ? bldPlatibanda(crown,buildingU,footprint) :
++        bldLine(crown-.112,.112,footprint.y);
+       paint = mix(paint*.27+vec3(.676,.647,.585),localStone,max(max(curb,stripe),max(quoin,cornice)));
+     } else {
+       if (granite) {
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index f6dd44e..a5e3ac5 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -312,10 +312,23 @@ export const regionalRowGLSL = {
+   bool regionalRow = porto ? (metroWord & ${FAMILY_MASK}) == ${PORTO_ROW} : (wall & ${ROW_FINISH}) != 0;
+   int rowWord = porto ? metroWord << ${TRIM_SHIFT} : wall;`,
+   paint: `
++  bool rowPaintedTrim = false;
+   if (regionalRow) {
+     int rowKind = (rowWord >> ${KIND_SHIFT}) & 3;
+     int rowTrim = (rowWord >> ${TRIM_SHIFT}) & 7;
+     trim = ${glslTrim} : vec3(.70);
++    bool algarveRow = style == ${STYLE.ALGARVE};
++    bool evoraDistrict = district && whiteTown;
++    bool southernRow = algarveRow || whiteTown || style == ${STYLE.ALENTEJO_WHITE};
++    // Keep established decorative pigments where the historic plans already
++    // supply them. The row palette still selects the painted field.
++    if (evoraDistrict) trim = localTrim;
++    else if (algarveRow && southern) trim = localStone;
++    else if (algarveRow && rowTrim == ${LIME} && (southernTown >= 2 || paintedBarra))
++      trim = bldSouthernPigment(seed);
++    rowPaintedTrim = southernRow && (evoraDistrict || rowTrim > ${LIME} ||
++      (algarveRow && (southern || southernTown >= 2 || paintedBarra)));
++    if (evoraDistrict) localTrim = trim;
+     vec3 field = vBldColor * (.96 + .08 * seed);
+     float wash = sin(1.47 * u + seed * 31.0) * sin(v * 2.69 - u * .43);
+     paint = field * (.982 + .036 * wash * bldVisibility(max(footprint.x, footprint.y)));
+@@ -325,13 +338,25 @@ export const regionalRowGLSL = {
+     bool limeBarra = rowTrim >= ${LIME};
+     float course = bldPeriodicLine(v / .69, .25, footprint.y / .69);
+     float pier = bldLess(buildingEdge, min(buildingWidth * .12, limeBarra ? .075 : .22 + .16 * course), footprint.x);
+-    float plinth = bldLess(abovePavement, ashlar ? groundH - .10 : limeBarra ? .34 + .15 * seed : .36, pavementPx);
++    float baseHeight = ashlar ? groundH - .10 : limeBarra ? .34 + .15 * seed : .36;
++    if (rowPaintedTrim) baseHeight = evoraDistrict ? .94 : max(street.x,.55) + .28 * seed;
++    float plinth = bldLess(abovePavement, baseHeight, pavementPx);
+     float frieze = bldLine(roofline - v - .17, .081, footprint.y) * float(!limeBarra);
+     vec3 band = trim;
+     if (!limeBarra) band *= bldBrick(vBldMetres, vec2(.74,.355), footprint);
+     paint = mix(paint, band, max(plinth, max(pier, frieze)));
++    if (rowPaintedTrim) {
++      float cap = bldLine(abovePavement-baseHeight-.081,.024,pavementPx);
++      float crest = roofline-v;
++      float ornament = algarveRow && roofline < 11.6 ? bldPlatibanda(crest,buildingU,footprint) : 0.0;
++      paint = mix(paint,trim,max(cap,ornament));
++    }
+     paint *= mix(.80, 1.0, smoothstep(-.15,.42,abovePavement));
+   }`,
+-  casing: `if (regionalRow && !porto && !shop && !arcade) surround = (((rowWord >> ${TRIM_SHIFT}) & 7) >= ${LIME} ? vec2(.094,.112) : vec2(.153,.174)) / baySize;`,
++  casing: `
++  if (regionalRow && !porto && !shop && !arcade) {
++    if (rowPaintedTrim) surround = (entry ? vec2(.195,.215) : vec2(.175,.191)) / baySize;
++    else surround = (((rowWord >> ${TRIM_SHIFT}) & 7) >= ${LIME} ? vec2(.094,.112) : vec2(.153,.174)) / baySize;
++  }`,
+   openings: `if (regionalRow && !shop) surroundStone = trim;`,
+ };

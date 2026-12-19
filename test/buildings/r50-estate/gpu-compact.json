@@ -1,0 +1,107 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.09,
+      "p95": 0.3192
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0904,
+      "p95": 0.2754
+    },
+    "deltaP95": -0.0438
+  },
+  "aveiro-beira-mar-street": {
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0538,
+      "p95": 0.1154
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0544,
+      "p95": 0.0668
+    },
+    "deltaP95": -0.0486
+  },
+  "lisboa-graca-street": {
+    "baseline": {
+      "draws": 62,
+      "frames": 120,
+      "p50": 0.0864,
+      "p95": 0.1108
+    },
+    "candidate": {
+      "draws": 62,
+      "frames": 120,
+      "p50": 0.0877,
+      "p95": 0.1053
+    },
+    "deltaP95": -0.0055
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0868,
+      "p95": 0.1086
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0879,
+      "p95": 0.1111
+    },
+    "deltaP95": 0.0025
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.119,
+      "p95": 0.2948
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1196,
+      "p95": 0.3706
+    },
+    "deltaP95": 0.0758
+  },
+  "setubal-bela-vista-estate-150m": {
+    "baseline": {
+      "draws": 30,
+      "frames": 120,
+      "p50": 0.055,
+      "p95": 0.0756
+    },
+    "candidate": {
+      "draws": 30,
+      "frames": 120,
+      "p50": 0.058,
+      "p95": 0.0686
+    },
+    "deltaP95": -0.007
+  },
+  "setubal-bela-vista-estate-street": {
+    "baseline": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.041,
+      "p95": 0.0499
+    },
+    "candidate": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0482,
+      "p95": 0.0576
+    },
+    "deltaP95": 0.0077
+  }
+}

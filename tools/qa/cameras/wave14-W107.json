@@ -1,0 +1,11 @@
+[
+  {"name":"monsanto-granite","lat":40.039,"lon":-7.115,"mode":"fly","h":820,"yaw":3.141593,"pitch":-0.3,"time":12,"wait":30},
+  {"name":"rossio-paving-near","lat":38.7139,"lon":-9.1394,"mode":"fly","h":20,"yaw":0,"pitch":-0.35,"time":12,"wait":30},
+  {"name":"rossio-paving-far","lat":38.7139,"lon":-9.1394,"mode":"fly","h":40,"yaw":0,"pitch":-0.9,"time":12,"wait":30},
+  {"name":"rossio-paving-eye-height","lat":38.7139,"lon":-9.1394,"mode":"fly","h":11.6,"yaw":0,"pitch":-0.6,"time":12,"wait":30},
+  {"name":"estrela-granite","lat":40.325,"lon":-7.612,"mode":"fly","h":2110,"yaw":3.141593,"pitch":-0.51,"time":12,"wait":30},
+  {"name":"penedono-granite","lat":40.991,"lon":-7.394,"mode":"fly","h":1005,"yaw":3.141593,"pitch":-0.29,"time":12,"wait":30},
+  {"name":"pinhao-terraces","lat":41.19,"lon":-7.546,"mode":"fly","h":350,"yaw":0,"pitch":-0.25,"time":15,"wait":30},
+  {"name":"marinha-limestone","lat":37.088,"lon":-8.411,"mode":"fly","h":70,"yaw":-1.2,"pitch":-0.2,"time":14,"wait":30},
+  {"name":"peniche-limestone","lat":39.367,"lon":-9.406,"mode":"fly","h":65,"yaw":3.141593,"pitch":-0.24,"time":12,"wait":30}
+]

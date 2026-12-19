@@ -1,0 +1,167 @@
+{
+  "pose": "beja-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 7,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 7,
+      "frame": 7,
+      "both": 7
+    },
+    {
+      "tag": "R23",
+      "base": 4,
+      "frame": 4,
+      "both": 4
+    },
+    {
+      "tag": "R24",
+      "base": 4,
+      "frame": 4,
+      "both": 4
+    }
+  ],
+  "visible": [
+    {
+      "panel": "386015162/9",
+      "variants": [
+        {
+          "pixels": 308000,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 301701,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 301701,
+          "base": "ochre",
+          "frame": "ochre"
+        }
+      ]
+    },
+    {
+      "panel": "918466792/15",
+      "variants": [
+        {
+          "pixels": 33281,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 33172,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 33172,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "918466795/14",
+      "variants": [
+        {
+          "pixels": 380880,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 380191,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 380191,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "918466796/21",
+      "variants": [
+        {
+          "pixels": 134211,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 134211,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 134211,
+          "base": "ochre",
+          "frame": "ochre"
+        }
+      ]
+    },
+    {
+      "panel": "918466798/21",
+      "variants": [
+        {
+          "pixels": 422605,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 422605,
+          "base": "red",
+          "frame": "red"
+        },
+        {
+          "pixels": 422605,
+          "base": "red",
+          "frame": "red"
+        }
+      ]
+    },
+    {
+      "panel": "918466815/8",
+      "variants": [
+        {
+          "pixels": 51930,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 51930,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 51930,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "918466818/8",
+      "variants": [
+        {
+          "pixels": 38359,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 38359,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 38359,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    }
+  ]
+}

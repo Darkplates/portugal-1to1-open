@@ -1,0 +1,7 @@
+[
+  {"name":"tomar-eye","lat":39.603759,"lon":-8.415143,"h":58.66,"yaw":-1.368,"pitch":-0.04,"time":10.5,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"tomar-plaza-60m","lat":39.6035910,"lon":-8.4153545,"h":116.77,"yaw":-1.3365,"pitch":-0.9168,"time":10.5,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"jeronimos-40m","lat":38.6973275,"lon":-9.2053717,"h":6.29,"yaw":0.3402,"pitch":0.1904,"time":10.5,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"sao-bento-41m","lat":41.1455986,"lon":-8.6111028,"h":60.33,"yaw":-1.6717,"pitch":0.2294,"time":10.5,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"estacao-do-rossio-42m","lat":38.7145943,"lon":-9.1402752,"h":18.76,"yaw":2.0843,"pitch":0.1006,"time":10.5,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"}
+]

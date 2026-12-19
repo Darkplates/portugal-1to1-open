@@ -1,0 +1,146 @@
+{
+  "montesinho-stone": {
+    "changed": 840899,
+    "moreThan20": 165659,
+    "framePercent": 4.493787977430555
+  },
+  "janeiro-de-baixo-schist": {
+    "changed": 1036664,
+    "moreThan20": 127609,
+    "framePercent": 3.4616156684027777
+  },
+  "monte-alentejano": {
+    "changed": 309422,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "limePatch": {
+      "patch": [
+        1480,
+        770,
+        120,
+        152
+      ],
+      "baseline": {
+        "mean": 196.42856360741317,
+        "sd": 2.5392277863066184
+      },
+      "revised": {
+        "mean": 196.46581129381676,
+        "sd": 1.662471755294128
+      }
+    }
+  },
+  "coruche-ribatejo": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "alte-barrocal": {
+    "changed": 142441,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "coimbra-alta": {
+    "changed": 480662,
+    "moreThan20": 1205,
+    "framePercent": 0.03268771701388889,
+    "limePatch": {
+      "patch": [
+        1432,
+        92,
+        104,
+        136
+      ],
+      "baseline": {
+        "mean": 175.33799817593922,
+        "sd": 2.727207095148383
+      },
+      "revised": {
+        "mean": 175.55537169121231,
+        "sd": 1.8792419495841832
+      }
+    }
+  },
+  "setubal-bela-vista": {
+    "changed": 94372,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "curral-das-freiras-madeira": {
+    "changed": 443559,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "limePatch": {
+      "patch": [
+        1240,
+        364,
+        300,
+        116
+      ],
+      "baseline": {
+        "mean": 157.31629121839129,
+        "sd": 0.7368548183562337
+      },
+      "revised": {
+        "mean": 157.2638344540049,
+        "sd": 0.4560472768681734
+      }
+    }
+  },
+  "sete-cidades-azores": {
+    "changed": 277862,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "limePatch": {
+      "patch": [
+        972,
+        628,
+        72,
+        72
+      ],
+      "baseline": {
+        "mean": 210.27935906635346,
+        "sd": 2.676298441017208
+      },
+      "revised": {
+        "mean": 210.48613927468668,
+        "sd": 1.7672976747960096
+      }
+    }
+  },
+  "sistelo-minho": {
+    "changed": 1478976,
+    "moreThan20": 198396,
+    "framePercent": 5.3818359375
+  },
+  "lisboa-olivais-sul": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-contumil": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "guimaraes-oliveira": {
+    "changed": 756763,
+    "moreThan20": 59060,
+    "framePercent": 1.6021050347222223
+  },
+  "porto-santa-catarina": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-cais-ribeira": {
+    "changed": 789801,
+    "moreThan20": 30851,
+    "framePercent": 0.8368869357638888
+  },
+  "braga-rua-souto": {
+    "changed": 70052,
+    "moreThan20": 605,
+    "framePercent": 0.016411675347222224
+  }
+}

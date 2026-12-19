@@ -1,0 +1,128 @@
+[
+  {
+    "name": "polish-estadio-do-dragao",
+    "lat": 41.160977037,
+    "lon": -8.580771307,
+    "h": 175.955434227,
+    "yaw": 1.172800055,
+    "pitch": -0.183178608,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.161516629,
+      "lon": -8.582494337,
+      "h": 146.955434227
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-sao-bento",
+    "lat": 41.14564638,
+    "lon": -8.611034767,
+    "h": 70.400785184,
+    "yaw": -1.828606877,
+    "pitch": 0.05359582,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.145562575,
+      "lon": -8.610604755,
+      "h": 72.400785184
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-casa-de-cha-da-boa-nova",
+    "lat": 41.202884803,
+    "lon": -8.715534154,
+    "h": 11.36422737,
+    "yaw": -1.319385888,
+    "pitch": -0.027929947,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.202950615,
+      "lon": -8.71520407,
+      "h": 10.56422737
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-mercado-do-bom-sucesso",
+    "lat": 41.15550737,
+    "lon": -8.630152864,
+    "h": 102.256776241,
+    "yaw": -1.056557944,
+    "pitch": -0.166609271,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.155773388,
+      "lon": -8.629538059,
+      "h": 92.256776241
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-mercado-do-bolhao",
+    "lat": 41.148587781,
+    "lon": -8.60739757,
+    "h": 93.583481674,
+    "yaw": 0.175053508,
+    "pitch": 0.109101297,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.148749517,
+      "lon": -8.607436616,
+      "h": 95.583481674
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-batalha-centro-de-cinema",
+    "lat": 41.145347896,
+    "lon": -8.607427928,
+    "h": 100.249849024,
+    "yaw": -1.378220946,
+    "pitch": 0.150439479,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.145406325,
+      "lon": -8.607042704,
+      "h": 105.249849024
+    },
+    "mode": "fly"
+  },
+  {
+    "name": "polish-estacao-do-pinhao",
+    "lat": 41.190267179,
+    "lon": -7.545154524,
+    "h": 89.95251627,
+    "yaw": -0.145691399,
+    "pitch": 0.032415515,
+    "time": 16,
+    "date": "2026-06-21",
+    "wait": 90,
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 41.190459295,
+      "lon": -7.545115449,
+      "h": 90.65251627
+    },
+    "mode": "fly"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "alfama-sao-miguel",
+    "lat": 38.710809,
+    "lon": -9.129242,
+    "yaw": 3.106,
+    "time": 11
+  },
+  {
+    "name": "alfama-beco-carneiro",
+    "lat": 38.711342,
+    "lon": -9.129,
+    "yaw": 2.184,
+    "time": 11
+  },
+  {
+    "name": "porto-sao-joao",
+    "lat": 41.141013,
+    "lon": -8.612166,
+    "yaw": -1.434,
+    "time": 11
+  },
+  {
+    "name": "porto-barredo",
+    "lat": 41.141021,
+    "lon": -8.61196,
+    "yaw": 1.564,
+    "time": 11
+  },
+  {
+    "name": "funchal-santa-maria",
+    "lat": 32.648088,
+    "lon": -16.904099,
+    "yaw": -1.531,
+    "time": 11
+  },
+  {
+    "name": "tavira-pelames",
+    "lat": 37.126947,
+    "lon": -7.652136,
+    "yaw": 1.528,
+    "time": 11
+  },
+  {
+    "name": "guimaraes-santa-maria",
+    "lat": 41.4432,
+    "lon": -8.292674,
+    "yaw": 0.057,
+    "time": 11
+  },
+  {
+    "name": "coimbra-quebra-costas",
+    "lat": 40.208776,
+    "lon": -8.428428,
+    "yaw": -1.267,
+    "time": 11
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0885,
+      "p95": 0.1141
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0898,
+      "p95": 0.1196
+    },
+    "deltaP95": 0.0055
+  },
+  "curral-freiras-street": {
+    "baseline": {
+      "draws": 32,
+      "frames": 120,
+      "p50": 0.0513,
+      "p95": 0.0604
+    },
+    "candidate": {
+      "draws": 32,
+      "frames": 120,
+      "p50": 0.0516,
+      "p95": 0.0667
+    },
+    "deltaP95": 0.0063
+  },
+  "feitosa-roofscape-150m": {
+    "baseline": {
+      "draws": 31,
+      "frames": 120,
+      "p50": 0.05,
+      "p95": 0.065
+    },
+    "candidate": {
+      "draws": 31,
+      "frames": 120,
+      "p50": 0.0506,
+      "p95": 0.0648
+    },
+    "deltaP95": -0.0002
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0865,
+      "p95": 0.1069
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0868,
+      "p95": 0.1072
+    },
+    "deltaP95": 0.0003
+  },
+  "montesinho-150m": {
+    "baseline": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0483,
+      "p95": 0.0623
+    },
+    "candidate": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0484,
+      "p95": 0.062
+    },
+    "deltaP95": -0.0003
+  },
+  "olhao-resident-roofs": {
+    "baseline": {
+      "draws": 42,
+      "frames": 120,
+      "p50": 0.1118,
+      "p95": 0.329
+    },
+    "candidate": {
+      "draws": 42,
+      "frames": 120,
+      "p50": 0.115,
+      "p95": 0.1421
+    },
+    "deltaP95": -0.1869
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1182,
+      "p95": 0.2897
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1188,
+      "p95": 0.1348
+    },
+    "deltaP95": -0.1549
+  },
+  "sete-cidades-street": {
+    "baseline": {
+      "draws": 29,
+      "frames": 120,
+      "p50": 0.066,
+      "p95": 0.0817
+    },
+    "candidate": {
+      "draws": 29,
+      "frames": 120,
+      "p50": 0.0664,
+      "p95": 0.0817
+    },
+    "deltaP95": 0
+  },
+  "setubal-bela-vista-estate-street": {
+    "baseline": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0395,
+      "p95": 0.0559
+    },
+    "candidate": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0408,
+      "p95": 0.0538
+    },
+    "deltaP95": -0.0021
+  }
+}

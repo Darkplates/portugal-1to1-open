@@ -1,0 +1,9 @@
+[
+{"name":"rossio","lat":38.7139,"lon":-9.1394,"h":40,"yaw":0,"pitch":-0.9,"time":12,"wait":25},
+{"name":"pena-se","lat":38.7865502,"lon":-9.3877044,"h":560,"yaw":1.1233,"pitch":-0.12,"time":13,"wait":30},
+{"name":"pena-triton","lat":38.787452,"lon":-9.3903502,"h":501,"yaw":0.7729,"pitch":-0.1374,"time":13,"wait":15},
+{"name":"pena-night","lat":38.787452,"lon":-9.3903502,"h":501,"yaw":0.7729,"pitch":-0.1374,"time":21.5,"wait":8},
+{"name":"charola","lat":39.6032322,"lon":-8.4185834,"h":145,"yaw":0.7086,"pitch":-0.2648,"time":13,"wait":30},
+{"name":"coimbra","lat":40.2075193,"lon":-8.4260339,"h":119,"yaw":0.8876,"pitch":-0.0205,"time":13,"wait":30},
+{"name":"farol","lat":37.0232864,"lon":-8.9956054,"h":57,"yaw":2.0348,"pitch":-0.2461,"time":13,"wait":30}
+]

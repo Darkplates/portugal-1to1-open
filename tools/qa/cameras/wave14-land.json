@@ -1,0 +1,7 @@
+[
+{"name":"monsanto","lat":40.039,"lon":-7.115,"h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":30},
+{"name":"praia-marinha","lat":37.088,"lon":-8.411,"h":70,"yaw":-1.2,"pitch":-0.2,"time":14,"wait":30},
+{"name":"pinhao-douro","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":15,"wait":30},
+{"name":"rossio-low","lat":38.7139,"lon":-9.1394,"h":20,"yaw":0,"pitch":-0.35,"time":12,"wait":25},
+{"name":"benagil-east","lat":37.0870,"lon":-8.4300,"h":60,"yaw":-1.6,"pitch":-0.2,"time":14,"wait":25}
+]

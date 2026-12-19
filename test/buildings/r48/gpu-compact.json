@@ -1,0 +1,137 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0895,
+      "p95": 0.1091
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0892,
+      "p95": 0.1175
+    },
+    "deltaP95": 0.0084
+  },
+  "aveiro-beira-mar-street": {
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0539,
+      "p95": 0.0687
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.054,
+      "p95": 0.1044
+    },
+    "deltaP95": 0.0357
+  },
+  "guimaraes-rainha-maria-street": {
+    "baseline": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 0.0832,
+      "p95": 0.1003
+    },
+    "candidate": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 0.0829,
+      "p95": 0.0945
+    },
+    "deltaP95": -0.0058
+  },
+  "lisboa-graca-street": {
+    "baseline": {
+      "draws": 62,
+      "frames": 120,
+      "p50": 0.0843,
+      "p95": 0.1014
+    },
+    "candidate": {
+      "draws": 62,
+      "frames": 120,
+      "p50": 0.0849,
+      "p95": 0.1026
+    },
+    "deltaP95": 0.0012
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0882,
+      "p95": 0.1125
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0898,
+      "p95": 0.1076
+    },
+    "deltaP95": -0.0049
+  },
+  "ovar-alexandre-herculano-street": {
+    "baseline": {
+      "draws": 31,
+      "frames": 120,
+      "p50": 0.0469,
+      "p95": 0.0576
+    },
+    "candidate": {
+      "draws": 31,
+      "frames": 120,
+      "p50": 0.0465,
+      "p95": 0.0574
+    },
+    "deltaP95": -0.0002
+  },
+  "porto-bonfim-street": {
+    "baseline": {
+      "draws": 49,
+      "frames": 120,
+      "p50": 0.0503,
+      "p95": 0.2099
+    },
+    "candidate": {
+      "draws": 49,
+      "frames": 120,
+      "p50": 0.0497,
+      "p95": 0.1684
+    },
+    "deltaP95": -0.0415
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1189,
+      "p95": 0.1364
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1186,
+      "p95": 0.1354
+    },
+    "deltaP95": -0.001
+  },
+  "tavira-candido-dos-reis-street": {
+    "baseline": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 0.0399,
+      "p95": 0.172
+    },
+    "candidate": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 0.0401,
+      "p95": 0.1647
+    },
+    "deltaP95": -0.0073
+  }
+}

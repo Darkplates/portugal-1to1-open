@@ -1,0 +1,160 @@
+{
+  "amadora-resident-roofs": {
+    "facadePixels": 223493,
+    "meanDelta": -0.37394835095505674,
+    "meanAbsoluteDelta": 2.6804817815323347,
+    "p95Delta": 18,
+    "roofPixels": 215938,
+    "roofChanged": 4222,
+    "roofMoreThan20": 3776,
+    "equipmentInFrustum": {
+      "antenna": 163,
+      "bulkhead": 19,
+      "solar": 81,
+      "dish": 11,
+      "ac": 24,
+      "render": 11,
+      "skylight": 5
+    },
+    "changed": 54983,
+    "moreThan20": 13748,
+    "framePercent": 1.4917534722222223,
+    "changedSurfaces": {
+      "32": 50737,
+      "64": 4140,
+      "96": 24,
+      "128": 82
+    }
+  },
+  "benfica-resident-roofs": {
+    "facadePixels": 275434,
+    "meanDelta": -0.23666800322400078,
+    "meanAbsoluteDelta": 3.570021541276814,
+    "p95Delta": 26,
+    "roofPixels": 204914,
+    "roofChanged": 4504,
+    "roofMoreThan20": 4043,
+    "equipmentInFrustum": {
+      "antenna": 92,
+      "bulkhead": 23,
+      "solar": 46,
+      "ac": 3,
+      "render": 24,
+      "skylight": 1,
+      "dish": 2
+    },
+    "changed": 65339,
+    "moreThan20": 22540,
+    "framePercent": 2.4457465277777777,
+    "changedSurfaces": {
+      "32": 60833,
+      "64": 4155,
+      "96": 2,
+      "128": 349
+    }
+  },
+  "amadora-marquises-street": {
+    "facadePixels": 360435,
+    "meanDelta": -0.22292649104554635,
+    "meanAbsoluteDelta": 0.9652633395759174,
+    "p95Delta": 0,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 269,
+      "solar": 154,
+      "bulkhead": 17,
+      "render": 12,
+      "dish": 6,
+      "ac": 9
+    },
+    "changed": 17974,
+    "moreThan20": 3915,
+    "framePercent": 0.4248046875,
+    "changedSurfaces": {
+      "32": 17974
+    }
+  },
+  "reboleira-roofs-120m": {
+    "facadePixels": 231907,
+    "meanDelta": -0.5818001328118224,
+    "meanAbsoluteDelta": 3.159432066302616,
+    "p95Delta": 23,
+    "roofPixels": 208799,
+    "roofChanged": 4369,
+    "roofMoreThan20": 4158,
+    "equipmentInFrustum": {
+      "antenna": 262,
+      "solar": 150,
+      "dish": 8,
+      "ac": 12,
+      "bulkhead": 16,
+      "skylight": 4,
+      "render": 9
+    },
+    "changed": 52832,
+    "moreThan20": 17585,
+    "framePercent": 1.9080946180555556,
+    "changedSurfaces": {
+      "32": 48461,
+      "64": 4324,
+      "96": 2,
+      "128": 45
+    }
+  },
+  "reboleira-roofs-200m": {
+    "facadePixels": 179275,
+    "meanDelta": -0.39017779612326536,
+    "meanAbsoluteDelta": 2.2514996580672015,
+    "p95Delta": 16,
+    "roofPixels": 182400,
+    "roofChanged": 2988,
+    "roofMoreThan20": 2854,
+    "equipmentInFrustum": {
+      "antenna": 303,
+      "solar": 158,
+      "dish": 9,
+      "ac": 16,
+      "bulkhead": 16,
+      "render": 10,
+      "skylight": 4
+    },
+    "changed": 35666,
+    "moreThan20": 9715,
+    "framePercent": 1.0541449652777777,
+    "changedSurfaces": {
+      "32": 32658,
+      "64": 2939,
+      "96": 20,
+      "128": 49
+    }
+  },
+  "reboleira-roofs-250m": {
+    "facadePixels": 150172,
+    "meanDelta": -0.2768437298564395,
+    "meanAbsoluteDelta": 1.51311004048691,
+    "p95Delta": 10,
+    "roofPixels": 189768,
+    "roofChanged": 2924,
+    "roofMoreThan20": 2771,
+    "equipmentInFrustum": {
+      "antenna": 337,
+      "solar": 179,
+      "dish": 9,
+      "ac": 19,
+      "bulkhead": 19,
+      "render": 15,
+      "skylight": 4
+    },
+    "changed": 24711,
+    "moreThan20": 6380,
+    "framePercent": 0.6922743055555556,
+    "changedSurfaces": {
+      "32": 21779,
+      "64": 2844,
+      "96": 8,
+      "128": 80
+    }
+  }
+}

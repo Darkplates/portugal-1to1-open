@@ -1,0 +1,10 @@
+[
+  {"name":"evora-cinco-outubro","lat":38.570342,"lon":-7.908086,"h":300.87,"yaw":1.325,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guimaraes-oliveira","lat":41.442894,"lon":-8.295285,"h":191.81,"yaw":-0.507,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sintra-vila","lat":38.797343,"lon":-9.391102,"h":209.79,"yaw":-2.417,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"angra-rua-se","lat":38.654981,"lon":-27.219395,"h":21.73,"yaw":0.263,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cascais-baixa","lat":38.697295,"lon":-9.421006,"h":14.79,"yaw":0.694,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-parked-van-3m","lat":38.57032354,"lon":-7.90804869,"h":300.2154,"yaw":0.20569,"pitch":-0.22352,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-rua-augusta","lat":38.709703,"lon":-9.136801,"h":19.27,"yaw":1.859,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-22","weather":"clear_nortada"},
+  {"name":"porto-cais-ribeira","lat":41.140457,"lon":-8.612489,"h":5.6,"yaw":-1.385,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-22","weather":"clear_nortada"}
+]

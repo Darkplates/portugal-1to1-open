@@ -1,0 +1,7708 @@
+{
+  "summary": {
+    "screened": 5497,
+    "reported": 233,
+    "baseline": 230,
+    "remaining": 61,
+    "groups": {
+      "water-floor": {
+        "reported": 224,
+        "baseline": 224,
+        "remaining": 56,
+        "repaired": 168
+      },
+      "landmark": {
+        "reported": 7,
+        "baseline": 4,
+        "remaining": 4,
+        "repaired": 0
+      },
+      "sharp-corner": {
+        "reported": 2,
+        "baseline": 0,
+        "remaining": 0,
+        "repaired": 2
+      },
+      "paired-span": {
+        "reported": 2,
+        "baseline": 2,
+        "remaining": 1,
+        "repaired": 1
+      }
+    },
+    "peerChanges": [
+      "0/34509032",
+      "0/171894084",
+      "0/183404427"
+    ],
+    "newIssues": [],
+    "lostClearances": [],
+    "newBurials": [],
+    "newSlopeExcesses": [],
+    "worseContacts": [],
+    "storedKnots": 2587,
+    "fullPoints": 5804,
+    "oppositeEnds": 165,
+    "measuredOppositeEnds": 165,
+    "tiedOppositeEnds": 2,
+    "unexpectedOppositeMoves": 0
+  },
+  "audits": [
+    {
+      "zone": 0,
+      "id": 18502960,
+      "name": "EN 125",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48502.09,
+        -283418.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.526,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 18502961,
+      "name": "EN 125",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48499.25,
+        -283412.12
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 3.102,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.508,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 20001256,
+      "name": "Ponte de Santa Clara",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        -25374.82,
+        59674.85
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 24769945,
+      "name": "EN 125",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -33550.14,
+        -279275.41
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.087,
+        "gradeExcessM": 3.962,
+        "buriedM": 1.899
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.087,
+        "gradeExcessM": 3.962,
+        "buriedM": 1.899
+      }
+    },
+    {
+      "zone": 0,
+      "id": 24808988,
+      "name": "EN 13",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -50717.9,
+        187002.93
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.03,
+        "gradeExcessM": 0.494,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.551,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 90,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 24816802,
+      "name": "Linha do Algarve",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Algarve-Oeste"
+      ],
+      "location": [
+        -35070.69,
+        -280598.11
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 3.251,
+        "buriedM": 0.11
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 3.251,
+        "buriedM": 0.11
+      }
+    },
+    {
+      "zone": 0,
+      "id": 26199279,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -109535.4,
+        -62038.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 31265210,
+      "name": "ER 323",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        49479.32,
+        168854.98
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 9.84,
+        "gradeExcessM": 1.242,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 9.842,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 177,
+        "unsupported": 0,
+        "contactMaxM": 0.004
+      }
+    },
+    {
+      "zone": 0,
+      "id": 31566172,
+      "name": "Ponte sobre o Lima",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        -37797.26,
+        233432.39
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 3.741,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 3.741,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 32961994,
+      "name": "ER 244",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        20136.81,
+        -66687.37
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.007,
+        "gradeExcessM": 0.924,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.007,
+        "gradeExcessM": 0.924,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 33055139,
+      "name": "CM 1071",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        28518.17,
+        -68810.73
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.058,
+        "gradeExcessM": 1.7,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.422,
+        "gradeExcessM": 0.002,
+        "buriedM": 0,
+        "probes": 144,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 33284493,
+      "name": "EN 114",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -33800.7,
+        -78973.66
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.55,
+        "gradeExcessM": 1.677,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.28,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 105,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 33749324,
+      "name": "EN 304",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -3900.16,
+        222891.27
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.146,
+        "gradeExcessM": 1.342,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.412,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 150,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 33807674,
+      "name": "ER 112",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        24198.05,
+        38656.71
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 11.052,
+        "gradeExcessM": 2.382,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 11.06,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 96,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 34509032,
+      "name": "Ponte da Barragem do Pocinho",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        null,
+        null
+      ],
+      "before": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 35.315,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 35.315,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 37074848,
+      "name": "Ponte Aquapolis",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -5421.7,
+        -24100.06
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 13.14,
+        "gradeExcessM": 1.433,
+        "buriedM": 2.336
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 13.269,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 300,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 37116018,
+      "name": "EN 124;ER 124",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -33676.54,
+        -272975.22
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.04,
+        "gradeExcessM": 3.535,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.06,
+        "gradeExcessM": 0.041,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 37535857,
+      "name": "Ponte Almirante Sarmento Rodrigues",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        100203.29,
+        151695.47
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 10.551,
+        "gradeExcessM": 0.573,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 10.752,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 192,
+        "unsupported": 0,
+        "contactMaxM": 0.003
+      }
+    },
+    {
+      "zone": 0,
+      "id": 37766838,
+      "name": "Ponte de Sacavém sobre o Rio Trancão",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -84399.87,
+        -96197.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.108,
+        "gradeExcessM": 3.279,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.611,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 39166040,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        58589.69,
+        11130.5
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.92,
+        "gradeExcessM": 0.484,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 8.921,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 39679892,
+      "name": "Muro dos Bacalhoeiros",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -40304.49,
+        163583.73
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 4.06,
+        "buriedM": 4.075
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 4.06,
+        "buriedM": 4.075
+      }
+    },
+    {
+      "zone": 0,
+      "id": 40730255,
+      "name": "Rua 21 de Julho",
+      "cause": "sharp-corner",
+      "repaired": true,
+      "location": [
+        -17709.5,
+        189312.92
+      ],
+      "before": {
+        "stepM": 0,
+        "dryEndM": 5.007,
+        "clearanceM": 7.758,
+        "gradeExcessM": 0.641,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0.007,
+        "clearanceM": 7.772,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 52327058,
+      "name": "Ponte do Vascão",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        49016.67,
+        -238606.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.549,
+        "gradeExcessM": 0.682,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 8.548,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 70,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 54522858,
+      "name": "IP 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        28425.03,
+        -13947.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 15.887,
+        "gradeExcessM": 2.432,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 15.886,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 225,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 57932006,
+      "name": "Avenida Claudino Santos Costa",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -52940.71,
+        99261.13
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.019,
+        "gradeExcessM": 2.833,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.599,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 59525094,
+      "name": "Ponte da Boiça",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -21104.58,
+        56192.35
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.077,
+        "gradeExcessM": 0.854,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.61,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 64106220,
+      "name": "Autoestrada do Litoral Norte",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -51836.18,
+        205112.51
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.3,
+        "gradeExcessM": 0.486,
+        "buriedM": 0.874
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 8.348,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 396,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 65582933,
+      "name": "Estrada da Beira",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -5694.79,
+        64918.28
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.093,
+        "gradeExcessM": 0.283,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.092,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 90,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 77740845,
+      "name": "Ponte do Prado",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -27449.75,
+        213994.45
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.132,
+        "gradeExcessM": 1.166,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.134,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 156,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 80166653,
+      "name": "Ponte Sobre o Rio Coura",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -58288.41,
+        245646.17
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.05,
+        "gradeExcessM": 3.756,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.591,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 288,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 80922929,
+      "name": "EN 122",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        41247.66,
+        -225244.79
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 11.807,
+        "gradeExcessM": 2.534,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 11.844,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 80957818,
+      "name": "EM 503",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        11612.18,
+        -257696.92
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.04,
+        "gradeExcessM": 1.82,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.567,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 83742488,
+      "name": "Linha do Sul",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "Alfa-Sul"
+      ],
+      "location": [
+        -20731.12,
+        -257340.61
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 2.265,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 2.265,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88434567,
+      "name": "EN 5",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -30983.87,
+        -144288.7
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.083,
+        "gradeExcessM": 1.225,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.732,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88499920,
+      "name": "EN 222",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        36336.66,
+        163597.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88507534,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        69445.66,
+        163616.77
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.077,
+        "gradeExcessM": 2.39,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.077,
+        "gradeExcessM": 2.39,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88507572,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        67261.89,
+        164234.91
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.81,
+        "gradeExcessM": 2.755,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.81,
+        "gradeExcessM": 2.755,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88507576,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        76443.89,
+        163195.64
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.799,
+        "gradeExcessM": 4.554,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.799,
+        "gradeExcessM": 4.554,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88508986,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        52300,
+        170039.8
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.067,
+        "gradeExcessM": 4.435,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.067,
+        "gradeExcessM": 4.435,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88540343,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        9739.08,
+        159645.05
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.003,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.003,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88574738,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        31490.5,
+        -243249.79
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.07,
+        "gradeExcessM": 2.699,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.559,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 88719234,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        38119.34,
+        -240649.12
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 1.01,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.594,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 93731958,
+      "name": "EN 218",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        119441.97,
+        238085.11
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 0.241,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.565,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 93861086,
+      "name": "EM 511",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        80421.38,
+        233797.61
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 3.658,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.971,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 118,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 95110773,
+      "name": "EM 585",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -84841.7,
+        -34447.99
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.696,
+        "gradeExcessM": 4.033,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.05,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 162,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 95627973,
+      "name": "Ponte da Gala",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -61194.25,
+        52165.31
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.59,
+        "gradeExcessM": 2.758,
+        "buriedM": 0.03
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.591,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 210,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 96152128,
+      "name": "Estrada Municipal 506 - Quinta Branca",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        57814.48,
+        65978.44
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.135,
+        "gradeExcessM": 1.577,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.564,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 96930266,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        31590.83,
+        7044.71
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.291,
+        "gradeExcessM": 0.956,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.537,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 96966908,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -2048.44,
+        86578.56
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.87,
+        "gradeExcessM": 1.259,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.898,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97061130,
+      "name": "Linha da Beira Alta",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -1396.6,
+        79419.39
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.68,
+        "gradeExcessM": 4.436,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 9.247,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97064417,
+      "name": "Ecopista do Dão",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        3569.77,
+        82754.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.201,
+        "gradeExcessM": 0.88,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.843,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 131,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97091580,
+      "name": "EN 241",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        31234.56,
+        3311.58
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.62,
+        "gradeExcessM": 0.342,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.678,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 132,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97385124,
+      "name": "IP 3;EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -8002.55,
+        73986.6
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.31,
+        "gradeExcessM": 4.112,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.608,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 180,
+        "unsupported": 0,
+        "contactMaxM": 0.011
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97385129,
+      "name": "IP 3;EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -8099.24,
+        73737.59
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.255,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.515,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 216,
+        "unsupported": 0,
+        "contactMaxM": 0.005
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97385130,
+      "name": "IP 3;EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -8128.35,
+        72226.33
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.51,
+        "gradeExcessM": 0.647,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.835,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 211,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97511562,
+      "name": "Ponte de Bolfiar",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -22573.55,
+        99705.61
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.825,
+        "gradeExcessM": 0.41,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.83,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97575270,
+      "name": "Linha do Sul",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "Alfa-Sul"
+      ],
+      "location": [
+        -25668.22,
+        -180163.36
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 13.511,
+        "gradeExcessM": 4.148,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 13.511,
+        "gradeExcessM": 4.148,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97673991,
+      "name": "Linha de Vendas Novas",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -33902.31,
+        -80113.4
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 4.665,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 4.665,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97907008,
+      "name": "EM 368",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -39738,
+        -45306.38
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.051,
+        "gradeExcessM": 3.357,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.544,
+        "gradeExcessM": 0.015,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0.01
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98309514,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        -15950.2,
+        -265547.12
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.052,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.052,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98423018,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        52433.44,
+        -160083.47
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.036,
+        "gradeExcessM": 1.721,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.269,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98711366,
+      "name": "Ponte do Vale da Ursa",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -9838.11,
+        12100.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 10.55,
+        "gradeExcessM": 1.549,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 10.544,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 234,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98742829,
+      "name": "Avenida Ivens",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -97246.31,
+        -106820.02
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.01,
+        "gradeExcessM": 3.736,
+        "buriedM": 0.001
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.967,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 70,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98742839,
+      "name": "Avenida Ivens",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -97244.39,
+        -106830.54
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.008,
+        "gradeExcessM": 2.49,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 64,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98835981,
+      "name": "Ponte Luiz I (tabuleiro superior)",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        -40039.23,
+        163750.24
+      ],
+      "before": {
+        "stepM": 4.85,
+        "dryEndM": 7.853,
+        "clearanceM": 62.5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 4.85,
+        "dryEndM": 7.853,
+        "clearanceM": 62.5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 98935720,
+      "name": "Linha do Douro",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Douro"
+      ],
+      "location": [
+        15954.05,
+        161593.82
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.023,
+        "gradeExcessM": 3.397,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.023,
+        "gradeExcessM": 3.397,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 99360829,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        60267.66,
+        -140640.59
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.024,
+        "gradeExcessM": 1.729,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.649,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 99511376,
+      "name": "Rua Principal",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -27316.32,
+        111387.72
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 9.1,
+        "gradeExcessM": 0.975,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 9.111,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 150,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 100126727,
+      "name": "CM 1109",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        68182.87,
+        -117655.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.27,
+        "gradeExcessM": 0.227,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 9.399,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 376,
+        "unsupported": 0,
+        "contactMaxM": 0.009
+      }
+    },
+    {
+      "zone": 0,
+      "id": 100819507,
+      "name": "EN 386",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        51511.46,
+        -175617.78
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.09,
+        "gradeExcessM": 0.413,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.625,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 186,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 101179416,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        41811.56,
+        -66297.71
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.006,
+        "gradeExcessM": 0.831,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.629,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 90,
+        "unsupported": 0,
+        "contactMaxM": 0.028
+      }
+    },
+    {
+      "zone": 0,
+      "id": 101590798,
+      "name": "EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        3062.78,
+        14851.35
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.083,
+        "gradeExcessM": 3.326,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.536,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 106278787,
+      "name": "EM 539",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        89488.6,
+        71200.95
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.061,
+        "gradeExcessM": 0.576,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.061,
+        "gradeExcessM": 0.576,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 106522795,
+      "name": "Ponte Luís Filipe",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -53253.92,
+        205471.92
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.63,
+        "gradeExcessM": 3.9,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.63,
+        "gradeExcessM": 3.9,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 107976509,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -54150.27,
+        206805.21
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.006,
+        "gradeExcessM": 2.461,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.281,
+        "gradeExcessM": 0.168,
+        "buriedM": 0,
+        "probes": 207,
+        "unsupported": 0,
+        "contactMaxM": 0.004
+      }
+    },
+    {
+      "zone": 0,
+      "id": 111385670,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -21157.94,
+        264164.21
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 1.284,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.158,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 53,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 111616711,
+      "name": "Ponte dos Dois Irmãos",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        39681.48,
+        -227676.94
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.055,
+        "gradeExcessM": 0.531,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.634,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 114098646,
+      "name": "Ponte de Salvador",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -18444.39,
+        -233680.38
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.095,
+        "gradeExcessM": 1.178,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.234,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 114098797,
+      "name": "Ponte do Troviscal",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -16194.94,
+        -237365.59
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.081,
+        "gradeExcessM": 2.233,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.949,
+        "gradeExcessM": 0.001,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 114423127,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        10415.47,
+        -219538.36
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.045,
+        "gradeExcessM": 2.045,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.54,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 118931627,
+      "name": "Linha do Alentejo",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        6083.65,
+        -144438.75
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.053,
+        "gradeExcessM": 4.176,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.053,
+        "gradeExcessM": 4.176,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 118931653,
+      "name": "EN 259",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -19896.97,
+        -172563.39
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.49,
+        "gradeExcessM": 0.448,
+        "buriedM": 0.036
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.627,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 90,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 119407517,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        26079.18,
+        -8244.37
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.153,
+        "gradeExcessM": 2.926,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 12.142,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 53,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 120802562,
+      "name": "Ponte do Açude",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -26065.5,
+        60856.01
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.097,
+        "gradeExcessM": 1.931,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.866,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 150,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 120839872,
+      "name": "EM 556",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        68059.54,
+        96246.75
+      ],
+      "before": {
+        "stepM": 5.003,
+        "dryEndM": 0,
+        "clearanceM": 5.041,
+        "gradeExcessM": 0.199,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.458,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 96,
+        "unsupported": 0,
+        "contactMaxM": 0.044
+      }
+    },
+    {
+      "zone": 0,
+      "id": 120839882,
+      "name": "EN 338",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        67955.11,
+        94495.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.86,
+        "gradeExcessM": 0.995,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.4,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 123454834,
+      "name": "EN 103",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        79804.47,
+        231997.98
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 16.863,
+        "gradeExcessM": 1.384,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 16.863,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0.008
+      }
+    },
+    {
+      "zone": 0,
+      "id": 125136050,
+      "name": "CM 1078",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        78157.18,
+        204920.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.047,
+        "gradeExcessM": 2.336,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.554,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 126799152,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        81008.99,
+        193678.25
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.031,
+        "gradeExcessM": 1.571,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.579,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127205025,
+      "name": "EN 222",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        48695.56,
+        167411.79
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.038,
+        "gradeExcessM": 0.603,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.541,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127350639,
+      "name": "EN 222",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        46295.2,
+        165541.27
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.077,
+        "gradeExcessM": 0.397,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.077,
+        "gradeExcessM": 0.397,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127350640,
+      "name": "EN 222",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        41302.46,
+        165467.22
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127350774,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        37803.31,
+        164777.31
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.012,
+        "gradeExcessM": 3.857,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.513,
+        "gradeExcessM": 0.189,
+        "buriedM": 0,
+        "probes": 108,
+        "unsupported": 0,
+        "contactMaxM": 0.007
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127631460,
+      "name": "EN 211",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        4651.44,
+        158017.58
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.075,
+        "gradeExcessM": 0.628,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.546,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 162,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 127882943,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        29918.1,
+        160387.26
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 12.425,
+        "gradeExcessM": 2.875,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 12.873,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 96,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 128359913,
+      "name": "Rua da Ponte",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -33212.77,
+        102566.98
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.069,
+        "gradeExcessM": 2.86,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.548,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 129124097,
+      "name": "EM 601",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -49088.67,
+        53132.58
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.822,
+        "gradeExcessM": 3.029,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.126,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 298,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 132837422,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        19945.5,
+        151234.52
+      ],
+      "before": {
+        "stepM": 5.004,
+        "dryEndM": 0,
+        "clearanceM": 6.977,
+        "gradeExcessM": 0.728,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.004,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 204,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 134809117,
+      "name": "Avenida do Rio Homem",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -22273.51,
+        220892.92
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 1.437,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.65,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 135191603,
+      "name": "Avenida Luís Bonet",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -23801.7,
+        -7418.87
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 3.554,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.572,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 135191611,
+      "name": "Avenida Luís Bonet",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -23805.77,
+        -7414.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.024,
+        "gradeExcessM": 3.923,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.524,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 135530870,
+      "name": "ER 206",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -18107.7,
+        197614.73
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.055,
+        "gradeExcessM": 1.665,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.544,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 136168028,
+      "name": "Ponte de Gimonde",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        119313.04,
+        238094.2
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.036,
+        "gradeExcessM": 2.027,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.036,
+        "gradeExcessM": 2.027,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 141145322,
+      "name": "Ponte do Forno Telheiro (Antiga Linha do Vouga)",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        6016.58,
+        120700.47
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.821,
+        "gradeExcessM": 0.305,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.186,
+        "gradeExcessM": 0.176,
+        "buriedM": 0,
+        "probes": 114,
+        "unsupported": 0,
+        "contactMaxM": 0.008
+      }
+    },
+    {
+      "zone": 0,
+      "id": 141790265,
+      "name": "EN 118",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -61755.79,
+        -80871.52
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.03,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.03,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 141796442,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        64740.32,
+        -35086.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.03,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.03,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 143489073,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -6586.19,
+        -77539.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.44,
+        "gradeExcessM": 1.115,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.44,
+        "gradeExcessM": 1.115,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 143721873,
+      "name": "IC 3;EN 118",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -68504.49,
+        -101882.67
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.028,
+        "gradeExcessM": 1.99,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.028,
+        "gradeExcessM": 1.99,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 144151559,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -42367.63,
+        43468.02
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.945,
+        "gradeExcessM": 0.451,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.5,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 145411177,
+      "name": "EM 537",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        23594.94,
+        -59918.15
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.067,
+        "gradeExcessM": 0.649,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.067,
+        "gradeExcessM": 0.649,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 146277722,
+      "name": "Linha do Leste",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        14629.82,
+        -41018.43
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 3.381,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 3.381,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 147261214,
+      "name": "EM 528",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        14065.19,
+        -177100.31
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 2.086,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.528,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 180,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 150016241,
+      "name": "",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        4587.62,
+        177755.21
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.115,
+        "gradeExcessM": 1.061,
+        "buriedM": 1.4
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.115,
+        "gradeExcessM": 1.061,
+        "buriedM": 1.4
+      }
+    },
+    {
+      "zone": 0,
+      "id": 150639236,
+      "name": "A 41",
+      "cause": "paired-span",
+      "repaired": false,
+      "reason": "Incompatible abutment heights",
+      "location": [
+        -26833.45,
+        173068.27
+      ],
+      "before": {
+        "stepM": 3.58,
+        "dryEndM": 0,
+        "clearanceM": 5.302,
+        "gradeExcessM": 0.472,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 3.58,
+        "dryEndM": 0,
+        "clearanceM": 5.302,
+        "gradeExcessM": 0.472,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 151417638,
+      "name": "Reta do Infantado",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -51080.18,
+        -90992.44
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.032,
+        "gradeExcessM": 2.527,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.507,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 151467662,
+      "name": "ER 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -8420.66,
+        -151951.36
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.294,
+        "gradeExcessM": 0.719,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.474,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0.031
+      }
+    },
+    {
+      "zone": 0,
+      "id": 152131144,
+      "name": "Ponte do Outeiro",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -39478.2,
+        114052.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.79,
+        "gradeExcessM": 3.043,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.63,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 152412875,
+      "name": "CM 1142",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        -12619.93,
+        18266.41
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.14,
+        "gradeExcessM": 1.474,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.14,
+        "gradeExcessM": 1.474,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 153954827,
+      "name": "Linha da Beira Baixa",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Incompatible abutment heights",
+      "location": [
+        36877.5,
+        -3273.71
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.38,
+        "gradeExcessM": 2.372,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.38,
+        "gradeExcessM": 2.372,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 153976035,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -52408.21,
+        -121858.1
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.995,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.5,
+        "gradeExcessM": 0.192,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 154300208,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -28612.88,
+        -21045.42
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.062,
+        "gradeExcessM": 2.016,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.357,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 156820365,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        29475.26,
+        46248.78
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.6,
+        "gradeExcessM": 1.137,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.236,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 157379097,
+      "name": "EN 206",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        20199.72,
+        204941.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 13.607,
+        "gradeExcessM": 2.189,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 13.601,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 157747270,
+      "name": "Linha do Oeste",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -53949.38,
+        50688.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 6.084,
+        "buriedM": 1.505
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 6.084,
+        "buriedM": 1.505
+      }
+    },
+    {
+      "zone": 0,
+      "id": 162865231,
+      "name": "EN 118",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -50080.96,
+        -61931.23
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.041,
+        "gradeExcessM": 2.603,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.552,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 162900108,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        80958.99,
+        216978.31
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.048,
+        "gradeExcessM": 3.894,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.534,
+        "gradeExcessM": 0.022,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.019
+      }
+    },
+    {
+      "zone": 0,
+      "id": 162942437,
+      "name": "",
+      "cause": "sharp-corner",
+      "repaired": true,
+      "location": [
+        -42171.11,
+        -80166.94
+      ],
+      "before": {
+        "stepM": 0,
+        "dryEndM": 5.058,
+        "clearanceM": 6.36,
+        "gradeExcessM": 1.913,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0.058,
+        "clearanceM": 4.569,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 126,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 162943618,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -44397.78,
+        -80028.46
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.027,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.466,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 167322409,
+      "name": "EM 101",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -23727.44,
+        241271.54
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.098,
+        "gradeExcessM": 2.294,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.637,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 167487518,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -42974.46,
+        164113.66
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.28,
+        "gradeExcessM": 1.371,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.525,
+        "gradeExcessM": 0.125,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0.006
+      }
+    },
+    {
+      "zone": 0,
+      "id": 171894084,
+      "name": "Ponte Romana",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        42960.739,
+        -281954.883
+      ],
+      "before": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.948,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.948,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 174858293,
+      "name": "SMM 1",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -22087.71,
+        55693.71
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.039,
+        "gradeExcessM": 1.307,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.539,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 175877322,
+      "name": "Rua da Indústria",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -68553.25,
+        24154.5
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.023,
+        "gradeExcessM": 1.8,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.766,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 176012228,
+      "name": "Ponte Pedonal da Barca",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -45553.15,
+        56309.9
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.035,
+        "gradeExcessM": 2.893,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.77,
+        "gradeExcessM": 0.19,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 179635471,
+      "name": "EN 342",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        1996.14,
+        55068.23
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.049,
+        "gradeExcessM": 3.275,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.86,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 64,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 179648918,
+      "name": "Ponte Real",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        1755.81,
+        54022.44
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.076,
+        "gradeExcessM": 0.637,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.076,
+        "gradeExcessM": 0.637,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 180598316,
+      "name": "Rua da Ponte de Marianaia",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -21862.17,
+        -11511.49
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.037,
+        "gradeExcessM": 4.547,
+        "buriedM": 0.959
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.037,
+        "gradeExcessM": 4.547,
+        "buriedM": 0.959
+      }
+    },
+    {
+      "zone": 0,
+      "id": 182566561,
+      "name": "EM 525-1",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        47445.99,
+        -16894.42
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.236,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.566,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 132,
+        "unsupported": 0,
+        "contactMaxM": 0.027
+      }
+    },
+    {
+      "zone": 0,
+      "id": 182567159,
+      "name": "Linha da Beira Baixa",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        11662.78,
+        -20634.72
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.065,
+        "gradeExcessM": 0.476,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.065,
+        "gradeExcessM": 0.476,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 183404427,
+      "name": "",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        -8231.14,
+        220482.57
+      ],
+      "before": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 32.717,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 32.717,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 183579772,
+      "name": "Ponte Engenheiro Rui Sanches",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        12358.47,
+        81535.51
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 16.496,
+        "gradeExcessM": 2.548,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 16.498,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 183714006,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -23766.71,
+        242123.48
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.01,
+        "gradeExcessM": 3.592,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.684,
+        "gradeExcessM": 0.193,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 185658679,
+      "name": "Ponte Romana das Taipas",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -17701.19,
+        201449.97
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.055,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.533,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 194170637,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        68293.41,
+        -131908.18
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.008,
+        "gradeExcessM": 1.921,
+        "buriedM": 0.15
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.008,
+        "gradeExcessM": 1.921,
+        "buriedM": 0.15
+      }
+    },
+    {
+      "zone": 0,
+      "id": 199515571,
+      "name": "EN 230",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        29616.92,
+        69274.27
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.682,
+        "gradeExcessM": 0.559,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.768,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 199925462,
+      "name": "EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -642.36,
+        8504.3
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.125,
+        "gradeExcessM": 1.095,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.697,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 203169667,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        79865.28,
+        -147321.82
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 1.648,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 1.648,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 217134210,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        41857.01,
+        -258393.83
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.086,
+        "gradeExcessM": 0.985,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.847,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 217808071,
+      "name": "ER 333-3",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -5599.8,
+        119748.83
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 17.239,
+        "gradeExcessM": 2.881,
+        "buriedM": 2.17
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 23.387,
+        "gradeExcessM": 0.035,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0.054
+      }
+    },
+    {
+      "zone": 0,
+      "id": 229046848,
+      "name": "Ponte do Inha",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Incompatible abutment heights",
+      "location": [
+        -24976.34,
+        150661.61
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 17.93,
+        "gradeExcessM": 1.235,
+        "buriedM": 0.636
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 17.93,
+        "gradeExcessM": 1.235,
+        "buriedM": 0.636
+      }
+    },
+    {
+      "zone": 0,
+      "id": 229338637,
+      "name": "Linha da Beira Baixa",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Incompatible abutment heights",
+      "location": [
+        35788.96,
+        -4506.02
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 3.214,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 3.214,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 230304986,
+      "name": "Linha da Beira Baixa",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        32910.24,
+        -8571.18
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 3.334,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 3.334,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 238911291,
+      "name": "Ponte Luiz I (tabuleiro superior)",
+      "cause": "landmark",
+      "repaired": false,
+      "location": [
+        -40046.69,
+        163748.18
+      ],
+      "before": {
+        "stepM": 5.4,
+        "dryEndM": 6.113,
+        "clearanceM": 62.5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5.4,
+        "dryEndM": 6.113,
+        "clearanceM": 62.5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 251074962,
+      "name": "Ponte Velha",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -35109.86,
+        -280765.41
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.065,
+        "gradeExcessM": 3.999,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.92,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 304,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 256598810,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        -29827.27,
+        134009.33
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.985,
+        "gradeExcessM": 3.08,
+        "buriedM": 1.196
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.985,
+        "gradeExcessM": 3.08,
+        "buriedM": 1.196
+      }
+    },
+    {
+      "zone": 0,
+      "id": 268331958,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -57650.49,
+        8533.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.01,
+        "gradeExcessM": 3.404,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.01,
+        "gradeExcessM": 3.404,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 282574423,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        -574.59,
+        26335.87
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.177,
+        "gradeExcessM": 2.394,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.177,
+        "gradeExcessM": 2.394,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 295216394,
+      "name": "Rua Marquês de Pombal",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -23926.11,
+        -7038.95
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.039,
+        "gradeExcessM": 4.259,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.039,
+        "gradeExcessM": 4.259,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 299167390,
+      "name": "Estrada da Ponte",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -46855.8,
+        102278.87
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.27,
+        "gradeExcessM": 2.659,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.27,
+        "gradeExcessM": 2.659,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 303712576,
+      "name": "EN 310",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -19072.56,
+        197259.45
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.05,
+        "gradeExcessM": 1.092,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.739,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 304322617,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -27593.4,
+        187049.26
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.007,
+        "gradeExcessM": 3.419,
+        "buriedM": 0.438
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.61,
+        "gradeExcessM": 0.198,
+        "buriedM": 0,
+        "probes": 126,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 304889924,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -75972.27,
+        -107123.44
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.4,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.4,
+        "gradeExcessM": 0.177,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0.01
+      }
+    },
+    {
+      "zone": 0,
+      "id": 306702496,
+      "name": "Pontão Manuel José",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        102508.1,
+        112906.2
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.009,
+        "gradeExcessM": 2.66,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.637,
+        "gradeExcessM": 0.198,
+        "buriedM": 0,
+        "probes": 96,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 307093888,
+      "name": "Autoestrada do Sul",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -43769.96,
+        -118615.11
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.02,
+        "gradeExcessM": 3.571,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.527,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 318097585,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        388.66,
+        8297.98
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.037,
+        "gradeExcessM": 3.221,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.534,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 329913594,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -17367.75,
+        201451.28
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.112,
+        "gradeExcessM": 1.341,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.643,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 330873953,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        2891.37,
+        76215.13
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.965,
+        "gradeExcessM": 2.702,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 8.965,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 114,
+        "unsupported": 0,
+        "contactMaxM": 0.004
+      }
+    },
+    {
+      "zone": 0,
+      "id": 332253271,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -49704.92,
+        187661.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.725,
+        "gradeExcessM": 1.31,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.695,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 339973855,
+      "name": "CM 1019",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        46806.31,
+        129644.59
+      ],
+      "before": {
+        "stepM": 5.002,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0.018,
+        "dryEndM": 0,
+        "clearanceM": 4.096,
+        "gradeExcessM": 0.04,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 340929116,
+      "name": "CL-517 al Salto de Saucelle por Hinojosa de Duero",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        111755.5,
+        153911.15
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.007,
+        "gradeExcessM": 4.46,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.898,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 347382772,
+      "name": "Avenida da Fonte",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -17227.11,
+        225744.1
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.046,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.541,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 354199667,
+      "name": "EM 587",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -46413.01,
+        104416.35
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.404,
+        "gradeExcessM": 0.393,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.5,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 354199672,
+      "name": "EM 587",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -46475.45,
+        104437.12
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.066,
+        "gradeExcessM": 0.403,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.537,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 358273934,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        84586.62,
+        66115.13
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.035,
+        "gradeExcessM": 0.508,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.541,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 367088179,
+      "name": "Ponte Dona Maria II",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48343.5,
+        -283703.35
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.11,
+        "gradeExcessM": 3.326,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.574,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 75,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 367088180,
+      "name": "Ponte Dona Maria II",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48336.32,
+        -283706.85
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.966,
+        "gradeExcessM": 3.473,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.605,
+        "gradeExcessM": 0.182,
+        "buriedM": 0,
+        "probes": 81,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 377684945,
+      "name": "CM 1027",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        16598.29,
+        225968.77
+      ],
+      "before": {
+        "stepM": 5.003,
+        "dryEndM": 0,
+        "clearanceM": 5.051,
+        "gradeExcessM": 2.111,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.374,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 377694005,
+      "name": "IP 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        15697.75,
+        -200852.34
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.044,
+        "gradeExcessM": 1.752,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.548,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 397545489,
+      "name": "Ponte \"Velha\" da Nacional 2 sobre o Rio Dão",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        385.93,
+        80435.65
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.008,
+        "gradeExcessM": 0.513,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.008,
+        "gradeExcessM": 0.513,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 403037637,
+      "name": "Ponte Velha do Marnel",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -28478.57,
+        107255.42
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.01,
+        "gradeExcessM": 4.282,
+        "buriedM": 0.421
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.996,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.005
+      }
+    },
+    {
+      "zone": 0,
+      "id": 406854751,
+      "name": "Ponte Dona Maria II",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48339.87,
+        -283704.93
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.536,
+        "gradeExcessM": 3.974,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.605,
+        "gradeExcessM": 0.052,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 439905314,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        35359.96,
+        49235.05
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.063,
+        "gradeExcessM": 2.772,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.586,
+        "gradeExcessM": 0.153,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 440988242,
+      "name": "EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        2754.86,
+        -57910.28
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.027,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.605,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 94,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    },
+    {
+      "zone": 0,
+      "id": 493318801,
+      "name": "Linha do Vouga",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Scheduled rail service needs the same grade",
+      "services": [
+        "CP-Vouga"
+      ],
+      "location": [
+        -27316.32,
+        111387.72
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 9.1,
+        "gradeExcessM": 1.616,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 9.1,
+        "gradeExcessM": 1.616,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 496741889,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        67242.59,
+        149172.95
+      ],
+      "before": {
+        "stepM": 4.998,
+        "dryEndM": 0,
+        "clearanceM": 13.951,
+        "gradeExcessM": 0.208,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 13.976,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 234,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 502989885,
+      "name": "HU-6400",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        54006.01,
+        -234466.13
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.075,
+        "gradeExcessM": 5.093,
+        "buriedM": 0.648
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 7.236,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0.009
+      }
+    },
+    {
+      "zone": 0,
+      "id": 516896704,
+      "name": "Variante da Batalha",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -58889.52,
+        8092.21
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.043,
+        "gradeExcessM": 4.506,
+        "buriedM": 0.641
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.513,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.022
+      }
+    },
+    {
+      "zone": 0,
+      "id": 524530254,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        5526.28,
+        -112276.41
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.034,
+        "gradeExcessM": 1.114,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.56,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 525861952,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Existing terrain conflicts with the abutments and the grade bound",
+      "location": [
+        42630.91,
+        -281803.94
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.9,
+        "gradeExcessM": 3.891,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.9,
+        "gradeExcessM": 3.891,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 533430197,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        419.41,
+        213584.83
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.997,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.997,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 533557458,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -26063.24,
+        60853.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.093,
+        "gradeExcessM": 2.315,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.92,
+        "gradeExcessM": 0.192,
+        "buriedM": 0,
+        "probes": 150,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 549926273,
+      "name": "EN 114",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -32808.85,
+        -79433.22
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.036,
+        "gradeExcessM": 0.106,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.663,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 562422091,
+      "name": "EN 232",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        53905.99,
+        82001.61
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.021,
+        "gradeExcessM": 3.858,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.75,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0.002
+      }
+    },
+    {
+      "zone": 0,
+      "id": 602144563,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        1281.13,
+        -150059.65
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.028,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.522,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 654019211,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        37343.66,
+        -222474.75
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.539,
+        "gradeExcessM": 0.881,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.836,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 658561914,
+      "name": "CM 1436",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -19093.66,
+        -73017.26
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.386,
+        "gradeExcessM": 0.015,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.679,
+        "gradeExcessM": 0.028,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 662865620,
+      "name": "Percurso Pedestre do Peixe e da Cegonha",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -33900.95,
+        -78860.49
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0.012,
+        "clearanceM": 5.517,
+        "gradeExcessM": 3.04,
+        "buriedM": 0.33
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.265,
+        "gradeExcessM": 0.197,
+        "buriedM": 0,
+        "probes": 90,
+        "unsupported": 0,
+        "contactMaxM": 0.073
+      }
+    },
+    {
+      "zone": 0,
+      "id": 663315547,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        46332.3,
+        221789.27
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.009,
+        "gradeExcessM": 3.477,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.068,
+        "gradeExcessM": 0.181,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 669761080,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        16114.96,
+        -198188.56
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.022,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 72,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 670714325,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        33044.67,
+        -250922.3
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.021,
+        "gradeExcessM": 3.368,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.521,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 66,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 674665809,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        60876.57,
+        -256958.96
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.086,
+        "gradeExcessM": 2.124,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.873,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 138,
+        "unsupported": 0,
+        "contactMaxM": 0.003
+      }
+    },
+    {
+      "zone": 0,
+      "id": 680464295,
+      "name": "Passeio das Tágides",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -83319.95,
+        -100028.79
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.016,
+        "gradeExcessM": 3.849,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.516,
+        "gradeExcessM": 0.191,
+        "buriedM": 0,
+        "probes": 258,
+        "unsupported": 0,
+        "contactMaxM": 0.115
+      }
+    },
+    {
+      "zone": 0,
+      "id": 712691710,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        103498.8,
+        210673.45
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 745050039,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        73030.39,
+        -60736.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.029,
+        "gradeExcessM": 3.654,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.535,
+        "gradeExcessM": 0.194,
+        "buriedM": 0,
+        "probes": 198,
+        "unsupported": 0,
+        "contactMaxM": 0.03
+      }
+    },
+    {
+      "zone": 0,
+      "id": 764639785,
+      "name": "Rua de Júlio Brandão",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -34198.56,
+        186375.59
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.128,
+        "gradeExcessM": 1.771,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.92,
+        "gradeExcessM": 0.189,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 839774722,
+      "name": "Ponte do Albardão",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        39733.17,
+        -134241.24
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.21,
+        "gradeExcessM": 1.06,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.214,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 876334193,
+      "name": "CM 1029",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        12361.18,
+        -178013.52
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.031,
+        "gradeExcessM": 3.605,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.726,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 383,
+        "unsupported": 0,
+        "contactMaxM": 0.004
+      }
+    },
+    {
+      "zone": 0,
+      "id": 881592453,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        49656.64,
+        225875.37
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.049,
+        "gradeExcessM": 3.562,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.53,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 892005254,
+      "name": "CM 1060",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        58256.91,
+        236067.47
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.031,
+        "gradeExcessM": 2.954,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.528,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 936311068,
+      "name": "Ecovia Internacional do Tâmega e Corgo",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        54425.21,
+        228036.37
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.183,
+        "gradeExcessM": 4.754,
+        "buriedM": 0.338
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.92,
+        "gradeExcessM": 0.192,
+        "buriedM": 0,
+        "probes": 126,
+        "unsupported": 0,
+        "contactMaxM": 0.021
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1003658960,
+      "name": "Ponte Medieval de Alvoco das Várzeas",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        25236.63,
+        70242.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.443,
+        "gradeExcessM": 2.381,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.493,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1009704334,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -25368.6,
+        59670.45
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 0.525,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.27,
+        "gradeExcessM": 0.197,
+        "buriedM": 0,
+        "probes": 144,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1063184238,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Retain existing span clearance",
+      "location": [
+        -25381.04,
+        59679.26
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.988,
+        "gradeExcessM": 0.915,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.988,
+        "gradeExcessM": 0.915,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1065910687,
+      "name": "Passadiço do rio Tinto",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -36106.34,
+        167122.86
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.005,
+        "gradeExcessM": 4.027,
+        "buriedM": 0.987
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.507,
+        "gradeExcessM": 0.185,
+        "buriedM": 0,
+        "probes": 126,
+        "unsupported": 0,
+        "contactMaxM": 0.045
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1066864483,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -12623.39,
+        18278.03
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.166,
+        "gradeExcessM": 1.91,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.202,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1123669972,
+      "name": "EN 3-3",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -53958.21,
+        -58174.77
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.049,
+        "gradeExcessM": 2.846,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.554,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1190823246,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        67970.7,
+        -144070.37
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.057,
+        "gradeExcessM": 0.38,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.057,
+        "gradeExcessM": 0.38,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1224542505,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Another graded bridge or ramp shares the approach",
+      "location": [
+        -42993.77,
+        164100.03
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.004,
+        "gradeExcessM": 3.736,
+        "buriedM": 1.05
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.004,
+        "gradeExcessM": 3.736,
+        "buriedM": 1.05
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1224542619,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -42204.08,
+        164100.75
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 7.812,
+        "gradeExcessM": 4.341,
+        "buriedM": 0.493
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.302,
+        "gradeExcessM": 0.19,
+        "buriedM": 0,
+        "probes": 249,
+        "unsupported": 0,
+        "contactMaxM": 0.007
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1224542624,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -41638.47,
+        163861.96
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 8.39,
+        "gradeExcessM": 3.962,
+        "buriedM": 0.328
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 6.209,
+        "gradeExcessM": 0.173,
+        "buriedM": 0,
+        "probes": 204,
+        "unsupported": 0,
+        "contactMaxM": 0.008
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1224542631,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -41402.26,
+        163813.14
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 2.231,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 102,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1227834535,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        38639.23,
+        154319.62
+      ],
+      "before": {
+        "stepM": 4.993,
+        "dryEndM": 0,
+        "clearanceM": 5.006,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.006,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1254242758,
+      "name": "IP 3;EN 2",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -8133.37,
+        72225.88
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.005,
+        "gradeExcessM": 0.311,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.891,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1303536386,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        50935.49,
+        -328.45
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.98,
+        "gradeExcessM": 0.125,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.98,
+        "gradeExcessM": 0.125,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1379202349,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -23799.43,
+        -7421.44
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.02,
+        "gradeExcessM": 3.404,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.507,
+        "gradeExcessM": 0.181,
+        "buriedM": 0,
+        "probes": 60,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1426413046,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -24860.85,
+        215385.05
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.167,
+        "gradeExcessM": 1.428,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.54,
+        "gradeExcessM": 0.199,
+        "buriedM": 0,
+        "probes": 48,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1427719036,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        11616.13,
+        -20877.09
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 6.75,
+        "gradeExcessM": 4.122,
+        "buriedM": 0.315
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 8.023,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 168,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1495460292,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -48503.59,
+        -283422.48
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.027,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.524,
+        "gradeExcessM": 0.183,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1495489343,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -27451.87,
+        214004.26
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 1.099,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.033,
+        "gradeExcessM": 1.099,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1495489352,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": false,
+      "reason": "Insufficient reach before the next junction",
+      "location": [
+        -27455.6,
+        214001.3
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.988,
+        "gradeExcessM": 0.977,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 4.988,
+        "gradeExcessM": 0.977,
+        "buriedM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1499389811,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        50837.9,
+        -163.53
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.06,
+        "gradeExcessM": 3.808,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.547,
+        "gradeExcessM": 0.001,
+        "buriedM": 0,
+        "probes": 84,
+        "unsupported": 0,
+        "contactMaxM": 0.003
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1514031546,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        96639.16,
+        193178.05
+      ],
+      "before": {
+        "stepM": 4.997,
+        "dryEndM": 0,
+        "clearanceM": 5.015,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.588,
+        "gradeExcessM": 0.187,
+        "buriedM": 0,
+        "probes": 78,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1524942253,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -12466.94,
+        66465.08
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.588,
+        "gradeExcessM": 1.787,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 5.547,
+        "gradeExcessM": 0.199,
+        "buriedM": 0,
+        "probes": 54,
+        "unsupported": 0,
+        "contactMaxM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1565032016,
+      "name": "",
+      "cause": "water-floor",
+      "repaired": true,
+      "location": [
+        -55556.66,
+        215455.54
+      ],
+      "before": {
+        "stepM": 5,
+        "dryEndM": 0,
+        "clearanceM": 5.055,
+        "gradeExcessM": 4.753,
+        "buriedM": 0.497
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 4.573,
+        "gradeExcessM": 0.199,
+        "buriedM": 0,
+        "probes": 198,
+        "unsupported": 0,
+        "contactMaxM": 0.012
+      }
+    },
+    {
+      "zone": 1,
+      "id": 1556844089,
+      "name": "",
+      "cause": "paired-span",
+      "repaired": true,
+      "location": [
+        -5603.37,
+        -22747.34
+      ],
+      "before": {
+        "stepM": 0.76,
+        "dryEndM": 0,
+        "clearanceM": 13.435,
+        "gradeExcessM": 0,
+        "buriedM": 0
+      },
+      "after": {
+        "stepM": 0,
+        "dryEndM": 0,
+        "clearanceM": 13.741,
+        "gradeExcessM": 0,
+        "buriedM": 0,
+        "probes": 138,
+        "unsupported": 0,
+        "contactMaxM": 0.001
+      }
+    }
+  ],
+  "oppositeEnds": [
+    {
+      "zone": 0,
+      "id": 18502957,
+      "e": -48655.41,
+      "n": -283373.42,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 18502954,
+      "e": -48646.22,
+      "n": -283348.88,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 407381071,
+      "e": -50703.44,
+      "n": 186965.5,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 33055144,
+      "e": 31865.66,
+      "n": -68467.35,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 587562645,
+      "e": -33723.36,
+      "n": -79097.35,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1046436073,
+      "e": -5428.95,
+      "n": -23937.82,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 792519424,
+      "e": -33629.75,
+      "n": -272960.81,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 792521904,
+      "e": -34130.62,
+      "n": -272939.12,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 736584029,
+      "e": -84390.41,
+      "n": -96158.01,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1533259423,
+      "e": -84412.04,
+      "n": -96283.28,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 285191081,
+      "e": -52982.77,
+      "n": 99277.6,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 57932011,
+      "e": -52825.72,
+      "n": 99221.7,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1312476147,
+      "e": -21105.81,
+      "n": 56171.38,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 64106241,
+      "e": -51539.14,
+      "n": 206565.81,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 406507871,
+      "e": -57856.87,
+      "n": 245765.99,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 88574751,
+      "e": 31747.83,
+      "n": -243176.38,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 808480727,
+      "e": 37234.39,
+      "n": -237964.53,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 93731954,
+      "e": 118426.33,
+      "n": 237883.46,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 220135005,
+      "e": -2225.14,
+      "n": 79399.29,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 129319438,
+      "e": 2094.92,
+      "n": 81467.32,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1422813829,
+      "e": 3992.44,
+      "n": 83371.56,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 97385139,
+      "e": -8142.76,
+      "n": 73421.47,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 97385126,
+      "e": -8137.33,
+      "n": 73420.31,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1125671696,
+      "e": -8117.91,
+      "n": 72191.78,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1375645849,
+      "e": -39608.27,
+      "n": -45249.83,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 97907010,
+      "e": -44911.33,
+      "n": -48540.2,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 98423023,
+      "e": 53527.99,
+      "n": -159435.99,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1480626821,
+      "e": -97182.31,
+      "n": -106876.36,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1480626822,
+      "e": -97186.65,
+      "n": -106881.26,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 99354680,
+      "e": 61006.08,
+      "n": -139530.33,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 100126724,
+      "e": 68324.3,
+      "n": -117027.04,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 100819457,
+      "e": 55186.58,
+      "n": -173512.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 100819482,
+      "e": 50646.81,
+      "n": -176886.53,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 881102526,
+      "e": 41788.86,
+      "n": -66318.53,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 101590787,
+      "e": 3093.96,
+      "n": 14844.73,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 101582816,
+      "e": 2957.53,
+      "n": 14876.97,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 175502637,
+      "e": -54099.65,
+      "n": 206706.73,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 111385639,
+      "e": -20937.29,
+      "n": 262362.59,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 810598247,
+      "e": 39452.1,
+      "n": -231397.25,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 810598248,
+      "e": 39855.41,
+      "n": -226961.63,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 114423173,
+      "e": 13651.67,
+      "n": -219408.86,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 119407512,
+      "e": 25114.52,
+      "n": -3479.25,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 533557454,
+      "e": -26053.44,
+      "n": 60862.19,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1432365919,
+      "e": 68116.59,
+      "n": 96313.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 120839886,
+      "e": 69031.97,
+      "n": 95034.63,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1149177265,
+      "e": 78255.24,
+      "n": 204459.76,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1148929802,
+      "e": 77844.36,
+      "n": 204988.86,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 126799121,
+      "e": 80997.81,
+      "n": 193667.84,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 119970269,
+      "e": 37887,
+      "n": 164839.38,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 127205365,
+      "e": 37796.58,
+      "n": 164744.92,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1567174442,
+      "e": 4627.75,
+      "n": 158256,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 846792771,
+      "e": 29862.39,
+      "n": 160383.72,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1232641568,
+      "e": -33206.98,
+      "n": 102555.98,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 128595141,
+      "e": -49068.88,
+      "n": 53166.57,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 625351444,
+      "e": -21944.71,
+      "n": 220586.82,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 291141922,
+      "e": -23906.49,
+      "n": -7501.16,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 135191600,
+      "e": -23619.09,
+      "n": -7340.54,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 290887898,
+      "e": -23644.64,
+      "n": -7343.76,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 95600129,
+      "e": -23908.17,
+      "n": -7491.27,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 277167077,
+      "e": -18646.92,
+      "n": 197540.03,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 47486718,
+      "e": 5728.68,
+      "n": 120471.51,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 147261217,
+      "e": 14075.07,
+      "n": -177063.93,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 151417636,
+      "e": -50922.14,
+      "n": -90864.36,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 151467663,
+      "e": -2785.28,
+      "n": -142183.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1170970704,
+      "e": -39437.28,
+      "n": 114195.29,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1170970702,
+      "e": -39533.01,
+      "n": 114032.78,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1049264788,
+      "e": -52474.52,
+      "n": -121778.79,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1163065289,
+      "e": -52300.24,
+      "n": -121983.21,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 154300560,
+      "e": -28794.25,
+      "n": -21258.63,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 682964888,
+      "e": 29713.86,
+      "n": 46198.57,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 97673945,
+      "e": -50223.89,
+      "n": -63131.22,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 162865233,
+      "e": -48224.69,
+      "n": -58360.15,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 178409052,
+      "e": 79370.43,
+      "n": 217406.29,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 218845043,
+      "e": 81459.15,
+      "n": 216860.26,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 162943615,
+      "e": -44058.44,
+      "n": -80864.24,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 162943614,
+      "e": -43616.03,
+      "n": -77916.71,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 167322413,
+      "e": -23622.52,
+      "n": 241150.14,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1224542504,
+      "e": -42993.77,
+      "n": 164100.03,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 146813854,
+      "e": -20895.59,
+      "n": 54757.76,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 126833681,
+      "e": -68505.43,
+      "n": 24024.99,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 176012230,
+      "e": -45260.08,
+      "n": 56662.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 707352022,
+      "e": 2064.38,
+      "n": 55136.6,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 179635476,
+      "e": 1965.79,
+      "n": 55037.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 182566709,
+      "e": 44278.73,
+      "n": -16430.89,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1084409362,
+      "e": -23856.88,
+      "n": 242202.38,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 185658680,
+      "e": -17733.21,
+      "n": 201508.44,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 185658682,
+      "e": -17673.18,
+      "n": 201374,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 199925466,
+      "e": -537.75,
+      "n": 5789.42,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 906884229,
+      "e": -6025.15,
+      "n": 119263.2,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1466281836,
+      "e": -6698.08,
+      "n": 120062.8,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 24816816,
+      "e": -34658.82,
+      "n": -281020.51,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 135530914,
+      "e": -19020.02,
+      "n": 194483.15,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 304322646,
+      "e": -27560.35,
+      "n": 187243.24,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 522502744,
+      "e": -75911.76,
+      "n": -107095.98,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 452080801,
+      "e": 101936.53,
+      "n": 115698.73,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 306702495,
+      "e": 103406.88,
+      "n": 110783.54,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 405239071,
+      "e": -43832.84,
+      "n": -118561.24,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 318097590,
+      "e": 575.84,
+      "n": 9350.64,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 318097594,
+      "e": 472.46,
+      "n": 6403.1,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 339973858,
+      "e": 46912.15,
+      "n": 129563.42,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 776792256,
+      "e": 111754.22,
+      "n": 153898.88,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 686492319,
+      "e": -17229.37,
+      "n": 225720.2,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 128384700,
+      "e": -46227.42,
+      "n": 104362.34,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 354199690,
+      "e": -46615.62,
+      "n": 104512.25,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 128384707,
+      "e": -46623.77,
+      "n": 104499.28,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 354199694,
+      "e": -46237.46,
+      "n": 104342.09,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1132437910,
+      "e": 84589.67,
+      "n": 66103.68,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 377693967,
+      "e": 15716.86,
+      "n": -200801.68,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 164462358,
+      "e": -48353.13,
+      "n": -283731.14,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 406854750,
+      "e": -48271.04,
+      "n": -283561.71,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 439905312,
+      "e": 35422.38,
+      "n": 49217.05,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 743257220,
+      "e": 1378.61,
+      "n": -59286.45,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 440988241,
+      "e": 6666.63,
+      "n": -51183.05,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 776648424,
+      "e": -58872.14,
+      "n": 8128.06,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 524530253,
+      "e": 6060.39,
+      "n": -110792.89,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1130289647,
+      "e": -26051.89,
+      "n": 60858.18,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 4718596,
+      "e": -32323.96,
+      "n": -79611.95,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 549926272,
+      "e": -33388.54,
+      "n": -79315.44,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 178760807,
+      "e": 52068.23,
+      "n": 81794.72,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 602144539,
+      "e": 1136.23,
+      "n": -149718.48,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 602144611,
+      "e": 1539.85,
+      "n": -150022.57,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 654019215,
+      "e": 38749.31,
+      "n": -221948.12,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 33284837,
+      "e": -18721.05,
+      "n": -74460.78,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 658561913,
+      "e": -20168.77,
+      "n": -70963.53,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 399128017,
+      "e": -34041.6,
+      "n": -78887.25,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1419286749,
+      "e": 46252.61,
+      "n": 221808.55,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1419286748,
+      "e": 46337.48,
+      "n": 221789.63,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 669761115,
+      "e": 15866.93,
+      "n": -198268.03,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 669761083,
+      "e": 15939.28,
+      "n": -197929.32,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1137719415,
+      "e": 32949.07,
+      "n": -250857.96,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1137719416,
+      "e": 33170.49,
+      "n": -252036.91,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 78407473,
+      "e": 61109.31,
+      "n": -256818.22,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 440548706,
+      "e": -83359.65,
+      "n": -99737.7,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 98558190,
+      "e": -83242.84,
+      "n": -100510.89,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1152500620,
+      "e": 72820.43,
+      "n": -60531.8,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1152500619,
+      "e": 73101.84,
+      "n": -60732.82,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 749087591,
+      "e": -33984.31,
+      "n": 186419.93,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1100635121,
+      "e": 12328.29,
+      "n": -177935.2,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1100635120,
+      "e": 12557.43,
+      "n": -178382.31,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 860729318,
+      "e": 49746.49,
+      "n": 225862.63,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 662360726,
+      "e": 49312.8,
+      "n": 225606.8,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 123047352,
+      "e": 57474.65,
+      "n": 234835.9,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 936311067,
+      "e": 54544.05,
+      "n": 228332.81,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 933077279,
+      "e": 52342.93,
+      "n": 227498.78,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1063184239,
+      "e": -25388.86,
+      "n": 59642.11,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1063184237,
+      "e": -25244.86,
+      "n": 59834.54,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 717956059,
+      "e": -36165.11,
+      "n": 167015.3,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1066864482,
+      "e": -12613.34,
+      "n": 18277.51,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1416541322,
+      "e": -54041.5,
+      "n": -58174.29,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1123669971,
+      "e": -53505.57,
+      "n": -58257.73,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1224542637,
+      "e": -42894.83,
+      "n": 164143.64,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1224542623,
+      "e": -41638.47,
+      "n": 163861.96,
+      "deltaM": 0.65,
+      "tiedBy": 1224542624,
+      "stepM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1224542623,
+      "e": -42204.08,
+      "n": 164100.75,
+      "deltaM": 1.566,
+      "tiedBy": 1224542619,
+      "stepM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1224542630,
+      "e": -41444.44,
+      "n": 163816.3,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1227834536,
+      "e": 38605.26,
+      "n": 154321.77,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1379202352,
+      "e": -23710.78,
+      "n": -7382.31,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1379202348,
+      "e": -23807.01,
+      "n": -7424.84,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1426413047,
+      "e": -24847.84,
+      "n": 215383.15,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 182567249,
+      "e": 11681.23,
+      "n": -21164.42,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1427719040,
+      "e": 11588.32,
+      "n": -20747.62,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1499389810,
+      "e": 50809.85,
+      "n": -141.75,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 83809642,
+      "e": 50918.07,
+      "n": -410.17,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 1514031545,
+      "e": 96644.95,
+      "n": 193180.92,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 388347222,
+      "e": -12436.23,
+      "n": 66457.77,
+      "deltaM": 0
+    },
+    {
+      "zone": 0,
+      "id": 439703415,
+      "e": -55550.37,
+      "n": 215509.69,
+      "deltaM": 0
+    }
+  ],
+  "saoPedro": {
+    "way": 667227505,
+    "datum": 144.5,
+    "water": 134.41,
+    "clearanceAboveWaterM": 10.09,
+    "contact": {
+      "tested": 54,
+      "unsupported": 0,
+      "max": {
+        "m": 0.0000030517578011313162,
+        "h": 144.5500030517578,
+        "key": "0/65/-342",
+        "e": 33465.523231724364,
+        "n": -174948.04231439746,
+        "expected": 144.55
+      },
+      "holes": [],
+      "offsets": []
+    }
+  }
+}

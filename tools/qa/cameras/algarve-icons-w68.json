@@ -1,0 +1,93 @@
+[
+ {
+  "name": "k-peniche-fort",
+  "lat": 39.35172143461433,
+  "lon": -9.377199878505701,
+  "yaw": 0.7853981633974484,
+  "pitch": -0.3,
+  "time": 16,
+  "eye": 80,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-piedade-arches",
+  "lat": 37.0787884873443,
+  "lon": -8.668761399227021,
+  "yaw": 0.5235987755982988,
+  "pitch": -0.08,
+  "time": 16,
+  "eye": 20,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-benagil-algar",
+  "lat": 37.085562702120015,
+  "lon": -8.425,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": -0.05,
+  "time": 16,
+  "eye": 15,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-evora-templo",
+  "lat": 38.572362345447075,
+  "lon": -7.90765719293016,
+  "yaw": -0.3490658503988658,
+  "pitch": 0.12,
+  "time": 16,
+  "eye": 1.7,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-mafra-palacio",
+  "lat": 38.9369,
+  "lon": -9.32989562001584,
+  "yaw": -1.5707963267948963,
+  "pitch": -0.03,
+  "time": 16,
+  "eye": 30,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-fatima-basilica",
+  "lat": 39.62905591088753,
+  "lon": -8.6725,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": -0.02,
+  "time": 16,
+  "eye": 20,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-odeceixe-cliff",
+  "lat": 37.440889659044224,
+  "lon": -8.800967432463803,
+  "yaw": -0.34906585039886584,
+  "pitch": -0.15,
+  "time": 16,
+  "eye": 40,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ }
+]

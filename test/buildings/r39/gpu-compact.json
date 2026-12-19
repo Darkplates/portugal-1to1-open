@@ -1,0 +1,47 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 60,
+      "frames": 120,
+      "p50": 0.0728,
+      "p95": 0.154
+    },
+    "candidate": {
+      "draws": 60,
+      "frames": 120,
+      "p50": 0.0767,
+      "p95": 0.2488
+    },
+    "deltaP95": 0.0948
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 79,
+      "frames": 120,
+      "p50": 0.0942,
+      "p95": 0.1174
+    },
+    "candidate": {
+      "draws": 79,
+      "frames": 120,
+      "p50": 0.101,
+      "p95": 0.117
+    },
+    "deltaP95": -0.0004
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 75,
+      "frames": 120,
+      "p50": 0.1314,
+      "p95": 0.1504
+    },
+    "candidate": {
+      "draws": 75,
+      "frames": 120,
+      "p50": 0.1324,
+      "p95": 0.1479
+    },
+    "deltaP95": -0.0025
+  }
+}

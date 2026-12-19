@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172725">
+  <title>Portugal 1:1</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/client/engine/hud.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="viewport" aria-label="Portugal 1:1 world"></main>
+  <div id="player-labels" aria-hidden="true"></div>
+  <div class="overlay">
+    <header class="location">
+      <div class="brand">Portugal <span>1:1</span></div>
+      <div id="place-name" class="location-name">Praça Luís de Camões</div>
+      <div id="coordinates" class="coordinates">38.71070° N · 9.14320° W</div>
+    </header>
+    <div class="actions">
+      <button id="open-search" type="button" class="search-trigger" aria-haspopup="dialog">Find a place <kbd>T</kbd></button>
+      <button id="open-settings" type="button" class="search-trigger" aria-haspopup="dialog">Settings <kbd>Esc</kbd></button>
+      <div class="clock">
+        <div class="clock-head">
+          <label for="time-of-day">Local time</label>
+          <output id="local-time" for="time-of-day"></output>
+        </div>
+        <input id="time-of-day" type="range" min="0" max="1439" aria-label="Time of day">
+        <input id="sky-date" type="date" aria-label="Date">
+      </div>
+    </div>
+    <div id="boot-state" class="boot-state" role="status">Loading world…</div>
+    <aside id="debug" class="debug" hidden>
+      <div class="debug-head"><strong>Tile stream</strong><kbd>F3</kbd></div>
+      <div id="stats"></div>
+      <pre id="frame-stats"></pre>
+      <div class="levels"><span>L0</span><span>L1</span><span>L2</span><span>L3</span></div>
+    </aside>
+    <button id="open-map" class="map-trigger" type="button" aria-haspopup="dialog" aria-label="Open map (M)">
+      <canvas id="mini-map" aria-hidden="true"></canvas>
+      <span>Map <kbd>M</kbd></span>
+    </button>
+    <div class="bottom">
+      <div class="movement">
+        <div><span id="mode">Walk</span> <kbd>F</kbd></div>
+        <div id="speed">0.0 km/h</div>
+      </div>
+      <div class="controls"><kbd>W A S D</kbd> Move <span>·</span> Click to look <span>·</span> <kbd>F3</kbd> Tiles</div>
+      <div class="credits">© OpenStreetMap contributors (ODbL) · Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA.</div>
+    </div>
+  </div>
+  <dialog id="search" aria-labelledby="search-title">
+    <form method="dialog" class="search-head">
+      <h1 id="search-title">Find a place</h1>
+      <button type="submit" class="close" aria-label="Close search">×</button>
+    </form>
+    <input id="place-query" type="search" placeholder="Search cities, towns and landmarks" aria-label="Place name" autocomplete="off">
+    <div id="search-status" role="status"></div>
+    <ul id="search-results"></ul>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <form method="dialog" class="search-head">
+      <h1 id="settings-title">Settings</h1>
+      <button type="submit" class="close" aria-label="Close settings">×</button>
+    </form>
+    <form class="settings-grid">
+      <label>Quality
+        <select name="quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+      </label>
+      <label>Render scale (%)
+        <input name="renderScale" type="number" min="50" max="150" step="5">
+      </label>
+      <label>Vertical field of view (°)
+        <input name="fov" type="number" min="45" max="100">
+      </label>
+      <label>Date
+        <input name="day" type="date">
+      </label>
+      <label>Local time
+        <input name="time" type="time">
+      </label>
+      <label>Time scale
+        <select name="timeScale">
+          <option value="0">Paused</option>
+          <option value="1">Real time</option>
+          <option value="60">60×</option>
+          <option value="300">300×</option>
+          <option value="600">600×</option>
+        </select>
+      </label>
+      <label data-weather hidden>Weather
+        <select name="weather"></select>
+      </label>
+      <fieldset data-audio hidden>
+        <legend>Audio</legend>
+        <label>Volume <input name="volume" type="range" min="0" max="100"></label>
+        <label class="inline"><input name="muted" type="checkbox"> Mute</label>
+      </fieldset>
+    </form>
+    <details>
+      <summary>Controls</summary>
+      <dl class="controls-list">
+        <dt><kbd>W A S D</kbd></dt><dd>Move or drive</dd>
+        <dt><kbd>Shift</kbd></dt><dd>Sprint</dd>
+        <dt><kbd>F</kbd></dt><dd>Cycle walk, drive and fly</dd>
+        <dt><kbd>Space</kbd> <kbd>C</kbd></dt><dd>Climb or descend in flight</dd>
+        <dt>Scroll wheel</dt><dd>Change flight speed</dd>
+        <dt><kbd>T</kbd></dt><dd>Find a place</dd>
+        <dt><kbd>M</kbd></dt><dd>Open map</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Open settings</dd>
+        <dt><kbd>F3</kbd></dt><dd>Show performance and tile boundaries</dd>
+        <dt><kbd>V</kbd></dt><dd>Toggle shoulder camera</dd>
+        <dt><kbd>B</kbd></dt><dd>Open character creator</dd>
+        <dt><kbd>G</kbd></dt><dd>Wave</dd>
+        <dt><kbd>H</kbd></dt><dd>Point</dd>
+      </dl>
+    </details>
+    <details>
+      <summary>Data credits</summary>
+      <ul id="source-credits"></ul>
+    </details>
+  </dialog>
+  <dialog id="map" aria-labelledby="map-title">
+    <form method="dialog" class="search-head">
+      <h1 id="map-title">Map</h1>
+      <button type="submit" class="close" aria-label="Close map">×</button>
+    </form>
+    <div class="map-toolbar">
+      <select id="map-zone" aria-label="Region"></select>
+      <button id="map-center" type="button">My location</button>
+      <button id="map-in" type="button" aria-label="Zoom in">+</button>
+      <button id="map-out" type="button" aria-label="Zoom out">−</button>
+      <span class="map-scale"><span id="map-scale"></span></span>
+    </div>
+    <canvas id="full-map" tabindex="0" aria-label="Terrain map. Use the arrow keys to pan and Enter to teleport to the centre."></canvas>
+    <p class="map-help">Drag to pan · Scroll to zoom · Click to travel</p>
+  </dialog>
+  <script type="module" src="/client/main.js"></script>
+</body>
+</html>

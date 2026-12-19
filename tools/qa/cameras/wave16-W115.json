@@ -1,0 +1,9 @@
+[
+  {"name":"fanal-horizon","lat":32.815,"lon":-17.144,"h":1250,"yaw":0,"pitch":-0.43,"time":13,"mode":"fly","wait":30},
+  {"name":"cape-st-vincent","lat":37.0232864,"lon":-8.9956054,"h":95,"yaw":2.0348,"pitch":-0.2461,"time":13,"mode":"fly","wait":30},
+  {"name":"cabo-girao-horizon","lat":32.650,"lon":-17.005,"h":600,"yaw":3.14159265,"pitch":-0.19,"time":13,"mode":"fly","wait":30},
+  {"name":"sea-level-horizon","lat":37.020,"lon":-9.012,"h":2,"yaw":1.57079633,"pitch":0,"time":13,"mode":"fly","wait":30},
+  {"name":"cabo-espichel","lat":38.415,"lon":-9.2222,"h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"mode":"fly","wait":30},
+  {"name":"arrabida-shallows","lat":38.4722,"lon":-8.9796,"h":76,"yaw":0,"pitch":-0.17,"time":13,"mode":"fly","wait":30},
+  {"name":"alqueva","lat":38.25,"lon":-7.45,"h":240,"yaw":3.09,"pitch":-0.51,"time":13,"mode":"fly","wait":30}
+]

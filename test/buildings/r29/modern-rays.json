@@ -1,0 +1,38 @@
+[
+  {
+    "name": "amadora-20m",
+    "owner": 813667487,
+    "distance": 20,
+    "materialWord": 54
+  },
+  {
+    "name": "amadora-50m",
+    "owner": 813667487,
+    "distance": 50,
+    "materialWord": 54
+  },
+  {
+    "name": "amadora-80m",
+    "owner": 813667487,
+    "distance": 80,
+    "materialWord": 54
+  },
+  {
+    "name": "reboleira-20m",
+    "owner": 813435272,
+    "distance": 20,
+    "materialWord": 59
+  },
+  {
+    "name": "reboleira-50m",
+    "owner": 813435272,
+    "distance": 50,
+    "materialWord": 59
+  },
+  {
+    "name": "reboleira-80m",
+    "owner": 813435272,
+    "distance": 80,
+    "materialWord": 59
+  }
+]

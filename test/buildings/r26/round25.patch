@@ -1,0 +1,699 @@
+diff --git a/build.js b/build.js
+index b6f4276..dae55c9 100644
+--- a/build.js
++++ b/build.js
+@@ -48,6 +48,7 @@ import { schistVillageFinish, schistVillagesNearTile, VILLAGE_SLATE_COLORS } fro
+ import { renderSettlementBuildings } from './settlement-vernacular.js';
+ import { townRoads, townRoof } from './town-roofs.js';
+ import { exteriorRunClear, hearthWall, insideRoof, stoneStairSite, terraceFixture, wallPoint } from './vernacular-details.js';
++import { emitFacadeRelief, facadeReliefContext, planFacadeRelief } from './facade-relief.js';
+ 
+ const SKIP = BF.LANDMARK | BF.OUTLINE_HAS_PARTS | BF.UNDERGROUND;
+ const DEFAULT_ROOF = 0xaaa49a;
+@@ -518,7 +519,7 @@ function wallQuad(mesh, a, b, bottom, ha, hb, ground, nx, nz, ua, ub) {
+ }
+ 
+ function walls(mesh, ring, bottom, top, ground, finish, sampleGround, groundAccess = false, preferredEdges, priority, arcadeAt,
+-  openFront, wallInset) {
++  openFront, wallInset, relief) {
+   let leftGrade = 32768, rightGrade = 32768;
+   let depthBias = false, wallBits = 0;
+   const terreiro = openFront?.[0]?.kind === 'terreiro';
+@@ -589,6 +590,17 @@ function walls(mesh, ring, bottom, top, ground, finish, sampleGround, groundAcce
+           else aAppearance.array[j * 4 + 3] |= word;
+         }
+       }
++      if (relief && groundAccess && !depthBias && !inset && ua === 0 && Math.abs(width-length) < .001 &&
++          !(wallBits & PORTO_WALL.arcade)) {
++        const wall = { a:left, b:right, length, ground, bottom:wallBase-ground, ha:ha-ground,hb:hb-ground,
++          nx,nz,leftGrade:(leftGrade-32768)*.01,rightGrade:(rightGrade-32768)*.01,wallBits };
++        const plan = planFacadeRelief(a[5]?.finish ?? finish,wall,relief);
++        if (plan) {
++          const before = mesh.indexCount;
++          emitFacadeRelief(mesh,start,wall,plan);
++          relief.triangles += (mesh.indexCount-before)/3;
++        }
++      }
+     }
+     else if (mesh.lightMetres) mesh.farFacadeVertices(start, finish, a[4] ?? length, ua, ub);
+     else mesh.colorVertices(start, finish);
+@@ -1719,6 +1731,7 @@ export function buildBuildings(tile, opts = {}) {
+   const north = northFabric(environment, opts, buildings);
+   const inland = inlandTownContext(environment, opts, mapped.length);
+   const rows = regionalFacadeRows(tile, mapped, { ...opts, detail });
++  const facadeRelief = facadeReliefContext(tile,opts,mapped,detail);
+   const exteriorAccess = new WeakSet();
+   // Trás-os-Montes uses the opening-aware pass with its own cell allowance.
+   environment.stairSite = (ring,b,f,g) => exteriorAccess.has(b) || transmontanoStairs(b,g)
+@@ -1831,7 +1844,8 @@ export function buildBuildings(tile, opts = {}) {
+     const terrace=geometry.penthouse ? top-finish.floor : undefined;
+     const wallStart = shell.count;
+     walls(shell, wallOutline, wallBottom, geometry.penthouse ? terrace+.94 : eave, ground, finish, gradeAt, groundBearing, preferredEdges, priority, arcadeAt,
+-      open?.length ? open : undefined, wallInset);
++      open?.length ? open : undefined, wallInset, !open?.length && !geometry.penthouse && !placement
++        ? facadeRelief?.get(source.ring) : undefined);
+     const wallEnd = shell.count;
+     if (groundBearing && !open?.length && shell.attrs && building.levels === 2 &&
+         (regionalHome?.rural || transmontanoStairs(building,geometry)))
+@@ -2008,22 +2022,24 @@ export function buildBuildings(tile, opts = {}) {
+     }
+   }
+ 
+-  // Pay for the four inset walls and lid from the existing detail allowance.
+-  // An extra storey shell must not grow the budget for unrelated fittings.
++  // Keep the new shell relief and the inset storey from growing the
++  // existing allowances for roof fittings and projected house details.
++  const reliefTriangles = facadeRelief ? [...facadeRelief.values()].reduce((sum,wall)=>sum+wall.triangles,0) : 0;
++  const stepTriangles = 10*(stepLimit-stepSlots);
+   const baseTriangles = (houses || periods) && [...meshes.values()].reduce((s,m)=>s+m.indexCount/3,0)
+-    - 10*(stepLimit-stepSlots);
+-  modern?.emit(meshes, group, face, box, houses?.district, 10*(stepLimit-stepSlots));
++    - stepTriangles - reliefTriangles;
++  modern?.emit(meshes, group, face, box, houses?.district, stepTriangles, reliefTriangles);
+   utility?.emit(meshes, group, face, box);
+   village?.emit(meshes, baseTriangles, face, box);
+   north?.emit(meshes, baseTriangles, box);
+-  houses?.emit(meshes, baseTriangles, face, box, environment.emitStair, ledge, piercedStack);
++  houses?.emit(meshes, baseTriangles, face, box, environment.emitStair, ledge, piercedStack, reliefTriangles);
+   periods?.emit(meshes, baseTriangles, face, box, ledge, pitchedRoofExtra);
+   large?.emit(baseTriangles || 0,box);
+   islands?.emit(baseTriangles || 0,box);
+   // Spend the inland stairs' own allowance after existing batches have
+   // allocated their cornices, porches and roof fixtures.
+   let stairAllowance = inlandStairs.length ? Math.floor(
+-    [...meshes.values()].reduce((sum,m)=>sum+m.indexCount/3,0)*.05) : 0;
++    ([...meshes.values()].reduce((sum,m)=>sum+m.indexCount/3,0)-reliefTriangles)*.05) : 0;
+   for (const {building,geometry,roof,house} of inlandStairs) {
+     if (house?.exteriorAccess || exteriorAccess.has(building)) continue;
+     const stair = inland.stair(building,geometry,stairAllowance);
+@@ -2035,7 +2051,7 @@ export function buildBuildings(tile, opts = {}) {
+     opts.onGeometry?.(building,roof.key,firstIndex,roof.indexCount);
+   }
+   if (northernDetails.length) {
+-    const triangles = [...meshes.values()].reduce((sum,m)=>sum+m.indexCount/3,0);
++    const triangles = [...meshes.values()].reduce((sum,m)=>sum+m.indexCount/3,0)-reliefTriangles;
+     let spare = Math.floor(triangles*(opts.quality === 'high' ? .034 : .017));
+     northernDetails.sort((a,b)=>Number(b.plan.rural)-Number(a.plan.rural) ||
+       Number(b.plan.solar)-Number(a.plan.solar) || a.building.id-b.building.id);
+diff --git a/facade-relief.js b/facade-relief.js
+new file mode 100644
+index 0000000..4b63ee4
+--- /dev/null
++++ b/facade-relief.js
+@@ -0,0 +1,230 @@
++import { ARCH, BF, MAT, STYLE } from '../../shared/enums.js';
++import { ANGRA_CANTARIA_FINISH, TOWN_BAY_FINISH, balconyType, windowType } from './appearance.js';
++import { PORCH } from './house-details.js';
++import { PERIOD_FRONT } from './period-fronts.js';
++import { PARTY_WALL_SHIFT, PORTO_BALCONY, PORTO_WALL, portoBayCount } from './porto.js';
++import { MIN_TWO_TOWN_BAYS } from './town-roofs.js';
++
++// The profile index occupies the low 14 bits. Front and back retain the
++// existing profile and room grid. Only the returns and mouldings are solid.
++export const RELIEF_SOLID = 32768;
++export const RELIEF_BACK = 16384;
++export const MAX_RELIEF_TRIANGLES = 2200;
++export const MAX_RELIEF_VERTICES = 4400;
++const trianglesPerBuilding = 110;
++const eligible = new Set([ARCH.GENERIC, ARCH.POMBALINE_BLOCK, ARCH.ART_DECO_APARTMENT,
++  ARCH.HISTORIC_TOWNHOUSE, ARCH.TERRACED_HOUSE, ARCH.DETACHED_HOUSE, ARCH.RURAL_HOUSE, ARCH.MODERN_APARTMENT]);
++const protectedFlags = BF.PART | BF.LANDMARK | BF.OUTLINE_HAS_PARTS | BF.UNDERGROUND;
++const heavy = new Set([STYLE.PORTO_HISTORIC, STYLE.LISBOA_BAIXA_CHIADO, STYLE.MINHO_GRANITE,
++  STYLE.BEIRA_GRANITE, STYLE.TRAS_OS_MONTES, STYLE.EVORA_HISTORIC]);
++const light = new Set([STYLE.LISBOA_AVENIDAS, STYLE.LISBOA_MODERN, STYLE.PORTO_MODERN, STYLE.SUBURBAN_GENERIC]);
++
++export function facadeReliefDimensions(style, arch) {
++  if (heavy.has(style)) return { reveal:.35, cornice:.55 };
++  if (light.has(style) || arch === ARCH.MODERN_APARTMENT) return { reveal:.12, cornice:.25 };
++  if (style === STYLE.ALGARVE || style === STYLE.ALENTEJO_WHITE) return { reveal:.19, cornice:.31 };
++  return { reveal:.25, cornice:.41 };
++}
++
++export function facadeReliefContext(tile, opts, buildings, detail) {
++  if (detail !== 2 || (tile.level ?? 0) !== 0 || opts.quality === 'low' || opts.facadeRelief === false) return;
++  const centre = opts.detailCenter;
++  const radius = opts.detailRadius ?? 150;
++  const candidates = [];
++  for (const b of buildings) {
++    if (!(b.ring?.length >= 6) || !eligible.has(b.facadeArchetype ?? b.archetype) || b.flags & protectedFlags ||
++        b.structureKind || b.landmark || b.userData?.synthetic || b.minHeight > .02 || b.material === MAT.GLASS) continue;
++    let distance = 0;
++    if (centre) {
++      distance = Infinity;
++      for (let i=0; i<b.ring.length; i+=2)
++        distance = Math.min(distance, Math.hypot(b.ring[i]-centre[0], b.ring[i+1]-centre[1]));
++    }
++    if (distance <= radius) candidates.push({ b, distance });
++  }
++  candidates.sort((a,b) => a.distance-b.distance || (a.b.id ?? 0)-(b.b.id ?? 0) || a.b.seed-b.b.seed);
++  const scale = opts.quality === 'medium' ? .5 : 1;
++  const count = Math.floor(scale * Math.min(MAX_RELIEF_TRIANGLES, MAX_RELIEF_VERTICES/2) / trianglesPerBuilding);
++  return new Map(candidates.slice(0,count).map(({b}) => [b.ring,{ centre, remaining:trianglesPerBuilding, triangles:0 }]));
++}
++
++const fract = v => v - Math.floor(v);
++const float = Math.fround;
++
++// Same float hash as night-windows.js. Narrow the cuts slightly so the
++// original shader remains responsible for the frame around the reveal.
++function hash(x, y) {
++  let a = fract(float(float(x) * float(.1031)));
++  let b = fract(float(float(y) * float(.1031)));
++  const dot = float(float(float(a * float(b+33.33)) + float(b * float(a+33.33))) + float(a * float(a+33.33)));
++  a = float(a + dot);
++  b = float(b + dot);
++  return fract(float(float(a+b) * a));
++}
++
++function wallOpenings(f, length, bottom, ceiling, leftGrade, rightGrade) {
++  const prop = f.profile;
++  const seed = f.seed;
++  const count = f.porto ? portoBayCount(length) : Math.max(1, Math.round(length / Math.max(f.bay,1)));
++  const width = length / count;
++  const entrance = Math.min(count-1, Math.floor(count * (.34+.32*seed)));
++  const shopShare = (prop.groundFloors.find(([kind]) => kind === 'shopfront')?.[1] ?? 0) / 100;
++  const irregular = prop.bays.rhythm === 'irregular';
++  const boxes = [];
++  for (let row=0; row<=5; row++) {
++    const floorH = row === 0 ? f.ground : f.floor;
++    const floor = row === 0 ? 0 : f.ground + (row-1)*floorH;
++    if (floor + .66 > ceiling) break;
++    for (let column=0; column<count; column++) {
++      const random = hash(float(float(column+float(seed*31))+float(length)),float(row+float(seed*71)));
++      const offset = irregular ? (hash(column,float(seed*39))-.5)*.15 : 0;
++      const centre = (column+.5-offset)*width;
++      const pavement = (leftGrade + (rightGrade-leftGrade) * (column+.5-offset)/count);
++      const threshold = pavement + .035;
++      const headroom = Math.min(f.ground,f.roofline)-threshold-.12;
++      const shop = row === 0 && headroom > 1.45 && Boolean(f.flags & BF.HAS_SHOPS) &&
++        (column === entrance || random < .40+.53*shopShare);
++      const door = row === 0 && !shop && column === entrance && headroom > 1.45;
++      // Shop bays close to a hash threshold can differ by one float ulp
++      // across GPUs. Keep those, and curved openings, in the shader.
++      if (row === 0 && f.flags & BF.HAS_SHOPS && column !== entrance &&
++          Math.abs(random - (.40 + .53*shopShare)) < .018) continue;
++      const kind = shop ? 'shop' : door ? 'door' : 'window';
++      if (f.porto && (shop || door) && seed > .47 || kind === 'window' && windowType(prop.window.type) === 1) continue;
++      let halfW = prop.window.width*.5, halfH = prop.window.height*.5, centreH = .55;
++      if (f.porto && row > 0) {
++        const short = row > 1 && seed >= .45 && floor >= f.roofline - f.floor*1.18;
++        const sill = short ? .23 : PORTO_BALCONY.sill;
++        halfH = .5*((short ? .77 : .84+.06*seed)-sill);
++        centreH = sill+halfH;
++        halfW *= .88+.23*seed+.12*random;
++      }
++      if (row > 0 && f.balcony && balconyType(prop.balcony.type) === 4) continue;
++      let low = floor+(centreH-halfH)*floorH, high = floor+(centreH+halfH)*floorH;
++      if (shop || door) {
++        low = threshold;
++        high = low + Math.min(headroom,shop ? 2.40+shopShare*.70 :
++          (/tall|portal/.test(prop.door) ? 2.38 : 1.99) + .22*seed);
++        halfW = shop ? .34+.06*shopShare : Math.min(.24,(.43+.14*seed)/width);
++      }
++      const x0 = centre - halfW*width + .019, x1 = centre+halfW*width-.019;
++      const z0 = Math.max(low+.018,bottom+.025,pavement+.023), z1 = high-.018;
++      if (x1-x0 < .36 || z1-z0 < .45 || z1 > ceiling-.22 || x0 < .07 || x1 > length-.07) continue;
++      boxes.push({ x0,x1,z0,z1,kind });
++    }
++  }
++  return boxes;
++}
++
++function orthogonalPieces(length, bottom, ha, hb, openings) {
++  const pieces = [];
++  const horizontal = [...new Set(openings.flatMap(({z0,z1}) => [z0,z1]))].sort((a,b)=>a-b);
++  let z = bottom;
++  for (const top of horizontal) {
++    const cuts = openings.filter(o => o.z0 < top && o.z1 >= top).sort((a,b)=>a.x0-b.x0);
++    let x = 0;
++    for (const cut of cuts) {
++      if (cut.x0 > x+.001) pieces.push([x,cut.x0,z,top,top]);
++      x = Math.max(x,cut.x1);
++    }
++    if (length > x+.001) pieces.push([x,length,z,top,top]);
++    z = top;
++  }
++  pieces.push([0,length,z,ha,hb]);
++  return pieces;
++}
++
++export function planFacadeRelief(f, wall, budget) {
++  const { a, b, length, bottom, ha, hb, nx, nz, leftGrade, rightGrade, wallBits } = wall;
++  if (!budget || budget.remaining < 10 || f.key !== 'bld.facade' || f.utility || f.modern ||
++      length < 2.3 || length > 32 || Math.min(ha,hb)-bottom < 2.5) return;
++  const { centre } = budget;
++  if (centre && (centre[0]-(a[0]+b[0])*.5)*nx - (centre[1]-(a[1]+b[1])*.5)*nz < .2) return;
++  if (f.porto && (!(wallBits & PORTO_WALL.frontage) || wallBits >> PARTY_WALL_SHIFT)) return;
++  const { reveal, cornice } = facadeReliefDimensions(f.style,f.arch);
++  const complex = f.variant || f.coastalTown || f.fabric || f.schist || f.town ||
++    f.profile.decoration.some(type => type === 'island-town-cantaria' || type === 'minho-town' || type === 'dry-stone-schist') ||
++    f.appearance[1] & (ANGRA_CANTARIA_FINISH | PORCH | PERIOD_FRONT) ||
++    (f.appearance[1] & TOWN_BAY_FINISH) && length >= MIN_TWO_TOWN_BAYS;
++  const windows = complex ? [] : wallOpenings(f,length,bottom,Math.min(ha,hb),leftGrade,rightGrade);
++  const openings = [];
++  let panels = [], used = 10;
++  for (const opening of windows) {
++    const trial = [...openings,opening];
++    const next = orthogonalPieces(length,bottom,ha,hb,trial);
++    const cost = 10 + next.length*2 + trial.reduce((sum,o) => sum + (o.kind==='window' ? 26 : 18),0);
++    if (cost > budget.remaining-8 || trial.some((o,i) => i<trial.length-1 &&
++        o.x0<opening.x1 && o.x1>opening.x0 && o.z0<opening.z1 && o.z1>opening.z0)) continue;
++    openings.push(opening);
++    panels = next;
++    used = cost;
++  }
++  // Follow the pavement with a low socle. Keep its continuous course off
++  // any recessed ground door or shop, and keep the new eave below the roof.
++  const groundOpening = openings.find(o => o.kind !== 'window' && o.z0 < f.ground);
++  const plinth = budget.remaining >= used+8 && Math.min(ha,hb)-Math.max(leftGrade,rightGrade) > 1.25
++    ? Math.max(.035,Math.min(length*.30, (groundOpening?.x0 ?? length*.30)-.065)) : 0;
++  if (plinth) used += 8;
++  budget.remaining -= used;
++  return { openings,panels,plinth,reveal,cornice };
++}
++
++export function emitFacadeRelief(mesh, source, wall, plan) {
++  const { a,b,length,bottom,ha,hb,nx,nz,leftGrade,rightGrade, ground } = wall;
++  const { openings,panels,plinth,reveal,cornice } = plan;
++  const u = (b[0]-a[0])/length, v = (b[1]-a[1])/length;
++  const point = (s,h,d=0) => [s,h,d];
++  const quad = (vertices, kind=0) => {
++    const world = vertices.map(([s,h,d])=>[a[0]+u*s+nx*d,ground+h,-a[1]-v*s+nz*d]);
++    const [p,q,r] = world;
++    const x=q.map((value,i)=>value-p[i]),y=r.map((value,i)=>value-p[i]);
++    const n=[x[1]*y[2]-x[2]*y[1],x[2]*y[0]-x[0]*y[2],x[0]*y[1]-x[1]*y[0]];
++    const span = Math.hypot(...n);
++    if (span < 1e-8) return;
++    const start = mesh.count;
++    mesh.reserve(4,6);
++    for (const [i,[s,h]] of vertices.entries()) {
++      const [x,y,z] = world[i];
++      mesh.vertex(x,-z,y,n[0]/span,n[1]/span,n[2]/span,s,h);
++      for (const {array,itemSize} of Object.values(mesh.attrs))
++        array.copyWithin((start+i)*itemSize,source*itemSize,(source+1)*itemSize);
++      mesh.attrs.aAppearance.array[(start+i)*4] |= kind;
++    }
++    mesh.tri(start,start+1,start+2);
++    mesh.tri(start,start+2,start+3);
++  };
++  function cap(lo,hi,lowL,lowR,highL,highR,d,caps=true) {
++    const a=point(lo,lowL), b=point(hi,lowR), c=point(hi,highR), e=point(lo,highL);
++    const j=point(lo,lowL,d), k=point(hi,lowR,d), l=point(hi,highR,d), m=point(lo,highL,d);
++    quad([j,k,l,m],RELIEF_SOLID);
++    quad([a,j,m,e],RELIEF_SOLID);
++    quad([k,b,c,l],RELIEF_SOLID);
++    quad([a,b,k,j],RELIEF_SOLID);
++    if (caps) quad([m,l,c,e],RELIEF_SOLID);
++  }
++  if (openings.length) {
++    // Drop the original wall triangles but leave their metadata as the
++    // template for the new wall, reveals and glazed back.
++    mesh.indexCount -= 6;
++    for (const [lo,hi,z,topL,topR] of panels) quad([point(lo,z),point(hi,z),point(hi,topR),point(lo,topL)]);
++  }
++  for (const {x0:l,x1:r,z0:b,z1:t,kind} of openings) {
++    const d = -reveal;
++    const a=point(l,b), f=point(r,b), c=point(r,t), e=point(l,t);
++    const j=point(l,b,d), k=point(r,b,d), n=point(r,t,d), m=point(l,t,d);
++    quad([j,k,n,m],RELIEF_BACK);
++    quad([a,j,m,e],RELIEF_SOLID);
++    quad([k,f,c,n],RELIEF_SOLID);
++    quad([a,f,k,j],RELIEF_SOLID);
++    quad([m,n,c,e],RELIEF_SOLID);
++    cap(l-.065,r+.065,t,t,t+.095,t+.095,.085,false);
++    if (kind === 'window') cap(l-.065,r+.065,b-.095,b-.095,b-.015,b-.015,.13,false);
++  }
++  const seat = Math.min(ha,hb)-.045;
++  cap(.035,length-.035,seat-.16,seat-.16,seat,seat,cornice);
++  if (plinth > .36) {
++    const g0 = Math.max(bottom,leftGrade-.06);
++    const g1 = Math.max(bottom,leftGrade+(rightGrade-leftGrade)*plinth/length-.06);
++    cap(.035,plinth,g0,g1,g0+.26,g1+.26,.075,false);
++  }
++}
+diff --git a/facade-surfaces.js b/facade-surfaces.js
+new file mode 100644
+index 0000000..6688a80
+--- /dev/null
++++ b/facade-surfaces.js
+@@ -0,0 +1,181 @@
++import { ARCH, BF, MAT, STYLE } from '../../shared/enums.js';
++
++// Field mottling, damp, runoff and deposits. Fresh limewash puts most of
++// its variation near the ground, while humid stone and lime age higher up.
++export const facadeWeatherProfiles = Object.freeze({
++  [STYLE.LISBOA_ALFAMA_MOURARIA]: [.25,.24,.31,.16],
++  [STYLE.PORTO_HISTORIC]: [.23,.28,.32,.18],
++  [STYLE.LISBOA_BAIXA_CHIADO]: [.16,.16,.20,.14],
++  [STYLE.LISBOA_AVENIDAS]: [.075,.09,.11,.08],
++  [STYLE.LISBOA_MODERN]: [.075,.10,.10,.08],
++  [STYLE.PORTO_MODERN]: [.092,.12,.15,.10],
++  [STYLE.ALENTEJO_WHITE]: [.059,.20,.10,.13],
++  [STYLE.EVORA_HISTORIC]: [.078,.19,.12,.13],
++  [STYLE.ALGARVE]: [.082,.16,.14,.12],
++  [STYLE.MADEIRA]: [.17,.23,.24,.15],
++  [STYLE.AZORES]: [.18,.27,.25,.16],
++});
++const fallback = [.143,.17,.18,.115];
++const glslVector = values => `vec4(${values.map(v => v.toFixed(3)).join(',')})`;
++const columnSalt = 0x9e3779b1, floorSalt = 0x85ebca77, widthSalt = 0xc2b2ae3d;
++
++export function facadeBayState(seed, column, floor, width) {
++  let state = seed ^ Math.imul(column+1,columnSalt) ^ Math.imul(floor+1,floorSalt) ^
++    Math.imul(Math.round(width*10),widthSalt);
++  state = Math.imul(state ^ state >>> 16,0x85ebca6b);
++  state = Math.imul(state ^ state >>> 13,0xc2b2ae35);
++  state ^= state >>> 16;
++  return { kind:(state & 65535)/65536, variation:(state >>> 16)/65536 };
++}
++
++export const facadeSurfacesGLSL = {
++  functions: `
++uniform float uBldWeather;
++uniform float uBldOccupants;
++
++vec2 bldFacadeBayState(float seed, float column, float storey, float width) {
++  uint state = uint(seed * 65536.0) ^ (uint(column+1.0)*${columnSalt}u) ^
++    (uint(storey+1.0)*${floorSalt}u) ^ (uint(floor(width*10.0+.5))*${widthSalt}u);
++  state = (state ^ (state >> 16u)) * 0x85ebca6bu;
++  state = (state ^ (state >> 13u)) * 0xc2b2ae35u;
++  state ^= state >> 16u;
++  return vec2(float(state & 65535u),float(state >> 16u)) / 65536.0;
++}
++
++vec4 bldWeatherProfile(int style) {
++  ${Object.entries(facadeWeatherProfiles).map(([style, values]) =>
++    `if (style == ${style}) return ${glslVector(values)};`).join('\n  ')}
++  return ${glslVector(fallback)};
++}
++
++float bldSurfaceNoise(vec2 p) {
++  vec2 cell = floor(p);
++  vec2 f = fract(p);
++  f = f * f * (3.0 - 2.0 * f);
++  return mix(mix(bldHash(cell), bldHash(cell + vec2(1.,0.)), f.x),
++    mix(bldHash(cell + vec2(0.,1.)), bldHash(cell + vec2(1.,1.)), f.x), f.y);
++}
++
++float bldSurfaceFade(vec2 footprint) {
++  float viewDepth = 1.0 / max(gl_FragCoord.w, 0.00001);
++  return (1.0 - smoothstep(25.0, 115.0, viewDepth)) *
++    (1.0 - smoothstep(.16, .69, max(footprint.x, footprint.y)));
++}
++
++float bldDressedStone(vec2 p, vec2 size, vec2 footprint, float seed) {
++  float course = p.y / size.y;
++  course += .13 * sin(course * 1.77 + seed * 17.0);
++  float row = floor(course);
++  float courseSeed = bldHash(vec2(row, seed * 31.0));
++  float along = p.x / (size.x * mix(.76, 1.26, courseSeed)) + courseSeed;
++  float number = floor(along);
++  along += .12 * sin(along * 2.35 + courseSeed * 19.0);
++  float joint = max(bldFineRepeat(course, .049, footprint.y / size.y, .28),
++    bldFineRepeat(along, .043, footprint.x / size.x, .28));
++  float slab = mix(.76, 1.03, bldHash(vec2(number, row + seed * 23.0)));
++  float face = bldSurfaceNoise(p * vec2(4.0,6.0) + seed * 23.0);
++  return mix(slab * mix(.88,1.08,face), .67, joint);
++}
++
++vec3 bldWeatherPaint(vec3 paint, vec2 p, float pavement, float roofline,
++    float groundH, float floorH, float seed, vec4 climate) {
++  vec2 salt = vec2(seed * 43.0, seed * 59.0);
++  float broad = bldSurfaceNoise(p * vec2(.37,.45) + salt);
++  float blotch = bldSurfaceNoise(p * vec2(.83,1.27) + salt.yx);
++  float repaintPatch = bldSurfaceNoise(p * vec2(.22,.31) + salt.yx);
++  float storey = max(0.0, 1.0 + (p.y-groundH) / max(.3,floorH));
++  float repaint = bldSurfaceNoise(vec2(seed * 83.0, storey)) - .5;
++  float field = .68 * (broad-.5) + .42 * (blotch-.5) +
++    .44 * repaint + .27 * (seed-.5) + .24 * smoothstep(.67,.81,repaintPatch);
++  float waterline = mix(.30, 1.20, bldSurfaceNoise(vec2(p.x * 1.1 + salt.x, salt.y)));
++  float damp = 1.0 - smoothstep(waterline * .28, waterline, pavement);
++  float dirt = (1.0 - smoothstep(.25, min(2.4,groundH), pavement)) * (.34+.66*blotch);
++  float belowEave = roofline - p.y;
++  float streak = smoothstep(.52,.84,bldSurfaceNoise(vec2(p.x * 4.2 + salt.x,
++    p.y * .37 + salt.y)));
++  float eaveDrip = step(0.0,belowEave) * (1.0 - smoothstep(.08,1.48,belowEave)) * streak;
++  float deposit = climate.y * damp * (.61+.39*broad) + climate.w * dirt;
++  return paint * (1.0 + climate.x * field - climate.z * eaveDrip * .49 -
++    deposit * vec3(1.0,.95,.82));
++}
++`,
++  settings: `
++  float surfaceWeather = 0.0;
++  #ifndef BLD_CURTAIN
++    bool weatherable = material == ${MAT.PLASTER} || material == ${MAT.CONCRETE} ||
++      material == ${MAT.GRANITE} || material == ${MAT.LIMESTONE} ||
++      material == ${MAT.STONE} || material == ${MAT.BASALT} || material == ${MAT.BRICK};
++    if (weatherable && (flags & ${BF.LANDMARK}) == 0) surfaceWeather = uBldWeather * bldSurfaceFade(footprint);
++  #endif
++  vec4 climate = bldWeatherProfile(style);
++  if (arch == ${ARCH.MODERN_APARTMENT} || arch == ${ARCH.CONTEMPORARY}) climate *= vec4(.66,.65,.59,.63);
++`,
++  wall: `
++  if (surfaceWeather > .001) {
++    vec3 aged = bldWeatherPaint(paint, vBldMetres, abovePavement, roofline, groundH, storeyH, seed, climate);
++    paint = mix(paint, aged, surfaceWeather * (wantsAtlas || rowCeramic ? .25 : 1.0));
++  }
++`,
++  opening: `
++  if (surfaceWeather > .001 && (!shop && !entry || roofline - v < .6)) {
++    float down = (-center.y-halfSize.y) * baySize.y;
++    float stainWidth = .064 + .092 * randomness;
++    float path = abs(center.x) * width - halfSize.x * width * .81;
++    float drip = bldLine(path, stainWidth, footprint.x) * step(.015,down) *
++      (1.0 - smoothstep(.15,.83,down)) * (1.0-casing);
++    float slabDrip = (1.0 - smoothstep(.10,.67,down)) * step(.07,down) * balcony *
++      bldLine(center.x * width, halfSize.x * width, footprint.x);
++    result.color *= 1.0 - surfaceWeather * climate.z * (drip * .50 + slabDrip * .25);
++  }
++`,
++  occupants: `
++  #ifndef BLD_CURTAIN
++    if (uBldOccupants > .001 && row > .5 && !entry && !shop &&
++        arch == ${ARCH.MODERN_APARTMENT} && (flags & ${BF.HISTORIC | BF.LANDMARK}) == 0) {
++      float resolve = uBldOccupants * bldSurfaceFade(footprint) * clearance * (1.0-uNight);
++      if (resolve > .001) {
++        vec2 state = bldFacadeBayState(vBldIdentity.z,column,row,wallWidth);
++        float tone = state.y;
++        if (state.x < .32 && !infilled) {
++          float blind = bldLess(halfSize.y * mix(-.72,.86,tone),center.y,px.y) * aperture;
++          float slats = bldFineRepeat(v/.077,.11,footprint.y/.077,.33);
++          vec3 shade = mix(vec3(.33,.31,.26),vec3(.69,.66,.57),tone);
++          result.color = mix(result.color,shade*(1.-.24*slats),blind*resolve*.87);
++        } else if (state.x < .43 && !infilled) {
++          float louvers = bldFineRepeat(v/.064,.17,footprint.y/.064,.31);
++          float stile = bldLine(center.x,.017,px.x);
++          vec3 panels = mix(vec3(.107,.145,.12),vec3(.49,.43,.33),tone) *
++            (1.-.25*max(stile,louvers));
++          result.color = mix(result.color,panels,aperture*resolve*.91);
++        } else if (state.x < .57) {
++          vec2 meter = center*baySize;
++          vec2 unit = meter+vec2((tone-.5)*width*.36, halfSize.y*baySize.y+.31);
++          float casingAC = bldBox(unit,vec2(.31,.17),footprint);
++          float shadowAC = bldBox(unit-vec2(.029,-.035),vec2(.337,.20),footprint);
++          float grilleAC = bldBox(unit+vec2(.062,0.),vec2(.168,.103),footprint);
++          float vents = bldFineRepeat(unit.y/.047,.18,footprint.y/.047,.29);
++          vec3 housing = mix(vec3(.66,.65,.59),vec3(.32,.33,.31),grilleAC*(.74+.26*vents));
++          result.color *= 1.-.23*shadowAC*resolve*(1.-casingAC)*(1.-aperture);
++          result.color = mix(result.color,housing,casingAC*resolve*(1.-aperture));
++        } else if (state.x < .70 && !infilled && !metro && (loggia || hasBalcony > .5)) {
++          vec2 cloth = vec2((fract(bay)-.5)*width,(story-.36)*baySize.y);
++          float cord = bldBox(cloth+vec2(0.,-.13),vec2(width*.37,.012),footprint);
++          float sheet = bldBox(cloth-vec2((tone-.55)*width*.55,-.098),
++            vec2(min(.30,width*.15),.215+.08*tone),footprint);
++          float shirt = bldBox(cloth-vec2((.38-tone)*width*.54,.008),
++            vec2(min(.15,width*.10),.12),footprint) * step(.39,tone);
++          vec3 linen = mix(vec3(.84,.80,.71),vec3(.36,.52,.65),tone);
++          result.color = mix(result.color,vec3(.21,.22,.21),cord*resolve);
++          result.color = mix(result.color,linen,max(sheet,shirt)*resolve);
++        } else if (state.x > .87 && (loggia || enclosure > .5 || hasBalcony > .5)) {
++          float panels = bldFineRepeat((center.x+halfSize.x)/max(.08,halfSize.x*.69),.044,px.x,.30);
++          float kick = 1.-bldLess(-halfSize.y+.17*halfSize.y,center.y,px.y);
++          vec3 glass = mix(vec3(.065,.14,.16),vec3(.23,.35,.37),tone);
++          result.color = mix(result.color,mix(glass,vec3(.63,.65,.60),max(panels,kick)),
++            aperture*resolve*.74);
++        }
++      }
++    }
++  #endif
++`,
++};
+diff --git a/house-details.js b/house-details.js
+index 7c06e90..377651a 100644
+--- a/house-details.js
++++ b/house-details.js
+@@ -160,9 +160,9 @@ export function houseBatch(env, opts) {
+       plans.push(plan);
+       return plan;
+     },
+-    emit(meshes,base,face,box,stair,ledge,pierced) {
++    emit(meshes,base,face,box,stair,ledge,pierced,facadeRelief = 0) {
+       if (!plans.length) return;
+-      const total = [...meshes.values()].reduce((s,m)=>s+m.indexCount/3,0);
++      const total = [...meshes.values()].reduce((s,m)=>s+m.indexCount/3,0) - facadeRelief;
+       // Subtract both previous batches, including any modern details
+       // already merged into the roof. Small isolated tiles fit one house.
+       const historicMinho = env.centres.some(c=>c.style === STYLE.MINHO_GRANITE);
+diff --git a/materials.js b/materials.js
+index b60f0a7..8197654 100644
+--- a/materials.js
++++ b/materials.js
+@@ -34,6 +34,8 @@ import { slopeVertex, slopePaint } from './roof-flight.js';
+ import { periodGLSL } from './period-fronts.js';
+ import { northGLSL } from './north-fabric.js';
+ import { regionalGLSL } from './regional-finish.js';
++import { facadeSurfacesGLSL } from './facade-surfaces.js';
++import { RELIEF_BACK, RELIEF_SOLID } from './facade-relief.js';
+ import { houseGLSL, houseOpeningGLSL } from './house-details.js';
+ import { modernFacadeGLSL } from './modern-frontage.js';
+ import { utilityFacadeGLSL, utilityRoofGLSL, utilityVertexGLSL } from './utility-archetypes.js';
+@@ -82,6 +84,7 @@ ${facadeVaryings}
+ ${buildingHashGLSL}
+ ${nightWindowsGLSL}
+ ${patternFilterGLSL}
++${facadeSurfacesGLSL.functions}
+ ${regionalGLSL.functions}
+ ${townSashGLSL}
+ ${schistSurfaceGLSL}
+@@ -293,7 +296,8 @@ BldSurface bldFacade() {
+   float wallWidth = max(0.01, vBldGrid.w);
+   float groundH = max(0.3, vBldGrid.y);
+   float roofline = vBldSurface.y;
+-  int profile = int(vBldAppearance.x + 0.5);
++  int profileWord = int(vBldAppearance.x + 0.5);
++  int profile = profileWord & ${RELIEF_BACK-1};
+   int finish = int(vBldAppearance.y + 0.5);
+   bool hotel = arch == ${ARCH.HOTEL};
+   bool food = !hotel && (finish & ${FOOD_VENUE_FINISH}) != 0;
+@@ -396,6 +400,7 @@ BldSurface bldFacade() {
+ 
+   int motifWord = metro ? metroWord & ~${METRO_BITS} : metroWord;
+   ${inlandTownGLSL.kind}
++  ${facadeSurfacesGLSL.settings}
+   bool masonry = material == ${MAT.GRANITE} || material == ${MAT.SCHIST} || material == ${MAT.LIMESTONE} ||
+     material == ${MAT.BASALT} || material == ${MAT.STONE} || material == ${MAT.BRICK};
+   if (material == ${MAT.SCHIST} && inland != 2) {
+@@ -405,7 +410,10 @@ BldSurface bldFacade() {
+   } else if (masonry) {
+     vec2 stoneSize = material == ${MAT.BRICK} ? vec2(0.27, 0.095) :
+       inland == 2 ? vec2(0.48, 0.16) : vec2(0.82, 0.36);
+-    paint *= bldBrick(vBldMetres, stoneSize, footprint);
++    float stoneFace = bldBrick(vBldMetres, stoneSize, footprint);
++    if (surfaceWeather > .001 && material != ${MAT.BRICK})
++      stoneFace = mix(stoneFace, bldDressedStone(vBldMetres,stoneSize,footprint,seed), surfaceWeather);
++    paint *= stoneFace;
+   } else if (material == ${MAT.METAL}) {
+     paint *= 1.09 - 0.29 * bldFineRepeat(u / 0.29 - 0.5, 0.185, footprint.x / 0.29, 0.32);
+   } else if (material == ${MAT.WOOD}) {
+@@ -432,7 +440,11 @@ BldSurface bldFacade() {
+     paint *= wash - 0.065 * max(0.0, streaks) * bldVisibility(footprint.x * 2.1);
+     paint *= 0.92 + 0.08 * smoothstep(0.01, 0.67, roofline - v);
+     float stoneBand = bldLess(v, groundH - 0.12, footprint.y) * (portoFront ? 0.94 : 0.38);
+-    paint = mix(paint, trim * bldBrick(vBldMetres, vec2(0.67, 0.35), footprint), stoneBand);
++    vec2 plinthStone = vec2(.67,.35);
++    float stoneFace = bldBrick(vBldMetres,plinthStone,footprint);
++    if (surfaceWeather > .001)
++      stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,plinthStone,footprint,seed),surfaceWeather);
++    paint = mix(paint, trim * stoneFace, stoneBand);
+   }
+   paint *= mix(0.80, 1.0, smoothstep(-0.15, 0.42, abovePavement));
+   if (street.x > 0.0) {
+@@ -538,11 +550,14 @@ BldSurface bldFacade() {
+   ${roofscapeGLSL.belt}
+   ${regionalRowGLSL.paint}
+   ${metroGLSL.weather}
++  ${facadeSurfacesGLSL.wall}
+   if (insetFloor && v >= roofline-storeyH) {
+     float cap = bldLine(v-roofline+storeyH-.853,.069,footprint.y);
+     return BldSurface(mix(trim,vec3(.132,.162,.178),cap),vec3(0.0),0.0);
+   }
+   result.color = paint;
++  if ((profileWord & ${RELIEF_SOLID}) != 0)
++    return BldSurface(mix(paint,trim,.44) * bldNightAlbedo(uNight),vec3(0.0),0.0);
+   // The gable field continues above the roofline without a painted extra
+   // storey. The periodic sash and sill grid ends at the measured eave.
+   if (regionalRow && v > roofline) return BldSurface(paint*bldNightAlbedo(uNight),vec3(0.0),0.0);
+@@ -823,7 +838,14 @@ BldSurface bldFacade() {
+   opening = mix(opening, slattedColor * 0.74, roller);
+   result.color = mix(result.color, opening, aperture);
+   vec3 jamb = trim * (0.35 + 0.18 * bldLess(center.x, 0.0, px.x));
+-  result.color = mix(result.color, jamb, max(0.0, aperture - inset) * depth);
++  float paintedReveal = max(0.0, aperture - inset) * depth;
++  if ((profileWord & ${RELIEF_BACK}) == 0) {
++    // The streamed wall keeps the same apertures and night mask. Carry a
++    // little more indirect shade at the head and the less lit side.
++    float head = bldLine(center.y-halfSize.y*.83,.051,px.y);
++    jamb *= 1.0 - surfaceWeather * (.36 * head + .21 * step(0.0,center.x));
++  }
++  result.color = mix(result.color, jamb, paintedReveal);
+ 
+   float balcony = hasBalcony * step(0.5, windowStyle.z) * (1.0 - step(3.5, windowStyle.z)) *
+     step(0.5, row) * step(islandTown ? 0.14 : 0.30, randomness);
+@@ -859,10 +881,12 @@ BldSurface bldFacade() {
+   result.color = mix(mix(result.color, alentejoTown ? sillStone : trim, slab),
+     woodenSacada ? vec3(0.11, 0.056, 0.034) :
+     islandTown || alentejoTown || minhoTown ? vec3(0.022, 0.022, 0.023) : frame * 0.18, rail);
++  ${facadeSurfacesGLSL.opening}
+   result.glazing = mix(aperture, min(aperture, inset), depth) * (1.0 - muntin) * (1.0 - grille) *
+     (1.0 - rail) * (1.0 - roller) * (entry ? 0.0 : 1.0);
+   ${villageGLSL.details}
+   ${metroGLSL.details}
++  ${facadeSurfacesGLSL.occupants}
+   if (shop) {
+     if (shopLight > 0.0 && result.glazing > 0.0) {
+       vec2 metres = (center + halfSize) * baySize;
+@@ -1189,6 +1213,8 @@ export function createBuildingMaterials(ctx) {
+   const atlas = createCeramicAtlas(ctx, three);
+   let minute, zone, hour = 17;
+   const uniforms = { ...atlas.uniforms, uBldProfiles: { value: profiles }, uBldAA,
++    uBldWeather: { value: ctx.settings?.buildingWeathering === false ? 0 : 1 },
++    uBldOccupants: { value: ctx.settings?.buildingOccupants === false ? 0 : 1 },
+     uNight: ctx.uniforms?.uNight ?? { value: 0 },
+     uBldHour: { get value() {
+       const instant = ctx.settings?.date?.getTime();
+diff --git a/modern-blocks.js b/modern-blocks.js
+index 90a6ff3..f570050 100644
+--- a/modern-blocks.js
++++ b/modern-blocks.js
+@@ -475,10 +475,10 @@ export function modernBatch(env, opts) {
+       geometry.modern.deck = deck;
+       plans.push(geometry.modern);
+     },
+-    emit(meshes, group, face, box, houseDistrict = false, spent = 0) {
++    emit(meshes, group, face, box, houseDistrict = false, spent = 0, facadeRelief = 0) {
+       if (!plans.length) return;
+       if (opts.roofFlight!==false) limitAccents(plans,meshes);
+-      const base = [...meshes.values()].reduce((n, m) => n + m.indexCount/3, 0) - spent;
++      const base = [...meshes.values()].reduce((n, m) => n + m.indexCount/3, 0) - spent - facadeRelief;
+       // The pitched-roof stream has the same attributes plus aRoofDetail.
+       // Use its untextured stack path when a fifth material would be needed.
+       const reuseRoof = polish && meshes.size >= 4 && meshes.has('bld.roof.tile') && !meshes.has('bld.detail');
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index 66cb78c..455452c 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -359,7 +359,8 @@ export const regionalRowGLSL = {
+   bool regionalRow = porto ? (metroWord & ${FAMILY_MASK}) == ${PORTO_ROW} : (wall & ${ROW_FINISH}) != 0;
+   bool rowGraniteCasing = !porto && (wall & ${ROW_GRANITE_CASING}) != 0;
+   bool rowMarbleCasing = regionalRow && !porto && (wall & ${ROW_MARBLE_CASING}) != 0;
+-  int rowWord = porto ? metroWord << ${TRIM_SHIFT} : wall;`,
++  int rowWord = porto ? metroWord << ${TRIM_SHIFT} : wall;
++  bool rowCeramic = regionalRow && ((rowWord >> ${KIND_SHIFT}) & 3) == ${azulejo};`,
+   paint: `
+   bool rowPaintedTrim = false;
+   float rowDressingBaseHeight = rowMarbleCasing ? .49 + seed * .12 : .46;
+@@ -389,7 +390,13 @@ export const regionalRowGLSL = {
+     vec3 field = vBldColor * (.96 + .08 * seed);
+     float wash = sin(1.47 * u + seed * 31.0) * sin(v * 2.69 - u * .43);
+     paint = field * (.982 + .036 * wash * bldVisibility(max(footprint.x, footprint.y)));
+-    if (rowKind == ${stone}) paint *= bldBrick(vBldMetres, vec2(.74,.355), footprint);
++    if (rowKind == ${stone}) {
++      vec2 size = vec2(.74,.355);
++      float stoneFace = bldBrick(vBldMetres,size,footprint);
++      if (surfaceWeather > .001)
++        stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,size,footprint,seed),surfaceWeather);
++      paint *= stoneFace;
++    }
+     if (rowKind == ${azulejo}) paint = bldAzulejo(field, vBldMetres, style, seed, footprint);
+     bool ashlar = (rowWord & ${ASHLAR_BASE}) != 0;
+     bool limeBarra = rowTrim >= ${LIME};

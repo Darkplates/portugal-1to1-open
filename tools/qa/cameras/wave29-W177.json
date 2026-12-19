@@ -1,0 +1,54 @@
+[
+  {
+    "name": "mertola-eye",
+    "lat": 37.640117,
+    "lon": -7.661697,
+    "h": 57.95272,
+    "yaw": 0.964,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "machico-eye",
+    "lat": 32.717388,
+    "lon": -16.765979,
+    "h": 7.91448,
+    "yaw": -0.601,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "alcoutim-eye",
+    "lat": 37.471274,
+    "lon": -7.471819,
+    "h": 17.04848,
+    "yaw": -1.361,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "linhares-da-beira-eye",
+    "lat": 40.54051,
+    "lon": -7.460631,
+    "h": 807.28767,
+    "yaw": -0.383,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {"name":"furnas-vitorias-eye","lat":37.75045121,"lon":-25.330746318,"eye":1.7,"clear":1,"clearMargin":1.7,"h":282.283,"yaw":-2.82575,"pitch":0.64425,"time":11,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"furnas-vitorias-aerial","lat":37.750195966,"lon":-25.331236529,"eye":62,"clear":1,"clearMargin":62,"h":350.843,"yaw":-1.48757,"pitch":-0.87087,"time":11,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"furnas-vitorias-across-lagoon","lat":37.754365371,"lon":-25.327035149,"h":283.63,"yaw":2.52167,"pitch":0.03229,"time":11,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-pacos-eye","lat":37.82262344,"lon":-25.520351862,"eye":1.7,"clear":1,"clearMargin":1.7,"h":23.306,"yaw":0.42537,"pitch":0.23763,"time":13,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-pacos-aerial","lat":37.822123939,"lon":-25.520345885,"eye":62,"clear":1,"clearMargin":62,"h":84.972,"yaw":0.17067,"pitch":-0.6333,"time":13,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-matriz-eye","lat":37.823407884,"lon":-25.519550937,"eye":1.7,"clear":1,"clearMargin":1.7,"h":29.135,"yaw":-1.39249,"pitch":0.44265,"time":15,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-matriz-aerial","lat":37.823302407,"lon":-25.51996546,"eye":62,"clear":1,"clearMargin":62,"h":88.491,"yaw":-1.30576,"pitch":-0.43695,"time":15,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-misericordia-eye","lat":37.822393248,"lon":-25.519632035,"eye":1.7,"clear":1,"clearMargin":1.7,"h":28.869,"yaw":-1.94233,"pitch":0.35172,"time":15,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ribeira-grande-misericordia-aerial","lat":37.822409604,"lon":-25.51996723,"eye":62,"clear":1,"clearMargin":62,"h":87.972,"yaw":-1.64006,"pitch":-0.83931,"time":15,"wait":32,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

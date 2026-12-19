@@ -1,0 +1,558 @@
+{
+ "materials": [
+  [
+   215,
+   1,
+   [
+    "  const shared = [VINE_SEASON, CROP_PIGMENTS, TERRAIN_DETAIL_GLSL, granite, 'else if (spacing > 0.0)', COVER_FILTER_GLSL];"
+   ]
+  ],
+  [
+   229,
+   0,
+   [
+    "    // Keep source lines and the protected cross-pass chunks intact. GLSL",
+    "    // permits a missing leading zero and compact numeric argument lists.",
+    "    .replace(/\\b0\\.(?=\\d)/g, '.').replace(/, +(?=[.0-9])/g, ',')",
+    "    .replace(/ +([*/]) +/g, '$1')"
+   ]
+  ],
+  [
+   318,
+   11,
+   [
+    "// Keep the seasonal field average without painting tree silhouettes onto the soil.",
+    "vec3 lsOrchardGround(vec3 soil, float kind, vec2 p, float h, float phase, float width, float cover, float broad) {"
+   ]
+  ],
+  [
+   348,
+   4,
+   [
+    "  soil = mix(soil, vec3(0.1912, 0.1170, 0.0595), lsCropRows(phase, width, 0.074) * 0.52);",
+    "  return mix(soil, leaf, cover * leaves * (0.53 + 0.43 * broad));"
+   ]
+  ],
+  [
+   448,
+   0,
+   [
+    "    if (kind == C_MONTADO) {",
+    "      // Broken cistus islands amid grazed pasture, independent of oak centres.",
+    "      float thicket = smoothstep(0.49, 0.78, lsNoise(p * 0.084 + broad) + (fine - 0.53) * 0.67);",
+    "      float twig = mix(lsNoise(p * 3.8), 0.5, smoothstep(0.06, 0.32, footprint));",
+    "      vec3 cistus = vec3(0.083, 0.134, 0.038) * (0.16 + twig * 1.53);",
+    "      cistus += smoothstep(0.84, 0.97, twig) * (1.0 - smoothstep(0.36, 0.49, lsSeason)) * 0.44;",
+    "      ground = mix(ground * (0.72 + broad * 0.61), cistus, thicket);",
+    "      bump += thicket * 0.32;",
+    "    }"
+   ]
+  ],
+  [
+   453,
+   0,
+   [
+    "      // Grazed and rested paddocks share a parcel phase across tile edges.",
+    "      if (biome == B_AZORES && lsGround.z < 710.0) {",
+    "        float cut = lsBand(dot(p, vec2(0.076, 0.119)) + 0.46 * broad + data.a,",
+    "                           footprint * 0.141, 0.18);",
+    "        ground *= mix(vec3(0.69, 0.91, 0.82), vec3(1.16, 1.12, 0.93), data.a) * (1.0 - 0.17 * cut);",
+    "      }"
+   ]
+  ],
+  [
+   470,
+   2,
+   [
+    "    // Evaporation cells bleach from the wetted rim inwards.",
+    "    vec2 edge = abs(fract(pond) - 0.5);",
+    "    float rim = smoothstep(0.34, 0.46, max(edge.x, edge.y) + 0.048 * fine);",
+    "    ground = mix(mix(brine * (0.71 + salinity * 0.57), vec3(0.86, 0.79, 0.66),",
+    "      rim * salinity), crust * (0.64 + fine), dyke);",
+    "    moisture = (0.69 - salinity * 0.43) * (1.0 - dyke);"
+   ]
+  ],
+  [
+   532,
+   1,
+   [
+    "    float planted = live * (0.72 + 0.27 * rows);"
+   ]
+  ],
+  [
+   534,
+   1,
+   [
+    "    vec3 paddy = mix(mud, vec3(0.061, 0.142, 0.105) * (0.54 + broad), flood);"
+   ]
+  ],
+  [
+   542,
+   2,
+   [
+    "    ground = mix(mix(bed, vec3(0.048, 0.071, 0.043), channel),",
+    "      dyke * (0.57 + fine + 0.32 * bank), bank * bank);",
+    "    moisture = flood * (1.0 - bank) * max(channel, 1.0 - planted) * (0.73 + 0.27 * fine);"
+   ]
+  ],
+  [
+   566,
+   0,
+   [
+    "    if (kind == C_EUCALYPTUS) {",
+    "      // A 4 m cleared strip halfway between two 7 m planting lines.",
+    "      float gap = lsBand((rowPhase - 0.5) / 12.0, rowWidth / 12.0, 0.024);",
+    "      ground = mix(ground * (1.47 - rows * 0.81), vec3(0.39, 0.245, 0.125)",
+    "        * (0.64 + broad - 0.35 * lsBand(rowPhase * 4.0, rowWidth * 4.0, 0.18)), gap);",
+    "    }"
+   ]
+  ],
+  [
+   596,
+   1,
+   []
+  ],
+  [
+   602,
+   2,
+   []
+  ],
+  [
+   606,
+   1,
+   [
+    "      ground = mix(soil * (1.0 - 0.12 * rows), canopy, 0.11 + 0.17 * broad + 0.09 * fine);",
+    "      if (citrus) ground *= mix(vec3(1.24, 0.94, 0.71), vec3(0.48, 0.71, 0.42), rows);"
+   ]
+  ],
+  [
+   610,
+   1,
+   [
+    "        soil = mix(soil, vec3(0.114, 0.169, 0.053), alley * (0.93 - 0.48 * dry));",
+    "        soil *= biome == B_ALENTEJO ? vec3(1.28, 0.89, 0.59) :",
+    "          (kind == C_TRELLIS ? vec3(0.65, 0.95, 0.49) : vec3(1.13, 1.09, 1.17));",
+    "        soil *= 1.0 - 0.46 * rows;"
+   ]
+  ],
+  [
+   616,
+   1,
+   [
+    "      ground = lsOrchardGround(soil, kind, p, lsGround.z, rowPhase, rowWidth, cover, broad);",
+    "    }",
+    "    // Barrocal dry orchards: pale limestone lip and shaded uphill joint.",
+    "    if (biome == B_ALGARVE && (kind == C_ALMOND || kind == C_CAROB || kind == C_OLIVE)) {",
+    "      float bench = smoothstep(0.003, 0.021, lsSlope);",
+    "      float course = terracePhase * 2.0 + broad * 0.23;",
+    "      float lip = lsBand(course, terraceWidth * 2.0, 0.042);",
+    "      float seam = lsBand(course - 0.108, terraceWidth * 2.0, 0.054);",
+    "      ground = mix(ground * (1.0 - 0.74 * seam * bench), vec3(0.62, 0.49, 0.31), lip * bench);",
+    "      bump += bench * (lip - seam) * 0.17;"
+   ]
+  ],
+  [
+   741,
+   1,
+   [
+    "        if (lsDetailCover.x == C_RICE || lsDetailCover.x == C_SALT) roughnessFactor = mix(roughnessFactor, 0.095, lsMoisture);"
+   ]
+  ],
+  [
+   802,
+   1,
+   [
+    "      if ((lsDetailCover.x == C_RICE || lsDetailCover.x == C_SALT) && lsMoisture > 0.0) {"
+   ]
+  ],
+  [
+   815,
+   1,
+   [
+    "          lsMoisture * (0.62 + fresnel * 0.37));"
+   ]
+  ],
+  [
+   1173,
+   0,
+   [
+    "        // Keep the fire lane open between planted stems. Narrow only the",
+    "        // transverse spread of plantation trees, leaving arboreta alone.",
+    "        if (m == M_EUCALYPTUS && k == C_EUCALYPTUS) transformed.z *= 0.64;"
+   ]
+  ],
+  [
+   1179,
+   1,
+   [
+    "          transformed.y += (block - 0.5) * 0.048;"
+   ]
+  ],
+  [
+   1326,
+   1,
+   [
+    "        if (abs(m - M_WALL_NEAR) < 0.001 || abs(m - M_WALL) < 0.001 ||",
+    "            abs(m - M_SCRUB) < 0.001 || abs(m - M_TRELLIS) < 0.001 || abs(m - M_EIRA) < 0.001 ||",
+    "            (abs(m - M_ORCHARD) < 0.001 && abs(k - C_ORANGE) < 0.001) ||",
+    "            abs(m - M_VINE) < 0.001 || abs(m - M_SALT_MOUND) < 0.001) {",
+    "          m = round(m);",
+    "          k = round(k);",
+    "        }"
+   ]
+  ],
+  [
+   1369,
+   1,
+   [
+    "          if (vesicular) pigment *= poioStone ? vec3(0.32, 0.32, 0.29) : vec3(0.086, 0.094, 0.102);"
+   ]
+  ],
+  [
+   1374,
+   1,
+   [
+    "            if (k == 3.0) pigment *= vec3(0.71, 0.64, 0.70);",
+    "            if (k == 0.0) pigment *= vec3(1.17, 1.20, 1.26);",
+    "            if (k == 2.0) pigment *= vec3(0.57, 0.60, 0.70);",
+    "            float crest = smoothstep(0.63, 0.82, lsStone.y);",
+    "            pigment *= 0.86 + 0.32 * variation + 0.29 * crest;"
+   ]
+  ],
+  [
+   1383,
+   1,
+   [
+    "            float courses = k == 1.0 || (m == M_WALL && k == 3.0) ? 9.0 : (poioStone ? 3.2 : 4.1);"
+   ]
+  ],
+  [
+   1388,
+   1,
+   [
+    "            float joint = smoothstep(0.38, 0.49, max(abs(fract(block.x) - 0.5), abs(fract(block.y) - 0.5)));"
+   ]
+  ],
+  [
+   1396,
+   0,
+   [
+    "        } else if (m == M_EIRA && lsPart > 0.5) {",
+    "          vec2 scale = vec2(9.0, 7.0) / (k == 1.0 ? vec2(9.2) : vec2(8.0, 6.7));",
+    "          vec2 slabs = lsStone.xz * scale + vec2(4.5, 3.5);",
+    "          slabs.x += 0.576 * mod(floor(slabs.y), 2.0);",
+    "          float seam = max(lsBand(slabs.x, lsStoneWidth.x * scale.x, 0.013),",
+    "                           lsBand(slabs.y, lsStoneWidth.z * scale.y, 0.013));",
+    "          pigment *= 1.0 - 0.44 * seam;",
+    "          if (k == 1.0) {",
+    "            float border = max(abs(lsStone.x), abs(lsStone.z));",
+    "            float wear = lsNoise(lsStone.xz * 0.83 + variation);",
+    "            pigment *= mix(vec3(1.41, 1.08, 0.71), vec3(0.62, 0.49, 0.37),",
+    "                           smoothstep(4.09, 4.18, border)) * (0.82 + 0.34 * wear);",
+    "          }"
+   ]
+  ],
+  [
+   1402,
+   0,
+   [
+    "          float coping = 1.0 - smoothstep(0.28, 0.43 + lsStoneWidth.z * 0.4, lsStone.z);",
+    "          pigment = mix(pigment, vec3(0.069, 0.066, 0.061) * (0.74 + 0.55 * variation), coping);"
+   ]
+  ],
+  [
+   1462,
+   4,
+   [
+    "            // Glossy dark foliage, scattered winter fruit and spring bloom.",
+    "            pigment *= vec3(0.38, 0.74, 0.61) * (0.65 + 0.55 * lsTor.y + 0.23 * variation);",
+    "            float bloom = lsOrangeBlossom(lsSeason);",
+    "            float fruit = smoothstep(0.24, 0.35, abs(lsSeason - 0.52));",
+    "            if (lsStoneFootprint < 0.14 && bloom + fruit > 0.0) {",
+    "              // Reuse flowering sites for winter fruit, with one spatial hash.",
+    "              vec3 cell = lsStone * 6.4 + variation;",
+    "              vec3 offset = fract(cell) - 0.5;",
+    "              float dots = step(0.84, lsHash(floor(cell.xy) + floor(cell.z) * 7.0));",
+    "              dots *= 1.0 - smoothstep(0.07, 0.19, dot(offset, offset));",
+    "              vec3 tint = mix(vec3(1.0, 0.28, 0.008), vec3(0.88, 0.84, 0.70), bloom);",
+    "              pigment = mix(pigment, tint, dots * max(bloom, fruit) *",
+    "                (1.0 - smoothstep(0.03, 0.14, lsStoneFootprint)));",
+    "            }"
+   ]
+  ],
+  [
+   1482,
+   0,
+   [
+    "          if (k == C_TRELLIS || k == C_VINE) {",
+    "            float leaf = lsNoise(lsStone.xy * vec2(5.1, 7.2) + lsStone.z * 3.2 + variation);",
+    "            float relief = mix(leaf, 0.5, smoothstep(0.04, 0.21, lsStoneFootprint));",
+    "            pigment *= (0.39 + 0.91 * relief + 0.26 * variation) *",
+    "              (k == C_TRELLIS ? vec3(0.66, 0.91, 0.71) : vec3(0.91, 1.07, 0.78));",
+    "          }",
+    "        } else if (m == M_SALT_MOUND) {",
+    "          float rake = lsBand(lsStone.y * 8.0 + 0.26 * lsStone.x, lsStoneFootprint * 8.0, 0.12);",
+    "          pigment *= mix(vec3(0.46, 0.40, 0.33), vec3(1.22, 1.20, 1.19),",
+    "            smoothstep(0.0, 0.19, lsStone.y)) * (1.0 - 0.18 * rake);"
+   ]
+  ],
+  [
+   1520,
+   1,
+   [
+    "        if (m == M_SCRUB && k == 3.0) {"
+   ]
+  ],
+  [
+   1522,
+   1,
+   [
+    "          vec3 foliage = mix(vec3(0.028, 0.063, 0.019), vec3(0.084, 0.179, 0.041), tips);",
+    "          float florets = 0.5;",
+    "          if (lsStoneFootprint < 0.13) {",
+    "            vec2 floretUV = lsStone.xz * 11.0 + lsStone.y * vec2(7.0, -9.0) + variation;",
+    "            florets = mix(lsNoise(floretUV), 0.5, smoothstep(0.03, 0.13, lsStoneFootprint));",
+    "          }",
+    "          pigment = foliage * (0.63 + 0.68 * florets + 0.15 * variation);",
+    "          if (lsPart > 1.5) {",
+    "            vec3 flower = mix(vec3(0.135, 0.31, 0.86), vec3(0.60, 0.36, 0.83), variation);",
+    "            pigment = mix(pigment, flower * (0.50 + florets), smoothstep(0.28, 0.60, florets));",
+    "          }"
+   ]
+  ],
+  [
+   1527,
+   3,
+   [
+    "        if (lsPart > 1.5 && m == M_SCRUB && k != 3.0) {",
+    "          pigment = k == 1.0 ? vec3(0.42, 0.16, 0.30) : vec3(0.77, 0.54, 0.075);"
+   ]
+  ]
+ ],
+ "build": [
+  [
+   25,
+   1,
+   [
+    "import { canWhitewash, quintaSites, threshingCourt, visitGranaryCourt, visitQuintaAllee } from './rural-culture.js';"
+   ]
+  ],
+  [
+   491,
+   0,
+   [
+    "      // Select whole runs rather than peppering the hydrangeas with single conifers.",
+    "      const screen = hedge && length >= 19 && hash32(f.id, 357) % 5 === 0;"
+   ]
+  ],
+  [
+   496,
+   1,
+   [
+    "        if (hedge) {",
+    "          const h = sample(px, py), yaw = Math.atan2(v - y, u - x);",
+    "          const vigour = hash32(f.id, Math.round(originX + px), Math.round(originY + py)) / 4294967296;",
+    "          // Keep the low flowering shoulders at both ends, including on isolated boundaries.",
+    "          if (screen && k > 0 && k < pieces - 1 && h >= 50 && h < 850) {",
+    "            add(MODEL.CRYPTOMERIA, px, py, h - 0.21, yaw, 3.48, 5.2 + 2.8 * vigour, 3.14, 0);",
+    "          } else {",
+    "            add(MODEL.SCRUB, px, py, h - 0.09, yaw, 3.25, 1.48 + 0.57 * vigour, 1.68, 3);",
+    "          }",
+    "        }"
+   ]
+  ],
+  [
+   906,
+   0,
+   [
+    "  if (biome === BIOME.ALENTEJO && !bucket[MODEL.EIRA].length) {",
+    "    const crops = bucket[MODEL.CROP];",
+    "    const court = threshingCourt(tile, crops, STRIDE, COVER.WHEAT,",
+    "      (x, y) => !blocked[at(x, y)] && coverAt(x, y) === COVER.GRASS, sample, (x, y) => {",
+    "        for (const values of bucket) for (let i = 0; i < values.length; i += STRIDE) {",
+    "          const radius = 6.6 + Math.max(values[i + 4], values[i + 6]) * 0.55;",
+    "          if ((x - values[i]) ** 2 + (y + values[i + 2]) ** 2 < radius ** 2) return true;",
+    "        }",
+    "        return false;",
+    "      });",
+    "    if (court) {",
+    "      crops.splice(court.i, STRIDE);",
+    "      total--;",
+    "      add(MODEL.EIRA, court.x, court.y, court.h, court.yaw, 9.2, 1, 9.2, 1);",
+    "    }",
+    "  }"
+   ]
+  ]
+ ],
+ "models": [
+  [
+   350,
+   2,
+   [
+    "    { cuts: [-0.5, -0.34, -0.09, 0.19, 0.39, 0.5], base: 0.23, top: 0.67, depth: 0.46 },",
+    "    { cuts: [-0.5, -0.23, 0.04, 0.32, 0.5], base: 0.54, top: 0.96, depth: 0.39 },"
+   ]
+  ],
+  [
+   357,
+   3,
+   [
+    "      // Local x is multiplied by up to eight metres. Leave narrow open",
+    "      // joints within the segment and meet the adjoining segment at its end.",
+    "      const gap = 0.001 + random() * 0.002;",
+    "      const west = joints[i - 1] + (i === 1 ? 0 : gap);",
+    "      const east = joints[i] - (i === joints.length - 1 ? 0 : gap);",
+    "      const depthShift = signed() * 0.045, crest = top + signed() * (base > 0.5 ? 0.075 : 0.026);"
+   ]
+  ],
+  [
+   366,
+   2,
+   [
+    "      const foot = corners(base, depth, 0, 0.017);",
+    "      const head = corners(crest, depth * 0.80, 0.001 + random() * 0.003, base > 0.5 ? 0.065 : 0.025);"
+   ]
+  ],
+  [
+   403,
+   2,
+   [
+    "  if (!poio) {",
+    "    g.quad(left, a, b, right, STONE);",
+    "    g.quad(a, d, c, b, 0x8c784e, 1);",
+    "  }"
+   ]
+  ],
+  [
+   406,
+   0,
+   [
+    "    // The batter and projecting coping replace the front face and the",
+    "    // first strip of tread. The three returns close against the same rim.",
+    "    const lipL = [-0.5, 1.07, -0.024], lipR = [0.5, 1.07, -0.024];",
+    "    const joinL = [-0.5, 1, 0.075], joinR = [0.5, 1, 0.075];",
+    "    g.quad(left, lipL, lipR, right, STONE);",
+    "    g.quad(lipL, joinL, joinR, lipR, 0xc3b9a2);",
+    "    g.quad(joinL, d, c, joinR, 0x9c884d, 1);"
+   ]
+  ],
+  [
+   409,
+   1,
+   [
+    "    g.quad(left, farLeft, d, joinL, STONE);",
+    "    g.triangle(left, joinL, lipL, STONE);"
+   ]
+  ],
+  [
+   411,
+   1,
+   [
+    "    g.quad(farRight, right, joinR, c, STONE);",
+    "    g.triangle(right, lipR, joinR, STONE);"
+   ]
+  ],
+  [
+   423,
+   3,
+   [
+    "  if (high) {",
+    "    // A ramada carries the vine on two rails across granite T supports.",
+    "    // Leave the central opening visible after leaf fall. Same 90 triangles.",
+    "    for (const sign of [-1, 1]) {",
+    "      g.box(sign * 0.452, -0.095, 0, 0.032, 0.974, 0.155, 0xb5b0a1);",
+    "      g.box(sign * 0.452, 0.864, 0, 0.038, 0.046, 1.04, WOOD);",
+    "      g.box(0, 0.902, sign * 0.36, 0.99, 0.039, 0.080, 0x64503a);",
+    "    }",
+    "    for (const [x, z, h] of [[-0.34, -0.10, 1.08], [0, 0.12, 1.14], [0.34, -0.09, 1.05]]) {",
+    "      g.lathe(x, z, [[0.74, 0, 0], [0.92, 0.26, 0.65], [h, 0, 0, 0.04]], 5,",
+    "        z > 0 ? 0x698235 : LEAF, 1);",
+    "    }",
+    "    return;",
+    "  }",
+    "  const y = 0.73;",
+    "  for (const x of [-0.46, 0.45]) g.box(x, 0, 0, 0.019, 1, 0.14, WOOD);",
+    "  g.box(0, y, 0, 0.96, 0.035, 0.17, WOOD);"
+   ]
+  ],
+  [
+   427,
+   1,
+   [
+    "    g.leaf(x, y - 0.22, i % 2 ? 0.15 : -0.13, 0.22, 0.43, 0.36, 0.06, LEAF);"
+   ]
+  ],
+  [
+   729,
+   1,
+   [
+    "  // The slabs close the retaining skirt directly. Keep the joints in the",
+    "  // stone pigment instead of suspending individual quads above a backing.",
+    "  const rim = [[-0.5, 0, -0.5], [0.5, 0, -0.5], [0.5, 0, 0.5], [-0.5, 0, 0.5]];",
+    "  const base = rim.map(([x, , z]) => [x, -0.74, z]);",
+    "  for (let i = 0; i < rim.length; i++) {",
+    "    const j = (i + 1) % rim.length;",
+    "    g.quad(base[i], rim[i], rim[j], base[j], 0x827b6e);",
+    "  }"
+   ]
+  ],
+  [
+   738,
+   2,
+   [
+    "      g.quad([a, 0, c], [a, 0, d], [b, 0, d], [b, 0, c], granite[(i * 13 + row * 7) % granite.length], 1);"
+   ]
+  ]
+ ],
+ "rural-culture": [
+  [
+   59,
+   0,
+   [
+    "// One paved drying court on a level, uncultivated margin of a cereal farm.",
+    "// The adjacent outer crop cluster supplies its instance slot. Never disturb",
+    "// the cereal mask, or put a raised surface through the near wheat cards.",
+    "export function threshingCourt(tile, crops, stride, wheat, open, sample, occupied) {",
+    "  if (!crops.length || !tile.buildings?.length || tile.buildings.length > 32) return;",
+    "  const farms = tile.buildings.filter(b => !(b.flags & SKIP_BUILDING) &&",
+    "    (b.archetype === ARCH.AGRICULTURAL || b.archetype === ARCH.RURAL_HOUSE))",
+    "    .map(buildingSite).filter(site => site && site.area >= 32);",
+    "  if (!farms.length) return;",
+    "  let clear;",
+    "  for (let i = 0; i < crops.length; i += stride) {",
+    "    if (crops[i + 7] !== wheat) continue;",
+    "    const east = crops[i], north = -crops[i + 2];",
+    "    if (!nearTree(farms, east, north, 76)) continue;",
+    "    const yaw = crops[i + 3], c = Math.cos(yaw), s = Math.sin(yaw);",
+    "    for (const [dx, dy] of [[c, s], [-c, -s], [-s, c], [s, -c]]) {",
+    "      const x = east + 12 * dx, y = north + 12 * dy;",
+    "      if (x < 10 || y < 10 || x > tile.size - 10 || y > tile.size - 10 ||",
+    "          !open(x, y) || !nearTree(farms, x, y, 65) || nearTree(farms, x, y, 15)) continue;",
+    "      let lo = Infinity, hi = -Infinity;",
+    "      for (let u = -6; u <= 6; u += 2) for (let v = -6; v <= 6; v += 2) {",
+    "        const px = x + u * c - v * s, py = y + u * s + v * c;",
+    "        if (!open(px, py)) { hi = Infinity; break; }",
+    "        const h = sample(px, py);",
+    "        lo = Math.min(lo, h);",
+    "        hi = Math.max(hi, h);",
+    "      }",
+    "      if (!(hi - lo < 0.41)) continue;",
+    "      clear ??= graniteClearance(tile, 3);",
+    "      if (clear(x, y, 6.6) && !occupied(x, y)) return { i, x, y, h: hi + 0.055, yaw };",
+    "    }",
+    "  }",
+    "}",
+    ""
+   ]
+  ]
+ ],
+ "plugin": [
+  [
+   60,
+   1,
+   [
+    "  BIOME.TRAS_OS_MONTES, BIOME.BEIRAS, BIOME.DOURO, BIOME.ALENTEJO, BIOME.ALGARVE]);"
+   ]
+  ]
+ ]
+}

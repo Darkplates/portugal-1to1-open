@@ -1,0 +1,13 @@
+[
+  {"name":"sintra-palace-square-eye","lat":38.79748369,"lon":-9.39005013,"h":207.59,"yaw":0.97419,"pitch":0.4285,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"sintra-palace-town-aerial","lat":38.79712414,"lon":-9.38933171,"h":250.946,"yaw":1.00173,"pitch":-0.19844,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"sintra-palace-from-pena","lat":38.78838,"lon":-9.39377,"h":478.235,"yaw":-0.28229,"pitch":-0.22277,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"monserrate-lawn-eye","lat":38.79382428,"lon":-9.42092699,"h":155.87,"yaw":-0.44566,"pitch":0.38671,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"monserrate-lawn-aerial","lat":38.79319589,"lon":-9.42100444,"h":206.146,"yaw":-0.06687,"pitch":-0.34991,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"capuchos-forecourt-eye","lat":38.78439758,"lon":-9.43794741,"h":330.302,"yaw":1.8057,"pitch":0.27615,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"capuchos-forest-aerial","lat":38.78444952,"lon":-9.43760461,"h":381.699,"yaw":1.74219,"pitch":-0.70993,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"mafra-plaza-eye","lat":38.93657774,"lon":-9.32764485,"h":230.819,"yaw":-1.2126,"pitch":0.32776,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"mafra-plaza-aerial","lat":38.93614475,"lon":-9.32862973,"h":292.604,"yaw":-1.13098,"pitch":-0.19418,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"ericeira-pescadores-eye","lat":38.96452265,"lon":-9.4187698,"h":5.384,"yaw":0.43851,"pitch":0.12296,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"},
+  {"name":"ericeira-pescadores-aerial","lat":38.96476301,"lon":-9.42068642,"h":65,"yaw":-1.05808,"pitch":-0.26099,"time":15,"wait":50,"date":"2026-06-21","weather":"clear_nortada","mode":"fly"}
+]

@@ -1,0 +1,14 @@
+[
+ {"name":"lisboa-baixa-400","lat":38.7075,"lon":-9.1365,"yaw":0.0,"pitch":-0.45,"eye":400,"time":15},
+ {"name":"porto-ribeira-400","lat":41.1385,"lon":-8.6115,"yaw":0.5,"pitch":-0.45,"eye":400,"time":15},
+ {"name":"coimbra-400","lat":40.2080,"lon":-8.4290,"yaw":1.2,"pitch":-0.4,"eye":400,"time":15},
+ {"name":"evora-500","lat":38.5715,"lon":-7.9070,"yaw":0.3,"pitch":-0.4,"eye":500,"time":15},
+ {"name":"douro-pinhao-600","lat":41.1900,"lon":-7.5460,"yaw":-1.6,"pitch":-0.3,"eye":600,"time":15},
+ {"name":"serra-estrela-600","lat":40.3500,"lon":-7.6000,"yaw":1.0,"pitch":-0.3,"eye":600,"time":15},
+ {"name":"lagos-piedade-300","lat":37.0850,"lon":-8.6690,"yaw":2.6,"pitch":-0.35,"eye":300,"time":15},
+ {"name":"nazare-400","lat":39.6050,"lon":-9.0750,"yaw":-1.2,"pitch":-0.35,"eye":400,"time":15},
+ {"name":"funchal-500","lat":32.6500,"lon":-16.9100,"yaw":3.0,"pitch":-0.35,"eye":500,"time":15},
+ {"name":"ponta-delgada-400","lat":37.7420,"lon":-25.6680,"yaw":3.1,"pitch":-0.35,"eye":400,"time":15},
+ {"name":"alentejo-montado-500","lat":38.3000,"lon":-8.2000,"yaw":0.8,"pitch":-0.3,"eye":500,"time":15},
+ {"name":"braga-400","lat":41.5500,"lon":-8.4250,"yaw":0.6,"pitch":-0.4,"eye":400,"time":15}
+]

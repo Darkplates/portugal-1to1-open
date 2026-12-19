@@ -1,0 +1,7 @@
+[
+  {"name":"ovar-alexandre-herculano-street","lat":40.861537675,"lon":-8.624369179,"h":14.332883415,"yaw":1.041124315,"pitch":0.302202477,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"aveiro-beira-mar-street","lat":40.641605636,"lon":-8.653964819,"h":7.319319916,"yaw":0.810484292,"pitch":0.272094970,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"lisboa-graca-street","lat":38.715296051,"lon":-9.131174443,"h":74.143022830,"yaw":2.916462029,"pitch":0.012902011,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-rainha-maria-street","lat":41.442779750,"lon":-8.292870862,"h":197.338191605,"yaw":1.204940520,"pitch":0.289177257,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-oliveira-arcade-close","lat":41.442848256,"lon":-8.292927538,"h":196.906370851,"yaw":2.078659736,"pitch":0.1,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

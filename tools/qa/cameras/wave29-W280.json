@@ -1,0 +1,17 @@
+[
+  {"name":"lisboa-belem-torre-eye","lat":38.69184,"lon":-9.21642,"h":3,"yaw":4,"pitch":-0.03,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-belem-torre-air","lat":38.69184,"lon":-9.21642,"h":252,"yaw":0.6,"pitch":-0.6,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-parque-nacoes-low","lat":38.76774,"lon":-9.09402,"h":46,"yaw":2.6,"pitch":-0.25,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"d07-foz-dusk","lat":41.149,"lon":-8.676,"h":40,"yaw":1.5708,"pitch":-0.08,"time":17.5,"wait":40,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"},
+  {"name":"d18-belem-sunset","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":17.25,"wait":40,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"},
+  {"name":"ribeira-quay","lat":41.1398,"lon":-8.613,"h":14,"yaw":0,"pitch":-0.10,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"horta-marina-13h","lat":38.529,"lon":-28.628,"h":150,"yaw":-1.45,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"horta-marina-23h","lat":38.529,"lon":-28.628,"h":150,"yaw":-1.45,"pitch":-0.10,"time":23,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"funchal-marina-13h","lat":32.6398,"lon":-16.91,"h":145,"yaw":-0.18,"pitch":-0.24,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"funchal-marina-23h","lat":32.6398,"lon":-16.91,"h":145,"yaw":-0.18,"pitch":-0.24,"time":23,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lagos-marina-13h","lat":37.1062,"lon":-8.6801,"h":115,"yaw":-0.66,"pitch":-0.24,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lagos-marina-23h","lat":37.1062,"lon":-8.6801,"h":115,"yaw":-0.66,"pitch":-0.24,"time":23,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"nazare","lat":39.6063,"lon":-9.0759,"h":180,"yaw":2.87,"pitch":-0.28,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"culatra-village-low","lat":36.99381,"lon":-7.83664,"h":40,"yaw":2.6,"pitch":-0.25,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-arrabida-portinho-low","lat":38.48016,"lon":-8.98013,"h":142,"yaw":2.6,"pitch":-0.2,"time":11,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

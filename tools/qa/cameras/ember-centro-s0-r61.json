@@ -1,0 +1,92 @@
+[
+  {
+    "name": "se-de-leiria-ember-s0-r61",
+    "lon": -8.80735421,
+    "lat": 39.74592223,
+    "h": 35.8,
+    "yaw": -0.906301,
+    "pitch": 0.155908,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.80700628,
+      "lat": 39.74613591,
+      "h": 41.79
+    }
+  },
+  {
+    "name": "casa-dos-patudos-ember-s0-r61",
+    "lon": -8.58981864,
+    "lat": 39.24982984,
+    "h": 19.89,
+    "yaw": 0.715236,
+    "pitch": 0.113848,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.59006315,
+      "lat": 39.25004648,
+      "h": 23.549
+    }
+  },
+  {
+    "name": "aldeia-de-monsanto-ember-s0-r61",
+    "lon": -7.116054745612599,
+    "lat": 40.039597919887676,
+    "h": 656.19,
+    "yaw": -2.52031199399939,
+    "pitch": -0.12379035434871781,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -7.115788460324802,
+      "lat": 40.03939506415165,
+      "h": 652.2083495132774
+    }
+  },
+  {
+    "name": "convento-de-sao-francisco-coimbra-ember-s0-r61",
+    "lon": -8.435237876770003,
+    "lat": 40.20301371911308,
+    "h": 38.71,
+    "yaw": -1.6869337175891412,
+    "pitch": 0.16441812837802894,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.435797622832522,
+      "lat": 40.20296216560779,
+      "h": 46.67
+    }
+  },
+  {
+    "name": "jardim-do-paco-episcopal-ember-s0-r61",
+    "lon": -7.493617675959105,
+    "lat": 39.827093696882244,
+    "h": 436.4401,
+    "yaw": -0.6985792483767796,
+    "pitch": -0.47421723535203636,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -7.493974065137674,
+      "lat": 39.82742566719483,
+      "h": 411.88
+    }
+  }
+]

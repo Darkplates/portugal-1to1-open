@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Norte landmarks · Portugal 1:1</title>
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Norte landmarks</h1>
+    <div class="controls">
+      <label>Landmark <select id="landmark"></select></label>
+      <label>Quality
+        <select id="quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option selected value="high">High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+      </label>
+      <button id="night" type="button" aria-pressed="false">Night</button>
+      <button id="hall" type="button" hidden>View the tile hall</button>
+      <button id="reset" type="button">Reset view</button>
+    </div>
+  </header>
+  <main id="stage" aria-label="Interactive landmark model"></main>
+  <footer>
+    <output id="metrics" aria-live="polite"></output>
+    <p id="tile" hidden></p>
+    <p>Drag to orbit · Scroll to zoom · Scale figure 1.8 m</p>
+    <p>© OpenStreetMap contributors, ODbL · Terrain references from Copernicus DEM GLO-30</p>
+  </footer>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

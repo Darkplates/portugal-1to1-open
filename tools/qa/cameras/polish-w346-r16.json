@@ -1,0 +1,111 @@
+[
+  {
+    "name": "farol-da-ribeirinha",
+    "lat": 38.5951399761194,
+    "lon": -28.603106710865998,
+    "h": 144.08,
+    "yaw": -0.4358854033346149,
+    "pitch": -0.2088054505157873,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "forte-de-sao-bras-santa-maria",
+    "lat": 36.946684411760586,
+    "lon": -25.14696516689961,
+    "h": 57.15,
+    "yaw": -2.605157195985062,
+    "pitch": -0.22825836904620833,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fortaleza-do-monte-brasil",
+    "lat": 38.6532348810373,
+    "lon": -27.225750251451377,
+    "h": 93.73,
+    "yaw": 2.9282240114379854,
+    "pitch": -0.21645273182701688,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "moinho-do-frade",
+    "lat": 38.514078405010515,
+    "lon": -28.53428419655242,
+    "h": 23.65,
+    "yaw": -0.6918094808196003,
+    "pitch": -0.1274589108023748,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "target": {
+      "lat": 39.02512846060586,
+      "lon": -27.971921834401236,
+      "h": 132.51
+    },
+    "name": "furna-do-enxofre",
+    "lat": 39.02481324325614,
+    "lon": -27.97214136840985,
+    "h": 144.51,
+    "yaw": -0.4973427163468224,
+    "pitch": -0.2926684418948452,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "algar-do-carvao",
+    "lat": 38.728305194121575,
+    "lon": -27.216354425466353,
+    "h": 576.18,
+    "yaw": -1.9270972914488742,
+    "pitch": -0.19922352970588658,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "casas-de-santana",
+    "lat": 32.805222877077604,
+    "lon": -16.882246536366267,
+    "h": 429.64,
+    "yaw": 0.8035779784704266,
+    "pitch": -0.17805523345688862,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ponta-de-sao-lourenco",
+    "lat": 32.74248881764205,
+    "lon": -16.68363253893815,
+    "h": 59.4,
+    "yaw": -2.680146292378951,
+    "pitch": -0.19360157881061277,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

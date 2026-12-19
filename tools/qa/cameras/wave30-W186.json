@@ -1,0 +1,6 @@
+[
+  {"name":"bairro-alto-atalaia-food-saturday","lat":38.71200238,"lon":-9.14493103,"h":73.47,"yaw":0.09356,"pitch":0.02,"time":22.5,"wait":60,"mode":"fly","date":"2026-06-20","weather":"clear_nortada"},
+  {"name":"bairro-alto-atalaia-food-tuesday","lat":38.71200238,"lon":-9.14493103,"h":73.47,"yaw":0.09356,"pitch":0.02,"time":22.5,"wait":60,"mode":"fly","date":"2026-06-23","weather":"clear_nortada"},
+  {"name":"porto-rua-das-flores-food","lat":41.1441558,"lon":-8.6132368,"h":60.45,"yaw":-0.98,"pitch":0.095,"time":23,"wait":40,"mode":"fly","date":"2026-06-20","weather":"clear_nortada"},
+  {"name":"lisboa-rua-augusta-retail-control","lat":38.709703,"lon":-9.136801,"h":19.27,"yaw":1.859,"pitch":0.02,"time":15,"wait":60,"mode":"fly","date":"2026-06-20","weather":"clear_nortada"}
+]

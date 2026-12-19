@@ -1,0 +1,50 @@
+[
+  {
+    "name": "deepseek-d1-lisboa-alfama-remedios-night",
+    "lat": 38.711946,
+    "lon": -9.127240,
+    "yaw": -0.973,
+    "time": 21.5,
+    "date": "2026-06-12"
+  },
+  {
+    "name": "deepseek-d1-lisboa-alfama-remedios-day",
+    "lat": 38.711946,
+    "lon": -9.127240,
+    "yaw": -0.973,
+    "time": 11,
+    "date": "2026-06-12"
+  },
+  {
+    "name": "deepseek-d1-lisboa-alfama-lapa-night",
+    "lat": 38.712042,
+    "lon": -9.126829,
+    "yaw": -1.050,
+    "time": 21.5,
+    "date": "2026-06-12"
+  },
+  {
+    "name": "deepseek-d1-porto-ribeira-comercio-night",
+    "lat": 41.142209,
+    "lon": -8.616185,
+    "yaw": -1.066,
+    "time": 22,
+    "date": "2026-06-23"
+  },
+  {
+    "name": "deepseek-d1-porto-fontainhas-passeio-night",
+    "lat": 41.142493,
+    "lon": -8.605122,
+    "yaw": -1.119,
+    "time": 22,
+    "date": "2026-06-23"
+  },
+  {
+    "name": "deepseek-d1-braga-souto-sao-joao-night",
+    "lat": 41.550685,
+    "lon": -8.425078,
+    "yaw": -1.431,
+    "time": 21,
+    "date": "2026-06-23"
+  }
+]

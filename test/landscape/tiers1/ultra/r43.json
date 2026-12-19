@@ -1,0 +1,369 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier placements and scene bounds. The control uses the previous mesh geometry. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "ultra",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2657 ms",
+    "afterScrub OK 2145 ms",
+    "before OK 2270 ms",
+    "beforeScrub OK 2026 ms",
+    "greenery OK 34 ms",
+    "ground OK 5248 ms",
+    "amadora-rua-macau-facades-street: GPU ms p50/p95 before 1.389/1.416, after 1.418/1.462, paired delta p50/p95 0.028/0.072",
+    "benfica-facades-street: GPU ms p50/p95 before 2.123/2.194, after 2.145/2.293, paired delta p50/p95 0.029/0.216",
+    "faro-alto-rodes-facades-street: GPU ms p50/p95 before 1.239/1.297, after 1.338/1.429, paired delta p50/p95 0.102/0.186",
+    "odivelas-bombeiros-pharmacy-street: GPU ms p50/p95 before 1.443/1.467, after 1.475/1.709, paired delta p50/p95 0.029/0.246",
+    "odivelas-facades-street: GPU ms p50/p95 before 1.324/1.330, after 1.340/1.349, paired delta p50/p95 0.016/0.025",
+    "porto-ramalde-facades-street: GPU ms p50/p95 before 1.724/1.784, after 1.751/1.887, paired delta p50/p95 0.027/0.113",
+    "ramalde-exercito-libertador-cafe-street: GPU ms p50/p95 before 1.036/1.041, after 1.048/1.055, paired delta p50/p95 0.011/0.021"
+  ],
+  "cameras": [
+    {
+      "name": "amadora-rua-macau-facades-street",
+      "changed": 0.058159722222222224,
+      "count": 307,
+      "triangles": 3648,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 273,
+        "6": 8,
+        "8": 26
+      },
+      "before": {
+        "count": 307,
+        "triangles": 3648,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 273,
+          "6": 8,
+          "8": 26
+        }
+      },
+      "staticDraws": [
+        182,
+        182
+      ],
+      "staticTriangles": [
+        1110357,
+        1145685
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 2,
+          "triangles": 2224,
+          "walls": 0
+        },
+        {
+          "draws": 2,
+          "triangles": 2224,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "odivelas-facades-street",
+      "changed": 0.0032552083333333335,
+      "count": 350,
+      "triangles": 3670,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 338,
+        "1": 2,
+        "6": 6,
+        "7": 3,
+        "8": 1
+      },
+      "before": {
+        "count": 350,
+        "triangles": 3670,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 338,
+          "1": 2,
+          "6": 6,
+          "7": 3,
+          "8": 1
+        }
+      },
+      "staticDraws": [
+        193,
+        193
+      ],
+      "staticTriangles": [
+        993252,
+        1011852
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 5,
+          "triangles": 16048,
+          "walls": 0
+        },
+        {
+          "draws": 5,
+          "triangles": 16048,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "benfica-facades-street",
+      "changed": 0.0032552083333333335,
+      "count": 356,
+      "triangles": 6960,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 156,
+        "6": 146,
+        "7": 54
+      },
+      "before": {
+        "count": 356,
+        "triangles": 6960,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 156,
+          "6": 146,
+          "7": 54
+        }
+      },
+      "staticDraws": [
+        175,
+        175
+      ],
+      "staticTriangles": [
+        1706991,
+        1802515
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 3,
+          "triangles": 896,
+          "walls": 0
+        },
+        {
+          "draws": 3,
+          "triangles": 896,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "porto-ramalde-facades-street",
+      "changed": 20.70160590277778,
+      "count": 11987,
+      "triangles": 195630,
+      "draws": 4,
+      "nearGrass": 663,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 9343,
+        "1": 2,
+        "6": 1866,
+        "7": 614,
+        "27": 136,
+        "30": 26
+      },
+      "before": {
+        "count": 11987,
+        "triangles": 180078,
+        "draws": 4,
+        "nearGrass": 663,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 9343,
+          "1": 2,
+          "6": 1866,
+          "7": 614,
+          "27": 136,
+          "30": 26
+        }
+      },
+      "staticDraws": [
+        176,
+        176
+      ],
+      "staticTriangles": [
+        997602,
+        1047798
+      ],
+      "terrainDraws": 16,
+      "scatter": [
+        {
+          "draws": 4,
+          "triangles": 2934,
+          "walls": 0
+        },
+        {
+          "draws": 4,
+          "triangles": 2934,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "faro-alto-rodes-facades-street",
+      "changed": 0.035807291666666664,
+      "count": 1,
+      "triangles": 10,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "4": 1
+      },
+      "before": {
+        "count": 1,
+        "triangles": 10,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "4": 1
+        }
+      },
+      "staticDraws": [
+        182,
+        182
+      ],
+      "staticTriangles": [
+        753473,
+        894237
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 142064,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 142064,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "odivelas-bombeiros-pharmacy-street",
+      "changed": 9.084635416666666,
+      "count": 32,
+      "triangles": 354,
+      "draws": 2,
+      "nearGrass": 23,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 30,
+        "6": 2
+      },
+      "before": {
+        "count": 32,
+        "triangles": 354,
+        "draws": 2,
+        "nearGrass": 23,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 30,
+          "6": 2
+        }
+      },
+      "staticDraws": [
+        220,
+        220
+      ],
+      "staticTriangles": [
+        1018226,
+        1052414
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 7,
+          "triangles": 35613,
+          "walls": 0
+        },
+        {
+          "draws": 7,
+          "triangles": 35613,
+          "walls": 0
+        }
+      ]
+    },
+    {
+      "name": "ramalde-exercito-libertador-cafe-street",
+      "changed": 0.009657118055555556,
+      "count": 1,
+      "triangles": 10,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 1
+      },
+      "before": {
+        "count": 1,
+        "triangles": 10,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 1
+        }
+      },
+      "staticDraws": [
+        178,
+        178
+      ],
+      "staticTriangles": [
+        677951,
+        688155
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 3,
+          "triangles": 3740,
+          "walls": 0
+        },
+        {
+          "draws": 3,
+          "triangles": 3740,
+          "walls": 0
+        }
+      ]
+    }
+  ]
+}

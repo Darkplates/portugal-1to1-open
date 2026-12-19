@@ -1,0 +1,58 @@
+{
+  "castelo-de-santa-maria-da-feira": [
+    {
+      "triangles": 5382,
+      "draws": 13
+    },
+    {
+      "triangles": 4762,
+      "draws": 12
+    },
+    {
+      "triangles": 1606,
+      "draws": 11
+    }
+  ],
+  "estadio-municipal-de-braga": [
+    {
+      "triangles": 13512,
+      "draws": 6
+    },
+    {
+      "triangles": 4870,
+      "draws": 6
+    },
+    {
+      "triangles": 1642,
+      "draws": 5
+    }
+  ],
+  "citania-de-briteiros": [
+    {
+      "triangles": 18274,
+      "draws": 12
+    },
+    {
+      "triangles": 9594,
+      "draws": 11
+    },
+    {
+      "triangles": 4138,
+      "draws": 10
+    }
+  ],
+  "livraria-lello": [
+    {
+      "triangles": 2250,
+      "draws": 20
+    },
+    {
+      "triangles": 894,
+      "draws": 10
+    },
+    {
+      "triangles": 340,
+      "draws": 10
+    }
+  ]
+}

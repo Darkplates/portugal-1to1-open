@@ -1,0 +1,10 @@
+[
+  {"name":"monsanto-near","lat":40.0393691,"lon":-7.1155143,"h":690.15,"yaw":-2.70326,"pitch":-0.19554,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsanto-far","lat":40.0409334,"lon":-7.1164402,"h":763.15,"yaw":-2.70326,"pitch":-0.30665,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piodao-near","lat":40.2289042,"lon":-7.8254182,"h":716.70,"yaw":-1.07685,"pitch":-0.23275,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piodao-far","lat":40.2282277,"lon":-7.8270709,"h":789.70,"yaw":-1.07685,"pitch":-0.36224,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"marvao-near","lat":39.3944676,"lon":-7.3787958,"h":877.87,"yaw":0.13010,"pitch":-0.27116,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"marvao-far","lat":39.3930738,"lon":-7.3777544,"h":930.87,"yaw":0.38249,"pitch":-0.28689,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sortelha-near","lat":40.3292471,"lon":-7.2134709,"h":761.94,"yaw":2.04814,"pitch":-0.21120,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sortelha-far","lat":40.3299618,"lon":-7.2116185,"h":834.94,"yaw":2.04814,"pitch":-0.33020,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

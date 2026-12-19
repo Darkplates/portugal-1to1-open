@@ -1,0 +1,44 @@
+{
+  "torre-de-belem": [
+    {
+      "triangles": 25024,
+      "draws": 29
+    },
+    {
+      "triangles": 8400,
+      "draws": 24
+    },
+    {
+      "triangles": 4624,
+      "draws": 16
+    }
+  ],
+  "basilica-de-fatima": [
+    {
+      "triangles": 30967,
+      "draws": 46
+    },
+    {
+      "triangles": 20211,
+      "draws": 43
+    },
+    {
+      "triangles": 5607,
+      "draws": 34
+    }
+  ],
+  "aqueduto-das-aguas-livres": [
+    {
+      "triangles": 8134,
+      "draws": 5
+    },
+    {
+      "triangles": 3654,
+      "draws": 4
+    },
+    {
+      "triangles": 2182,
+      "draws": 3
+    }
+  ]
+}

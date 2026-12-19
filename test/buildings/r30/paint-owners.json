@@ -1,0 +1,274 @@
+{
+  "R29": [
+    {
+      "name": "faro-cidade-velha",
+      "owners": [
+        {
+          "id": -22279220,
+          "style": 16,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            243,
+            239,
+            228
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "funchal-santa-maria",
+      "owners": [
+        {
+          "id": 181539671,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": 181539608,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            244,
+            238,
+            226
+          ],
+          "screen": [
+            0.31,
+            0.4
+          ]
+        },
+        {
+          "id": 1108232729,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.38,
+            0.4
+          ]
+        },
+        {
+          "id": 27144277,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "screen": [
+            0.66,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "funchal-boa-viagem",
+      "owners": [
+        {
+          "id": 657009611,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": 319255627,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.66,
+            0.4
+          ]
+        }
+      ]
+    }
+  ],
+  "R30": [
+    {
+      "name": "faro-cidade-velha",
+      "owners": [
+        {
+          "id": -22279220,
+          "style": 16,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            243,
+            239,
+            228
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "funchal-santa-maria",
+      "owners": [
+        {
+          "id": 181539671,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": 181539608,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            244,
+            238,
+            226
+          ],
+          "screen": [
+            0.31,
+            0.4
+          ]
+        },
+        {
+          "id": 1108232729,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.38,
+            0.4
+          ]
+        },
+        {
+          "id": 27144277,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "white",
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "screen": [
+            0.66,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "funchal-boa-viagem",
+      "owners": [
+        {
+          "id": 657009611,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": 319255627,
+          "style": 17,
+          "input": 0,
+          "sourceTag": null,
+          "output": 1,
+          "finish": "plaster",
+          "rgb": [
+            238,
+            215,
+            171
+          ],
+          "screen": [
+            0.66,
+            0.4
+          ]
+        }
+      ]
+    }
+  ]
+}

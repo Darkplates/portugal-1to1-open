@@ -1,0 +1,142 @@
+[
+  {
+    "id": "torre-de-centum-cellas",
+    "key": "0/0/131/154",
+    "mount": true,
+    "buildsPerVariant": 256,
+    "cpuMs": [
+      [
+        8.313,
+        9.281
+      ],
+      [
+        9.281,
+        9.75
+      ]
+    ],
+    "wallMs": [
+      [
+        8.632,
+        9.605
+      ],
+      [
+        9.528,
+        10.71
+      ]
+    ],
+    "cpuRatio": 1.11,
+    "wallRatio": 1.1
+  },
+  {
+    "id": "castelo-de-pinhel",
+    "key": "0/0/176/241",
+    "mount": true,
+    "buildsPerVariant": 256,
+    "cpuMs": [
+      [
+        18.563,
+        21.031
+      ],
+      [
+        20,
+        21.469
+      ]
+    ],
+    "wallMs": [
+      [
+        19.265,
+        20.953
+      ],
+      [
+        20.232,
+        22.459
+      ]
+    ],
+    "cpuRatio": 1.025,
+    "wallRatio": 1.074
+  },
+  {
+    "id": "torre-de-dornes",
+    "key": "0/0/-23/22",
+    "mount": true,
+    "buildsPerVariant": 256,
+    "cpuMs": [
+      [
+        19.031,
+        20.531
+      ],
+      [
+        21,
+        22.469
+      ]
+    ],
+    "wallMs": [
+      [
+        19.868,
+        20.845
+      ],
+      [
+        20.64,
+        22.501
+      ]
+    ],
+    "cpuRatio": 1.077,
+    "wallRatio": 1.058
+  },
+  {
+    "id": "castelo-mendo",
+    "key": "0/0/195/201",
+    "mount": true,
+    "buildsPerVariant": 256,
+    "cpuMs": [
+      [
+        11.719,
+        12.688
+      ],
+      [
+        12.688,
+        14.156
+      ]
+    ],
+    "wallMs": [
+      [
+        11.87,
+        12.628
+      ],
+      [
+        13.438,
+        13.982
+      ]
+    ],
+    "cpuRatio": 1.079,
+    "wallRatio": 1.093
+  },
+  {
+    "id": "castelo-mendo",
+    "key": "0/0/195/202",
+    "mount": false,
+    "buildsPerVariant": 256,
+    "cpuMs": [
+      [
+        10.25,
+        11.719
+      ],
+      [
+        10.25,
+        11.719
+      ]
+    ],
+    "wallMs": [
+      [
+        10.413,
+        12.076
+      ],
+      [
+        10.415,
+        11.701
+      ]
+    ],
+    "cpuRatio": 0.954,
+    "wallRatio": 0.91
+  }
+]

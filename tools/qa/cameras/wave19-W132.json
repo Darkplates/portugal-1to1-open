@@ -1,0 +1,32 @@
+[
+  {
+    "name": "piedade-crests",
+    "lat": 37.07839825, "lon": -8.66740613, "h": 45,
+    "yaw": 0.06, "pitch": -0.21, "mode": "fly",
+    "time": 13, "wait": 30, "date": "2026-12-04", "weather": "clear_nortada"
+  },
+  {
+    "name": "piedade-rock-platforms",
+    "lat": 37.07645423, "lon": -8.66896449, "h": 60,
+    "yaw": 0, "pitch": -0.15, "mode": "fly",
+    "time": 13, "wait": 30, "date": "2026-06-21", "weather": "clear_nortada"
+  },
+  {
+    "name": "arrabida-mapped-beach",
+    "lat": 38.4678, "lon": -8.9838, "h": 36,
+    "yaw": 0, "pitch": -0.16, "mode": "fly",
+    "time": 13, "wait": 30, "date": "2026-06-21", "weather": "clear_nortada"
+  },
+  {
+    "name": "ribeira-quay-wall",
+    "lat": 41.1398, "lon": -8.613, "h": 14,
+    "yaw": 0, "pitch": -0.20, "mode": "fly",
+    "time": 15, "wait": 30, "date": "2026-12-04", "weather": "clear_nortada"
+  },
+  {
+    "name": "ribeira-das-naus-quay-wall",
+    "lat": 38.70585, "lon": -9.13855, "h": 14,
+    "yaw": -0.45, "pitch": -0.23, "mode": "fly",
+    "time": 15, "wait": 30, "date": "2026-12-04", "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {"name":"pinhao-apr","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-04-15","weather":"clear_nortada"},
+  {"name":"pinhao-sep","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-09-25","weather":"clear_nortada"},
+  {"name":"pinhao-nov","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-11-05","weather":"clear_nortada"},
+  {"name":"douro-road-nov","lat":41.192973,"lon":-7.541721,"h":185.354,"yaw":0.144,"pitch":-0.04,"time":15,"date":"2026-11-05","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"evora-montado-apr","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":13,"wait":35,"mode":"fly","date":"2026-04-10","weather":"clear_nortada"},
+  {"name":"evora-montado-aug","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":13,"wait":35,"mode":"fly","date":"2026-08-15","weather":"clear_nortada"},
+  {"name":"montado-road-apr","lat":38.65386,"lon":-8.212665,"yaw":-0.409,"pitch":-0.04,"time":15,"date":"2026-04-10","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"montado-road-aug","lat":38.65386,"lon":-8.212665,"yaw":-0.409,"pitch":-0.04,"time":15,"date":"2026-08-15","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"sado-rice-jun","lat":38.385,"lon":-8.6,"h":260,"yaw":0,"pitch":-0.45,"time":13,"wait":35,"mode":"fly","date":"2026-06-15","weather":"clear_nortada"},
+  {"name":"sado-rice-sep","lat":38.385,"lon":-8.6,"h":260,"yaw":0,"pitch":-0.45,"time":13,"wait":35,"mode":"fly","date":"2026-09-20","weather":"clear_nortada"},
+  {"name":"barrocal-feb","lat":37.2,"lon":-8.1,"h":380,"yaw":0,"pitch":-0.35,"time":13,"wait":35,"mode":"fly","date":"2026-02-05","weather":"clear_nortada"},
+  {"name":"geres-road-oct","lat":41.766,"lon":-8.133,"yaw":0,"pitch":-0.04,"time":15,"date":"2026-10-30","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"montesinho-nov","lat":41.9,"lon":-6.8,"h":1350,"yaw":0,"pitch":-0.3,"time":13,"wait":35,"mode":"fly","date":"2026-11-01","weather":"clear_nortada"},
+  {"name":"sete-cidades-road-jul","lat":37.860217,"lon":-25.791842,"yaw":-0.495,"pitch":-0.04,"time":15,"date":"2026-07-10","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"paul-da-serra-road-apr","lat":32.749813,"lon":-17.055111,"yaw":0.411,"pitch":-0.04,"time":15,"date":"2026-04-15","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"pinhao","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":20.05,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"douro-pinhao-600","lat":41.19,"lon":-7.546,"yaw":-1.6,"pitch":-0.3,"time":15,"h":675.79,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"pinhao-dec","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"pinhao-feb","lat":41.19,"lon":-7.546,"h":350,"yaw":0,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-02-10","weather":"clear_nortada"}
+]

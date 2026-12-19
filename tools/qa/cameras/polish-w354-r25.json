@@ -1,0 +1,301 @@
+[
+  {
+    "name": "w354-r25-foz-do-douro",
+    "lon": -8.67451245204514,
+    "lat": 41.14729608430923,
+    "h": 4.205459380149842,
+    "yaw": 0.9975173267292653,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 11,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 659410847,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.675461794840443,
+        "lat": 41.14735871441374,
+        "h": 0.14872655291515052,
+        "distanceM": 80
+      }
+    }
+  },
+  {
+    "name": "w354-r25-matosinhos",
+    "lon": -8.690579872941525,
+    "lat": 41.17551205735308,
+    "h": 5.191356881065333,
+    "yaw": 2.9774519309302887,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 107827993,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.691430435154006,
+        "lat": 41.17402417900712,
+        "h": 0.14872655291515052,
+        "distanceM": 180
+      }
+    }
+  },
+  {
+    "name": "w354-r25-povoa-de-varzim",
+    "lon": -8.772116163696552,
+    "lat": 41.38552594512795,
+    "h": 9.97034506588851,
+    "yaw": 2.875049100778962,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 697575051,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.772667642942126,
+        "lat": 41.38395940049327,
+        "h": 0.14872655291515052,
+        "distanceM": 180
+      }
+    }
+  },
+  {
+    "name": "w354-r25-espinho",
+    "lon": -8.645844340464167,
+    "lat": 41.00837394565834,
+    "h": 6.88848128064221,
+    "yaw": 2.537430046608869,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 759968507,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.646379939539756,
+        "lat": 41.00777871669781,
+        "h": 0.14872655291515052,
+        "distanceM": 80
+      }
+    }
+  },
+  {
+    "name": "w354-r25-figueira-da-foz",
+    "lon": -8.868421023862028,
+    "lat": 40.156538254982735,
+    "h": 7.697134907459885,
+    "yaw": 2.5726352953406275,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 760854615,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.874496284716852,
+        "lat": 40.153806004962476,
+        "h": 0.14872655291515052,
+        "distanceM": 600
+      }
+    }
+  },
+  {
+    "name": "w354-r25-nazare",
+    "lon": -9.073222536618381,
+    "lat": 39.60031888359241,
+    "h": 8.280141706052047,
+    "yaw": 2.7574843482231306,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 461257855,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -9.07480188972468,
+        "lat": 39.5992534267914,
+        "h": 0.14872655291515052,
+        "distanceM": 180
+      }
+    }
+  },
+  {
+    "name": "w354-r25-cascais-estoril",
+    "lon": -9.401150118107225,
+    "lat": 38.703198615534575,
+    "h": 4.016140574543054,
+    "yaw": -2.357660336781376,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 1138379604,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -9.401042376955484,
+        "lat": 38.70294193776018,
+        "h": 0.14872655291515052,
+        "distanceM": 30
+      }
+    }
+  },
+  {
+    "name": "w354-r25-costa-da-caparica",
+    "lon": -9.237537402381724,
+    "lat": 38.64109037078854,
+    "h": 6.58200159072876,
+    "yaw": 2.243431072755316,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 490148435,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -9.238604955793106,
+        "lat": 38.64040680059948,
+        "h": 0.14872655291515052,
+        "distanceM": 120
+      }
+    }
+  },
+  {
+    "name": "w354-r25-sesimbra",
+    "lon": -9.096183773278293,
+    "lat": 38.44228359390916,
+    "h": 13.468042447499117,
+    "yaw": 2.139942587110159,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 1056407311,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -9.097111730149221,
+        "lat": 38.44148622481842,
+        "h": 0.14872655291515052,
+        "distanceM": 120
+      }
+    }
+  },
+  {
+    "name": "w354-r25-albufeira",
+    "lon": -8.250549981167588,
+    "lat": 37.08687121897058,
+    "h": 10.31674837956047,
+    "yaw": 2.061588355250273,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 1580608833,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.25131068228296,
+        "lat": 37.085978044949115,
+        "h": 0.14872655291515052,
+        "distanceM": 120
+      }
+    }
+  },
+  {
+    "name": "w354-r25-praia-da-rocha",
+    "lon": -8.537711195047281,
+    "lat": 37.11773574600643,
+    "h": 6.454782964302597,
+    "yaw": -2.5165602633051813,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 837470448,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -8.537409958519914,
+        "lat": 37.11613189646507,
+        "h": 0.14872655291515052,
+        "distanceM": 180
+      }
+    }
+  },
+  {
+    "name": "w354-r25-funchal-lido",
+    "lon": -16.934276890568235,
+    "lat": 32.63606410051018,
+    "h": 5.153509678858718,
+    "yaw": -2.6364673463678585,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 165784094,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -16.9341218245837,
+        "lat": 32.63582753172219,
+        "h": 0.14872655291515052,
+        "distanceM": 30
+      }
+    }
+  },
+  {
+    "name": "w354-r25-ponta-delgada",
+    "lon": -25.66330103479333,
+    "lat": 37.73950182913426,
+    "h": 5.696151161193848,
+    "yaw": -2.2596097053597006,
+    "pitch": -0.075,
+    "date": "2026-07-19",
+    "time": 9.5,
+    "wait": 50,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "promenade": {
+      "way": 184624028,
+      "eyeAbovePavingM": 1.65,
+      "seaWitness": {
+        "lon": -25.663207975702218,
+        "lat": 37.73905745051108,
+        "h": 0.14872655291515052,
+        "distanceM": 50
+      }
+    }
+  }
+]

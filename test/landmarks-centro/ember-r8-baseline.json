@@ -1,0 +1,282 @@
+[
+  {
+    "id": "paco-dos-condes-de-ourem",
+    "area": 579.646,
+    "density": 18.285,
+    "lat": 39.64092304,
+    "lon": -8.59181663,
+    "rotationDeg": -14.9,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "9f913961f724bdb965b213c86fbf780929a5e1879e83e7fb1d057ceb144bc21b",
+    "score": 4.895,
+    "tier": [
+      {
+        "triangles": 10599,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.18699877346919522,
+        "digest": "1d849c5f455a26a137792bb049ed56acfbcf98de971ca06c37a57f922f315901"
+      },
+      {
+        "triangles": 7691,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.19061240410869848,
+        "digest": "21bb61214889f4a6db9ea5b2d13fb93e0bf5a06343d2bd3a2315cd3a86eb66e5"
+      },
+      {
+        "triangles": 3963,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.369921776431996,
+        "digest": "60c2c5f771f88ad713475eeba8f325ffbd1ad36d917267da33aeb6011b117b50"
+      }
+    ]
+  },
+  {
+    "id": "praca-de-touros-da-nazare",
+    "area": 898.696,
+    "density": 23.343,
+    "lat": 39.606721254,
+    "lon": -9.073296308,
+    "rotationDeg": 0,
+    "heightM": 10.6,
+    "heightRef": "ground",
+    "footprint": "ced66946f5fe283b0a925782200554376eb5a78d78944d55e615235689938add",
+    "score": 4.953,
+    "tier": [
+      {
+        "triangles": 20978,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3262465439984746,
+        "digest": "b7ce03089c6da6d8c9d8a496ee6e5082a8e928d570f98b8d9fb7df412e29d53f"
+      },
+      {
+        "triangles": 19874,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3171983496024957,
+        "digest": "862a0a0d15a2f93c45e9e0c7057cabbc0e77bce59e3c65671c62a515e1f3b14d"
+      },
+      {
+        "triangles": 9958,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.5788310905804378,
+        "digest": "2e1d4137bc5c54973cc8f70e813fe04299e6e7359a898a3709363b35494ce711"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-torres-vedras",
+    "area": 489.185,
+    "density": 19.273,
+    "lat": 39.09461094,
+    "lon": -9.26138527,
+    "rotationDeg": -0.81,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "8f92af59e8b71ba072273f870595b15f8a7e3bb7a318d6b68f3ef9c52060dd7e",
+    "score": 4.958,
+    "tier": [
+      {
+        "triangles": 9428,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.19198133220195163,
+        "digest": "46191e94c67b4ba9234372adc1cfcd6ca2dd3610b13f5c1a459802b79c0ed29c"
+      },
+      {
+        "triangles": 8096,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.1583498023715415,
+        "digest": "d5ef3503b4cfe4b9b73f21b13de3cd427253c33da43d4efdeff847330d7a8677"
+      },
+      {
+        "triangles": 5746,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.22102332057083188,
+        "digest": "0e19a41230a32552232954b373f6f637f979683f2e11b6b431b58966efc439b2"
+      }
+    ]
+  },
+  {
+    "id": "palace-hotel-do-bucaco",
+    "area": 1644.99,
+    "density": 10.578,
+    "lat": 40.37594807,
+    "lon": -8.36488611,
+    "rotationDeg": 19.83,
+    "heightM": 56,
+    "heightRef": "ground",
+    "footprint": "06639dfcc98d5f1754d4c501cf2576b82378764c69c978a2c174e43621422dda",
+    "score": 5.02,
+    "tier": [
+      {
+        "triangles": 17400,
+        "draws": 25,
+        "materials": 7,
+        "untextured": 0.1317241379310345,
+        "digest": "eacf6dd9f8c0777d2ff8df6bc7c2e509fda73b47f0897207cb577fbb0b0c59ca"
+      },
+      {
+        "triangles": 10188,
+        "draws": 23,
+        "materials": 7,
+        "untextured": 0.1967020023557126,
+        "digest": "1c74b8396b936d2878e1022cc58064e7566b51885d07c22e3e25350059c89d6c"
+      },
+      {
+        "triangles": 6860,
+        "draws": 18,
+        "materials": 7,
+        "untextured": 0.20466472303206998,
+        "digest": "84747d801a43f90ad7be8aae2f37d16df7793019f35754824ad868b4b957fa3e"
+      }
+    ]
+  },
+  {
+    "id": "antiga-capitania-de-aveiro",
+    "area": 431.638,
+    "density": 26.819,
+    "lat": 40.6414899,
+    "lon": -8.65268467,
+    "rotationDeg": 75.94,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "763078977d265693409a722ddae24f38fe7983956a971ad5fb1d6c1ca2c616e2",
+    "score": 5.03,
+    "tier": [
+      {
+        "triangles": 11576,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3840704906703524,
+        "digest": "3aea2c4b3f43dcf2f0e4edd3c3992947a15589dd69b4cac89bb12669f8fd792b"
+      },
+      {
+        "triangles": 7136,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.29007847533632286,
+        "digest": "6f7426d273af1f2c5ae3a8bda5fbe97dfd08a9338418ba3b48d564610d8b6098"
+      },
+      {
+        "triangles": 2972,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6965006729475101,
+        "digest": "2303c60bc7e3712760dff3d16567511492883fecc77bd73f1a2522060c378092"
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-sao-joao-de-alporao",
+    "area": 306.933,
+    "density": 20.242,
+    "lat": 39.23551965,
+    "lon": -8.67989178,
+    "rotationDeg": 73.46,
+    "heightM": 14,
+    "heightRef": "ground",
+    "footprint": "22dc26f86bc79f828a7489b650795ea7a70e3b0344ad1acc450a443de5f726bd",
+    "score": 5.031,
+    "tier": [
+      {
+        "triangles": 6213,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.18895863511990987,
+        "digest": "4d601b8f894cc52f01567262b39d30b225cb45fec41ec419979a8d1f8b55b96e"
+      },
+      {
+        "triangles": 4009,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.22100274382639062,
+        "digest": "08a164020184340908ff3b8b204333dc6173a746e3651e9a6403f41b27381d85"
+      },
+      {
+        "triangles": 2259,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.38689685701637894,
+        "digest": "930828a6e8cd166e377f2e2a9a3b15800330591a7fa5547cc36bd13ce0853702"
+      }
+    ]
+  },
+  {
+    "id": "farol-do-cabo-carvoeiro",
+    "area": 394.623,
+    "density": 27.411,
+    "lat": 39.36057738,
+    "lon": -9.40767118,
+    "rotationDeg": -97.58,
+    "heightM": 27,
+    "heightRef": "ground",
+    "footprint": "892321732ea1a42f43e0551a98114f74149c026d26770380959eb2f82a02d022",
+    "score": 5.071,
+    "tier": [
+      {
+        "triangles": 10817,
+        "draws": 18,
+        "materials": 4,
+        "untextured": 0.3785707682351854,
+        "digest": "5b8b2152a680d10d0ae5291e9fc9eb9eb3f692eb99b36df22515b37011979445"
+      },
+      {
+        "triangles": 6185,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 0.483589329021827,
+        "digest": "efaba9b990f6a5e80f789d3a00cd7fe292ecc55af4143dd321238c9802e6c41b"
+      },
+      {
+        "triangles": 2789,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.7540337038365006,
+        "digest": "820e18361c6862c46a32299ab6960ef024730642b841c82d5a8e0c8549805f93"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-montemor-o-velho",
+    "area": 373.223,
+    "density": 17.7,
+    "lat": 40.17544511,
+    "lon": -8.68286961,
+    "rotationDeg": 35.96,
+    "heightM": 50,
+    "heightRef": "ground",
+    "footprint": "270951a0721648e62bffc98c0f7baac22f80c0b09c37c33e553ae98041cd34b4",
+    "score": 5.095,
+    "tier": [
+      {
+        "triangles": 6606,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.06478958522555253,
+        "digest": "2ca19be4a7bc9ef0d342769f4bd755653848465adf889a384e0c973b7580b7df"
+      },
+      {
+        "triangles": 6394,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.059430716296528,
+        "digest": "7df4d6bf6b907c686ad6401f776f2993141b12bdc939cb04a98606998c7d2c3d"
+      },
+      {
+        "triangles": 6124,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.06009144350097975,
+        "digest": "c38ee60646526cf81cf182cf854e2942a1d8480c9e85f12532cc4599885a2b1e"
+      }
+    ]
+  }
+]

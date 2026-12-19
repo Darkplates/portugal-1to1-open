@@ -1,0 +1,108 @@
+{
+  "crop": {
+    "x": 790,
+    "y": 350,
+    "width": 980,
+    "height": 740
+  },
+  "weatherLocalTime": "2026-06-14T11:00:00+01:00",
+  "candidateShaderSHA256": "2e9d5477cf54c22a80092f44298354113e761c76d2000d233dd90114fd3a2dbc",
+  "views": [
+    {
+      "name": "lisboa-alfama-sao-miguel",
+      "owner": 1297779339,
+      "rect": [
+        580,
+        107,
+        91,
+        224
+      ],
+      "pixels": 20384,
+      "nativePanelSHA256": "358e5aa0996a63019587efb8d787d99c2b598546a4792f872b0515201a0dccc9",
+      "R26": {
+        "mean": 123.342,
+        "sigma": 2.415,
+        "minimum": 118.653,
+        "maximum": 126.721
+      },
+      "R27": {
+        "mean": 127.531,
+        "sigma": 5.626,
+        "minimum": 116.725,
+        "maximum": 136.002
+      }
+    },
+    {
+      "name": "lisboa-rua-augusta",
+      "owner": 482118313,
+      "rect": [
+        492,
+        426,
+        435,
+        96
+      ],
+      "pixels": 41760,
+      "nativePanelSHA256": "9a830a9b451fb57faffd8137139ed33ccad1d82226bb5ec91ba4bc4e5a13bd91",
+      "R26": {
+        "mean": 199.106,
+        "sigma": 0.563,
+        "minimum": 197.635,
+        "maximum": 200.635
+      },
+      "R27": {
+        "mean": 202.479,
+        "sigma": 1.816,
+        "minimum": 196.635,
+        "maximum": 206.422
+      }
+    },
+    {
+      "name": "porto-santa-catarina",
+      "owner": 228881904,
+      "rect": [
+        347,
+        14,
+        24,
+        176
+      ],
+      "pixels": 4224,
+      "nativePanelSHA256": "00d7aec5a38e32c6cae093199a0c1820d8a5cf6e9f63308fb01594449cd3e669",
+      "R26": {
+        "mean": 153.375,
+        "sigma": 1.391,
+        "minimum": 151.055,
+        "maximum": 156.195
+      },
+      "R27": {
+        "mean": 152.89,
+        "sigma": 2.224,
+        "minimum": 148.842,
+        "maximum": 157.408
+      }
+    },
+    {
+      "name": "amadora-suburb",
+      "owner": 813667487,
+      "rect": [
+        226,
+        18,
+        98,
+        165
+      ],
+      "pixels": 16170,
+      "nativePanelSHA256": "aaf6f4c9b3644ea1723b544cc362b1b12cb0849ce508ce69d460d184c9cd453f",
+      "R26": {
+        "mean": 144.565,
+        "sigma": 0.51,
+        "minimum": 142.864,
+        "maximum": 144.864
+      },
+      "R27": {
+        "mean": 147.841,
+        "sigma": 1.201,
+        "minimum": 144.791,
+        "maximum": 149.076
+      }
+    }
+  ]
+}

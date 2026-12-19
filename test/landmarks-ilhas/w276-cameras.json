@@ -1,0 +1,41 @@
+[
+  {
+    "name": "madeira-runway-under-deck-road",
+    "lat": 32.70036199,
+    "lon": -16.76975476,
+    "h": 5.75,
+    "yaw": 0.06713,
+    "pitch": 0.45024,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "madeira-runway-from-sea-600m",
+    "lat": 32.69922473,
+    "lon": -16.76201697,
+    "h": 18,
+    "yaw": 0.79229,
+    "pitch": 0.02343,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "madeira-runway-aerial",
+    "lat": 32.70263859,
+    "lon": -16.76155315,
+    "h": 325,
+    "yaw": 1.43758,
+    "pitch": -0.46436,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

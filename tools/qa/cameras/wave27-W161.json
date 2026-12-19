@@ -1,0 +1,6 @@
+[
+  {"name":"santarem-aerial","lat":39.23641,"lon":-8.685179,"h":201.72,"yaw":-1.43,"pitch":-0.7,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"torres-novas-aerial","lat":39.47885457803373,"lon":-8.538273499345793,"h":140.96182615165745,"yaw":1.422122390814602,"pitch":-0.85,"mode":"fly","date":"2026-06-21","time":16,"weather":"clear_nortada","wait":60},
+  {"name":"cartaxo-aerial","lat":39.16129632122492,"lon":-8.787102935558252,"h":150.53456282329572,"yaw":-0.21083095579867536,"pitch":-0.85,"mode":"fly","date":"2026-06-21","time":16,"weather":"clear_nortada","wait":60},
+  {"name":"santarem-serpa-pinto-tile-edge","lat":39.23686247720088,"lon":-8.684644746102064,"h":114.06994658354088,"yaw":-2.2158505400180757,"pitch":0.015,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

@@ -1,0 +1,14 @@
+[
+  {"name": "montesinho-stone", "lat": 41.9377561, "lon": -6.7636536, "yaw": -2.6655, "time": 11},
+  {"name": "janeiro-de-baixo-schist", "lat": 40.0469572, "lon": -7.8017117, "yaw": 2.909, "time": 11},
+  {"name": "monte-alentejano", "lat": 38.5341959, "lon": -7.9484929, "yaw": -3.0664, "time": 11},
+  {"name": "coruche-ribatejo", "lat": 38.9590353, "lon": -8.5261986, "yaw": 0.4636, "time": 11},
+  {"name": "alte-barrocal", "lat": 37.2367337, "lon": -8.1755739, "yaw": 3.1253, "time": 11},
+  {"name": "coimbra-alta", "lat": 40.2088134, "lon": -8.4282769, "yaw": 1.3705, "time": 11},
+  {"name": "setubal-bela-vista", "lat": 38.5245104, "lon": -8.8688089, "yaw": -0.8952, "time": 11},
+  {"name": "curral-das-freiras-madeira", "lat": 32.7207592, "lon": -16.9638726, "yaw": -0.0336, "time": 11},
+  {"name": "sete-cidades-azores", "lat": 37.8560634, "lon": -25.7962977, "yaw": 1.7756, "time": 11},
+  {"name": "sistelo-minho", "lat": 41.9727711, "lon": -8.3738559, "yaw": 1.3846, "time": 11},
+  {"name": "lisboa-olivais-sul", "lat": 38.7678347, "lon": -9.1140545, "yaw": -1.0284, "time": 11},
+  {"name": "porto-contumil", "lat": 41.1686415, "lon": -8.58181, "yaw": -1.8559, "time": 11}
+]

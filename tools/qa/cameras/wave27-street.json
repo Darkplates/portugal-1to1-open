@@ -1,0 +1,22 @@
+[
+  {"name":"guimaraes-oliveira","lat":41.442894,"lon":-8.295285,"h":191.81,"yaw":-0.507,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"viana-praca-republica","lat":41.693338,"lon":-8.829858,"h":12.47,"yaw":0.534,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"viseu-rossio","lat":40.657378,"lon":-7.912829,"h":476.74,"yaw":1.392,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-cinco-outubro","lat":38.570342,"lon":-7.908086,"h":300.87,"yaw":1.325,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"beja-praca-republica","lat":38.015262,"lon":-7.863331,"h":281.92,"yaw":0.852,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lagos-gil-eanes","lat":37.102083,"lon":-8.673549,"h":11.35,"yaw":0.4,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sintra-vila","lat":38.797343,"lon":-9.391102,"h":209.79,"yaw":-2.417,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cascais-baixa","lat":38.697295,"lon":-9.421006,"h":14.79,"yaw":0.694,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"obidos-rua-direita","lat":39.360411,"lon":-9.156971,"h":49.07,"yaw":-0.737,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"santarem-serpa-pinto","lat":39.23641,"lon":-8.685179,"h":113.37,"yaw":-1.43,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"leiria-rodrigues-lobo","lat":39.745392,"lon":-8.807618,"h":37.11,"yaw":0.498,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guarda-se","lat":40.53732,"lon":-7.267744,"h":1021.95,"yaw":1.184,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"castelo-branco-centro","lat":39.822232,"lon":-7.492973,"h":405.06,"yaw":0.32,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"angra-rua-se","lat":38.654981,"lon":-27.219395,"h":21.73,"yaw":0.263,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"horta-marina","lat":38.53206,"lon":-28.626699,"h":9.15,"yaw":-0.115,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-chiado-garrett","lat":38.710592,"lon":-9.142,"h":49.17,"yaw":1.572,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"santarem-aerial","lat":39.23641,"lon":-8.685179,"h":201.72,"yaw":-1.43,"pitch":-0.7,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sintra-aerial","lat":38.797343,"lon":-9.391102,"h":278.14,"yaw":-1.817,"pitch":-0.6,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"obidos-aerial","lat":39.360411,"lon":-9.156971,"h":97.42,"yaw":-0.737,"pitch":-0.5,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guimaraes-aerial","lat":41.442894,"lon":-8.295285,"h":260.16,"yaw":-0.507,"pitch":-0.6,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

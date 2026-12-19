@@ -1,0 +1,26 @@
+[
+  {
+    "name": "estrela-mapped-flowerbed",
+    "lon": -9.15980957041244,
+    "lat": 38.71332873876121,
+    "yaw": 0.8,
+    "pitch": -0.26,
+    "time": 11
+  },
+  {
+    "name": "coimbra-sensory-garden",
+    "lon": -8.420767256185716,
+    "lat": 40.20485314833205,
+    "yaw": 1.5,
+    "pitch": -0.26,
+    "time": 11
+  },
+  {
+    "name": "serralves-parterre",
+    "lon": -8.657698508758044,
+    "lat": 41.15991611770205,
+    "yaw": 2,
+    "pitch": -0.26,
+    "time": 11
+  }
+]

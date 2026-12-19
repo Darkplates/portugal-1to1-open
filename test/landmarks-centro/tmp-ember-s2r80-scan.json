@@ -1,0 +1,5182 @@
+[
+  {
+    "id": "estadio-cidade-de-coimbra",
+    "area": 24032.057,
+    "density": 0.328,
+    "lat": 40.20319243,
+    "lon": -8.40765845,
+    "rotationDeg": 0.79,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "344b92b1dc346e1c96324de05067d786690815d65ad9a045f5815e564a8976e0",
+    "score": -0.507,
+    "tier": [
+      {
+        "triangles": 7871,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.9579468936602719,
+        "digest": "89def598215f806a8bfee6cc67ac175687b8298f358f197154c163d09fb554d6"
+      },
+      {
+        "triangles": 7403,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9552883965959746,
+        "digest": "877371a272b2a892c7498fa45add9f82d5458ca1a5e0806c6caad52dbc76713b"
+      },
+      {
+        "triangles": 7043,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.9530029816839415,
+        "digest": "d85d13e7a8333bbf5d61b43af200291a67993b04a2aaee32a4800af964cd0be4"
+      }
+    ]
+  },
+  {
+    "id": "casino-da-figueira-da-foz",
+    "area": 4439.418,
+    "density": 1.319,
+    "lat": 40.15016047,
+    "lon": -8.86332393,
+    "rotationDeg": 2.43,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "c0c30b5a3d40ce5d8132bd50a5e0cb9fa67ba88987ad287a297327b57fb29bdf",
+    "score": 0.213,
+    "tier": [
+      {
+        "triangles": 5855,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "b7c51c90c0990a2a8d3b3fe01b24cca4104a328270a3d58a137ea640a8018ce2"
+      },
+      {
+        "triangles": 4715,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "75ba4ed418f0ebc8f9d50d426b23b2d144bcd1714e5393c49a510a41c45713df"
+      },
+      {
+        "triangles": 2875,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "7f9f007c4fba20c372c3fccc20d23b6529b987047d329ec16a2a284975ed8866"
+      }
+    ]
+  },
+  {
+    "id": "basilica-da-santissima-trindade",
+    "area": 12307.345,
+    "density": 0.464,
+    "lat": 39.62925397,
+    "lon": -8.67584147,
+    "rotationDeg": -131.35,
+    "heightM": 18,
+    "heightRef": "ground",
+    "footprint": "f73b1284a9ec9ec0659d880990628acfc627dc8900b04ccef2d710ebae0318fb",
+    "score": 0.782,
+    "tier": [
+      {
+        "triangles": 5716,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.384184744576627,
+        "digest": "ad682302afe34aa6cd9a21593bb5f674ac6e2f1a704d6018cf7da3851d0ae92c"
+      },
+      {
+        "triangles": 3172,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.4085750315258512,
+        "digest": "5c28c782424e196426b1a23f50f9cb88f19e187c8728b1726f7f39ff5d57648b"
+      },
+      {
+        "triangles": 1948,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.43737166324435317,
+        "digest": "64830455d1c58214405ca0a99ecc6485a3f9e5b38cd29f9eb6d50c205f8a48dc"
+      }
+    ]
+  },
+  {
+    "id": "barragem-do-cabril",
+    "area": 1472.962,
+    "density": 2.542,
+    "lat": 39.917574698,
+    "lon": -8.132105368,
+    "rotationDeg": 0,
+    "heightM": 132,
+    "heightRef": "ground",
+    "footprint": "3f3e49303d0e55468b903dcf847dcae30b65e9700c75538cb03289f367b9ff9c",
+    "score": 0.824,
+    "tier": [
+      {
+        "triangles": 3744,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "5ec0383dfcd973d7cfee10d166a2f1ff69d98c848b6f7533841f11f30e4bc121"
+      },
+      {
+        "triangles": 1090,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "1e0d464ed89ee6f447ee63f11e51856f445b98ff7ba2739ea30f6689f437e786"
+      },
+      {
+        "triangles": 824,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "bc1f89e9d6bd72b41afdae1a9ea03247cf61143c613160ee0eca2a4c8795103e"
+      }
+    ]
+  },
+  {
+    "id": "barragem-da-aguieira",
+    "area": 1620.115,
+    "density": 2.583,
+    "lat": 40.340517988,
+    "lon": -8.196486887,
+    "rotationDeg": 0,
+    "heightM": 89,
+    "heightRef": "ground",
+    "footprint": "db60f4c71cdfed8db9705ac3985a4ab89b1da256886e2e646fdfbf18d380b65f",
+    "score": 0.841,
+    "tier": [
+      {
+        "triangles": 4184,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "b042712b7177aa9217a85c87641d62e8e2bce9ea9d8368d584afb377c3c092ff"
+      },
+      {
+        "triangles": 1408,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "8f76b975c6fbba1bbc60d830ab85e3953f78bd75afb31caa9a5cfc5e14f0f0b9"
+      },
+      {
+        "triangles": 712,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "7d7a97951bb4bd15b7982383e46e8f0d72307696ec162371530ce5d735ffaa66"
+      }
+    ]
+  },
+  {
+    "id": "barragem-de-castelo-do-bode",
+    "area": 1358.83,
+    "density": 3.243,
+    "lat": 39.542821932,
+    "lon": -8.319066574,
+    "rotationDeg": 0,
+    "heightM": 115,
+    "heightRef": "ground",
+    "footprint": "9e8fae81383d8d82fef19dc9f4c04d0a3a99d72f08e1a2c9962d926a30062680",
+    "score": 1.085,
+    "tier": [
+      {
+        "triangles": 4407,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "00af57e536afd2673139c7ba0358f9d9f54c0f448fd01869509409ad7b8195a5"
+      },
+      {
+        "triangles": 1521,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "a75fcc18d227d2103c5ab6215990cfe86974bec2dfddf2e8c91d793f31015696"
+      },
+      {
+        "triangles": 987,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 1,
+        "digest": "79c721f89e8871117e4080fc4e71df430f7f971e4074a670ace13585bb9943bf"
+      }
+    ]
+  },
+  {
+    "id": "palheiros-da-costa-nova",
+    "area": 1507.379,
+    "density": 1.582,
+    "lat": 40.61199451,
+    "lon": -8.75012278,
+    "rotationDeg": -98.62,
+    "heightM": 9,
+    "heightRef": "ground",
+    "footprint": "ec4a086dd6710e4cf352a90904ea23ba8d7e809668f8beeae61e3eac492ac1c9",
+    "score": 1.175,
+    "tier": [
+      {
+        "triangles": 2384,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5964765100671141,
+        "digest": "872ca6d7f079d3798eac46ebacf38aed7122c2127d8e1c5466e78b7b72b7291c"
+      },
+      {
+        "triangles": 2024,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7025691699604744,
+        "digest": "75077e2d1f2388c0d0d9e88bd5ff3253d2738b32fb83f3215e4eb1e43c31adc4"
+      },
+      {
+        "triangles": 1664,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.8545673076923077,
+        "digest": "80a2a9cb37277bc0c0296e2a43639f3d73ad936f62fc170796aec92d4875d301"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-torres-novas",
+    "area": 12917.267,
+    "density": 0.73,
+    "lat": 39.47994047,
+    "lon": -8.54058958,
+    "rotationDeg": -21.02,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "2f7f366ea04e51494865003140f0282f29d713697b3c1596d6aae00f623ce879",
+    "score": 1.361,
+    "tier": [
+      {
+        "triangles": 9430,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.0897136797454931,
+        "digest": "87028f0391258d5839572fb91ab3d96e277d8b4729cd1cdd4ba4340bcf61fad1"
+      },
+      {
+        "triangles": 7966,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.09716294250564901,
+        "digest": "ac313f13deb01a6dc838812bcc9a1c846071f8c88449fbe4c1cdc53282cc9013"
+      },
+      {
+        "triangles": 5214,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.14614499424626007,
+        "digest": "e5a327c43deb03500e5c65aa5452e92e276231db48201f023a6a63d4de6feb47"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-alcobaca",
+    "area": 18381.134,
+    "density": 1.215,
+    "lat": 39.54817205,
+    "lon": -8.97941348,
+    "rotationDeg": 95.3,
+    "heightM": 35,
+    "heightRef": "ground",
+    "footprint": "d63862ae828d46f23e7c1978c3741ab57622eee9d420ed98bf990518431eac00",
+    "score": 1.527,
+    "tier": [
+      {
+        "triangles": 22328,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.31010390541024724,
+        "digest": "f38a0d570f2781d14375d10af16647560a87cd2763095308258920666027ed96"
+      },
+      {
+        "triangles": 17848,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3691169878978037,
+        "digest": "b010f72aed4150d11d753ddaf0f02ac3e46bee8e943bd2b234a1eb4235bf8bbb"
+      },
+      {
+        "triangles": 14126,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4655245646325924,
+        "digest": "92e089f3e72348e6f30d64430514ccfc1bc4cde35a869fb0eccf529c049fc461"
+      }
+    ]
+  },
+  {
+    "id": "fabrica-da-vista-alegre",
+    "area": 19403.436,
+    "density": 1.115,
+    "lat": 40.58940755,
+    "lon": -8.68393496,
+    "rotationDeg": -32.29,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "492d36979852b031f4b5e83c56ba0661f7fb0d62138e43b1c888bcd6a1cc88bd",
+    "score": 1.682,
+    "tier": [
+      {
+        "triangles": 21628,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1993711855002774,
+        "digest": "5d0ccdade876e56d8ebf8e54ebdcb3403f6863f2f22206b44fc4edc63db802cb"
+      },
+      {
+        "triangles": 14276,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.26758195572989635,
+        "digest": "12e8d83942abae85e7bdaed6813a04313eb8e61c831b3e6ce9a1eea5bb4cd593"
+      },
+      {
+        "triangles": 8236,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4638173870811073,
+        "digest": "117baf787388da6f4f9cf08516e64aa33a5df24186f549a475dbff4fa0e28f1b"
+      }
+    ]
+  },
+  {
+    "id": "praca-da-republica-tomar",
+    "area": 3448.143,
+    "density": 1.327,
+    "lat": 39.60360168,
+    "lon": -8.41505546,
+    "rotationDeg": -105.97,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "59c2cb0ae5697d374ebd8542da914c26c217ea66a671a6bbbb6e1f6c07821c92",
+    "score": 1.775,
+    "tier": [
+      {
+        "triangles": 4575,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2216393442622951,
+        "digest": "514fb0d153c8fb065ef868d2c083359f475da5927a20bd5e5dd7134c0ca14568"
+      },
+      {
+        "triangles": 4575,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2216393442622951,
+        "digest": "514fb0d153c8fb065ef868d2c083359f475da5927a20bd5e5dd7134c0ca14568"
+      },
+      {
+        "triangles": 4575,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2216393442622951,
+        "digest": "514fb0d153c8fb065ef868d2c083359f475da5927a20bd5e5dd7134c0ca14568"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-almourol",
+    "area": 16720.374,
+    "density": 0.455,
+    "lat": 39.46194658,
+    "lon": -8.38391002,
+    "rotationDeg": 0,
+    "heightM": 44,
+    "heightRef": "ground",
+    "footprint": "b6190c49739cb3530dbc33b32468805d5f79937944253afb075e5b5bf332c94a",
+    "score": 1.971,
+    "tier": [
+      {
+        "triangles": 7606,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.03470943991585591,
+        "digest": "0c2638f575398bd9885dc68d788775ba235775b7d9d3f6170b0db4e0a3ebdbc4"
+      },
+      {
+        "triangles": 6754,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.060408646727864966,
+        "digest": "b77bcb040afaf37c5a78e2fec09768c710e0aac253dd82ef8adabe9f0776f1a2"
+      },
+      {
+        "triangles": 5206,
+        "draws": 11,
+        "materials": 5,
+        "untextured": 0,
+        "digest": "fa6014e882ada36b5a5b5acb991933c8941c5202c74d6a3a432056334a5abb0a"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-lorvao",
+    "area": 5207.78,
+    "density": 2.198,
+    "lat": 40.2593669,
+    "lon": -8.31804574,
+    "rotationDeg": -8.2,
+    "heightM": 34,
+    "heightRef": "ground",
+    "footprint": "ade13cfd5003fde7e81bb6954a75fb2bd40808cf283657bc9debcc6e9f396e1b",
+    "score": 2.023,
+    "tier": [
+      {
+        "triangles": 11447,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.32689787717305846,
+        "digest": "a580e91771e26a78505e5fe4720a3b7048ca1f7b403dceb741d4b80aba72bb52"
+      },
+      {
+        "triangles": 10903,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.33990644776666973,
+        "digest": "c0f15ad419c707f13b002d00c6fe13452e4d37043f623a2974c059efbb801b6c"
+      },
+      {
+        "triangles": 7441,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.49482596425211667,
+        "digest": "75542046cccf732aa5c45aac6fd06876be46195bbb7710705ce20bb8aa660738"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-santa-clara-a-nova",
+    "area": 12274.299,
+    "density": 2.06,
+    "lat": 40.20290025,
+    "lon": -8.43739467,
+    "rotationDeg": -105.43,
+    "heightM": 31,
+    "heightRef": "ground",
+    "footprint": "824c5970566e833ae285602e35ec4e285cb439c6b588512e9a1486e3ce618f8e",
+    "score": 2.175,
+    "tier": [
+      {
+        "triangles": 25279,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2193124728035128,
+        "digest": "b628efaba4dd128de068224c396ec73f6d31a0c602803478c8eca43bc4a9c32e"
+      },
+      {
+        "triangles": 17439,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2931360743161879,
+        "digest": "1d0f9a6ca0ce4a86ec9e9da212a8b76353955a3fd181b60ebbc20aabe6e59c81"
+      },
+      {
+        "triangles": 10083,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5058018446890806,
+        "digest": "762f654f48b4e5586542896f7a85fa7af97e5d79d657f452ba82a368d2a9feb6"
+      }
+    ]
+  },
+  {
+    "id": "se-nova-de-coimbra",
+    "area": 9014.61,
+    "density": 2.233,
+    "lat": 40.2098837,
+    "lon": -8.42456244,
+    "rotationDeg": -11.89,
+    "heightM": 35,
+    "heightRef": "ground",
+    "footprint": "5eb58b4bd4c57efab31d956f2b29fac95b5e502a4b04e432046eea596fb2f60d",
+    "score": 2.277,
+    "tier": [
+      {
+        "triangles": 20128,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.20777027027027026,
+        "digest": "ada9a773f2539c460cde33c7f2b418896e5c5175f4b0ac45ce84fa00a22a492c"
+      },
+      {
+        "triangles": 14644,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2511608850040972,
+        "digest": "214e78a676bf0a359eaf8db6db67927bfdd46ae520c1a9c5d2e21c454d017447"
+      },
+      {
+        "triangles": 7314,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.5012305168170632,
+        "digest": "664ec9f185383c0a10fa09c7a7ea0fc462e0d32773a3441e590fa4cb69faeb95"
+      }
+    ]
+  },
+  {
+    "id": "torre-de-centum-cellas",
+    "area": 1173.58,
+    "density": 2.459,
+    "lat": 40.377635283,
+    "lon": -7.342777455,
+    "rotationDeg": 0,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "5e9c500bd986f2ccdb24aa125cca20440bddc724ff94ca79a437e8c51a722597",
+    "score": 2.29,
+    "tier": [
+      {
+        "triangles": 2886,
+        "draws": 3,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "aab14f1992692e8e4b16b4472fd59956abd30217b967e1801462de7f6cdda919"
+      },
+      {
+        "triangles": 2838,
+        "draws": 3,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "24b8976cac733107841e13a40435f74834c1de01069b990e609c165d6175ec0e"
+      },
+      {
+        "triangles": 2730,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "c9fdf14833077af8a733664d0fdeff292981788a93a52da5a61299d07c6705d9"
+      }
+    ]
+  },
+  {
+    "id": "capelinha-das-aparicoes",
+    "area": 887.129,
+    "density": 3.564,
+    "lat": 39.63166189,
+    "lon": -8.67331525,
+    "rotationDeg": -54.47,
+    "heightM": 8,
+    "heightRef": "ground",
+    "footprint": "08a5e39566364150c179d876e39dc5b1f49c0d57a37433b91e6cb92181793d3c",
+    "score": 2.307,
+    "tier": [
+      {
+        "triangles": 3162,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.4414927261227071,
+        "digest": "7cfc72d629c6a109ab9892d8f2b4e4e861bc43dc62aa49cc35f28f5da3155637"
+      },
+      {
+        "triangles": 2406,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.5253532834580216,
+        "digest": "7f1812d2e3e4557a0c1287995b3909894d22695451f13e40e773e9b5a2f1af47"
+      },
+      {
+        "triangles": 1214,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.6754530477759473,
+        "digest": "63e5b521c7c95041c6bb1cd32b6aea673ca7edfa868bdb906e92f439bfb79f49"
+      }
+    ]
+  },
+  {
+    "id": "fortaleza-de-almeida",
+    "area": 2654.403,
+    "density": 2.502,
+    "lat": 40.72513494,
+    "lon": -6.90819601,
+    "rotationDeg": 43,
+    "heightM": 33,
+    "heightRef": "ground",
+    "footprint": "d435da2bd00197fa3264366cdba77168d8431de11cfceafe15d4b58ef6dbc5dd",
+    "score": 2.312,
+    "tier": [
+      {
+        "triangles": 6641,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.24815539828339106,
+        "digest": "5269b2befabacfb5c6a3b272139d9ff9ecd498a504e8813f0cb9cc10f70be4aa"
+      },
+      {
+        "triangles": 6593,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.24268163203397544,
+        "digest": "032d3fe40d3e1f2c99b2df098999787007883de84d411415c4da763664621fa8"
+      },
+      {
+        "triangles": 6029,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.25543207828827336,
+        "digest": "741711d14d28db5be5d93374ce47b2deea7bbd2f445d3d3602256f7474aff2c7"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-valega",
+    "area": 884.166,
+    "density": 9.183,
+    "lat": 40.83364438,
+    "lon": -8.58021311,
+    "rotationDeg": 71.02,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "47f495fb54959d97a446cdbb184dbe4351909e902e79e18acce109a7ce9ba86d",
+    "score": 2.368,
+    "tier": [
+      {
+        "triangles": 8119,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.9897770661411504,
+        "digest": "8c8d18813ece360e21cd4874adfc4cf556b355f12b8cf436341e10876466387b"
+      },
+      {
+        "triangles": 6039,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9862560026494452,
+        "digest": "5799ad8940f837e812aa4536d1760300415dd6fb7541701615c219bb4a0e6f06"
+      },
+      {
+        "triangles": 2797,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.9703253485877726,
+        "digest": "ac33976aacd1be38a03df1526ab8de1441be5ffdadefc80cb3bf4f479cb7fe4f"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-castelo-novo",
+    "area": 1901.079,
+    "density": 3.345,
+    "lat": 40.07796972,
+    "lon": -7.49625848,
+    "rotationDeg": 3.86,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "2b2f6e75f7a5926b5b3eb8115613cb310d4db953570ecb34b9e6158d8cc19e56",
+    "score": 2.417,
+    "tier": [
+      {
+        "triangles": 6360,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.22610062893081762,
+        "digest": "4a0f92ff2211e4605a01f207e979868da40a5f9117a17a596c392ea0e133a8dd"
+      },
+      {
+        "triangles": 5664,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.24964689265536724,
+        "digest": "0efc0c5920c1689651f00bde0adaa342f3e267c2a51cb1f07609cc32926f1bf8"
+      },
+      {
+        "triangles": 3648,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3053728070175439,
+        "digest": "743f03c4cfe445df50fd5f6053784e571efb08c720c3d4ecd97d606035d3ef9e"
+      }
+    ]
+  },
+  {
+    "id": "biblioteca-universidade-aveiro",
+    "area": 2464.644,
+    "density": 2.99,
+    "lat": 40.631247741,
+    "lon": -8.659986817,
+    "rotationDeg": 0,
+    "heightM": 16.2,
+    "heightRef": "ground",
+    "footprint": "9916bfc47078c6b440125e8bcf69eaad4c1a57ccdebba10b176193dcad7a3b96",
+    "score": 2.537,
+    "tier": [
+      {
+        "triangles": 7369,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.22961053060116704,
+        "digest": "af97fbec8d4a2b6c251122b5b55152e375acf89c24ccd84a39dd22e9596f8fb6"
+      },
+      {
+        "triangles": 5821,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.29067170589245833,
+        "digest": "9b3e73e9af37d7082cbe91920c9d120f2a697b403ff41de502e24ba5446cabcb"
+      },
+      {
+        "triangles": 3745,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.45180240320427234,
+        "digest": "16cbbb38e6cfb88e43ddc498b0eb9dee059e371e568ab9859c1d503fc3b43890"
+      }
+    ]
+  },
+  {
+    "id": "torre-de-dornes",
+    "area": 602.653,
+    "density": 1.862,
+    "lat": 39.77144921,
+    "lon": -8.269393556,
+    "rotationDeg": 0,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "cc46fa4ea79eb3462dfc2bb60823d500074ff29421a46a28ddbc4ca963369de8",
+    "score": 2.653,
+    "tier": [
+      {
+        "triangles": 1122,
+        "draws": 9,
+        "materials": 5,
+        "untextured": 0.0570409982174688,
+        "digest": "223f0caf314753a7ee5e82f2ec2f01a9fd4f7de77d5d0904f69518b935597863"
+      },
+      {
+        "triangles": 626,
+        "draws": 7,
+        "materials": 5,
+        "untextured": 0.07667731629392971,
+        "digest": "7bf3d2454afe6e84ee5d0c53615fef709b524cc12ee5f191b7c83d4180a4eb9f"
+      },
+      {
+        "triangles": 602,
+        "draws": 6,
+        "materials": 5,
+        "untextured": 0.03986710963455149,
+        "digest": "6c01b347af54af4aa970dee8c19a196f1f10ae65a8f8d9c67058d978cbebe5c1"
+      }
+    ]
+  },
+  {
+    "id": "paco-das-escolas",
+    "area": 5196.819,
+    "density": 3.564,
+    "lat": 40.20781751,
+    "lon": -8.4264197,
+    "rotationDeg": -17.48,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "f08b9c007b94bb5f6a63d3dc5730c50a4556a74f894c8d9aa95eb4747f488438",
+    "score": 2.715,
+    "tier": [
+      {
+        "triangles": 18521,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.23778413692565195,
+        "digest": "60f79d1d27380892faa158d4f97f70fadec888290d49532783b9df5321432682"
+      },
+      {
+        "triangles": 13509,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.29491450144348214,
+        "digest": "81e0666f0230a7e8eb79c060188b837475b2767e1051d37600596857e66ade39"
+      },
+      {
+        "triangles": 7907,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5023396990008853,
+        "digest": "21520a3e5de3a3062d33b9cd19fc6ba12c54912ea053fde22d2805f85fdd6d49"
+      }
+    ]
+  },
+  {
+    "id": "forte-de-santa-catarina-figueira",
+    "area": 869.203,
+    "density": 5.984,
+    "lat": 40.14808722,
+    "lon": -8.86628503,
+    "rotationDeg": -25.99,
+    "heightM": 14,
+    "heightRef": "ground",
+    "footprint": "b9c6af55128ad29da941cb19e23029072d4d864245b0313cf184604ce3848203",
+    "score": 2.725,
+    "tier": [
+      {
+        "triangles": 5201,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.5395116323783887,
+        "digest": "cfc577fdcca84a999d9b7edb7228bb186fa42d4d3fbe0b39f466393f838fdcfd"
+      },
+      {
+        "triangles": 4229,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.5670371246157484,
+        "digest": "2f0f70e608ae77c06de0153cca311306d3536bd6a9e9e1b533ffb7a5fca18d03"
+      },
+      {
+        "triangles": 1869,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.5446762974852862,
+        "digest": "a89a019e44d7f9d84cd3742e0ed2a445be3e82c5ff91ca3d03155571ee68caf2"
+      }
+    ]
+  },
+  {
+    "id": "museu-nacional-de-machado-de-castro",
+    "area": 4324.302,
+    "density": 4.043,
+    "lat": 40.20905824,
+    "lon": -8.42569118,
+    "rotationDeg": -19.02,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "48b195939780b6978bde009eb6b5f808047103f75cdac0ba2fa43d2eab6b4f56",
+    "score": 2.841,
+    "tier": [
+      {
+        "triangles": 17483,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2467539895898873,
+        "digest": "f98352a3d5a481cf820878e3ef6e059d2da18d55fff8ce14bb85632bb092cd8a"
+      },
+      {
+        "triangles": 12143,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.34538417195091825,
+        "digest": "62e2406b8b25be9eda6c905cacb1f8cc19ac49db158a4ca314604de38939402e"
+      },
+      {
+        "triangles": 6849,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6106000876040298,
+        "digest": "e97a727e74008ff82e0ae98e863aa46bd87042d6b594a7d5ef80ddafbc7e4779"
+      }
+    ]
+  },
+  {
+    "id": "praca-da-fruta",
+    "area": 3098.452,
+    "density": 5.701,
+    "lat": 39.40391798,
+    "lon": -9.13356639,
+    "rotationDeg": -26.79,
+    "heightM": 6,
+    "heightRef": "ground",
+    "footprint": "19937bf1413321ab7d24dd1ebce2eabb8415da7007ba1ee7fa58ad8e6575c917",
+    "score": 2.918,
+    "tier": [
+      {
+        "triangles": 17664,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.41304347826086957,
+        "digest": "cf1eccbd52320e4816e6315c474209f497c69bb88f19466585ac0aa0880b8ac0"
+      },
+      {
+        "triangles": 13344,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.22302158273381295,
+        "digest": "7ea1779de4a7171c7c7d50e792cda69d2ebb90ec0b14c6a25ccaa393d7ef6a97"
+      },
+      {
+        "triangles": 10752,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 0.2767857142857143,
+        "digest": "1835f976d24f903b06a228d8853c70a833f614f2f83967d638b7adb003183516"
+      }
+    ]
+  },
+  {
+    "id": "torre-da-serra-da-estrela",
+    "area": 571.167,
+    "density": 5.326,
+    "lat": 40.32181623,
+    "lon": -7.61381034,
+    "rotationDeg": 26.57,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "6b8f30de943bb855e7daa2047cb8aeb85f6ef6384328db0d5cf64f12bb32de36",
+    "score": 2.937,
+    "tier": [
+      {
+        "triangles": 3042,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.3622616699539776,
+        "digest": "5968ffbf8b3e976673386640639074d1bf266adebec1e390d9681af37de2b778"
+      },
+      {
+        "triangles": 2586,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.42614075792730083,
+        "digest": "6f72489ccf57484c8b83e176a8b55ef9b4a763c95d3a9d5c72625057f225e316"
+      },
+      {
+        "triangles": 2130,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.5173708920187794,
+        "digest": "a947fe38a79cf571db05470f6951528a6063b09ece3fe2e573ac6eae10422e4f"
+      }
+    ]
+  },
+  {
+    "id": "mercado-municipal-de-santarem",
+    "area": 2434.533,
+    "density": 3.51,
+    "lat": 39.238,
+    "lon": -8.686797,
+    "rotationDeg": 0,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "4da75e703041bad82d136f1614bc394710d8420bbc2969d04ce3e27021ff10ee",
+    "score": 2.961,
+    "tier": [
+      {
+        "triangles": 8544,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.10580524344569288,
+        "digest": "060217cf2809801f29e390bf226847ee66add3cfdb330449ce783a953c57e1c6"
+      },
+      {
+        "triangles": 6484,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.13942011104256632,
+        "digest": "b76f76bb72a2cfcacb1cf1f11e45497beabb0df2def222e00806890baa88616b"
+      },
+      {
+        "triangles": 3308,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.27327690447400244,
+        "digest": "5a7981f6a0a938d1e85f7311b77bc10c2407bcdb177b6985f34ee2b693d18c2c"
+      }
+    ]
+  },
+  {
+    "id": "se-da-guarda",
+    "area": 1474.734,
+    "density": 6.986,
+    "lat": 40.538374,
+    "lon": -7.26941238,
+    "rotationDeg": 104.98,
+    "heightM": 31,
+    "heightRef": "ground",
+    "footprint": "08bdb6b40fe087201521f7ddfd65bf5b1333d0b3847810d98792206f716612c9",
+    "score": 2.984,
+    "tier": [
+      {
+        "triangles": 10303,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.5068426671843153,
+        "digest": "69dc30a5e82e94e71852db394f2459f4da88710a24517974c537f60be8eab0e6"
+      },
+      {
+        "triangles": 6953,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.26923630087731915,
+        "digest": "4c5e64ccc2836056ef74f9a3f64e8dceda1ce78b069a0d9940e966e32a109feb"
+      },
+      {
+        "triangles": 4827,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.3853325046612803,
+        "digest": "0762eac589393a12c8e1851bf7474e6f742273c6a442285ffabe154348dd995e"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-santa-maria-de-seica",
+    "area": 2987.893,
+    "density": 4.183,
+    "lat": 40.04575,
+    "lon": -8.781481,
+    "rotationDeg": 0,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "4ef77977d232af7c11c723f4f6c6f3bb809661bdac2f84edf773c33c241aa5a8",
+    "score": 3.056,
+    "tier": [
+      {
+        "triangles": 12498,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.15890542486797887,
+        "digest": "05b9baf45af7b0c38b048d9e2a2aeecc8488d2660e65830acb464449850c040f"
+      },
+      {
+        "triangles": 7986,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.21712997746055598,
+        "digest": "d5c78e44aacbc897d1f9c200df6206bbd4b54dbbb7abfc590e076166010d5ee0"
+      },
+      {
+        "triangles": 4114,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4214876033057851,
+        "digest": "8a1a5dd29ce7228499250f0ec37c5927095ff509fddd77d7b4996b5ccbbbfef5"
+      }
+    ]
+  },
+  {
+    "id": "pacos-do-concelho-viseu",
+    "area": 1587.099,
+    "density": 5.157,
+    "lat": 40.65757318,
+    "lon": -7.91430163,
+    "rotationDeg": 0,
+    "heightM": 17.6,
+    "heightRef": "ground",
+    "footprint": "e621e6e74a6bc5d5cd7692998db3e93a2751e7295e4b03cda0106de2b599d558",
+    "score": 3.295,
+    "tier": [
+      {
+        "triangles": 8184,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.41348973607038125,
+        "digest": "4bda928bf42d2e4914a5385fd76ab267d29795f69ba438505176118c1a99f4a4"
+      },
+      {
+        "triangles": 6972,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.4079173838209983,
+        "digest": "e890f943cf4d5bbc0f9d01b427a94302f4f1a0a13f93051a2406c8ebc7dc9b5d"
+      },
+      {
+        "triangles": 3432,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.26223776223776224,
+        "digest": "29d4333d09df6933860f45602411e3767d10a41fc5b4489fe3db0e3331f7f45d"
+      }
+    ]
+  },
+  {
+    "id": "se-de-leiria",
+    "area": 3194.974,
+    "density": 6.839,
+    "lat": 39.74618135,
+    "lon": -8.8066252,
+    "rotationDeg": 73.82,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "b13c9228dcef725ebae3fc74837bd4aafa513847a46a69c01f4a0a649a83b73a",
+    "score": 3.31,
+    "tier": [
+      {
+        "triangles": 21849,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.33026683143393293,
+        "digest": "63960077580fd370a648742efe079c8aec3b3fb093ec8663b1f297711ae577ca"
+      },
+      {
+        "triangles": 16593,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3227867172904237,
+        "digest": "640f5cd3bce0b64e140d3b63de65198aa5d363f3f1978e9ec208d61dc0466ddb"
+      },
+      {
+        "triangles": 7433,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7205704291672272,
+        "digest": "ba261b33a1e397407910adcee4f9c3e8ed654821827c8342af23eef953a25771"
+      }
+    ]
+  },
+  {
+    "id": "museu-jose-malhoa",
+    "area": 1882.111,
+    "density": 6.022,
+    "lat": 39.40085971,
+    "lon": -9.13397217,
+    "rotationDeg": -178.54,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "18c60e7df28428c7acf5291ed9573ed3cb80bdcd213dffe133f90bbcd78c261b",
+    "score": 3.333,
+    "tier": [
+      {
+        "triangles": 11335,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2396118217909131,
+        "digest": "9bfe1314ce40629c0a43aaeb67fd42dbc1018d167d82d9e568de38334c8032e2"
+      },
+      {
+        "triangles": 7099,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.19326665727567263,
+        "digest": "8cf63f6799825ff893c46117d2f1e4fdb7766f03bffd421ef93100886211133e"
+      },
+      {
+        "triangles": 2935,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.4674616695059625,
+        "digest": "c1db8a165be73faf62b4446da9be727104a30a0d927283c85ea8833f395bf6bf"
+      }
+    ]
+  },
+  {
+    "id": "museu-nacional-ferroviario",
+    "area": 1446.243,
+    "density": 5.765,
+    "lat": 39.464125,
+    "lon": -8.474183,
+    "rotationDeg": 0,
+    "heightM": 7.6,
+    "heightRef": "ground",
+    "footprint": "49f66d10279d875cc7c9bd60f5bbaa33c73deeee85dcb842d5ea40da6104de70",
+    "score": 3.333,
+    "tier": [
+      {
+        "triangles": 8337,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.21242653232577666,
+        "digest": "9f1db3ae1d80c58f5624132cbc5288562ee3f601c0fa4f8fb7d81dbac90042b6"
+      },
+      {
+        "triangles": 5289,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.22140291170353563,
+        "digest": "ab6dbb796086e0c2417583f9a4838d3bb65af3a43a5d616fdb80e66710881903"
+      },
+      {
+        "triangles": 2049,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5714982918496828,
+        "digest": "8039fd7ffaf6bf385f2d9fc9ba885eefc34444bb25302e0f44f3002ee9f1522f"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-santa-clara-a-velha",
+    "area": 1156.016,
+    "density": 6.353,
+    "lat": 40.20275784,
+    "lon": -8.43343509,
+    "rotationDeg": 60.6,
+    "heightM": 18,
+    "heightRef": "ground",
+    "footprint": "7e7a03f8979f79d67712b54f606d7b04ad86b0925ef98c37561cb3417ff48a5c",
+    "score": 3.335,
+    "tier": [
+      {
+        "triangles": 7344,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.27151416122004357,
+        "digest": "73ffab11de11f8c7ea58b82acf0aa0bf4c3ca372783d9d9957737c06e3ab854d"
+      },
+      {
+        "triangles": 5408,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.27107988165680474,
+        "digest": "19aebce16c57ce7702759d582b95056d2e287070cab431996a986f083f7f8523"
+      },
+      {
+        "triangles": 2942,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.49422161794697483,
+        "digest": "8231deec8c7394d89a3616f95e1ba0231c29b697eb360ed6e3542427adf88de3"
+      }
+    ]
+  },
+  {
+    "id": "casa-dos-patudos",
+    "area": 1463.253,
+    "density": 19.446,
+    "lat": 39.25018922,
+    "lon": -8.5901724,
+    "rotationDeg": -70.98,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "fb9b55b48466fb187119162329fc650e0047bd6ec34b78958f76eb945f90303a",
+    "score": 3.356,
+    "tier": [
+      {
+        "triangles": 28454,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.9989456666900963,
+        "digest": "9e3c61eb8b6fbf22d93a24598cc1f1f68bd07b8d817ef6781279c5c83fadc0b9"
+      },
+      {
+        "triangles": 15902,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9981134448497044,
+        "digest": "f636b4cc101ec573179beb70b18ba6bf5b787ad4a22c18b9a6712852e6ba1aca"
+      },
+      {
+        "triangles": 6094,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.995077125041024,
+        "digest": "c5695417fc7930872c27964f1e2b2917ab21ba742a0fad5616cf7eadb215f861"
+      }
+    ]
+  },
+  {
+    "id": "se-de-viseu",
+    "area": 1093.021,
+    "density": 9.374,
+    "lat": 40.65979357,
+    "lon": -7.9107355,
+    "rotationDeg": 29.36,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "e38e6b6d91378a05c062b29e45ff8046b6a3c642c74e02d2d963cbc0794a0e17",
+    "score": 3.381,
+    "tier": [
+      {
+        "triangles": 10246,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.49716962717157914,
+        "digest": "319f3ddeb118ce55b8628d01d4c3dea02462623015c791294788abb17647d157"
+      },
+      {
+        "triangles": 7000,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.30228571428571427,
+        "digest": "6235f03983b302a102b21200b4d7879a332a9dfd54fd2d800a5672c3a9521404"
+      },
+      {
+        "triangles": 4292,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4762348555452004,
+        "digest": "a0762edc982c10f7ebf0f7a7fcab7194514788039676aff571913c1a680c16fc"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-santa-cruz",
+    "area": 2732.624,
+    "density": 6.613,
+    "lat": 40.2109397,
+    "lon": -8.42874018,
+    "rotationDeg": 81.33,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "ca087ccac3870ab460391d294e8753bcc3fa916e10690fa26a858cf180e796ef",
+    "score": 3.418,
+    "tier": [
+      {
+        "triangles": 18071,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2551048641469758,
+        "digest": "f8de9731fe361c7f9434d934cbb708e3e69cc0dfc79f64857eb6dbfbd0f09f07"
+      },
+      {
+        "triangles": 13483,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.26893124675517316,
+        "digest": "3c8e4b5e69b2206b128749323fb165cfc70411f4e29e71687a46de26014bac5c"
+      },
+      {
+        "triangles": 6739,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5327199881288025,
+        "digest": "c9ff3128ab4cfa9356852d858ebefca8afc69ae2a6c10b87c88b6e1b006a75ee"
+      }
+    ]
+  },
+  {
+    "id": "jardim-botanico-de-coimbra",
+    "area": 738.477,
+    "density": 7.104,
+    "lat": 40.20640665,
+    "lon": -8.42164114,
+    "rotationDeg": -13.41,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "78dfa57f555204612923f38ecf5261beaf5255ffca75623de6a5bfaa9b3470dc",
+    "score": 3.454,
+    "tier": [
+      {
+        "triangles": 5246,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.28250095310712925,
+        "digest": "d9e95ee9cb16eda50740f47d3638d2497a6b2c7ddd672508f9de9a97a3132b69"
+      },
+      {
+        "triangles": 4358,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3400642496558054,
+        "digest": "5f63a7ef52ba201444a612eefea180ebd926e4f7145f423360e3a688ab85209c"
+      },
+      {
+        "triangles": 3470,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.17118155619596542,
+        "digest": "a0cb63aeebefd9b21366ff140b43226f9212cdd8b2200190b5fd47c526089860"
+      }
+    ]
+  },
+  {
+    "id": "aldeia-de-monsanto",
+    "area": 2164.406,
+    "density": 7.046,
+    "lat": 40.03945794,
+    "lon": -7.11583569,
+    "rotationDeg": -0.91,
+    "heightM": 72,
+    "heightRef": "ground",
+    "footprint": "ceae98cd6b86db83cc426b1a40c27d2d17f6d931689a6d2fd15336d4f8c37b22",
+    "score": 3.519,
+    "tier": [
+      {
+        "triangles": 15251,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.24457412628680086,
+        "digest": "8f92166da9817bb5f25250485583ebdf5ad2cb789d1312f6574ce5e867cf42b2"
+      },
+      {
+        "triangles": 10523,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.260952199942982,
+        "digest": "6803194ccc981f38b88c3fc3fa105c968844bb20b8beeb32a6affdf0a7013fbf"
+      },
+      {
+        "triangles": 5735,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.42859633827375765,
+        "digest": "f4a1b592ebe811796df4d3d04a4cb6719837321d85e1b593f8200a6dfee4f66b"
+      }
+    ]
+  },
+  {
+    "id": "pousada-serra-da-estrela",
+    "area": 2286.065,
+    "density": 6.952,
+    "lat": 40.291531994,
+    "lon": -7.533887506,
+    "rotationDeg": 0,
+    "heightM": 20.5,
+    "heightRef": "ground",
+    "footprint": "76d3e5e280a9d8359a5c78a85948a9aa03793e481b349dfd60d6263749d6549e",
+    "score": 3.531,
+    "tier": [
+      {
+        "triangles": 15893,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.23029006480840622,
+        "digest": "7c9eab09b818d487fc88861a1557079874823792d1d29986bac1815c87869d82"
+      },
+      {
+        "triangles": 12161,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.261491653646904,
+        "digest": "f04826f69c68fdec67bb6e9335bbae7df9746dcd308968557ce7c70241baa6d6"
+      },
+      {
+        "triangles": 6581,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48320923871752014,
+        "digest": "6681305ac0f98a739300c99b8a6db8fa9afdf0f7807f5594e4bc6cc7322d2d35"
+      }
+    ]
+  },
+  {
+    "id": "palacio-da-quinta-da-cardiga",
+    "area": 3610.918,
+    "density": 6.251,
+    "lat": 39.444617296,
+    "lon": -8.449678966,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "69302a39bf51160e0b5d1fccb7f84e56fd08c943ce2c009d93ba967e780dce84",
+    "score": 3.532,
+    "tier": [
+      {
+        "triangles": 22571,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.16295246112267955,
+        "digest": "04010341e171348efae2e78e916174d29b80d35e7d88d283246127d1cc99dd0b"
+      },
+      {
+        "triangles": 17675,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1782178217821782,
+        "digest": "c6d056395f9825fe984eecbf587bc2201ca629fc9372c196c0e6fc34819d6545"
+      },
+      {
+        "triangles": 7387,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.42480032489508596,
+        "digest": "6c20cb92fd172465f7c78a34d298a8aadd1f07be22e94ab60038964059028aff"
+      }
+    ]
+  },
+  {
+    "id": "museu-santa-joana",
+    "area": 3604.633,
+    "density": 6.589,
+    "lat": 40.63948737,
+    "lon": -8.65117385,
+    "rotationDeg": -133.66,
+    "heightM": 19,
+    "heightRef": "ground",
+    "footprint": "8541472c318347718fd67d1409d846ecc761b3d42bf7cb38d0bdc31cc3f4d0c5",
+    "score": 3.539,
+    "tier": [
+      {
+        "triangles": 23751,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.19232874405288197,
+        "digest": "cfe6c7c1d910262d646081ad6f372f176a34e04b9e96bb22ee6810b80506a523"
+      },
+      {
+        "triangles": 16547,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.22747325799238532,
+        "digest": "e1fca2139754980b17f6e7f22bc102942802ae98487875c6ca065baca4a6386c"
+      },
+      {
+        "triangles": 6303,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5971759479612883,
+        "digest": "6785c8130888b894d064c3ed650cdc1ccbe6fd01383d861f32b37ef84f61a0d8"
+      }
+    ]
+  },
+  {
+    "id": "hospital-termal-caldas",
+    "area": 2551.378,
+    "density": 6.937,
+    "lat": 39.40323169,
+    "lon": -9.13236252,
+    "rotationDeg": 68.72,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "bec80e15e332d94bbe032906b715aa0749d7bbc157022ebd6ce472a9aaa9ac57",
+    "score": 3.593,
+    "tier": [
+      {
+        "triangles": 17698,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.19764945191547068,
+        "digest": "40d7a41066802a8b92786fcbe98dc61ff8f90ccee3b59e4ff6c1009716b285b0"
+      },
+      {
+        "triangles": 12102,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2345066931085771,
+        "digest": "7aa1533afc771d77ba9843ca19fc9f52ba8b3133ad49dd6434d0b6b04802fbc1"
+      },
+      {
+        "triangles": 5250,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5337142857142857,
+        "digest": "dbb325003230ad0ba17ff4a23f1eb1e1fe8dc77c58e717bb9efd71e2f5388e3e"
+      }
+    ]
+  },
+  {
+    "id": "jardim-do-paco-episcopal",
+    "area": 6278.174,
+    "density": 5.093,
+    "lat": 39.82782094,
+    "lon": -7.4941549,
+    "rotationDeg": -29.35,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "772fcf3c1dccff072446fa1a557b041be8b21b5390f009bc3fd86dfacbd244e6",
+    "score": 3.601,
+    "tier": [
+      {
+        "triangles": 31972,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.0030026272988865257,
+        "digest": "37cba037dd2dcb845df34a9f45ed6c96d2885d03ba8d9ca98bdbbd0a5eddb636"
+      },
+      {
+        "triangles": 31972,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.0030026272988865257,
+        "digest": "37cba037dd2dcb845df34a9f45ed6c96d2885d03ba8d9ca98bdbbd0a5eddb636"
+      },
+      {
+        "triangles": 31972,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.0030026272988865257,
+        "digest": "37cba037dd2dcb845df34a9f45ed6c96d2885d03ba8d9ca98bdbbd0a5eddb636"
+      }
+    ]
+  },
+  {
+    "id": "convento-de-sao-francisco-coimbra",
+    "area": 4285.952,
+    "density": 7.422,
+    "lat": 40.20347708,
+    "lon": -8.43619489,
+    "rotationDeg": -96.1,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "3df9394cb74d08651282532c95d43c52901ff2f73a376d905b5ccaf9537c9065",
+    "score": 3.636,
+    "tier": [
+      {
+        "triangles": 31812,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.21903684144348046,
+        "digest": "2a71e51e92db7e7fddea7b8fe645d4d080753315fc370d66115312f0ec8d2b5e"
+      },
+      {
+        "triangles": 20520,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2658869395711501,
+        "digest": "a1788318ae515b2eeb658cb66bc69bec1aab35ccf53da27394eb5a8a10999342"
+      },
+      {
+        "triangles": 8372,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6516961299569995,
+        "digest": "0c9c4451c16ef0ef320daff29d42666b5a68da06d703ae09051665ee8b11fefb"
+      }
+    ]
+  },
+  {
+    "id": "teatro-viriato",
+    "area": 997.175,
+    "density": 7.463,
+    "lat": 40.660904,
+    "lon": -7.90808,
+    "rotationDeg": 0,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "8e323629bc2c40f6ab122ff7871e9b762d0aac378f9a3956ea8d72c825a7fe49",
+    "score": 3.643,
+    "tier": [
+      {
+        "triangles": 7442,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.21902714324106423,
+        "digest": "ecaaf0358e5ecd84b550678a535119877dc2b619a9f2647b0ec773ae3486b035"
+      },
+      {
+        "triangles": 4478,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.24341223760607414,
+        "digest": "4d80e46ee416640487e3ef8a54fb49d03efd8891bd9bca5989ed06bbba86e5eb"
+      },
+      {
+        "triangles": 2230,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48878923766816146,
+        "digest": "0132f227da33d3aef3caf3dc81caf185975df795006ff0290ac1517754c14d76"
+      }
+    ]
+  },
+  {
+    "id": "aldeia-do-piodao",
+    "area": 1191.214,
+    "density": 8.109,
+    "lat": 40.22928078,
+    "lon": -7.82449639,
+    "rotationDeg": 89.04,
+    "heightM": 54,
+    "heightRef": "ground",
+    "footprint": "4f7843fc4640259ee757ad27208a2b3aee97a3046baa5056fae0af7239468436",
+    "score": 3.665,
+    "tier": [
+      {
+        "triangles": 9660,
+        "draws": 21,
+        "materials": 6,
+        "untextured": 0.5109730848861284,
+        "digest": "ee2b54000252a67bd20a8ad3ab74d9dff5482fee15d7b341b36fcb88c0554af7"
+      },
+      {
+        "triangles": 3876,
+        "draws": 19,
+        "materials": 6,
+        "untextured": 0.7440660474716202,
+        "digest": "f8cec471c5c1ad4f2ff94abd95fa38f86c0465145523d7aedc38d39b6ca2cb88"
+      },
+      {
+        "triangles": 2052,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.5750487329434698,
+        "digest": "b6fdaf0c40b936d8035de56c6a2c473c1e4857db3a90dd2e1f0116bc1a18fe3e"
+      }
+    ]
+  },
+  {
+    "id": "ascensor-da-nazare",
+    "area": 509.735,
+    "density": 23.455,
+    "lat": 39.60506833,
+    "lon": -9.0744012,
+    "rotationDeg": -16.59,
+    "heightM": 97,
+    "heightRef": "ground",
+    "footprint": "f8924e6752002c0288b3059f64b9fdf9ef9c508b273cc6d352d2b84ab3ceeec5",
+    "score": 3.686,
+    "tier": [
+      {
+        "triangles": 11956,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.9628638340582134,
+        "digest": "653cb8587ced92a9d848cbbaa793384a96f44547b452d7727db86ca7fe45adf6"
+      },
+      {
+        "triangles": 10316,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.9569600620395502,
+        "digest": "0f287b3b2be99bf7871217687a48b99f4b0c3daf71494beed305726c19d8eaa9"
+      },
+      {
+        "triangles": 7844,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9433962264150944,
+        "digest": "29562330c67d25d08b97304e72be52addf756c65740101ca2738eba7fbace3c3"
+      }
+    ]
+  },
+  {
+    "id": "farol-da-barra",
+    "area": 546.906,
+    "density": 21.958,
+    "lat": 40.64282697,
+    "lon": -8.74788569,
+    "rotationDeg": -0.74,
+    "heightM": 62,
+    "heightRef": "ground",
+    "footprint": "b7bcb037b8a0d17e64f618c7607d88140761a09329e36d6e8bd2f35ebc77bb9d",
+    "score": 3.691,
+    "tier": [
+      {
+        "triangles": 12009,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.9147306187026397,
+        "digest": "7c7f4eb912c7180f2baa8a7ff37105999b6c8cb552947ac7ff76979a2e932f49"
+      },
+      {
+        "triangles": 10181,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.8994204891464492,
+        "digest": "6daee66df5ca719864e1a3964838feeffa6bbc071c2891bac99e9dfd899616a5"
+      },
+      {
+        "triangles": 7217,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.8581127892476098,
+        "digest": "416a3e124df05f4acf4ac2e8801408d59792980c3f558e9f33c302657cc12d54"
+      }
+    ]
+  },
+  {
+    "id": "se-velha-de-coimbra",
+    "area": 1663.166,
+    "density": 8.124,
+    "lat": 40.20877671,
+    "lon": -8.42698792,
+    "rotationDeg": 92.01,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "e3c465511a9af7c18e3d63a29714339e32bd89c0fcb62d6b94586aa4eb5cb20b",
+    "score": 3.697,
+    "tier": [
+      {
+        "triangles": 13512,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2461515689757253,
+        "digest": "7e520552b66f53ee11406f01aae968996e1ea40a44231b81e9f2d0487c97b457"
+      },
+      {
+        "triangles": 11280,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.28634751773049644,
+        "digest": "2076ab1233aa33f90938d177aa48fd247b22787b031d12c29a0a416c203693db"
+      },
+      {
+        "triangles": 6110,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5227495908346972,
+        "digest": "3676e68b9ebbf1c74f299ba6f5349d3bc43feb19d5b94937f062ca8d0d1d5908"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-celas",
+    "area": 1558.163,
+    "density": 8.475,
+    "lat": 40.2153625,
+    "lon": -8.41209341,
+    "rotationDeg": 65.31,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "98d998807aa4c5931d5ccac64e081497e73e17595d2da18b9fb1a966a8d2d89b",
+    "score": 3.721,
+    "tier": [
+      {
+        "triangles": 13206,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2616992276238074,
+        "digest": "05bba4e71a2983f828e8805ec445924214922499773e37df359bb485c6f66189"
+      },
+      {
+        "triangles": 9454,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.28686270361751637,
+        "digest": "2a2482faadf1406cbee1e2f207ae847e583c0fb46dc067c28a002e3cc8911b9e"
+      },
+      {
+        "triangles": 4678,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5797349294570329,
+        "digest": "63cd431a6f30f80e4a16cf701915369190bdd998587b5f30d4ac1c0194d2fb6e"
+      }
+    ]
+  },
+  {
+    "id": "catedral-de-idanha-a-velha",
+    "area": 441.582,
+    "density": 8.574,
+    "lat": 39.99630345,
+    "lon": -7.14457515,
+    "rotationDeg": 96.64,
+    "heightM": 9.5,
+    "heightRef": "ground",
+    "footprint": "9be19f31a9d969b0c01e528627a4b6904f2456bad38864700dfa404ca09d0c5b",
+    "score": 3.736,
+    "tier": [
+      {
+        "triangles": 3786,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.26148969889064977,
+        "digest": "629018c9d4b25d31214c9402ef8bf29b8fbc8fefb200082618294d5b77ed5b30"
+      },
+      {
+        "triangles": 2818,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.25337118523775726,
+        "digest": "2b3e22c52c4063a3a6dbd48b5f535023d214d9b3bf99c2cd0772c5919164ebf9"
+      },
+      {
+        "triangles": 1650,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.43272727272727274,
+        "digest": "7457125db1b055189a19f1fa2b5fa7b2e769ab8ef21da72cf488c83cbf31814c"
+      }
+    ]
+  },
+  {
+    "id": "fortaleza-de-peniche",
+    "area": 2117.936,
+    "density": 6.644,
+    "lat": 39.35319763,
+    "lon": -9.38127818,
+    "rotationDeg": 124.15,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "7e808e8433b838cce5572d9aed196f9a20ddc6b12477ed15db8b633593ab633a",
+    "score": 3.745,
+    "tier": [
+      {
+        "triangles": 14072,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.0946560545764639,
+        "digest": "44b494eac626e3d995c5fb206a948b52cdc7d02d3b7b9db79f5d95412de6cca1"
+      },
+      {
+        "triangles": 10220,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.1232876712328767,
+        "digest": "9ebbc931be6688f6e8edcdcd9d0daed171f8e39d7a069244ecc2656b133f7fd4"
+      },
+      {
+        "triangles": 7652,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.16466283324621014,
+        "digest": "36a471691e9978752ce65d42ffde63ac04f9c69230e6a9b85c5a89a188f5e83a"
+      }
+    ]
+  },
+  {
+    "id": "aveiro-arte-nova",
+    "area": 1258.648,
+    "density": 9.768,
+    "lat": 40.64184254,
+    "lon": -8.65560384,
+    "rotationDeg": 1.61,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "dc2dc3d009d99cca8e6eac2eb9fc75f536cd4ef2b72a5b19c0fe180a7759fe7e",
+    "score": 3.749,
+    "tier": [
+      {
+        "triangles": 12295,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.33965026433509554,
+        "digest": "57dcce588337c75ffd3f87ed09f4267957df46cf926d159de3eecf7abf075593"
+      },
+      {
+        "triangles": 12295,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.33965026433509554,
+        "digest": "57dcce588337c75ffd3f87ed09f4267957df46cf926d159de3eecf7abf075593"
+      },
+      {
+        "triangles": 12295,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.33965026433509554,
+        "digest": "57dcce588337c75ffd3f87ed09f4267957df46cf926d159de3eecf7abf075593"
+      }
+    ]
+  },
+  {
+    "id": "coliseu-figueirense",
+    "area": 2107.134,
+    "density": 8.925,
+    "lat": 40.15382971,
+    "lon": -8.865256597,
+    "rotationDeg": 0,
+    "heightM": 12.5,
+    "heightRef": "ground",
+    "footprint": "886b3556c9ab5493c5f03412aca54753b1f718a9109e3e477f00833a48aa2a99",
+    "score": 3.752,
+    "tier": [
+      {
+        "triangles": 18806,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.27948527065830053,
+        "digest": "7c86b9323f126ab4cede4bdff580760c86846011ab8196d9973c78713031b6ce"
+      },
+      {
+        "triangles": 16678,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.251828756445617,
+        "digest": "2a9828b6b79224d215344781411d551866ee65d6b7a85ad7deda078ed08209be"
+      },
+      {
+        "triangles": 6042,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6137040714995035,
+        "digest": "b891dc2bea4b3793904b645765fc3f2b42df332b4cf98d04e4da9bc2f205ae1f"
+      }
+    ]
+  },
+  {
+    "id": "teatro-aveirense",
+    "area": 1160.019,
+    "density": 9.083,
+    "lat": 40.640130336,
+    "lon": -8.654124955,
+    "rotationDeg": 0,
+    "heightM": 17.8,
+    "heightRef": "ground",
+    "footprint": "fc65078e5b7e7d9c55fbcc29822e88a681cb90110d9fe2281cbcbe2ddd36ba31",
+    "score": 3.824,
+    "tier": [
+      {
+        "triangles": 10536,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.255125284738041,
+        "digest": "5a1cdfbd30e0360d00b7233d7b1347ee0c1cc0e635c6592aa9fee6e319f1d790"
+      },
+      {
+        "triangles": 5244,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2745995423340961,
+        "digest": "d397c117012ac8aa4ea8ac0fcf2e80a770fe29076ce1b15d336d0b56bd3b58de"
+      },
+      {
+        "triangles": 1542,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.603112840466926,
+        "digest": "f50544c9c474903c5881caca21e64b4b21217cd20dd2c106ab72d8765e6b044b"
+      }
+    ]
+  },
+  {
+    "id": "castelo-do-sabugal",
+    "area": 1262.691,
+    "density": 10.137,
+    "lat": 40.35139239,
+    "lon": -7.09425527,
+    "rotationDeg": 28.32,
+    "heightM": 36,
+    "heightRef": "ground",
+    "footprint": "cf8654bc415799fc2c2dfdf3041e40706a3df8595a97e14de71e34408043e40a",
+    "score": 3.925,
+    "tier": [
+      {
+        "triangles": 12800,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.15125,
+        "digest": "58cd8d13f697c0b4beb6ef87d94f5dfa0f972974a8a7345b6715563ef4864c82"
+      },
+      {
+        "triangles": 11360,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.16619718309859155,
+        "digest": "8b9dc0c2a5bc6a82fd455bab91e277e6c42d5230df64d9b13097119e2a7e8843"
+      },
+      {
+        "triangles": 7784,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.2394655704008222,
+        "digest": "986e30f4d9c12833d098f6a0a1c2af3f0485e0df65b65e1421604994a48911ae"
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-graca-santarem",
+    "area": 1371.744,
+    "density": 9.411,
+    "lat": 39.23478761,
+    "lon": -8.6801574,
+    "rotationDeg": 106.8,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "037d331fef82d19452016bf35501481f05afdf6cd454a722635842f2524a2a64",
+    "score": 3.995,
+    "tier": [
+      {
+        "triangles": 12910,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.19256390395042602,
+        "digest": "b5d8acadbbe4d2cf0395ae4c2dc5713280d8c6730827d8859bbcb5a636ed1c4f"
+      },
+      {
+        "triangles": 8762,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.20703035836566994,
+        "digest": "debfb77fe7b39447df4a4b0629c295d4dc5c783ab4d869aad2c6918b9ca03705"
+      },
+      {
+        "triangles": 3816,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4722222222222222,
+        "digest": "e40765f7ad546f9ea2bab65101528af4c129e868aa6b2b1778ce34f042e84f37"
+      }
+    ]
+  },
+  {
+    "id": "chales-das-penhas-douradas",
+    "area": 1170.826,
+    "density": 8.948,
+    "lat": 40.4057141,
+    "lon": -7.56286583,
+    "rotationDeg": -38.28,
+    "heightM": 78,
+    "heightRef": "ground",
+    "footprint": "61aba63970746b27eb92f719c30e666ea022594224855274175bbbe9635e9c72",
+    "score": 4.014,
+    "tier": [
+      {
+        "triangles": 10477,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.15004295122649614,
+        "digest": "f74f5bf9dd19a14955922b1a9aa84f7410d86d922bb4109c92bed3898ff53564"
+      },
+      {
+        "triangles": 6709,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.14130272767923685,
+        "digest": "8dc186f7f9ee68671e0c5089084675671cdb168e0aea10e961e5831ba1238673"
+      },
+      {
+        "triangles": 4117,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.2302647558902113,
+        "digest": "d79e3e4e7480240daad3a98fc10694ce328bfeb0078a1a0ce7ed04a7bb47592d"
+      }
+    ]
+  },
+  {
+    "id": "termas-de-luso",
+    "area": 820.584,
+    "density": 11.601,
+    "lat": 40.38400011,
+    "lon": -8.377044,
+    "rotationDeg": -103.83,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "9725842b975ae696bc567b2bcceb0f1453afe4a6487f998b45f357a709a92188",
+    "score": 4.05,
+    "tier": [
+      {
+        "triangles": 9520,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.3025210084033613,
+        "digest": "69b38c35f920862695050d69e21c0b9f70090fbf15e8e3c99d7b8e1a04e89042"
+      },
+      {
+        "triangles": 6244,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2786675208199872,
+        "digest": "6b2decfeb75b31b87f6c26ab053f744e32a3f3496537e0006724ff19cf5410fa"
+      },
+      {
+        "triangles": 2524,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6893819334389857,
+        "digest": "218a97b4214068cb3a9ffcf87da5c589cc63aae969e016b69371ef37c5aaef4b"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-porto-de-mos",
+    "area": 954.08,
+    "density": 11.464,
+    "lat": 39.60345318,
+    "lon": -8.81870675,
+    "rotationDeg": 3.01,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "c837a8d840cec22ed6165952099a7d21c3f62a610742d16b79d65312cfd741be",
+    "score": 4.084,
+    "tier": [
+      {
+        "triangles": 10938,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.27793015176449076,
+        "digest": "c001c845288b6d4f0ce9ef7fd1d03a1aa336fcdef4128783ee421a8471ad26a9"
+      },
+      {
+        "triangles": 7386,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3011102085025724,
+        "digest": "ac286b4a0a1853784c63d1854fa388a05b44543abd9f2057f4f0c99cac179901"
+      },
+      {
+        "triangles": 3850,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5745454545454546,
+        "digest": "0fcb8c97a570b7413ec6799b2ae8c2941df4270c0661f87c7fa1b514363f57a4"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-leiria",
+    "area": 1268.577,
+    "density": 10.082,
+    "lat": 39.74668367,
+    "lon": -8.80930917,
+    "rotationDeg": -33.83,
+    "heightM": 60,
+    "heightRef": "ground",
+    "footprint": "407145e4dbd7feb8a9ed63d8538f5f838961933a63b3470aea194d5ad9829bb5",
+    "score": 4.088,
+    "tier": [
+      {
+        "triangles": 12790,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.19093041438623926,
+        "digest": "a97d77692c56e76ae473ee5de8fb2801a2884ed8e88980a9e08ce8956f0c1232"
+      },
+      {
+        "triangles": 10882,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.171475831648594,
+        "digest": "534d5ffbff3b93ba88b3e6bf8dd33e6cd93e9c89b3f5331d3dba9500048d9c83"
+      },
+      {
+        "triangles": 8446,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.22093298602888942,
+        "digest": "dcf5d198ca543ad8cbdea78ed32adb23ee47ff1091bbfc1b284b0495f3ec05a9"
+      }
+    ]
+  },
+  {
+    "id": "forte-de-sao-miguel-arcanjo",
+    "area": 829.836,
+    "density": 11.532,
+    "lat": 39.60445844,
+    "lon": -9.08516221,
+    "rotationDeg": -111.29,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "39ea8869bcdb4720a94b9981eb1ebf7d56df06acddc758b9bc37844e4aa5dc54",
+    "score": 4.117,
+    "tier": [
+      {
+        "triangles": 9570,
+        "draws": 21,
+        "materials": 4,
+        "untextured": 0.26541274817136884,
+        "digest": "fdee1208e67f8f909cb4ac8164f50af16e00d858bb2c94a7ba44b7d6c88f1a06"
+      },
+      {
+        "triangles": 7610,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.2501971090670171,
+        "digest": "1d9d0f5630a9c27a3a812310e2db7fa854b02142caaa33cd6b6ee26399442a16"
+      },
+      {
+        "triangles": 3318,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.45810729355033153,
+        "digest": "6bbf9bb0e586dc78ffb5993e8a055eb0448bb0bd41377295c73cd2c781b0cf6d"
+      }
+    ]
+  },
+  {
+    "id": "casa-museu-egas-moniz",
+    "area": 862.398,
+    "density": 11.649,
+    "lat": 40.806412218,
+    "lon": -8.589047988,
+    "rotationDeg": 0,
+    "heightM": 13.6,
+    "heightRef": "ground",
+    "footprint": "283fa104af8ce77660657ee0cc73c34a0bbad4a74d7b55364316037eae3b0b7e",
+    "score": 4.164,
+    "tier": [
+      {
+        "triangles": 10046,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.24845709735217997,
+        "digest": "c0f4844854f34843236a0517c35500c84559f42c79e838e848ed355ccd25a8b2"
+      },
+      {
+        "triangles": 7406,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.23332433162300836,
+        "digest": "84c62d956f764450a2e97df2c3732992cf257a08b7eaac6c3832279b33c836f9"
+      },
+      {
+        "triangles": 3890,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4442159383033419,
+        "digest": "eb5758157af6a96c053fcd3b959e3e91691144701f000c64ea586be8cf1f04ed"
+      }
+    ]
+  },
+  {
+    "id": "se-de-castelo-branco",
+    "area": 1410.642,
+    "density": 11.993,
+    "lat": 39.826725619,
+    "lon": -7.491013912,
+    "rotationDeg": 0,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "e3bf9acd27533fa4a88ffa3d1f0afbd691a5064cdaa556d1b3920c92edca6d71",
+    "score": 4.22,
+    "tier": [
+      {
+        "triangles": 16918,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.23986286795129447,
+        "digest": "c435406726783a08b10575737bb5d359fa10d6027495e7ec1779116c9f274dae"
+      },
+      {
+        "triangles": 12154,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.23712358071416817,
+        "digest": "24acc6757f851738ca3fc24c287ac9d3befc4047c29a55c4f9b57c8b47daafb7"
+      },
+      {
+        "triangles": 6300,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.45555555555555555,
+        "digest": "e069c8105adc51564caff4892effad28b181c3acab196cf9c4c434badfb347ea"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-maior-covilha",
+    "area": 742.8,
+    "density": 13.251,
+    "lat": 40.28033851,
+    "lon": -7.50574005,
+    "rotationDeg": -99.48,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "b56d10e850b350f19dc0849540ac691143307a71565c7d9ae63f8880f31fb49f",
+    "score": 4.241,
+    "tier": [
+      {
+        "triangles": 9843,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.29625114294422433,
+        "digest": "554be86fa1e07f57143c33da8b24870fce789af81fa2e4eab3d2db11a62058e8"
+      },
+      {
+        "triangles": 6287,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3817400986161921,
+        "digest": "4abd4b2110323e63e5a109a3a52660dc1e595741a095c4184f319da0db988c8d"
+      },
+      {
+        "triangles": 3309,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5512239347234814,
+        "digest": "29b8b2c0a8841806717f72c574d5cea8b644813302cac2d7c8f0904e5daa07ea"
+      }
+    ]
+  },
+  {
+    "id": "mercado-santana-leiria",
+    "area": 1446.409,
+    "density": 13.254,
+    "lat": 39.742869901,
+    "lon": -8.80728099,
+    "rotationDeg": 0,
+    "heightM": 13.8,
+    "heightRef": "ground",
+    "footprint": "207c4701134cfd1ec6f89fc5804eec78476958323babd9295bd980be6817989d",
+    "score": 4.242,
+    "tier": [
+      {
+        "triangles": 19170,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.29577464788732394,
+        "digest": "2b81c1c5901c0f492a9e5286f28a1dd3fd3bc98e13c2a3b045eec63f022267e1"
+      },
+      {
+        "triangles": 13482,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.24254561637739208,
+        "digest": "2778d8f5e181166b660c77d0ba8112c472330796448409324fa3b0a9cecf1f56"
+      },
+      {
+        "triangles": 5178,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6315179606025493,
+        "digest": "dfbfa14e0545debd8b080f92a0bb5331b35d0aabfc0fc4848518bdcf65925d8c"
+      }
+    ]
+  },
+  {
+    "id": "museu-de-leiria",
+    "area": 2586.976,
+    "density": 12.226,
+    "lat": 39.74177705,
+    "lon": -8.80225498,
+    "rotationDeg": -80,
+    "heightM": 25,
+    "heightRef": "ground",
+    "footprint": "84841054793b9b78b305281cbb066a1f15bc6f179c92d8fb7c40bf8dd624e394",
+    "score": 4.249,
+    "tier": [
+      {
+        "triangles": 31629,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2383255872774985,
+        "digest": "91869534902ae89143a44358f9a5ebc20b334d645ad3ee0138e2473b8f869cde"
+      },
+      {
+        "triangles": 17833,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2692760612347894,
+        "digest": "b73f27779d9a640f3fee0f7ea0ac27b0f6f6cc7a63bbb5deae1a4e8028f60810"
+      },
+      {
+        "triangles": 6581,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7296763409816137,
+        "digest": "1bace0f56f804913fc354a3d81cae762f2c2a1544992d18ee420240ed98c19f5"
+      }
+    ]
+  },
+  {
+    "id": "se-de-santarem",
+    "area": 818.949,
+    "density": 13.258,
+    "lat": 39.237021831,
+    "lon": -8.685710624,
+    "rotationDeg": 0,
+    "heightM": 23.5,
+    "heightRef": "ground",
+    "footprint": "59d945c7205a23a470ed8b5989289cc503ff7b9d1622bf14db24e2a6637f8ca9",
+    "score": 4.367,
+    "tier": [
+      {
+        "triangles": 10858,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2335605083809173,
+        "digest": "f0c8d89330bc9a207e9e624b27f0c8c0685f5845504945678612c2ec24d47ed1"
+      },
+      {
+        "triangles": 7330,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2330150068212824,
+        "digest": "0d14607a9d9072225225084190ae3b378f86fa3599a0f0ba2e9fe9eaa2ca4d11"
+      },
+      {
+        "triangles": 3894,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.43862352336928606,
+        "digest": "5d26fa54f6ae17f7905b057d655ce2749699309dcd091d3112bec81fb49a3eda"
+      }
+    ]
+  },
+  {
+    "id": "biblioteca-joanina",
+    "area": 641.674,
+    "density": 13.797,
+    "lat": 40.20712739,
+    "lon": -8.42652329,
+    "rotationDeg": -102.17,
+    "heightM": 18,
+    "heightRef": "ground",
+    "footprint": "b6f73bf29486946ff598e1634ddc11d176f05d2e7059ddd97b5c376747a5e296",
+    "score": 4.382,
+    "tier": [
+      {
+        "triangles": 8853,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2525697503671072,
+        "digest": "9c8a4192a5ba75ebf0e8a26b72fcbcf108ed2ab6fb16e938a668b97b33fd39b2"
+      },
+      {
+        "triangles": 4853,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.285184422007006,
+        "digest": "b42561d9f4e1b9520eaf82d1a0af6a763a4c5ce9c13d4dfaa921cba829a2a69d"
+      },
+      {
+        "triangles": 2305,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6004338394793927,
+        "digest": "bb1de0a1961568146ccc20aea4e025987dc8b28131171792a5a26020596ec4a0"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-cortegaca",
+    "area": 801.169,
+    "density": 13.115,
+    "lat": 40.943044527,
+    "lon": -8.624870495,
+    "rotationDeg": 0,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "b4edc5cb6f26ecf73ed89e6294f6ced357322968cfe39ee03395e57c299476fb",
+    "score": 4.388,
+    "tier": [
+      {
+        "triangles": 10507,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.21547539735414487,
+        "digest": "e850eecbc4d8ab967a008f8c7d6cd45f6604dfbe2612b4fe2790948f4ad5066f"
+      },
+      {
+        "triangles": 7807,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.21314205200461125,
+        "digest": "975e68f9ddb3725fd12811b533136235a5b69ef50875eef81e5b7e666cc19b19"
+      },
+      {
+        "triangles": 4009,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.41207283611873285,
+        "digest": "f8f03efd07d4d59f7fcf0152411d9274a3bc6d0433f78468c47b0ed18fb3613a"
+      }
+    ]
+  },
+  {
+    "id": "sinagoga-de-tomar",
+    "area": 261.943,
+    "density": 11.865,
+    "lat": 39.60318325,
+    "lon": -8.41377764,
+    "rotationDeg": 75.22,
+    "heightM": 8.6,
+    "heightRef": "ground",
+    "footprint": "9488f9a51c2c85ee9af5fec7c54213b25ab8a24cf0222fff874e9218da74deba",
+    "score": 4.393,
+    "tier": [
+      {
+        "triangles": 3108,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.14607464607464607,
+        "digest": "080f945ebcea5d1bca25aa995676eb705e9b1d836f5db9c1f521e6fa8313109e"
+      },
+      {
+        "triangles": 1316,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2629179331306991,
+        "digest": "30e2f2b0b2c4bbcce70c2e01c67c3407c538a65bef5a912fbf90dc8883b4518e"
+      },
+      {
+        "triangles": 712,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.40168539325842695,
+        "digest": "39bc87fb2db5ee829188b358ff68a9bd7c1a1d5cf2fd6af6b6f5313e073873ae"
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-marvila-santarem",
+    "area": 895.381,
+    "density": 12.939,
+    "lat": 39.2352483,
+    "lon": -8.68131167,
+    "rotationDeg": 62.56,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "54f672fa475bd3dc7982fb69e8d24f2ab73e92b1f7cc24fe5617fe8b39abf629",
+    "score": 4.407,
+    "tier": [
+      {
+        "triangles": 11585,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.19680621493310316,
+        "digest": "aefccd55c400bddaa0db136e7949eeed4328369cc91e2d9538adae61c80a555f"
+      },
+      {
+        "triangles": 6725,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2658736059479554,
+        "digest": "c031240b19f8579792cf35b1d4d68a8d07f6b762c0b0a1b090b01fc48617afd0"
+      },
+      {
+        "triangles": 3179,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5322428436615287,
+        "digest": "5ebb0181cb02927375a48ec719a68fc86a595eedde999cffc74c3331eb0d6c66"
+      }
+    ]
+  },
+  {
+    "id": "santuario-do-senhor-jesus-da-pedra",
+    "area": 791.013,
+    "density": 14.178,
+    "lat": 39.364581,
+    "lon": -9.149966,
+    "rotationDeg": 0,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "bb1af6323d8b858b6648a15519286ad3d533ce8f889ccf2733dfb8a4e3aa3b68",
+    "score": 4.417,
+    "tier": [
+      {
+        "triangles": 11215,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2535889433794026,
+        "digest": "f77b21421f155035316d57f3db5cce40f6406d7f3721c443df8326a0c91ccdaf"
+      },
+      {
+        "triangles": 8935,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.23771684387241188,
+        "digest": "7b82a372cf715f45c1ae32c638d9ccd2ee1674b73342a6e8436b52960ce059ea"
+      },
+      {
+        "triangles": 4411,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4733620494218998,
+        "digest": "3753866e9698e510889e4c47ce3e85edcf79539f75f4d14ef68177d55ecdb8d5"
+      }
+    ]
+  },
+  {
+    "id": "santuario-do-senhor-jesus-dos-milagres",
+    "area": 1173.741,
+    "density": 14.433,
+    "lat": 39.7903,
+    "lon": -8.79474,
+    "rotationDeg": 0,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "b84459ee01fd03f7b1bceeb71d485f202b57e13aa460ba368c184cf4c12ce641",
+    "score": 4.449,
+    "tier": [
+      {
+        "triangles": 16941,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.24945398736792398,
+        "digest": "0668598ac0e05444005bb26064b1da7ae59de788b0952c4d2db10d5ef63bb778"
+      },
+      {
+        "triangles": 11497,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.32478037748977995,
+        "digest": "f04939f4b6c3f55ebd4089a561b9d6ff3154df769c79a8e2198fdf0274ea1b6f"
+      },
+      {
+        "triangles": 6431,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.4014927693982273,
+        "digest": "4919c77032802b020ca983fe0f39ca97d01337a4f62516adc7ae155d3248d882"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-longroiva",
+    "area": 399.931,
+    "density": 14.933,
+    "lat": 40.963802011,
+    "lon": -7.208557183,
+    "rotationDeg": 0,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "2de3891321aec24529998de7f4b9e888035814e3782805fd2d879069d1480a3d",
+    "score": 4.452,
+    "tier": [
+      {
+        "triangles": 5972,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.14601473543201607,
+        "digest": "6dbd71e1013dfd0358e87502c1bb733692d220dc667c0e55da414f81e294e37e"
+      },
+      {
+        "triangles": 3832,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.2056367432150313,
+        "digest": "41784cc9aba7dee003e0b95c06a78770cddb878f8f9be002740e58e8f4a2359d"
+      },
+      {
+        "triangles": 1888,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.4110169491525424,
+        "digest": "27e94c19fda0b684b5936128e15b840401d82cd8d9f275fb89c27e17fdb7e317"
+      }
+    ]
+  },
+  {
+    "id": "santuario-da-nazare",
+    "area": 1267.38,
+    "density": 16.1,
+    "lat": 39.60545836,
+    "lon": -9.07692406,
+    "rotationDeg": -88.03,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "5478c59ff86d9f9e3bb9c8d3eefd0a24512b8401eccfb46700530bb01917e10a",
+    "score": 4.47,
+    "tier": [
+      {
+        "triangles": 20405,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.31276647880421465,
+        "digest": "cf8b23c65804a02522304bc29965c32d384c9fffda83e34760108c927839aff2"
+      },
+      {
+        "triangles": 15013,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.32358622527143144,
+        "digest": "fbf66a39ce6755a125195f5bb486ba7d04ae7688e10d7f18c7ac8d99fa008de1"
+      },
+      {
+        "triangles": 6857,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5404695931165232,
+        "digest": "2d23051941881646e05e2dc12a938c233ca106a80ae4b261213eaff194fe7506"
+      }
+    ]
+  },
+  {
+    "id": "estacao-de-coimbra-a",
+    "area": 922.406,
+    "density": 16.888,
+    "lat": 40.208848978,
+    "lon": -8.432051729,
+    "rotationDeg": 0,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "0207fbdfe8b7dd2d9c6f1643c49b3486b02e7a390377916720f8d0fb954a8b93",
+    "score": 4.479,
+    "tier": [
+      {
+        "triangles": 15578,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.34099370907690335,
+        "digest": "3aeaa04918d776dad42fc8071bf5c27927cff8c390be957153489131cb9fbf2e"
+      },
+      {
+        "triangles": 10630,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3179680150517404,
+        "digest": "8eace7b5c6b7ca341714c6d5fef81b3831acd1578cfb66c5f14b808e8f1e0ca4"
+      },
+      {
+        "triangles": 4774,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6778382907415166,
+        "digest": "4e4616441ca973c04d6f0dcffe9c3604c0604731ed22a66eaf719269c519b830"
+      }
+    ]
+  },
+  {
+    "id": "igreja-sao-joao-baptista-tomar",
+    "area": 1106.037,
+    "density": 13.761,
+    "lat": 39.60372528,
+    "lon": -8.41445226,
+    "rotationDeg": 73.65,
+    "heightM": 34,
+    "heightRef": "ground",
+    "footprint": "50fc1777202a87eea8e755a228fabdfac6485820a58a9c06ee2b9ff9090829ea",
+    "score": 4.513,
+    "tier": [
+      {
+        "triangles": 15220,
+        "draws": 22,
+        "materials": 4,
+        "untextured": 0.18541392904073586,
+        "digest": "c09d39fa1e0c44d726c5e0a07c9dead29c2aa109369fc8d61fd26fc77a86ee29"
+      },
+      {
+        "triangles": 12884,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.16501086619062402,
+        "digest": "c8a0178c5b0441f82564be5e0777d6f035a113e3a9157ad4c4582b52f908cf1f"
+      },
+      {
+        "triangles": 8122,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.24255109578921447,
+        "digest": "0d1fd1190da2a619163d22f5178a4299c95d103dc521cefeca97a36480cd9009"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-seia",
+    "area": 691.097,
+    "density": 16.624,
+    "lat": 40.42038946,
+    "lon": -7.70308412,
+    "rotationDeg": 53.16,
+    "heightM": 21,
+    "heightRef": "ground",
+    "footprint": "d71af8ba8b185ebd551cb8c025290ffc8813101970992e7b6180caa51be6f8e2",
+    "score": 4.612,
+    "tier": [
+      {
+        "triangles": 11489,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.26355644529550004,
+        "digest": "2f00ad8aa3e2058eab287bd3af91b8300eb58c0d6f163a0c91bea1e3529d42f8"
+      },
+      {
+        "triangles": 8317,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.27606107971624383,
+        "digest": "478a586b322641ef0f4f78d06bb937ac91b31a5a33333800b322f990461cde4d"
+      },
+      {
+        "triangles": 4193,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4788933937514906,
+        "digest": "40e5a77b777bc6967b16604bbf100f6daffd6a51a9e7a0fb4cce09ba7f6158e5"
+      }
+    ]
+  },
+  {
+    "id": "casa-do-passal",
+    "area": 454.67,
+    "density": 18.466,
+    "lat": 40.475492114,
+    "lon": -7.972976321,
+    "rotationDeg": 0,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "a3d8139a2d0ed8ecb71f3f23d1f2b3005d692d08816df0df3f0478c6d58a256d",
+    "score": 4.661,
+    "tier": [
+      {
+        "triangles": 8396,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.31086231538828013,
+        "digest": "6f11f5d52baee13dc5e874a4e5bb2078a86e5de5bf4275b39754931d2c10caa1"
+      },
+      {
+        "triangles": 5864,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.26909959072305595,
+        "digest": "c43e03338af7293aa40d9ccd67ad6d07d04d81af37513854976137863e4354d4"
+      },
+      {
+        "triangles": 2588,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6097372488408037,
+        "digest": "b92c87ad09da8226252b0ecc710bee493b33fb09df48bd6e009cad93190e4d5d"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-dos-olivais-tomar",
+    "area": 861.356,
+    "density": 15.601,
+    "lat": 39.601500425,
+    "lon": -8.407115512,
+    "rotationDeg": 0,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "7b2c2107565fa38b04dca37c2733d4aead69503f77e162a0982ec75bd2922008",
+    "score": 4.683,
+    "tier": [
+      {
+        "triangles": 13438,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.1849977675249293,
+        "digest": "1a748343d2d194518feec9c13984576eb3bf47133289d6ef9b38d9468352d64d"
+      },
+      {
+        "triangles": 8090,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2242274412855377,
+        "digest": "a2aea151f5ed6bdef38fd25a479faf76186670d46d2f19ee5fbaae78482e313f"
+      },
+      {
+        "triangles": 4388,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.410665451230629,
+        "digest": "d2b10102e564233d096818f51176e48d47610e4cdad3ef3f77ed545344ac4d78"
+      }
+    ]
+  },
+  {
+    "id": "santuario-da-encarnacao-leiria",
+    "area": 715.236,
+    "density": 16.982,
+    "lat": 39.738772773,
+    "lon": -8.799757887,
+    "rotationDeg": 0,
+    "heightM": 15.2,
+    "heightRef": "ground",
+    "footprint": "d1886bc971068e108ab89382e8dc22e87e4949fffbf8c0a22db891433d06db58",
+    "score": 4.705,
+    "tier": [
+      {
+        "triangles": 12146,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2315165486579944,
+        "digest": "33963947f7a50be74b923b9cfc288b8eff6d935a8cb786826824f96a63faa7fb"
+      },
+      {
+        "triangles": 6666,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.29042904290429045,
+        "digest": "cb718a46ac0c2dd319ae242e0f5dc5fbb40310398276457e2c2c41346ea7dedf"
+      },
+      {
+        "triangles": 2870,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6745644599303136,
+        "digest": "6a5565c231ccee670ad1749dab1cb9595bc7ca9e2e62d42c3430b8dab2c30a8c"
+      }
+    ]
+  },
+  {
+    "id": "aqueduto-de-sao-sebastiao",
+    "area": 631.134,
+    "density": 15.182,
+    "lat": 40.20674701,
+    "lon": -8.42069284,
+    "rotationDeg": 32.8,
+    "heightM": 19,
+    "heightRef": "ground",
+    "footprint": "596ae7a535b4e913d3d2efb2a01540ac16cb74a7eee91e267bbf4805f7a2e92c",
+    "score": 4.726,
+    "tier": [
+      {
+        "triangles": 9582,
+        "draws": 14,
+        "materials": 3,
+        "untextured": 0.020037570444583593,
+        "digest": "d911dbeb98621117bfcf1da23534c771ecc75393959b416843f323b644d87ab6"
+      },
+      {
+        "triangles": 8758,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.021922813427723224,
+        "digest": "4bb1ec4b4c4d9acc0b133b111eaf3aa09727afe7aa4234c628c015143e7c48fb"
+      },
+      {
+        "triangles": 4042,
+        "draws": 7,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "2d4b20208e3cc20a4ced7fbc1d3bac67afc95f5267d1b9de2f58857de2a3540a"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-da-golega",
+    "area": 721.578,
+    "density": 17.071,
+    "lat": 39.40165714,
+    "lon": -8.486580772,
+    "rotationDeg": 0,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "2e88c6fd87d6692563a10a0bb9e3d6920a9623028746b8cac4e715065fb7ebc8",
+    "score": 4.767,
+    "tier": [
+      {
+        "triangles": 12318,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.20425393732748823,
+        "digest": "88b4ec34f6b13c799d372e79e8639cf70f17380feebdb89e5b17e8963d239ed2"
+      },
+      {
+        "triangles": 6754,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2748001184483269,
+        "digest": "d6f848c5ccdf97444f7cbce76304f5e4cac43c95abc48ac1d3db7587bf9cf1e6"
+      },
+      {
+        "triangles": 3124,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5941101152368758,
+        "digest": "e3864d124217bdfee2283d23fb3baf00c8a30be1a52cca64f4f697c4289d993c"
+      }
+    ]
+  },
+  {
+    "id": "se-de-aveiro",
+    "area": 779.038,
+    "density": 16.659,
+    "lat": 40.63973445,
+    "lon": -8.65012064,
+    "rotationDeg": 136.38,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "14bdb7f11cdc9a7151ca1c4b5715b19cea7c652b9847bcf09208b410499b43fc",
+    "score": 4.774,
+    "tier": [
+      {
+        "triangles": 12978,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1843119124672523,
+        "digest": "52a77211f9d826d215c2f3ac10ef1bf5a0f8f2ca0ea262c09a785731f0535f8d"
+      },
+      {
+        "triangles": 7234,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.23942493779375174,
+        "digest": "814af5f76affcf54a5233535dd7e4dde3602e03f00b34cca11c7f14b905feb76"
+      },
+      {
+        "triangles": 3768,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4596602972399151,
+        "digest": "a7106537b60941a941c8f911959ebdf45b06ca5cdeae130c2046b2d9e97672c0"
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-misericordia-de-viseu",
+    "area": 821.675,
+    "density": 18.201,
+    "lat": 40.66015538,
+    "lon": -7.91189984,
+    "rotationDeg": -64.16,
+    "heightM": 25,
+    "heightRef": "ground",
+    "footprint": "e184645a209e49a6aa9832df69f0d0221d5b3e20df52356530f20c05b8601984",
+    "score": 4.788,
+    "tier": [
+      {
+        "triangles": 14955,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.23751253761283853,
+        "digest": "ed17cfd19a572326ae8259bfd948ff68a0805134e90f4843d26ac060c1fbd46b"
+      },
+      {
+        "triangles": 8735,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2761305094447625,
+        "digest": "a50eec0cc8c35ddd79aa3996d6d40dbaf8930f7e2c4f8d7e9720738c4508f80e"
+      },
+      {
+        "triangles": 4773,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5053425518541798,
+        "digest": "d326ab1d3cb42064373e91c45debd16a75ff723fa65eb60d6fc66f40f4da9830"
+      }
+    ]
+  },
+  {
+    "id": "farol-do-penedo-da-saudade",
+    "area": 397.658,
+    "density": 28.364,
+    "lat": 39.76402612,
+    "lon": -9.03105905,
+    "rotationDeg": -77.32,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "a0a252f769ca74d33f172ef188a86c62e77a5996b8712cb4ff1c815f5b739324",
+    "score": 4.794,
+    "tier": [
+      {
+        "triangles": 11279,
+        "draws": 21,
+        "materials": 4,
+        "untextured": 0.5407394272541892,
+        "digest": "44ff5291fec386d1c8fd6fe90f02310660c281d915f676f37cab493c163ebdd3"
+      },
+      {
+        "triangles": 6587,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.6854410201912858,
+        "digest": "449819d484320c142ea620871b1601607238e3ad15de1b87fc933d3936c92977"
+      },
+      {
+        "triangles": 3119,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.7781340173132414,
+        "digest": "106bda750aa5ea677f37caf5d65de2da2c9fd4ac11414d9cfd2271590e3e0e7a"
+      }
+    ]
+  },
+  {
+    "id": "forte-sao-joao-baptista-berlenga",
+    "area": 1124.867,
+    "density": 14.569,
+    "lat": 39.41135304,
+    "lon": -9.51006434,
+    "rotationDeg": 95.39,
+    "heightM": 45,
+    "heightRef": "sea",
+    "footprint": "800eb2f9d1201c575e2d27b60908df8d445fd6b31bc562d63be8cbab93b21f7d",
+    "score": 4.809,
+    "tier": [
+      {
+        "triangles": 16388,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.07566512082011227,
+        "digest": "00b4afd8ca183329211c4196c1588afd9803377049baa11dd755be5da431bf2d"
+      },
+      {
+        "triangles": 13956,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.02522212668386357,
+        "digest": "c42487d1dec78082fb03bc33060453f4ee89708a83767a4c1cbd8bf87b999f10"
+      },
+      {
+        "triangles": 12052,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.029206770660471292,
+        "digest": "f8b5427c0b45d60177e037ce1eacb191ba64fa6b71a33c4bbc9407d363ac88ab"
+      }
+    ]
+  },
+  {
+    "id": "museu-do-vidro",
+    "area": 625.492,
+    "density": 17.027,
+    "lat": 39.74940765,
+    "lon": -8.93351484,
+    "rotationDeg": -145,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "1cdaf60b03aaa1a01d66ccc9f1297396dc3abe1f9fce3e430a66dfe1f5fb21da",
+    "score": 4.829,
+    "tier": [
+      {
+        "triangles": 10650,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1716431924882629,
+        "digest": "685ab0ecffedb54a02ae8f07c08c99e38ac4f9a73c770a7ba9272b2f5ce58f79"
+      },
+      {
+        "triangles": 7310,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.1039671682626539,
+        "digest": "197b085d05110e418c1c5a71113c1b0d9528f79bd5bcc3564d0cfc06e35693ee"
+      },
+      {
+        "triangles": 4494,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.16911437472185137,
+        "digest": "58131f37e496e69be66047ee7cef81e4490f66091fc1d89d3ad92f98c74a7127"
+      }
+    ]
+  },
+  {
+    "id": "portugal-dos-pequenitos",
+    "area": 650.661,
+    "density": 17.284,
+    "lat": 40.20237212,
+    "lon": -8.43415361,
+    "rotationDeg": -21.88,
+    "heightM": 10,
+    "heightRef": "ground",
+    "footprint": "33076912b61411b87f70d1c035c27f4ac3a0cf792f2fa21268b3ea792ae34c50",
+    "score": 4.837,
+    "tier": [
+      {
+        "triangles": 11246,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.17784101013693757,
+        "digest": "d70470b5b118538b3effa27c4c4331ba9d67f55c9391d289bfdcae76f744f992"
+      },
+      {
+        "triangles": 8070,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.19876084262701363,
+        "digest": "c3718538d17c8848d5cd5d4d6ae44c12fb1d028b96c2c17f48b28edc93919c45"
+      },
+      {
+        "triangles": 5122,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.31315892229597814,
+        "digest": "7cbf55cdafea24b54357e8fd2e8eca4b280ad32cd0eb0218fafa2714f874dfa0"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-penela",
+    "area": 459.501,
+    "density": 16.568,
+    "lat": 40.03123508,
+    "lon": -8.3904425,
+    "rotationDeg": 24.12,
+    "heightM": 16.5,
+    "heightRef": "ground",
+    "footprint": "3f8c5e47a8ddb06dec23316b48dc07c63d8f1c629530c6ef82281117a2c4c1ea",
+    "score": 4.848,
+    "tier": [
+      {
+        "triangles": 7613,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.14343885459083147,
+        "digest": "4347c15fb453f89a0af384f6b9dcb2e1ef8336581ae220f1b740e17a34210aa5"
+      },
+      {
+        "triangles": 6493,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.12752194671184353,
+        "digest": "fb0fe0436d3ff7fd27f4486b4b95a3fbff67cd17c27987c80948ed584b638dae"
+      },
+      {
+        "triangles": 4983,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.16375677302829622,
+        "digest": "5600420deec50c07798f8fbeea3d9b9c474cfdd550ef8742fb1d9c06df0d8e33"
+      }
+    ]
+  },
+  {
+    "id": "hotel-astoria-coimbra",
+    "area": 607.377,
+    "density": 21.535,
+    "lat": 40.207747382,
+    "lon": -8.430416885,
+    "rotationDeg": 0,
+    "heightM": 25.5,
+    "heightRef": "ground",
+    "footprint": "9967eebe0699699e93131b71157707254cfa3c725f3bd98df8eb65c7f65e2851",
+    "score": 4.878,
+    "tier": [
+      {
+        "triangles": 13080,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.30825688073394497,
+        "digest": "71c1af47f02c4d13c7cd2383bef89be80018cf6dbfee379c7e95bb62371fb1e2"
+      },
+      {
+        "triangles": 8496,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2796610169491525,
+        "digest": "41160147f5599dbf2c74fbb5e5be54ea7d7519e2182c0ebaced5532b01caaf05"
+      },
+      {
+        "triangles": 5712,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.31932773109243695,
+        "digest": "fb01a8b5cf97b1f4dfb911f111730d816b61614caa5721b99e08c3c5007df95d"
+      }
+    ]
+  },
+  {
+    "id": "paco-dos-condes-de-ourem",
+    "area": 579.646,
+    "density": 18.306,
+    "lat": 39.64092304,
+    "lon": -8.59181663,
+    "rotationDeg": -14.9,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "9f913961f724bdb965b213c86fbf780929a5e1879e83e7fb1d057ceb144bc21b",
+    "score": 4.897,
+    "tier": [
+      {
+        "triangles": 10611,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.18678729620205448,
+        "digest": "93f37effabf51ed8f15808756506c29f34356e0b222883cdc1153795fb74e38d"
+      },
+      {
+        "triangles": 7691,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.19061240410869848,
+        "digest": "21bb61214889f4a6db9ea5b2d13fb93e0bf5a06343d2bd3a2315cd3a86eb66e5"
+      },
+      {
+        "triangles": 3963,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.369921776431996,
+        "digest": "60c2c5f771f88ad713475eeba8f325ffbd1ad36d917267da33aeb6011b117b50"
+      }
+    ]
+  },
+  {
+    "id": "museu-da-ceramica-caldas",
+    "area": 423.276,
+    "density": 22.503,
+    "lat": 39.39958653,
+    "lon": -9.13040758,
+    "rotationDeg": 23.15,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "7b9dd12722680715a26851a460e2dd12323e9aef2a3be61c1c6c915a31481490",
+    "score": 4.898,
+    "tier": [
+      {
+        "triangles": 9525,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.3283989501312336,
+        "digest": "f963c97e1fbaf7205dab88544b28c16f1fe60818e8ac54351d1faeb05e528a9e"
+      },
+      {
+        "triangles": 6337,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.29667034874546316,
+        "digest": "c8f855b3bf557eef3256853682b65cf5cbe85e465fea9d66bbc72f937b36c85b"
+      },
+      {
+        "triangles": 2525,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.7445544554455445,
+        "digest": "ae9fc4b9d3cb1dcae5a1f6ec5b6f818931acdc59470f76ee5b1a70652bfafa60"
+      }
+    ]
+  },
+  {
+    "id": "estacao-ferroviaria-de-vilar-formoso",
+    "area": 377.88,
+    "density": 22.888,
+    "lat": 40.606210103,
+    "lon": -6.828985639,
+    "rotationDeg": 0,
+    "heightM": 11.5,
+    "heightRef": "ground",
+    "footprint": "67617fd0cc88276a08d4825e1d31c703887a0ab6aca93660baff4db71bcc55c6",
+    "score": 4.95,
+    "tier": [
+      {
+        "triangles": 8649,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.314024742744826,
+        "digest": "502e48f5faebb08d1a5bd288ade955b9808f01d148ebb4b80fdfa6d4201ce56f"
+      },
+      {
+        "triangles": 5737,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2851664633083493,
+        "digest": "72c2432d0c264857eeeadf1a239bcbb17e814b8b998ef0f53715ca8de9306402"
+      },
+      {
+        "triangles": 2409,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6791199667911997,
+        "digest": "41c9772f3ce77f0d967fe29b69281c639bbb8b9df7ad86175ef608f98f1c41fb"
+      }
+    ]
+  },
+  {
+    "id": "praca-de-touros-da-nazare",
+    "area": 898.696,
+    "density": 23.343,
+    "lat": 39.606721254,
+    "lon": -9.073296308,
+    "rotationDeg": 0,
+    "heightM": 10.6,
+    "heightRef": "ground",
+    "footprint": "ced66946f5fe283b0a925782200554376eb5a78d78944d55e615235689938add",
+    "score": 4.953,
+    "tier": [
+      {
+        "triangles": 20978,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3262465439984746,
+        "digest": "3b9ca55bf3778e62a4203acc71524f7a98da05d0922f26d3ab7c0bc1af8e4394"
+      },
+      {
+        "triangles": 19874,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3171983496024957,
+        "digest": "0d4682c53107ae9031cc639a83f64252e31c06219ac31db95ca312ad0e4387c2"
+      },
+      {
+        "triangles": 9958,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.5788310905804378,
+        "digest": "bb0387f245682bbef612740ec3bfacab3cf2abca43622ae0d12a9c3e7e726cd8"
+      }
+    ]
+  },
+  {
+    "id": "balcoes-da-praca-rodrigues-lobo",
+    "area": 957.697,
+    "density": 12.473,
+    "lat": 39.74455371,
+    "lon": -8.80799898,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "f69e81653f6c5127068a2d3e4ae52b0062f8c0d0a5a395593027c04b0b4a4a68",
+    "score": 4.956,
+    "tier": [
+      {
+        "triangles": 11945,
+        "draws": 11,
+        "materials": 8,
+        "untextured": 0.3978233570531603,
+        "digest": "f731217f47f84a5760d2c6ce45e3da281ec0bdfcf9f2691eb2124a006ae1f963"
+      },
+      {
+        "triangles": 8921,
+        "draws": 11,
+        "materials": 8,
+        "untextured": 0.2905503867279453,
+        "digest": "1b7cf878018eecbe0fd2899515ae8dbe33554df53ef11ad95b95923c73b20df3"
+      },
+      {
+        "triangles": 7193,
+        "draws": 8,
+        "materials": 7,
+        "untextured": 0.18017517030446267,
+        "digest": "ce9484a552b6da801bd20c5ed92c630cc7b2a8d1b0e3a5b2a24aa9a87175241c"
+      }
+    ]
+  },
+  {
+    "id": "farol-da-berlenga",
+    "area": 335.703,
+    "density": 24.105,
+    "lat": 39.4153045,
+    "lon": -9.50925438,
+    "rotationDeg": -75,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "fe1b4cf6634dcbcd041bd8ab7afa1e74311051c6fe4f8d16444090f78d002a06",
+    "score": 4.988,
+    "tier": [
+      {
+        "triangles": 8092,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.33069698467622344,
+        "digest": "fab0753c8a488df1213f77217e35f3b2b7b22bec872b6e7253d83ddabe52d625"
+      },
+      {
+        "triangles": 5356,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.35623599701269604,
+        "digest": "ec43cf2d35ef29ad387840b208aef41627002d530b916466bf752a31447740ce"
+      },
+      {
+        "triangles": 2572,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5178849144634525,
+        "digest": "93f280e3f08a0781f11ee05000c05733d2e883e54dcf29a49d2351af89f20751"
+      }
+    ]
+  },
+  {
+    "id": "moinho-do-papel",
+    "area": 439.221,
+    "density": 15.487,
+    "lat": 39.74035369,
+    "lon": -8.80069563,
+    "rotationDeg": 38.78,
+    "heightM": 8,
+    "heightRef": "ground",
+    "footprint": "d987e5755d5e734478083c5f3ba1e87195b27e85b435356be555f349da192f38",
+    "score": 4.994,
+    "tier": [
+      {
+        "triangles": 6802,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.02469861805351367,
+        "digest": "14b6d804ab04630b2ac32497b8a7cabcec7cd796ad8eecf791aa465d1769e876"
+      },
+      {
+        "triangles": 3162,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.05313092979127135,
+        "digest": "dd51324efdd7bdb6d9d27ead7d30c4cd7e340da196fccd08fab2d5bd6dcd84b8"
+      },
+      {
+        "triangles": 926,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.18142548596112312,
+        "digest": "9f232dddaba4be7ee4ba9597b4d8bf87feb5aa4ad0f0fea81669ceea1384e8e9"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-ourem",
+    "area": 273.212,
+    "density": 26.024,
+    "lat": 39.6414853,
+    "lon": -8.59212982,
+    "rotationDeg": -31.09,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "fb85a9a2e4f40c6bf724c6bb159cb1ac9fbf4438c83ab872e81c04fe499c8099",
+    "score": 5.095,
+    "tier": [
+      {
+        "triangles": 7110,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.20562587904360055,
+        "digest": "4148f16e456413f40cc679091a9b5eb1c773fa65cd6f2e2692d6ec5237aca69e"
+      },
+      {
+        "triangles": 5358,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.23254945875326613,
+        "digest": "ac026bfdb8fddc415c1a3b67ec5a540fec430cbc1f825a27c231e716960fc979"
+      },
+      {
+        "triangles": 3454,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3572669368847713,
+        "digest": "7f3348f4a8db93802ea61610674ff18b9b02f0a91e88e22b999664f9e0c2c865"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-montemor-o-velho",
+    "area": 373.223,
+    "density": 17.77,
+    "lat": 40.17544511,
+    "lon": -8.68286961,
+    "rotationDeg": 35.96,
+    "heightM": 50,
+    "heightRef": "ground",
+    "footprint": "270951a0721648e62bffc98c0f7baac22f80c0b09c37c33e553ae98041cd34b4",
+    "score": 5.101,
+    "tier": [
+      {
+        "triangles": 6632,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.06453558504221954,
+        "digest": "3367cf62228fa842a607076d490b25d706faba9112e833225e85ec624df9dd67"
+      },
+      {
+        "triangles": 6452,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.05889646621202728,
+        "digest": "c9b828b3c1543ac7e27ae6dd6b9a3a65d8a05e4740fbb97fd18381ab424d3e02"
+      },
+      {
+        "triangles": 6124,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.06009144350097975,
+        "digest": "c38ee60646526cf81cf182cf854e2942a1d8480c9e85f12532cc4599885a2b1e"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-torres-vedras",
+    "area": 489.185,
+    "density": 21.505,
+    "lat": 39.09461094,
+    "lon": -9.26138527,
+    "rotationDeg": -0.81,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "8f92af59e8b71ba072273f870595b15f8a7e3bb7a318d6b68f3ef9c52060dd7e",
+    "score": 5.148,
+    "tier": [
+      {
+        "triangles": 10520,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.1720532319391635,
+        "digest": "88a7986e1e8a4803d559d090831f0d16b68090337c39ee2a82b6b643aeedd640"
+      },
+      {
+        "triangles": 8744,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.14661482159194877,
+        "digest": "9f80e94f2c48403d5c7177852345ca167310592eb3435226fd4d890a9a97d154"
+      },
+      {
+        "triangles": 5746,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.22102332057083188,
+        "digest": "0e19a41230a32552232954b373f6f637f979683f2e11b6b431b58966efc439b2"
+      }
+    ]
+  },
+  {
+    "id": "castelo-rodrigo",
+    "area": 584.629,
+    "density": 22.211,
+    "lat": 40.87740263,
+    "lon": -6.96436111,
+    "rotationDeg": -0.18,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "3f2103feab3df7a916f3d3ba868d2a18ff3960ce5d17ebf520d294c4ca996f7c",
+    "score": 5.172,
+    "tier": [
+      {
+        "triangles": 12985,
+        "draws": 16,
+        "materials": 4,
+        "untextured": 0.18221024258760107,
+        "digest": "4aef2ee1030738e42f95638111e235621502f0d79ccac69d75ddfbb7e4c16678"
+      },
+      {
+        "triangles": 10717,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.13567229635159092,
+        "digest": "2351a45b761fe22670df1fd5817c65a418824a7a73015f7556272da97ffce0c9"
+      },
+      {
+        "triangles": 7363,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1942143148173299,
+        "digest": "f2e6f8c375691192f13ce1a9d3a99cc71f42e15a947ef7a188ab9ffaf48022e3"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-pombal",
+    "area": 356.93,
+    "density": 27.375,
+    "lat": 39.91380888,
+    "lon": -8.62457129,
+    "rotationDeg": 43.96,
+    "heightM": 15.5,
+    "heightRef": "ground",
+    "footprint": "1a80999e58e50c3fb91e5bebc824a63ba5b478b6e9bf73542d8b8440cf242cd7",
+    "score": 5.174,
+    "tier": [
+      {
+        "triangles": 9771,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.20141234264660732,
+        "digest": "80711d41b0db1544f106ebb5436415fa40283ce4fc5310d7271aea6a388468cc"
+      },
+      {
+        "triangles": 8475,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.22654867256637168,
+        "digest": "453d2844e2dc83c5c183f3699db42b026ca2ef5ade3f4a08654f21ba2e19a66b"
+      },
+      {
+        "triangles": 5171,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3689808547669696,
+        "digest": "543fc190aa236f85d308a2474ebe35481f966d743aa831dcd06900d2a58f1101"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-marialva",
+    "area": 699.119,
+    "density": 20.223,
+    "lat": 40.91349061,
+    "lon": -7.2318351,
+    "rotationDeg": -31.39,
+    "heightM": 33,
+    "heightRef": "ground",
+    "footprint": "3660a476c0c883c95cec672dccf111714eb6dc052671405cf050869a1636f8d1",
+    "score": 5.176,
+    "tier": [
+      {
+        "triangles": 14138,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.11571650869995756,
+        "digest": "c8ae59b468805c260866a24406718a7e235900e89e697a3fec3865bda772ae7c"
+      },
+      {
+        "triangles": 12622,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.10204405007130407,
+        "digest": "fdfc4d0662c9224d2fb9f7758fd90c2d4b2a0330b022d4c42de5c9610d602f9e"
+      },
+      {
+        "triangles": 10766,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.11852127066691436,
+        "digest": "eb9c5e231ef0322e1849c23191ea749452b6d99f7c3ad38634f3082f210596f5"
+      }
+    ]
+  },
+  {
+    "id": "sinagoga-bet-eliahu",
+    "area": 152.965,
+    "density": 25.078,
+    "lat": 40.35856,
+    "lon": -7.347308,
+    "rotationDeg": 0,
+    "heightM": 10.5,
+    "heightRef": "ground",
+    "footprint": "88710879f19c1155d1f79cd54f2687e9309cf4b743e5bcb625e07bfdb5acf9a8",
+    "score": 5.184,
+    "tier": [
+      {
+        "triangles": 3836,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.2601668404588113,
+        "digest": "4ec2b647e493ac965087ba7a4a9f3f98ec7cc70871bcb1df9dc2a4212fba121a"
+      },
+      {
+        "triangles": 2526,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2905779889152811,
+        "digest": "1ff4ff1dff84c947f502bc4246271f3c0efb39748070aa674751563cd52c3616"
+      },
+      {
+        "triangles": 1102,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.6442831215970962,
+        "digest": "ec14bc2c837460e3810fd7e806d1611d6437a6217263806688e1291167d9fe58"
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-sao-joao-de-alporao",
+    "area": 306.933,
+    "density": 22.666,
+    "lat": 39.23551965,
+    "lon": -8.67989178,
+    "rotationDeg": 73.46,
+    "heightM": 14,
+    "heightRef": "ground",
+    "footprint": "22dc26f86bc79f828a7489b650795ea7a70e3b0344ad1acc450a443de5f726bd",
+    "score": 5.189,
+    "tier": [
+      {
+        "triangles": 6957,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.18772459393416702,
+        "digest": "3d6dde2683f122c5bfa5f59125b28e4bed91f3762641470935d480a1355d2e51"
+      },
+      {
+        "triangles": 4225,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.20970414201183432,
+        "digest": "8d687aca4766f6e67d8519bc72798dfd00c1aa2b1d05af0ac24f60f2be83aa32"
+      },
+      {
+        "triangles": 2259,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.38689685701637894,
+        "digest": "930828a6e8cd166e377f2e2a9a3b15800330591a7fa5547cc36bd13ce0853702"
+      }
+    ]
+  },
+  {
+    "id": "palace-hotel-do-bucaco",
+    "area": 1644.99,
+    "density": 12.124,
+    "lat": 40.37594807,
+    "lon": -8.36488611,
+    "rotationDeg": 19.83,
+    "heightM": 56,
+    "heightRef": "ground",
+    "footprint": "06639dfcc98d5f1754d4c501cf2576b82378764c69c978a2c174e43621422dda",
+    "score": 5.234,
+    "tier": [
+      {
+        "triangles": 19944,
+        "draws": 25,
+        "materials": 7,
+        "untextured": 0.11492178098676294,
+        "digest": "0b85bb4235235f593b4b21287ee666462054e1fe56c8e55d31a1d1419ba6804c"
+      },
+      {
+        "triangles": 10788,
+        "draws": 23,
+        "materials": 7,
+        "untextured": 0.185761957730812,
+        "digest": "78d97a0b6f5e7fb13303c0260a3b65f564c3314727267d7ced8d1defaf0b99b3"
+      },
+      {
+        "triangles": 7412,
+        "draws": 18,
+        "materials": 7,
+        "untextured": 0.1894225580140313,
+        "digest": "5f74035917f5cd1d3a6ce9c2eb4cd64dabe6feb45ddaacaccbd45333d9f82cd2"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-abrantes",
+    "area": 867.546,
+    "density": 22.039,
+    "lat": 39.46444169,
+    "lon": -8.19482656,
+    "rotationDeg": 38.39,
+    "heightM": 36,
+    "heightRef": "ground",
+    "footprint": "97e2114894912b606fea31a48eab332dcc3934efba1dd449e02e2cfadf664b3e",
+    "score": 5.267,
+    "tier": [
+      {
+        "triangles": 19120,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.1297071129707113,
+        "digest": "0f21ea751d0dcafcec0fec2b3a396b5a01408612dbaaa43df008b26478ae4561"
+      },
+      {
+        "triangles": 15088,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.10551431601272535,
+        "digest": "14f3d0f2197fa0f7f5ca1e5a3b24b8490ebc1f560820a09aebffae8ebf6f17a7"
+      },
+      {
+        "triangles": 11734,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.13362877109255156,
+        "digest": "1caa70a3f840c380cd8b97afb1b65bef14a41a4c407fbe82c362dc57da620fed"
+      }
+    ]
+  },
+  {
+    "id": "cais-dos-moliceiros-aveiro",
+    "area": 62.044,
+    "density": 38.489,
+    "lat": 40.64153165,
+    "lon": -8.65300336,
+    "rotationDeg": -20.48,
+    "heightM": 4.5,
+    "heightRef": "sea",
+    "footprint": "c83111b329ab4eba8a887caf2811b799fa123b6690237f65864afe9d71131414",
+    "score": 5.268,
+    "tier": [
+      {
+        "triangles": 2388,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.5175879396984925,
+        "digest": "7f50fbbbc1a0ef62e4a621c91a048c051c810cb23618e8ce27244005d7faa675"
+      },
+      {
+        "triangles": 1848,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.5064935064935064,
+        "digest": "433035916c7074f8739582153ec36832fd7d223aa5ae044b35743d88a0b01033"
+      },
+      {
+        "triangles": 1248,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6538461538461539,
+        "digest": "1b6a70a209c66d66d8df630697064a52383e27d7e3016254aa2988fa78f48c0f"
+      }
+    ]
+  },
+  {
+    "id": "antiga-capitania-de-aveiro",
+    "area": 431.638,
+    "density": 30.322,
+    "lat": 40.6414899,
+    "lon": -8.65268467,
+    "rotationDeg": 75.94,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "763078977d265693409a722ddae24f38fe7983956a971ad5fb1d6c1ca2c616e2",
+    "score": 5.29,
+    "tier": [
+      {
+        "triangles": 13088,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.339700488997555,
+        "digest": "8cc4c82abfab92635f9dc7ed57b923bfd00d5c375f82622ad4238033bdc3cd74"
+      },
+      {
+        "triangles": 8156,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.25380088278567925,
+        "digest": "2379ba06c107155a5ad3aa75abdb4166697100305f171bf8fefaf9602525653c"
+      },
+      {
+        "triangles": 2972,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6965006729475101,
+        "digest": "2303c60bc7e3712760dff3d16567511492883fecc77bd73f1a2522060c378092"
+      }
+    ]
+  },
+  {
+    "id": "aqueduto-da-usseira",
+    "area": 1942.172,
+    "density": 23.264,
+    "lat": 39.35500501,
+    "lon": -9.15604391,
+    "rotationDeg": -15.49,
+    "heightM": 32,
+    "heightRef": "ground",
+    "footprint": "6933d7c7df87bdec3e0c36cde6488f4e2e2125f766db1cb4146951c1e5faf349",
+    "score": 5.311,
+    "tier": [
+      {
+        "triangles": 45182,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.019742375282192023,
+        "digest": "ba27051957fc0f4b7b3b21c93c79564db8d21aa663aef616ea3d568cd3704241"
+      },
+      {
+        "triangles": 41450,
+        "draws": 7,
+        "materials": 3,
+        "untextured": 0.02151990349819059,
+        "digest": "f025dc6f135b8654ddfb997b352497f2255b46dbb164b71479db2bf1978b05bb"
+      },
+      {
+        "triangles": 18266,
+        "draws": 4,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "0583a41886f0788631ca06ac26473cd23b8a5be56049e98580510e252b4efd78"
+      }
+    ]
+  },
+  {
+    "id": "farol-do-cabo-carvoeiro",
+    "area": 394.623,
+    "density": 31.82,
+    "lat": 39.36057738,
+    "lon": -9.40767118,
+    "rotationDeg": -97.58,
+    "heightM": 27,
+    "heightRef": "ground",
+    "footprint": "892321732ea1a42f43e0551a98114f74149c026d26770380959eb2f82a02d022",
+    "score": 5.384,
+    "tier": [
+      {
+        "triangles": 12557,
+        "draws": 18,
+        "materials": 4,
+        "untextured": 0.3261129250617186,
+        "digest": "91c851dd50cbbfedbc1533353594e8c0fe7fe8edf85ff3196374d78bb22d7aeb"
+      },
+      {
+        "triangles": 7013,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 0.4264936546413803,
+        "digest": "e6c0a72706f5a1bb1f9795906e62202f3b2150f8f121ca9be7193d47a80e5736"
+      },
+      {
+        "triangles": 2789,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.7540337038365006,
+        "digest": "820e18361c6862c46a32299ab6960ef024730642b841c82d5a8e0c8549805f93"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-pinhel",
+    "area": 229.579,
+    "density": 24.676,
+    "lat": 40.77738291,
+    "lon": -7.062021207,
+    "rotationDeg": 0,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "498996928494a32d66db03797af20dfe740abbc97cf3a984050d8cc6483c9af7",
+    "score": 5.396,
+    "tier": [
+      {
+        "triangles": 5665,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.018358340688437776,
+        "digest": "8080fc761ee1971b59743f5b4da3ba8c0d96a10015f1a0fca49c1845b1b246b9"
+      },
+      {
+        "triangles": 5245,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.01982840800762631,
+        "digest": "51796b9de7a482611d59ee3cf0a3c9703d7762f59e7e3793bdb0a3ac4ed9d60e"
+      },
+      {
+        "triangles": 5065,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.01579466929911155,
+        "digest": "0eb3bb0df70e100dfc04b37b2119ba0c8158337fae2e5991941617b5fa54fc2e"
+      }
+    ]
+  },
+  {
+    "id": "arco-de-almedina",
+    "area": 216.947,
+    "density": 24.365,
+    "lat": 40.20885016,
+    "lon": -8.42873956,
+    "rotationDeg": 157.43,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "ccfbe84b8b40227128913769b882ffa096d78cc5d50076f5a7a089265514de7b",
+    "score": 5.448,
+    "tier": [
+      {
+        "triangles": 5286,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.10858872493378736,
+        "digest": "0fdc6bf3b21d536f6e3bf41a4b5572fe0f93bb4be5c43f0405842921a184cbc6"
+      },
+      {
+        "triangles": 3218,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.10627719080174021,
+        "digest": "7b022a1fd4807023b2c47847d175557f5652a318fcd085847b6b82b3594ee999"
+      },
+      {
+        "triangles": 1754,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.1949828962371722,
+        "digest": "1c29024fd47882970105ca26ec2f080571dd53c7b259bc5d1e8d2b33375b0bc9"
+      }
+    ]
+  },
+  {
+    "id": "capela-da-vista-alegre",
+    "area": 279.882,
+    "density": 31.363,
+    "lat": 40.58899958,
+    "lon": -8.68415393,
+    "rotationDeg": -113.57,
+    "heightM": 21,
+    "heightRef": "ground",
+    "footprint": "d2f2ce9639837184d948208ef85e21b7a7fd053bbee1393ce15a53e688436141",
+    "score": 5.486,
+    "tier": [
+      {
+        "triangles": 8778,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.26498063340168604,
+        "digest": "7e0fa4b606fc5f27c39ca420874eab4eb67c9ee12e92d26ea0b61dc459551ea0"
+      },
+      {
+        "triangles": 6594,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.23991507430997877,
+        "digest": "acb17c27addca5f52daa6a8cca2442ffb646f77babf062d236887427c3f8b131"
+      },
+      {
+        "triangles": 3258,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48189073050951503,
+        "digest": "a0aa44b74933140bd52fba0e2f55d82acb561ab25fb45e208e497a164566f8fc"
+      }
+    ]
+  },
+  {
+    "id": "antiga-estacao-de-aveiro",
+    "area": 360.341,
+    "density": 31.484,
+    "lat": 40.64416166,
+    "lon": -8.6405931,
+    "rotationDeg": 108.21,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "d6228b2b20e8cf906c6c954405b152026cfaa9cfae8325649f4da3906e5a44ea",
+    "score": 5.521,
+    "tier": [
+      {
+        "triangles": 11345,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.250330542089026,
+        "digest": "58e7cc99674197d3e251b84205309b9772ec3c7e759327bd4d910c3cd95ad917"
+      },
+      {
+        "triangles": 7555,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2726671078755791,
+        "digest": "0a6ff6dcaae18ab343462b70ace24356f5fd260928da060b30efa7f581689d26"
+      },
+      {
+        "triangles": 3829,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.53799947767041,
+        "digest": "dab38ff6023b7821701bbf1c3c3762d9561cd60b4b613bbf3452e26c2ba82f58"
+      }
+    ]
+  },
+  {
+    "id": "castelo-da-lousa",
+    "area": 120.09,
+    "density": 32.417,
+    "lat": 40.10043545,
+    "lon": -8.23547119,
+    "rotationDeg": -130,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "b2b66e77c0f041557b0115ae2bc3b54c0b8d0617e8c43d7c6ef26208ed347774",
+    "score": 5.539,
+    "tier": [
+      {
+        "triangles": 3893,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.1366555355766761,
+        "digest": "d60e694a7341a1b0186474d4fa52cf3b59829dbe5d6c902d38cc8ff2c8f7561f"
+      },
+      {
+        "triangles": 3377,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.1291086763399467,
+        "digest": "f1be45a3581750595736217163f50d0c4fbcf7428e581add0350644410ecd6ce"
+      },
+      {
+        "triangles": 2289,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.1799912625600699,
+        "digest": "4782c89587555be215ca797916a63f14df56f00b55b7dd1d7a183c2b484ef998"
+      }
+    ]
+  },
+  {
+    "id": "castelo-mendo",
+    "area": 232.158,
+    "density": 27.12,
+    "lat": 40.592211869,
+    "lon": -6.949471672,
+    "rotationDeg": 0,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "d5c2cbfe9ae832954c7430e60844313f3b5fc02c03f4701209720ba60ea4c2c8",
+    "score": 5.555,
+    "tier": [
+      {
+        "triangles": 6296,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.0044472681067344345,
+        "digest": "b996a6b2906cca2603434dae94c81cc755418f1416e88830f00fdb282b20d2ad"
+      },
+      {
+        "triangles": 5624,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.004978662873399715,
+        "digest": "5e422881a51ff5dc260004a64326f4ab6b945edb1be4b8e4cedd6aeb540ebcce"
+      },
+      {
+        "triangles": 5576,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.005021520803443328,
+        "digest": "26c88c85782e4387c82a1f94b11b1e9c95e7b843e01d4229be66011f8f70267d"
+      }
+    ]
+  },
+  {
+    "id": "capela-de-sao-goncalinho",
+    "area": 136.28,
+    "density": 29.762,
+    "lat": 40.64328755,
+    "lon": -8.65516793,
+    "rotationDeg": 7.52,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "2fd56c3c6c24cea06d18256fd083e211d570e641112fb259ab8ebedecd348d3b",
+    "score": 5.63,
+    "tier": [
+      {
+        "triangles": 4056,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.15631163708086784,
+        "digest": "dcd1e38d992282513115fcaedb03c5e37a72ccd17522041c4ffbca6d0ee05e5c"
+      },
+      {
+        "triangles": 2204,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.20598911070780399,
+        "digest": "7334521a73ebc678f9fe87218f26cef251bd80bf653033e4c54fef2b3190e9b6"
+      },
+      {
+        "triangles": 1320,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.34393939393939393,
+        "digest": "aeaa048f3cb6f710543230a44fa9864497144fc6b0f2f5928be56aa6bff77731"
+      }
+    ]
+  },
+  {
+    "id": "anfiteatro-romano-de-bobadela",
+    "area": 263.666,
+    "density": 33.895,
+    "lat": 40.361065655,
+    "lon": -7.893506964,
+    "rotationDeg": 0,
+    "heightM": 3,
+    "heightRef": "ground",
+    "footprint": "5914ff761b3ef314f0bb94f1023c51f152124e82b06718ecb4c076f511a43ccd",
+    "score": 6.061,
+    "tier": [
+      {
+        "triangles": 8937,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.031778001566521205,
+        "digest": "4ccace0e59e227b410974df6379dfdcf7384880dc21468f43d575fcf531a10d8"
+      },
+      {
+        "triangles": 6625,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.032,
+        "digest": "752fd7830903ac674f53800f271fc84bb403c4fc7f5915924e3ba6efdc97f816"
+      },
+      {
+        "triangles": 2513,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.08436132113012336,
+        "digest": "86d6b908bcefbd0821d56d912b45da63a9cee7c766725083570a2323b51567b7"
+      }
+    ]
+  },
+  {
+    "id": "torre-das-cabacas",
+    "area": 118.418,
+    "density": 67.549,
+    "lat": 39.23571467,
+    "lon": -8.68011932,
+    "rotationDeg": -3.13,
+    "heightM": 31.4,
+    "heightRef": "ground",
+    "footprint": "37f66340482b10e9aea177b4866a4af0ed68b2ef9e5fb530dd78d91f92713085",
+    "score": 6.213,
+    "tier": [
+      {
+        "triangles": 7999,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.31778972371546443,
+        "digest": "98c1eec7810047aa7ebba1620bd9b568b694581803cfdd3e3c5bd88162e5951a"
+      },
+      {
+        "triangles": 6075,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.3334979423868313,
+        "digest": "a16a2b90b32dfeac767ffe6f0518e1d76bc3cc44f4bfc64f504d2f73b58a3011"
+      },
+      {
+        "triangles": 3219,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 0.5846536191363778,
+        "digest": "50106bc139a3a2e58cfd52106059005907ac0bea6c4c9b21667280506a2009d3"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-rodao",
+    "area": 81.245,
+    "density": 54.97,
+    "lat": 39.647414,
+    "lon": -7.690237,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "e6aec70a5c69c3502a32bb1644f915ca68790b7aa03b0a7b9c836f98f96311a2",
+    "score": 6.359,
+    "tier": [
+      {
+        "triangles": 4466,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.09896999552171966,
+        "digest": "ba55425dbedec2fd0aadd48bc80e45c162f426e56a09843027aba2a39bd20f30"
+      },
+      {
+        "triangles": 2654,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.08515448379804069,
+        "digest": "97bda54986bf6bae234127627e3194239f9e16c32d432ef60fe292455cb159ac"
+      },
+      {
+        "triangles": 594,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3602693602693603,
+        "digest": "93f9f1b0c3d1661cfb8a13a81876d7bebd163c47e4d40a212da3ce591667c548"
+      }
+    ]
+  },
+  {
+    "id": "torre-de-menagem-da-guarda",
+    "area": 88.281,
+    "density": 58.688,
+    "lat": 40.53743298,
+    "lon": -7.2715119,
+    "rotationDeg": -96.83,
+    "heightM": 14,
+    "heightRef": "ground",
+    "footprint": "205353b28a62183dab91dc5a2171fd21e23e40c7b80b9c554aa31435012d89dd",
+    "score": 6.437,
+    "tier": [
+      {
+        "triangles": 5181,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.10615711252653928,
+        "digest": "28061bcaaf19cde6073ae4c63a8a97fbd536c399036bbec1bbf3339048fbbfe6"
+      },
+      {
+        "triangles": 2397,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.10930329578639966,
+        "digest": "72ebe34018488f9060bb9fff107a3116515b3ea1d2f60b273b65f1f55054853d"
+      },
+      {
+        "triangles": 889,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 0.281214848143982,
+        "digest": "036cf5413ecb2c1b796ea7c0179cc844ab55e14905d44c6889af85c222a79a0b"
+      }
+    ]
+  },
+  {
+    "id": "muralhas-e-portas-de-trancoso",
+    "area": 534.03,
+    "density": 66.42,
+    "lat": 40.7791662,
+    "lon": -7.34773545,
+    "rotationDeg": -31.06,
+    "heightM": 26,
+    "heightRef": "ground",
+    "footprint": "456f556c18c0ea6b694f882db0e052a3ce92a30cd90311deb25ffcdf29ffe12e",
+    "score": 6.63,
+    "tier": [
+      {
+        "triangles": 35470,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.09732168029320552,
+        "digest": "f74388d5932869e62733e2ddec123b0806da975ad488496f17be917f969c93e1"
+      },
+      {
+        "triangles": 29274,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.053562888570062174,
+        "digest": "b4111f343b9cec1b33a8fd642e7610ce28d77d71beb4f047645a6b6298fc7bc8"
+      },
+      {
+        "triangles": 23826,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 0.06581045916225972,
+        "digest": "eea21fd966018e0414fbace4cd5037f7cf66bd2c5034313e3565bb143a989d1a"
+      }
+    ]
+  },
+  {
+    "id": "torre-de-anto",
+    "area": 52.073,
+    "density": 90.969,
+    "lat": 40.209876268,
+    "lon": -8.428305889,
+    "rotationDeg": 0,
+    "heightM": 14.4,
+    "heightRef": "ground",
+    "footprint": "6188c2762f047d6028ac8a1e189c511cd1f4152abde6dc8c5fcdc01c3945b6a2",
+    "score": 6.944,
+    "tier": [
+      {
+        "triangles": 4737,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.28963478995144604,
+        "digest": "18c2cd087c5c9eff0faf1b506719b8bc54e73d05d5c1efdb5327480b2ecc5638"
+      },
+      {
+        "triangles": 3101,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.31473718155433733,
+        "digest": "23dca7f2eeee00e4f33e4c9f4362b5f37f32ba555e26adaa04fe069b8da2a664"
+      },
+      {
+        "triangles": 1249,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.7814251401120896,
+        "digest": "6fd8dca8214ba7b278eee32ce59191c5860de0b4cdc9afb79876b071becf689a"
+      }
+    ]
+  },
+  {
+    "id": "torre-sineira-da-se-de-leiria",
+    "area": 56.09,
+    "density": 85.898,
+    "lat": 39.74662655,
+    "lon": -8.807821378,
+    "rotationDeg": 0,
+    "heightM": 21,
+    "heightRef": "ground",
+    "footprint": "25e55216894c201f7d14c42e15ec9a16562cb1581807665160232f41b274bd56",
+    "score": 7.186,
+    "tier": [
+      {
+        "triangles": 4818,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.1278538812785388,
+        "digest": "406410504beebbdaa15f892d84b1bff53aa5bbed1b0cdbece5996e0f1479a859"
+      },
+      {
+        "triangles": 2706,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.12121212121212122,
+        "digest": "83f993d762081ae5b3e6c54b95fb8e6b68a0081c314fb1d72a541d4fd049c404"
+      },
+      {
+        "triangles": 1306,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.25114854517611024,
+        "digest": "70c24e5c883cd4ccf534305c22063e07185040411091644fe6f016c43810c473"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-monsanto",
+    "area": 127.98,
+    "density": 82.669,
+    "lat": 40.03577198,
+    "lon": -7.11450359,
+    "rotationDeg": 2.09,
+    "heightM": 11.5,
+    "heightRef": "ground",
+    "footprint": "ad40ff7fe05cd53b327ec8a23013b42161ba1a1d7172d088c59dd13ed9fe63a4",
+    "score": 7.222,
+    "tier": [
+      {
+        "triangles": 10580,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.08223062381852551,
+        "digest": "64f5588f76a3f8367ad206ef82838a22df498fbbe0bf5dc2c2e415809fb8478a"
+      },
+      {
+        "triangles": 9796,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.06553695385871784,
+        "digest": "98634fc9090b1cfc1e44249b75d8a2ef5cd691e252e315102b1f62f8ba1ef05d"
+      },
+      {
+        "triangles": 8558,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.07501752745968684,
+        "digest": "a2dc7a76e27a32a11d256d753b825503fe5e491f69e51f0a1040523a7085445e"
+      }
+    ]
+  },
+  {
+    "id": "claustro-da-manga",
+    "area": 67.58,
+    "density": 84.286,
+    "lat": 40.21126501,
+    "lon": -8.4278321,
+    "rotationDeg": 12,
+    "heightM": 10,
+    "heightRef": "ground",
+    "footprint": "58582836b69cde449d6bc1421d2c415b4860d2f7c7e88b9fd4a53cf577dfd008",
+    "score": 7.293,
+    "tier": [
+      {
+        "triangles": 5696,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.060393258426966294,
+        "digest": "c1e75bd4a6fa881b694fe88d64a6cec87ebbf2040dc234df578166af29e7f8f4"
+      },
+      {
+        "triangles": 5696,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.060393258426966294,
+        "digest": "c1e75bd4a6fa881b694fe88d64a6cec87ebbf2040dc234df578166af29e7f8f4"
+      },
+      {
+        "triangles": 5696,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.060393258426966294,
+        "digest": "c1e75bd4a6fa881b694fe88d64a6cec87ebbf2040dc234df578166af29e7f8f4"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-linhares-da-beira",
+    "area": 84.619,
+    "density": 85.749,
+    "lat": 40.54140705,
+    "lon": -7.46193067,
+    "rotationDeg": -1.01,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "d59e3076091e61c43b5f2434daf72fc1920700a966c4be845deccafad88a624e",
+    "score": 7.333,
+    "tier": [
+      {
+        "triangles": 7256,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.052646085997794925,
+        "digest": "4930d705b406f1192ff3e24dbadccc05889711060a3ac031c4e6808d67270c6d"
+      },
+      {
+        "triangles": 5912,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.03619756427604871,
+        "digest": "293828416935677e8a8e3c7f1348053bde6e0f1fac71a583c3a41adfbd9f45c2"
+      },
+      {
+        "triangles": 5232,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.0386085626911315,
+        "digest": "cd123469cf7c82eb4beacc64ed5835a5d76e0989898c1f75a4ffc348d167d7f0"
+      }
+    ]
+  },
+  {
+    "id": "conimbriga",
+    "area": 77.144,
+    "density": 94.603,
+    "lat": 40.09896137,
+    "lon": -8.49324808,
+    "rotationDeg": -0.05,
+    "heightM": 10,
+    "heightRef": "ground",
+    "footprint": "d76f589a280ecb9be9c45a3d1fd4542a6bc54f5df35f5bdbf1dc434f72b705dc",
+    "score": 7.467,
+    "tier": [
+      {
+        "triangles": 7298,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.05590572759660181,
+        "digest": "333b817ca87ea549f3ed0a033bd19b46d964a3ff08501a6d6bb2c50af12096b9"
+      },
+      {
+        "triangles": 5990,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.0681135225375626,
+        "digest": "a32afc97c1a03d40abf23f1c9a9e0dafd4fce38ab1436c0c951f362169a42ac9"
+      },
+      {
+        "triangles": 4046,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.005931784478497282,
+        "digest": "a57ca61b0c755b02d4f41f86f320b6dd2ade39102115e0f3ccf93b3b9c06e239"
+      }
+    ]
+  },
+  {
+    "id": "torre-do-relogio-de-almeida",
+    "area": 33.231,
+    "density": 179.86,
+    "lat": 40.72598602,
+    "lon": -6.906955891,
+    "rotationDeg": 0,
+    "heightM": 19.5,
+    "heightRef": "ground",
+    "footprint": "efc46a978e8de74543e5985583132e61d1810d601ae43f6868304a3bd1194e05",
+    "score": 7.839,
+    "tier": [
+      {
+        "triangles": 5977,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.3299314037142379,
+        "digest": "55100cd8a27686b6b0db0c1fe1b914635d3a9f1abc43caca183041e639869bfe"
+      },
+      {
+        "triangles": 4205,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.4090368608799049,
+        "digest": "0474ed4e87831db5993a7b940f5c724ec49828a6d6f0375c65d170b1df1c5b58"
+      },
+      {
+        "triangles": 2169,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5274319963116644,
+        "digest": "7a371528b2effa93af3634c0a812ba1aad932d6c6f2df37b3f1c124e4aae10ed"
+      }
+    ]
+  },
+  {
+    "id": "ermida-da-memoria-nazare",
+    "area": 15.408,
+    "density": 140.189,
+    "lat": 39.60461876,
+    "lon": -9.0761405,
+    "rotationDeg": 163.17,
+    "heightM": 6.4,
+    "heightRef": "ground",
+    "footprint": "70cf8af8dc69e26c5d4ed4f59040db5b7c8376b084cb89cd0133f902e90815a3",
+    "score": 7.858,
+    "tier": [
+      {
+        "triangles": 2160,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.14166666666666666,
+        "digest": "336c44368139668f9eaad5ac942680370dc65830111353f77d18cd2a40076965"
+      },
+      {
+        "triangles": 1438,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.15438108484005564,
+        "digest": "5c78c163e203cf95c88900aaca507ed121e006619cd2d0f72558b4e545fbfe6d"
+      },
+      {
+        "triangles": 838,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.2649164677804296,
+        "digest": "3e150e78959ea6e703deaac44b8318e09cb7dba95ed4d0f4d9a9ea6a0f0103f3"
+      }
+    ]
+  },
+  {
+    "id": "torre-do-relogio-da-figueira-da-foz",
+    "area": 6.797,
+    "density": 314.569,
+    "lat": 40.150042621,
+    "lon": -8.866810414,
+    "rotationDeg": 0,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "b1f745850be71a7003466cc4c7b1df48c9937f295aada7c0d81554f05c34d4d5",
+    "score": 8.183,
+    "tier": [
+      {
+        "triangles": 2138,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.5594013096351731,
+        "digest": "2af7d414f38ae95f0c51c8372a97dede00b9bccd710c78216ff03e965b15378b"
+      },
+      {
+        "triangles": 2042,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.5857002938295789,
+        "digest": "101232989a25ba9f9464c6eefb0d2415c7d9b42835ebc6452d89481fc6b1141a"
+      },
+      {
+        "triangles": 1298,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.34822804314329736,
+        "digest": "f7564a3fcc38b1a077ff0a5b05ef54cbbc7d252c6f5313b1aba363b596013f8d"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-sortelha",
+    "area": 23.199,
+    "density": 532.828,
+    "lat": 40.32853086,
+    "lon": -7.21520098,
+    "rotationDeg": -13.56,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "5b528e53829e122b69e424ecee2e0abe179c84e2de638b16d2771d97ca2ea265",
+    "score": 9.699,
+    "tier": [
+      {
+        "triangles": 12361,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.05549712806407248,
+        "digest": "860625cc6921142fcdd3394842c7e8029f05252416941e1002fcd748a62cac9a"
+      },
+      {
+        "triangles": 11313,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.03624149208874746,
+        "digest": "aedb549c3497d59a2a94f4d499eff05d75d63716a622e86537ad5a15c17e667d"
+      },
+      {
+        "triangles": 10525,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 0.03895486935866983,
+        "digest": "abbd1a7b67982609234d69a2866f2b6112c7ccb76a00d84724e40bcb3154f9d3"
+      }
+    ]
+  },
+  {
+    "id": "aqueduto-dos-pegoes",
+    "area": 0,
+    "density": null,
+    "lat": 39.60843826,
+    "lon": -8.44031323,
+    "rotationDeg": 3.9,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "ff8ebcb0a680069b9739222cb86574273af78591ef3ac128915c0ae1aa9ab593",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 21786,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.02093087303773065,
+        "digest": "8c54882fb10f9143076984db840735725dcdbf81dba18eb8ab5f87af9da528ef"
+      },
+      {
+        "triangles": 20222,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.022549698348333497,
+        "digest": "3c08d20f5ef63263bb80c37fea0887e08d2227ca632126b067909c420243c836"
+      },
+      {
+        "triangles": 9170,
+        "draws": 8,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "8bd06431bd588ecce5255eb2655bd2a8de33f9be46a286ec2af5bdb7fb23c9c1"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-belmonte",
+    "area": 0,
+    "density": null,
+    "lat": 40.35936578,
+    "lon": -7.34799554,
+    "rotationDeg": 32.52,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "03f4072196784115e19205c05dfb4e79705b60aa4c6d9d323376691177128b54",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 3522,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 0.11016467915956843,
+        "digest": "f7911bf0ec1a6f436c0450afa1511ec42974b631473d1bd6945d929a8eb91dcb"
+      },
+      {
+        "triangles": 3318,
+        "draws": 7,
+        "materials": 3,
+        "untextured": 0.08438818565400844,
+        "digest": "6f3006b8bdca22299a74c393f171fe729be84b301d5021ddb3b58156fd37ece8"
+      },
+      {
+        "triangles": 2704,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.10355029585798817,
+        "digest": "bb0971d9ef20ab31f499558973c1cac279595227b0ea9c649f1edf3517bb764d"
+      }
+    ]
+  },
+  {
+    "id": "castelo-e-muralhas-de-obidos",
+    "area": 0,
+    "density": null,
+    "lat": 39.36341118,
+    "lon": -9.15697574,
+    "rotationDeg": -33.17,
+    "heightM": 40,
+    "heightRef": "ground",
+    "footprint": "67d722e3290682e42e3101ba2b378d1c91b53680fa69bb01e823afe8a8cab44b",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 64704,
+        "draws": 18,
+        "materials": 4,
+        "untextured": 0.13130563798219586,
+        "digest": "8a327f03a1b4f94e8df32f4ab79649d38a8b106d91a1056db9883e9cc5de5fd0"
+      },
+      {
+        "triangles": 55016,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 0.0756870728515341,
+        "digest": "9176cf8dd8020350f1bbdde533e64a7041ed18416f6485c1fa80c0aa47680cd0"
+      },
+      {
+        "triangles": 34100,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.12140762463343109,
+        "digest": "e1d7d8f60606c230bc6cbc4f8e5ddf70277407d10f95547ca6d9ea009756dae3"
+      }
+    ]
+  },
+  {
+    "id": "miradouro-do-sitio-da-nazare",
+    "area": 0,
+    "density": null,
+    "lat": 39.60449568,
+    "lon": -9.07624624,
+    "rotationDeg": -20,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "f8e690ed199487ac5760bd256ec268ad84ef1ae9c1747af880687ad29ea55926",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 3268,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.3708690330477356,
+        "digest": "917cd7297cb6b81e9f7a1cc69b6b3d6f07832d0d711714a80b667b5265c6e368"
+      },
+      {
+        "triangles": 2116,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.05103969754253308,
+        "digest": "4640945294f7f9c4ca127fdbe85d87fe9c2e19c6e09d1bd9a8b38538b727788b"
+      },
+      {
+        "triangles": 1516,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.0712401055408971,
+        "digest": "61d64cdbc2dceb9e554bfc4c3f98cd1fbe2073dcbf51561db1cc6cdc978f1a79"
+      }
+    ]
+  },
+  {
+    "id": "museu-do-caramulo",
+    "area": 0,
+    "density": null,
+    "lat": 40.56977973,
+    "lon": -8.1718557,
+    "rotationDeg": -32.84,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "e11347f73542c045c14c65100150db35082dce461676f00f58ff8ddb9227ae3c",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 15361,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.3343532322114446,
+        "digest": "aacad7317f46e5a60a081fb9d29af31b05bf9a2f5798a00925b613d74a65b465"
+      },
+      {
+        "triangles": 8761,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.29859605067914624,
+        "digest": "93a2ceb1f402f7e9506ca223094041fc74a127f911eba9d31f35ecfd513f59ff"
+      },
+      {
+        "triangles": 3193,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.8192922016911995,
+        "digest": "8c7e4dc49461c1860bd720c12bd788cefeb9b9ef0977f816ef2dd94ba503d554"
+      }
+    ]
+  },
+  {
+    "id": "painel-de-azulejos-do-rossio-viseu",
+    "area": 0,
+    "density": null,
+    "lat": 40.65782778,
+    "lon": -7.91348234,
+    "rotationDeg": 0,
+    "heightM": 6.7,
+    "heightRef": "ground",
+    "footprint": "90dd2039c182d88ab0b4b9c491a04789312bfe59c97ab0f03fc2d1ee19093b99",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 1666,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 0,
+        "digest": "276aacaa19bc7a0f8e2f116c2de8decd16a95eec20e4b0ceb0330c40d9371667"
+      },
+      {
+        "triangles": 334,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 0,
+        "digest": "f812a207c43b1ca7048433df29595c996af0b1630a3e9168821ecd4272dc0342"
+      },
+      {
+        "triangles": 202,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 0,
+        "digest": "92d2be78197068fcf1fd6684a50502ea0dc0fa9cb4f398e7be648d60542d0c77"
+      }
+    ]
+  },
+  {
+    "id": "ponte-pedro-e-ines",
+    "area": 0,
+    "density": null,
+    "lat": 40.20113037,
+    "lon": -8.42711903,
+    "rotationDeg": -21.85,
+    "heightM": 12.5,
+    "heightRef": "ground",
+    "footprint": "8f34f59b3ef8244ecc6da9bc91d788032add1be93032e3864ae09f2739d2403d",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 10076,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9928543072647876,
+        "digest": "c366038a20155c0587723892bc9ac97c7977cd936ca7ffef032176661f672d85"
+      },
+      {
+        "triangles": 7436,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.9903173749327595,
+        "digest": "a7ee8f23dac85ffb0cc09959f5f65f98b0cfb981a0318f39c1d836fd2babfcd1"
+      },
+      {
+        "triangles": 5264,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.986322188449848,
+        "digest": "06c386a4970c19e7fc2ee39fa9ebb3b3c8096a685ecd4e12a19dfdef36f7ca31"
+      }
+    ]
+  },
+  {
+    "id": "pontes-do-forum-aveiro",
+    "area": 0,
+    "density": null,
+    "lat": 40.64128837,
+    "lon": -8.65245395,
+    "rotationDeg": 2.06,
+    "heightM": 8.7,
+    "heightRef": "ground",
+    "footprint": "8c512039c792a4c409abfa10261e0b05381f8e3dbb9d770ee280d1090cfe6f42",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 10440,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9655172413793104,
+        "digest": "005093c97797e89dd00f83c212184b41de9103811bb24ea5581dc64a24d105ca"
+      },
+      {
+        "triangles": 5400,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.9333333333333333,
+        "digest": "ce2130d997853b0d64b115d2fd2192924ed5faf37f068895d4c533005fea751b"
+      },
+      {
+        "triangles": 2160,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 0.8333333333333334,
+        "digest": "f02438640870564db361b524ffc3e011108e7a6a730e7a78faf7a3e375c740ec"
+      }
+    ]
+  },
+  {
+    "id": "porta-romana-de-idanha-a-velha",
+    "area": 0,
+    "density": null,
+    "lat": 39.99699161,
+    "lon": -7.14444486,
+    "rotationDeg": -175,
+    "heightM": 7.7,
+    "heightRef": "ground",
+    "footprint": "b51eb267d80503f10500e5c9c0e1875a845bbbe0c732dc3a7a3d3a149366332c",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 3712,
+        "draws": 9,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "97a002f4cb6fcb6ad849197842c8b54356536394a5d3bb511805dfd6baeb37b1"
+      },
+      {
+        "triangles": 2344,
+        "draws": 7,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "015895b7c907e37cf306730bcfaf1197e4ec5f9ae097a4135b72b61a0f69d28a"
+      },
+      {
+        "triangles": 2088,
+        "draws": 6,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "db42e2bd0019c67d65470bf1d3c75b4d97743ebd0b70e80f60d1c96423c41daf"
+      }
+    ]
+  },
+  {
+    "id": "portas-do-sol-santarem",
+    "area": 0,
+    "density": null,
+    "lat": 39.23349603,
+    "lon": -8.67598694,
+    "rotationDeg": -42.09,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "5e55313f9f2c15217f245100b0fddc59794418d506ec0064cbee9c633823cdf7",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 12484,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.07593719961550785,
+        "digest": "55af5e8a974283341e5d61a1267ca584ae6f3c03424683d5585c35b7cb32f63d"
+      },
+      {
+        "triangles": 10756,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.01004090740052064,
+        "digest": "ce1ebd03d404c274b086b97f4ab5844b36e56d9022bc1846fb97ec57239a83d8"
+      },
+      {
+        "triangles": 7060,
+        "draws": 7,
+        "materials": 3,
+        "untextured": 0.01529745042492918,
+        "digest": "d0964c52e28d0bb3721579871c71943b6c07308d203154c16e2d565269d6d7fb"
+      }
+    ]
+  },
+  {
+    "id": "roda-do-mouchao",
+    "area": 0,
+    "density": null,
+    "lat": 39.60531601,
+    "lon": -8.41326042,
+    "rotationDeg": 0,
+    "heightM": 7,
+    "heightRef": "ground",
+    "footprint": "a26c9c5a7dae3dcd11cf0f143e2197b3ba53be2337add58d3eaa9822a8db3367",
+    "score": null,
+    "tier": [
+      {
+        "triangles": 8904,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0,
+        "digest": "38ee03c68a8f66a39afd7692b14478088c31cafea9ef989efb0ebbcb46249af0"
+      },
+      {
+        "triangles": 5832,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0,
+        "digest": "462681d74cf3ce5f87c04aa1cf9ef6697d25201dd3811f41a54a8eb408e677c7"
+      },
+      {
+        "triangles": 4224,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0,
+        "digest": "f2b96bb227d291d225402809c6c642e9c8a6832ce40a5d6c47d47716b1924f00"
+      }
+    ]
+  }
+]

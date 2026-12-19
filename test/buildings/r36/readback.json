@@ -1,0 +1,117 @@
+{
+  "evora-giraldo": {
+    "changed": 28152,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "guimaraes-oliveira": {
+    "changed": 843738,
+    "moreThan20": 111940,
+    "framePercent": 3.0365668402777777
+  },
+  "viseu-centro": {
+    "changed": 812149,
+    "moreThan20": 644294,
+    "framePercent": 17.47759331597222
+  },
+  "lagos-centro": {
+    "changed": 627955,
+    "moreThan20": 2,
+    "framePercent": 0.00005425347222222222
+  },
+  "odivelas-air": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "matosinhos-street": {
+    "changed": 1203916,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "obidos-street": {
+    "changed": 1248057,
+    "moreThan20": 1366,
+    "framePercent": 0.037055121527777776
+  },
+  "angra-street": {
+    "changed": 273245,
+    "moreThan20": 7376,
+    "framePercent": 0.20008680555555555
+  },
+  "lisboa-rua-augusta": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "lisboa-alfama-sao-miguel": {
+    "changed": 950717,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina": {
+    "changed": 100386,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-cais-ribeira": {
+    "changed": 773056,
+    "moreThan20": 93937,
+    "framePercent": 2.5482042100694446
+  },
+  "coimbra-ferreira-borges": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "setubal-bocage": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "faro-cidade-velha": {
+    "changed": 73743,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "funchal-santa-maria": {
+    "changed": 93067,
+    "moreThan20": 64,
+    "framePercent": 0.001736111111111111
+  },
+  "aveiro-canal": {
+    "changed": 120575,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "braga-rua-souto": {
+    "changed": 70117,
+    "moreThan20": 2309,
+    "framePercent": 0.06263563368055555
+  },
+  "ponta-delgada-portas": {
+    "changed": 331887,
+    "moreThan20": 179,
+    "framePercent": 0.004855685763888889
+  },
+  "tavira-ponte": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "amadora-suburb": {
+    "changed": 220668,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "lisboa-campo-ourique-air": {
+    "changed": 2126,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-bonfim-air": {
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier and scene bounds. The control uses accepted tiers1 foliage and omits the new Faro placements. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "high",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2056 ms",
+    "afterScrub OK 1742 ms",
+    "before OK 2134 ms",
+    "beforeScrub OK 1700 ms",
+    "greenery OK 27 ms",
+    "ground OK 5232 ms",
+    "leaf-greenery OK 36 ms",
+    "setubal-bela-vista-estate-street: GPU ms p50/p95 before 1.085/1.106, after 1.084/1.098, paired delta p50/p95 0.000/0.012"
+  ],
+  "cameras": [
+    {
+      "name": "setubal-bela-vista-estate-street",
+      "changed": 0,
+      "count": 5,
+      "triangles": 50,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "3": 5
+      },
+      "before": {
+        "count": 5,
+        "triangles": 50,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "3": 5
+        }
+      },
+      "staticDraws": [
+        160,
+        160
+      ],
+      "staticTriangles": [
+        821448,
+        821448
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 4,
+          "triangles": 10424,
+          "walls": 0
+        },
+        {
+          "draws": 4,
+          "triangles": 10424,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "holm-oak": 151,
+          "lamp-modern": 742,
+          "hatchback": 117,
+          "van": 30,
+          "crossover": 61,
+          "saloon": 34,
+          "windmill": 1,
+          "fuel": 1,
+          "bus-regional": 10,
+          "traffic-signals": 1,
+          "pharmacy-cross": 3,
+          "public-clock": 1,
+          "tree-grate": 7,
+          "crossing-signals": 1,
+          "charge-post": 1,
+          "waste-basket": 8,
+          "estate": 21
+        },
+        {
+          "holm-oak": 151,
+          "lamp-modern": 742,
+          "hatchback": 117,
+          "van": 30,
+          "crossover": 61,
+          "saloon": 34,
+          "windmill": 1,
+          "fuel": 1,
+          "bus-regional": 10,
+          "traffic-signals": 1,
+          "pharmacy-cross": 3,
+          "public-clock": 1,
+          "tree-grate": 7,
+          "crossing-signals": 1,
+          "charge-post": 1,
+          "waste-basket": 8,
+          "estate": 21
+        }
+      ]
+    }
+  ]
+}

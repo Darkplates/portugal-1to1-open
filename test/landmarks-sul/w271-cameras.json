@@ -1,0 +1,54 @@
+[
+  {
+    "name": "alqueva-w271-downstream",
+    "lat": 38.194258,
+    "lon": -7.49440646,
+    "h": 145,
+    "yaw": 0.351764,
+    "pitch": -0.076333,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "alqueva-w271-crest",
+    "lat": 38.19753098,
+    "lon": -7.49646516,
+    "h": 155.72,
+    "yaw": -1.363200,
+    "pitch": -0.026105,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "alqueva-w271-aerial",
+    "lat": 38.19535709,
+    "lon": -7.49409071,
+    "h": 377,
+    "yaw": 0.513932,
+    "pitch": -0.717525,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "alqueva-w271-aerial-45",
+    "lat": 38.19436994,
+    "lon": -7.49678692,
+    "h": 504.005,
+    "yaw": -0.261179,
+    "pitch": -0.7853981634,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

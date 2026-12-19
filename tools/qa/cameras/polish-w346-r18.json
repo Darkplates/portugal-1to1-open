@@ -1,0 +1,111 @@
+[
+  {
+    "name": "teleferico-funchal-monte",
+    "target": {
+      "lat": 32.647151876,
+      "lon": -16.902262253,
+      "h": 12.01
+    },
+    "lat": 32.64665571778944,
+    "lon": -16.9025174864283,
+    "h": 24.01,
+    "yaw": -0.41145624341370224,
+    "pitch": -0.19736885586872893,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "vila-baleira-igreja-e-largo",
+    "lat": 33.059230527559315,
+    "lon": -16.336163327204144,
+    "h": 34.76,
+    "yaw": -1.417402206667478,
+    "pitch": -0.27596669222713877,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "farol-dos-capelinhos",
+    "lat": 38.59708080670115,
+    "lon": -28.825502056515933,
+    "h": 79.67,
+    "yaw": 2.062342153316166,
+    "pitch": -0.22640098802785974,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "portas-da-cidade",
+    "lat": 37.739311134106046,
+    "lon": -25.66818894096043,
+    "h": 11.88,
+    "yaw": 0.8332932666956021,
+    "pitch": -0.060980550499540494,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "capela-dos-milagres-machico",
+    "lat": 32.7189636455771,
+    "lon": -16.764505335890064,
+    "h": 15.216,
+    "yaw": -1.1872054008917126,
+    "pitch": -0.13634760623660788,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "forte-de-nossa-senhora-do-amparo",
+    "lat": 32.71780502747485,
+    "lon": -16.76526579312575,
+    "h": 21.429,
+    "yaw": -2.183630589378032,
+    "pitch": -0.25938158252543864,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-jose-ponta-delgada",
+    "lat": 37.73785476443208,
+    "lon": -25.67315369441639,
+    "h": 30.39,
+    "yaw": 2.2542892498275355,
+    "pitch": -0.13455482583656456,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fortaleza-do-pico",
+    "lat": 32.65070127350359,
+    "lon": -16.91542681101715,
+    "h": 143.02,
+    "yaw": 1.359449197994066,
+    "pitch": -0.3033294960198316,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

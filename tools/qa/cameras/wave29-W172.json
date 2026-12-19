@@ -1,0 +1,6 @@
+[
+  {"name":"cacela-velha-eye-2145","lat":37.156912,"lon":-7.546003,"h":21.33,"yaw":-1.391,"pitch":-0.04,"mode":"fly","date":"2026-06-21","time":21.75,"weather":"clear_nortada","wait":70},
+  {"name":"cacela-velha-eye-2300","lat":37.156912,"lon":-7.546003,"h":21.33,"yaw":-1.391,"pitch":-0.04,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70},
+  {"name":"obidos-masonry-3m-night","lat":39.36039402019213,"lon":-9.157007915856713,"h":51.668464879532785,"yaw":-2.257192691440704,"pitch":0.1,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":60},
+  {"name":"alfama-night","lat":38.7118,"lon":-9.1300,"h":120,"yaw":1.571,"pitch":-0.35,"time":23.25,"wait":40,"mode":"fly","date":"2026-06-21"}
+]

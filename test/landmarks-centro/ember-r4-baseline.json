@@ -1,0 +1,282 @@
+[
+  {
+    "id": "chales-das-penhas-douradas",
+    "area": 1170.826,
+    "density": 8.907,
+    "lat": 40.4057141,
+    "lon": -7.56286583,
+    "rotationDeg": -38.28,
+    "heightM": 78,
+    "heightRef": "ground",
+    "footprint": "61aba63970746b27eb92f719c30e666ea022594224855274175bbbe9635e9c72",
+    "score": 4.007,
+    "tier": [
+      {
+        "triangles": 10429,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.15073353149870553,
+        "digest": "863c22e48f2b2bc099691cce9fd87dd293ce1faa9521b8c2bbcffe637c025586"
+      },
+      {
+        "triangles": 6589,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.14387615723174987,
+        "digest": "085af1547cf04ac6413fb20d90f12934f3b4dcb960ce6e751d0354f009d2f005"
+      },
+      {
+        "triangles": 4069,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.23298107643155566,
+        "digest": "7c237dcb153876d9519adad971e08073f0658b8d2e7e67c0aa4baf50f091f47e"
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-marvila-santarem",
+    "area": 895.381,
+    "density": 10.365,
+    "lat": 39.2352483,
+    "lon": -8.68131167,
+    "rotationDeg": 62.56,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "54f672fa475bd3dc7982fb69e8d24f2ab73e92b1f7cc24fe5617fe8b39abf629",
+    "score": 4.015,
+    "tier": [
+      {
+        "triangles": 9281,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.24566318284667601,
+        "digest": "afe51d4d37b5788d26b96e84d68a69ed2eddd318838547fb87cbddeffd073795"
+      },
+      {
+        "triangles": 5405,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.3308048103607771,
+        "digest": "129fe7bec5a7b7eedcb76600a8142a4b0088c60bd8fa4c5b13bef647bb3d2969"
+      },
+      {
+        "triangles": 2915,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5804459691252144,
+        "digest": "0f987a07ed457ac79acb3cd92a8ba046660721fbbb49ce5aa66aefdfc509b3f0"
+      }
+    ]
+  },
+  {
+    "id": "se-de-santarem",
+    "area": 818.949,
+    "density": 10.958,
+    "lat": 39.237021831,
+    "lon": -8.685710624,
+    "rotationDeg": 0,
+    "heightM": 23.5,
+    "heightRef": "ground",
+    "footprint": "59d945c7205a23a470ed8b5989289cc503ff7b9d1622bf14db24e2a6637f8ca9",
+    "score": 4.015,
+    "tier": [
+      {
+        "triangles": 8974,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2825941609092935,
+        "digest": "c931b6d55447dcdd6285c89bc2cdc120aaaa47ebcfe3261f209ae70875529703"
+      },
+      {
+        "triangles": 6358,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.26863793645800566,
+        "digest": "17bd74b89ef831c35a41a02b4a209d1d37294dddc27a06007ac739b718ec4bf6"
+      },
+      {
+        "triangles": 3246,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5261860751694393,
+        "digest": "9ac1c566911b9c1ccad9faf6577b6aecebe16fd9ae7ef06e1398110e5673af76"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-santa-clara-a-velha",
+    "area": 1156.016,
+    "density": 9.716,
+    "lat": 40.20275784,
+    "lon": -8.43343509,
+    "rotationDeg": 60.6,
+    "heightM": 18,
+    "heightRef": "ground",
+    "footprint": "7e7a03f8979f79d67712b54f606d7b04ad86b0925ef98c37561cb3417ff48a5c",
+    "score": 4.067,
+    "tier": [
+      {
+        "triangles": 7344,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.17752849002849003,
+        "digest": "d85af177bf9b49952333ce04006e78548391c00476b6ba93791cb4efb1db050d"
+      },
+      {
+        "triangles": 5408,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.24547890154052243,
+        "digest": "12ebfb92886fdcb3df4c393942d5c99718ec6546c1be9324b73bfbe0adeeb966"
+      },
+      {
+        "triangles": 2942,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.4922139471902505,
+        "digest": "fd1464c2fc9e924cab036864b0b61b8ce90c4a1cea05217889956a6d10be1001"
+      }
+    ]
+  },
+  {
+    "id": "santuario-do-senhor-jesus-da-pedra",
+    "area": 791.013,
+    "density": 11.933,
+    "lat": 39.364581,
+    "lon": -9.149966,
+    "rotationDeg": 0,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "bb1af6323d8b858b6648a15519286ad3d533ce8f889ccf2733dfb8a4e3aa3b68",
+    "score": 4.09,
+    "tier": [
+      {
+        "triangles": 9439,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.301303104142388,
+        "digest": "971e81a79f784946e8b02ff4c5408e3674bde70f4f56e5229bb9ff94472c6a0f"
+      },
+      {
+        "triangles": 7927,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2679449981077331,
+        "digest": "bd35706006d9994b3ec98f59e42f2332a145e11e7cd1713845c6c5c9e5f9750e"
+      },
+      {
+        "triangles": 4123,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.506427358719379,
+        "digest": "fefa8bf8c9ef7296871a720cf52862817238e82874037e68e518a9f78d0a5ee5"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-leiria",
+    "area": 1268.577,
+    "density": 10.129,
+    "lat": 39.74668367,
+    "lon": -8.80930917,
+    "rotationDeg": -33.83,
+    "heightM": 60,
+    "heightRef": "ground",
+    "footprint": "407145e4dbd7feb8a9ed63d8538f5f838961933a63b3470aea194d5ad9829bb5",
+    "score": 4.096,
+    "tier": [
+      {
+        "triangles": 12790,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.19003891050583657,
+        "digest": "0e53d60f27c229f24b2244887e64fe712672b36b11db8a0318cbc1ca28ae9905"
+      },
+      {
+        "triangles": 10882,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.171475831648594,
+        "digest": "534d5ffbff3b93ba88b3e6bf8dd33e6cd93e9c89b3f5331d3dba9500048d9c83"
+      },
+      {
+        "triangles": 8446,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.22093298602888942,
+        "digest": "dcf5d198ca543ad8cbdea78ed32adb23ee47ff1091bbfc1b284b0495f3ec05a9"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-porto-de-mos",
+    "area": 954.08,
+    "density": 11.59,
+    "lat": 39.60345318,
+    "lon": -8.81870675,
+    "rotationDeg": 3.01,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "c837a8d840cec22ed6165952099a7d21c3f62a610742d16b79d65312cfd741be",
+    "score": 4.104,
+    "tier": [
+      {
+        "triangles": 10938,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.27491408934707906,
+        "digest": "fe75b0d5d6780e4bdc8fdc8b10a549ec6872fec571b9c4e52164e35e8625d63e"
+      },
+      {
+        "triangles": 7386,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.292093511951668,
+        "digest": "556bca5a75d6cd69279e559e11fba813868bcfe67f6bb992da33b3c2da51b997"
+      },
+      {
+        "triangles": 3778,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5854949708840657,
+        "digest": "a1ac03f2a47b8fa934b9ab7ca6aa96200f1742ffc3baa0a4e8f4e3f0fed4acfa"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-longroiva",
+    "area": 399.931,
+    "density": 12.172,
+    "lat": 40.963802011,
+    "lon": -7.208557183,
+    "rotationDeg": 0,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "2de3891321aec24529998de7f4b9e888035814e3782805fd2d879069d1480a3d",
+    "score": 4.111,
+    "tier": [
+      {
+        "triangles": 4868,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.1791290057518488,
+        "digest": "455047cb7e9854b9088185cfc0722dace9fe7b9ed8ab47e00cd8299e9ba5870e"
+      },
+      {
+        "triangles": 3244,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.24290998766954378,
+        "digest": "629d515f44f457459aa0418403f41793f25039adf9e99513d7c3bcdf3052adca"
+      },
+      {
+        "triangles": 1816,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.42731277533039647,
+        "digest": "b03c2684b00ca204306f2f6e7ee3e87fdc4d1b45dd04123f761c172a7ae56a3d"
+      }
+    ]
+  }
+]

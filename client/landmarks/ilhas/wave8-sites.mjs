@@ -1,0 +1,30 @@
+const site = (id, name, zone, seed, heading, heightM, parts) =>
+  ({ id, name, zone, seed, heading, heightM, parts });
+
+export const sites = [
+  site('fortaleza-do-pico', 'Fortaleza do Pico', 1, [32.65088, -16.91639], 137, 13,
+    { main: 'b146247418' }),
+  site('igreja-de-sao-pedro-funchal', 'Igreja de São Pedro do Funchal', 1, [32.64985, -16.91192], 248, 23,
+    { main: 'b342006164' }),
+  site('quinta-vigia', 'Quinta Vigia', 1, [32.64487, -16.91575], 164, 10,
+    { main: 'b324051716', pavilion: 'b521953918' }),
+  site('igreja-de-sao-salvador-santa-cruz', 'Igreja de São Salvador de Santa Cruz', 1,
+    [32.68839, -16.79244], 150, 25, { main: 'b23599398' }),
+  site('igreja-matriz-de-sao-jorge-madeira', 'Igreja Matriz de São Jorge', 1,
+    [32.82731, -16.90709], 83, 24, { main: 'b136098396' }),
+  site('reids-palace', "Reid's Palace", 1, [32.64054, -16.92388], 195, 25,
+    { main: 'b110021264' }),
+  site('palacio-de-santana', "Palácio de Sant'Ana", 4, [37.74798, -25.67188], 162, 15,
+    { main: 'b125961563' }),
+  site('igreja-de-sao-jose-ponta-delgada', 'Igreja de São José de Ponta Delgada', 4,
+    [37.73742, -25.67393], 72, 22, { main: 'b173064532' }),
+  site('convento-da-esperanca', 'Convento de Nossa Senhora da Esperança', 4,
+    [37.73818, -25.67321], 242, 18,
+    { main: 'b1211918881', convent: 'b-2748201', chapel: 'b1211768056', annex: 'b1212038299' }),
+  site('igreja-de-sao-pedro-ponta-delgada', 'Igreja de São Pedro de Ponta Delgada', 4,
+    [37.74051, -25.66266], 158, 21, { main: 'b125965051' }),
+  site('forte-de-santa-cruz-horta', 'Forte de Santa Cruz da Horta', 3, [38.53162, -28.62639], 110, 10,
+    { main: 'b585982458', rampart: 'a342531975' }),
+  site('igreja-do-santissimo-salvador-horta', 'Igreja do Santíssimo Salvador da Horta', 3,
+    [38.53732, -28.62680], 82, 25, { main: 'b204815279' }),
+];

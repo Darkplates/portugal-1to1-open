@@ -1,0 +1,207 @@
+{
+  "pose": "tavira-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 9,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 7,
+      "frame": 8,
+      "both": 7
+    },
+    {
+      "tag": "R23",
+      "base": 1,
+      "frame": 3,
+      "both": 1
+    },
+    {
+      "tag": "R24",
+      "base": 7,
+      "frame": 8,
+      "both": 7
+    }
+  ],
+  "visible": [
+    {
+      "panel": "140118493/2",
+      "variants": [
+        {
+          "pixels": 1072869,
+          "base": "red",
+          "frame": "red"
+        },
+        {
+          "pixels": 1072869,
+          "base": "none",
+          "frame": "red"
+        },
+        {
+          "pixels": 1072869,
+          "base": "red",
+          "frame": "red"
+        }
+      ]
+    },
+    {
+      "panel": "140118503/2",
+      "variants": [
+        {
+          "pixels": 51134,
+          "base": "none",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 51134,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 51134,
+          "base": "none",
+          "frame": "ochre"
+        }
+      ]
+    },
+    {
+      "panel": "140118503/20",
+      "variants": [
+        {
+          "pixels": 94029,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 94029,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 94029,
+          "base": "ochre",
+          "frame": "ochre"
+        }
+      ]
+    },
+    {
+      "panel": "140119051/14",
+      "variants": [
+        {
+          "pixels": 8704,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 8704,
+          "base": "none",
+          "frame": "red"
+        },
+        {
+          "pixels": 8704,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "140119053/14",
+      "variants": [
+        {
+          "pixels": 94480,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 94480,
+          "base": "ochre",
+          "frame": "ochre"
+        },
+        {
+          "pixels": 94480,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "140119055/20",
+      "variants": [
+        {
+          "pixels": 1952,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 1952,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 1952,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "140119064/14",
+      "variants": [
+        {
+          "pixels": 10143,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 10143,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 10143,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "140119067/14",
+      "variants": [
+        {
+          "pixels": 1900,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 1900,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 1900,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "1578496082/23",
+      "variants": [
+        {
+          "pixels": 150231,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 150231,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 150231,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    }
+  ]
+}

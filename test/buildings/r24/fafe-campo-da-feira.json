@@ -1,0 +1,107 @@
+{
+  "pose": "fafe-campo-da-feira",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 4,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R23",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R24",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    }
+  ],
+  "visible": [
+    {
+      "panel": "1343078710/6",
+      "variants": [
+        {
+          "pixels": 883330,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 883330,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 883330,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "1343078726/7",
+      "variants": [
+        {
+          "pixels": 371190,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 371190,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 371190,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "1343080119/2",
+      "variants": [
+        {
+          "pixels": 6136,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 6136,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 6136,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "1343080119/8",
+      "variants": [
+        {
+          "pixels": 23347,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 23347,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 23347,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    }
+  ]
+}

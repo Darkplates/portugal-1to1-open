@@ -1,0 +1,13 @@
+[
+  {"name":"amadora-resident-roofs","lat":38.7536,"lon":-9.2302,"h":248.03,"yaw":0.8,"pitch":-0.81,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-resident-roofs","lat":38.79410297,"lon":-9.17720286,"h":181.65,"yaw":2.18566,"pitch":-0.81,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"benfica-resident-roofs","lat":38.750675,"lon":-9.202326,"h":198.87,"yaw":-0.34,"pitch":-0.81,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"olhao-resident-roofs","lat":37.02612,"lon":-7.84196,"h":88.39,"yaw":0.28,"pitch":-0.78,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-old-town-roofs","lat":41.4426,"lon":-8.2943,"h":260.33,"yaw":1.14,"pitch":-0.68,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"ponta-delgada-resident-roofs","lat":37.7419426,"lon":-25.6724422,"h":100.95,"yaw":0.43936,"pitch":-0.75,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"amadora-marquises-street","lat":38.757145085911105,"lon":-9.229459986354861,"h":122.79480793,"yaw":-2.602574084,"pitch":0.31170319,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-chimneys-street","lat":41.44381313334,"lon":-8.29363742495,"yaw":0.6977865,"pitch":0.2095679,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada","h":194.02355},
+  {"name":"reboleira-roofs-120m","lat":38.7506278348,"lon":-9.226513826,"h":240.58561,"yaw":0.9362389765,"pitch":-0.72,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"reboleira-roofs-200m","lat":38.75033894125,"lon":-9.22599990974,"h":321.50199,"yaw":0.9362389765,"pitch":-0.814,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"reboleira-roofs-250m","lat":38.75020762522,"lon":-9.22576631281,"h":372.01920,"yaw":0.9362389765,"pitch":-0.866,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

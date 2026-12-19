@@ -1,0 +1,15 @@
+[
+  {"name":"viseu-marzovelos-street","lat":40.653218743,"lon":-7.922797521,"h":462.265044,"yaw":-2.745521199,"pitch":0.346113191,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"braganca-rainha-santa-isabel-street","lat":41.801986199,"lon":-6.763183405,"h":697.027866,"yaw":-2.395658273,"pitch":0.166016325,"time":11,"mode":"fly","date":"2026-01-19","weather":"clear_nortada"},
+  {"name":"evora-malagueira-street","lat":38.569131545,"lon":-7.926252934,"h":279.105713,"yaw":-2.99941955,"pitch":0.025136776,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"beja-25-abril-street","lat":38.011654969,"lon":-7.867843279,"h":258.435601,"yaw":0.283921558,"pitch":0.156033838,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"portimao-alto-quintao-street","lat":37.13156309,"lon":-8.54695577,"h":38.042696,"yaw":0.304015737,"pitch":0.256384581,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"funchal-sao-martinho-street","lat":32.646958012,"lon":-16.932958814,"h":174.563686,"yaw":-2.590839142,"pitch":0.223319783,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"leiria-quinta-santo-antonio-street","lat":39.735341662,"lon":-8.807794524,"h":80.933535553,"yaw":1.733191132,"pitch":0.270857291,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"santarem-vale-de-estacas-street","lat":39.242022983,"lon":-8.691384694,"h":49.780775783,"yaw":-0.003063436,"pitch":0.114230152,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"castelo-branco-o-raposinho-street","lat":39.810959705,"lon":-7.50220824,"h":382.374122816,"yaw":0.548320884,"pitch":0.221105112,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"setubal-bela-vista-street","lat":38.524000287,"lon":-8.865487504,"h":41.414016358,"yaw":-0.566335757,"pitch":0.013834912,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"aveiro-forca-street","lat":40.63498629,"lon":-8.647617792,"h":20.601517251,"yaw":2.348078682,"pitch":0.225367825,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"braga-picoto-street","lat":41.547653194,"lon":-8.411647289,"h":177.421113698,"yaw":-1.040408384,"pitch":0.50987113,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"guimaraes-suburbs-street","lat":41.447567322,"lon":-8.303983904,"h":208.970522761,"yaw":2.425359228,"pitch":0.270724399,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

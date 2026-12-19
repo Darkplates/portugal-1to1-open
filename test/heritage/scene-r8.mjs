@@ -1,0 +1,104 @@
+// Run from the repository root. Optional arguments select camera suffixes.
+import {existsSync, readFileSync, writeFileSync, mkdirSync} from 'node:fs';
+import {registerHooks} from 'node:module';
+import {execFileSync} from 'node:child_process';
+import {gunzipSync} from 'node:zlib';
+import {decodeTile} from '../../shared/tilecodec.js';
+import {project, zoneForLonLat} from '../../shared/geo.js';
+import {PT} from '../../shared/enums.js';
+import {buildTerrain, buildRoads, buildAreas} from '../../client/ground/build.js';
+import {sceneContent} from '../ground/w354-r5-scene.mjs';
+import {raster} from '../infrastructure/raster.mjs';
+import {blank, context, frame} from '../infrastructure/scene-r6.mjs';
+import {build, MATERIAL} from '../../client/heritage/build.js';
+import {encodePng} from '../../tools/qa/png.mjs';
+import shots from '../../tools/qa/cameras/polish-w356-r8.json' with {type:'json'};
+
+// Load the original kit in memory. Both passes use the same ground and depth buffer.
+const base = new URL('../../client/heritage/', import.meta.url).href;
+const hook = registerHooks({
+  resolve(spec, ctx, next) {
+    const result = next(spec, ctx);
+    if (ctx.parentURL?.endsWith('?baseline') && result.url.startsWith(base))
+      return {...result, url:result.url+'?baseline'};
+    return result;
+  },
+  load(url, ctx, next) {
+    if (!url.startsWith(base) || !url.endsWith('?baseline')) return next(url, ctx);
+    const file = url.slice(base.length, -9);
+    const source = execFileSync('git',['show','1f6cb34:client/heritage/'+file],{encoding:'utf8', maxBuffer:16000000});
+    return {format:'module',source,shortCircuit:true};
+  }
+});
+const {build:before} = await import('../../client/heritage/build.js?baseline');
+hook.deregister();
+
+// Match the rotor shader at t=0 for positions and normals.
+function rotate(mesh) {
+  const pivot=mesh.attrs.aHeritagePivot.array, axis=mesh.attrs.aHeritageAxis.array;
+  for (const a of [mesh.positions,mesh.normals]) for (let k=0;k<a.length;k+=3) {
+    const i=k/3, x=axis[i*2], z=axis[i*2+1], c=Math.cos(pivot[4*i+3]), s=Math.sin(pivot[4*i+3]);
+    const [u,v,w]=[0,1,2].map(j=>a[k+j]-(a===mesh.positions?pivot[4*i+j]:0));
+    const dot=(x*u+z*w)*(1-c);
+    a[k]+=u*(c-1)-z*v*s+x*dot;
+    a[k+1]+=v*(c-1)+(z*u-x*w)*s;
+    a[k+2]+=w*(c-1)+x*v*s+z*dot;
+  }
+}
+function pair(a,b,file) {
+  const rgba=Buffer.alloc(1280*360*4);
+  let changed=0, centre=0;
+  for (let i=0;i<a.length;i++) {
+    const x=i%640,y=Math.floor(i/640);
+    if (a[i]!==b[i]) {
+      changed++;
+      if (Math.abs(x-320)<65 && Math.abs(y-180)<65) centre++;
+    }
+    for (let j=0;j<2;j++) {
+      const col=j?b[i]:a[i], k=(x+640*j+1280*y)*4;
+      rgba[k]=col>>16; rgba[k+1]=col>>8; rgba[k+2]=col; rgba[k+3]=255;
+    }
+  }
+  writeFileSync(file,encodePng({width:1280,height:360,rgba}));
+  return changed+'/'+centre;
+}
+
+const dir='test/heritage/r8';
+mkdirSync(dir,{recursive:true});
+for (const shot of shots) {
+  const key=shot.name.slice('w356-r8-'.length);
+  if (process.argv.length>2 && !process.argv.slice(2).includes(key)) continue;
+  const {lon,lat,h}=shot.target, zone=zoneForLonLat(lon,lat), [x,y]=project(zone,lon,lat);
+  const [e,n]=project(zone,shot.lon,shot.lat);
+  const background=blank(), old=blank(), current=blank(), stats={missing:new Set()};
+  const opts={quality:'high',level:0};
+  for(let i=Math.floor((x-360)/512);i<=Math.floor((x+360)/512);i++)
+    for(let j=Math.floor((y-360)/512);j<=Math.floor((y+360)/512);j++){
+      const path='data/tiles-v10/'+zone+'/0/'+i+'/'+j+'.bin.gz';
+      if(!existsSync(path))continue;
+      const tile=decodeTile(gunzipSync(readFileSync(path)));
+      if(!tile.terrain)continue;
+      const after=build(tile,opts);
+      for(const [g,result] of [[old,before(tile,opts)],[current,after]])
+        for(const m of result.meshes??[]){
+          if(m.key===MATERIAL.rotor)rotate(m);
+          context(g,tile,m,x,y,h);
+        }
+      if(after.data?.replacesWindmillProps)tile.points=tile.points.filter(p=>p.kind!==PT.WINDMILL);
+      for(const group of [buildTerrain(tile,opts).meshes,buildRoads(tile,opts),buildAreas(tile,opts),sceneContent(tile,opts,x,y,stats)])
+        for(const m of group)context(background,tile,m,x,y,h);
+    }
+  const counts={};
+  const survey = ['oeste','algarve','serpa-mill'].includes(key) ? [100] :
+    ['monsaraz','silves'].includes(key) ? [300] : [];
+  for(const d of [10,50,200,...survey,'pose']){
+    const distance=d==='pose'?Math.hypot(e-x,n-y,shot.h-h):d;
+    const view=[0,0,0,shot.yaw,d==='pose'?-shot.pitch:d===10?.05:d===50?.29:.48];
+    const layer=frame();
+    raster(view,distance,background,true,layer);
+    const a=raster(view,distance,old,false,{pixels:layer.pixels.slice(),depth:layer.depth.slice()});
+    const b=raster(view,distance,current,false,layer);
+    counts[d]=pair(a,b,dir+'/'+key+'-'+d+'.png');
+  }
+  console.log(key,counts);
+}

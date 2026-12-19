@@ -1,0 +1,3921 @@
+{
+  "datum": "Absolute elevations in metres. Coordinates are the native zone easting and northing.",
+  "wetOrBuriedThresholdM": 0.02,
+  "figueira": {
+    "before": {
+      "cells": 2530,
+      "marineCells": 456,
+      "exposedCells": 440,
+      "tideM": 0.08872655291515053,
+      "samples": {
+        "marinePatchBefore": {
+          "e": -62710,
+          "n": 54470,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 2,
+          "shoreDistanceM": 445.585175410329,
+          "solid": -1.1266435980796814,
+          "paving": null,
+          "sand": null,
+          "water": 0.08872655291515053,
+          "bank": null,
+          "wet": true,
+          "high": -1.1266435980796814
+        },
+        "lowAccess": {
+          "e": -62714.234,
+          "n": 54492.574,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 2,
+          "shoreDistanceM": 446.79927374783506,
+          "solid": -0.4334898288026082,
+          "paving": -0.3337674285363473,
+          "sand": null,
+          "water": 0.08872655291515053,
+          "bank": null,
+          "wet": true,
+          "high": -0.3337674285363473
+        },
+        "beachLand": {
+          "e": -62740,
+          "n": 54495,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 422.3309906044134,
+          "solid": 3.1455251574516296,
+          "paving": null,
+          "sand": null,
+          "water": null,
+          "bank": null,
+          "wet": false,
+          "high": 3.1455251574516296
+        },
+        "oasisPond": {
+          "e": -62690.5,
+          "n": 54408.2,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 451.5005404204933,
+          "solid": 0.000525166979059577,
+          "paving": null,
+          "sand": null,
+          "water": 0.000525166979059577,
+          "bank": null,
+          "wet": false,
+          "high": 0.000525166979059577
+        }
+      },
+      "camera": {
+        "name": "figueira-paredao",
+        "pixels": 72720,
+        "patchSeaPixels": 2417
+      }
+    },
+    "after": {
+      "cells": 2530,
+      "marineCells": 0,
+      "exposedCells": 0,
+      "tideM": 0.08872655291515053,
+      "samples": {
+        "marinePatchBefore": {
+          "e": -62710,
+          "n": 54470,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 445.585175410329,
+          "solid": -0.059474832378327847,
+          "paving": null,
+          "sand": null,
+          "water": null,
+          "bank": null,
+          "wet": false,
+          "high": -0.059474832378327847
+        },
+        "lowAccess": {
+          "e": -62714.234,
+          "n": 54492.574,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 446.79927374783506,
+          "solid": -0.4334898288026082,
+          "paving": -0.19633751465900712,
+          "sand": null,
+          "water": null,
+          "bank": -0.4063375081024962,
+          "wet": false,
+          "high": -0.19633751465900712
+        },
+        "beachLand": {
+          "e": -62740,
+          "n": 54495,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 422.3309906044134,
+          "solid": 3.1455251574516296,
+          "paving": null,
+          "sand": null,
+          "water": null,
+          "bank": null,
+          "wet": false,
+          "high": 3.1455251574516296
+        },
+        "oasisPond": {
+          "e": -62690.5,
+          "n": 54408.2,
+          "sourceCoastSide": 1,
+          "renderedCoastSide": 1,
+          "shoreDistanceM": 451.5005404204933,
+          "solid": 0.000525166979059577,
+          "paving": null,
+          "sand": null,
+          "water": 0.000525166979059577,
+          "bank": null,
+          "wet": false,
+          "high": 0.000525166979059577
+        }
+      },
+      "camera": {
+        "name": "figueira-paredao",
+        "pixels": 72720,
+        "patchSeaPixels": 0
+      }
+    }
+  },
+  "promenades": [
+    {
+      "name": "foz-do-douro",
+      "zone": 0,
+      "before": {
+        "name": "foz-do-douro",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 519418949,
+            "name": "",
+            "cls": 10,
+            "surface": 3,
+            "samples": 303,
+            "paveHits": 303,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 1.401,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": -1.46,
+              "at": [
+                -45496.592,
+                164362.883
+              ]
+            },
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.016,
+              "at": [
+                -45469.472,
+                164372.333
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.875,
+              "at": [
+                -45498.852,
+                164362.097
+              ]
+            }
+          },
+          {
+            "id": 659410847,
+            "name": "",
+            "cls": 10,
+            "surface": 2,
+            "samples": 93,
+            "paveHits": 93,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.564,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.024,
+              "at": [
+                -45448.989,
+                164380.749
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.309,
+              "at": [
+                -45469.916,
+                164428.183
+              ]
+            }
+          },
+          {
+            "id": 447051744,
+            "name": "",
+            "cls": 11,
+            "surface": 1,
+            "samples": 159,
+            "paveHits": 159,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.114,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.019,
+              "at": [
+                -45314.734,
+                164409.515
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.217,
+              "at": [
+                -45243.305,
+                164405.691
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "foz-do-douro",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 519418949,
+            "name": "",
+            "cls": 10,
+            "surface": 3,
+            "samples": 303,
+            "paveHits": 303,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 1.401,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": -1.46,
+              "at": [
+                -45496.592,
+                164362.883
+              ]
+            },
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.016,
+              "at": [
+                -45469.472,
+                164372.333
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.875,
+              "at": [
+                -45498.852,
+                164362.097
+              ]
+            }
+          },
+          {
+            "id": 659410847,
+            "name": "",
+            "cls": 10,
+            "surface": 2,
+            "samples": 93,
+            "paveHits": 93,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.564,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.024,
+              "at": [
+                -45448.989,
+                164380.749
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.309,
+              "at": [
+                -45469.916,
+                164428.183
+              ]
+            }
+          },
+          {
+            "id": 447051744,
+            "name": "",
+            "cls": 11,
+            "surface": 1,
+            "samples": 159,
+            "paveHits": 159,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.114,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.019,
+              "at": [
+                -45314.734,
+                164409.515
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.217,
+              "at": [
+                -45243.305,
+                164405.691
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "matosinhos",
+      "zone": 0,
+      "before": {
+        "name": "matosinhos",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 107827993,
+            "name": "",
+            "cls": 12,
+            "surface": 4,
+            "samples": 549,
+            "paveHits": 549,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.576,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -46770.802,
+                167507.937
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.669,
+              "at": [
+                -46805.659,
+                167567.021
+              ]
+            }
+          },
+          {
+            "id": 483319995,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 183,
+            "paveHits": 183,
+            "wetHits": 0,
+            "sandHits": 105,
+            "minPavingM": 0.008,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.87,
+              "at": [
+                -46741.688,
+                167422.863
+              ]
+            },
+            "terrainAbove": {
+              "m": 0.835,
+              "at": [
+                -46741.688,
+                167422.863
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.784,
+              "at": [
+                -46757.378,
+                167449.351
+              ]
+            }
+          },
+          {
+            "id": 955116716,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 1,
+            "paveHits": 1,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 8.372,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.152,
+              "at": [
+                -46705.855,
+                167477.06
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.152,
+              "at": [
+                -46705.855,
+                167477.06
+              ]
+            }
+          },
+          {
+            "id": 483319989,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 399,
+            "paveHits": 399,
+            "wetHits": 0,
+            "sandHits": 349,
+            "minPavingM": -0.099,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 1.784,
+              "at": [
+                -46805.514,
+                167476.276
+              ]
+            },
+            "terrainAbove": {
+              "m": 1.749,
+              "at": [
+                -46805.514,
+                167476.276
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.411,
+              "at": [
+                -46790.014,
+                167449.706
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "matosinhos",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 107827993,
+            "name": "",
+            "cls": 12,
+            "surface": 4,
+            "samples": 549,
+            "paveHits": 549,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.576,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -46770.802,
+                167507.937
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.669,
+              "at": [
+                -46805.659,
+                167567.021
+              ]
+            }
+          },
+          {
+            "id": 483319995,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 183,
+            "paveHits": 183,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.149,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.106,
+              "at": [
+                -46718.58,
+                167386.407
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.141,
+              "at": [
+                -46718.58,
+                167386.407
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.658,
+              "at": [
+                -46741.542,
+                167425.159
+              ]
+            }
+          },
+          {
+            "id": 955116716,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 1,
+            "paveHits": 1,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 8.372,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.152,
+              "at": [
+                -46705.855,
+                167477.06
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.152,
+              "at": [
+                -46705.855,
+                167477.06
+              ]
+            }
+          },
+          {
+            "id": 483319989,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 399,
+            "paveHits": 397,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 1.481,
+            "centreMisses": 0,
+            "missingExample": {
+              "e": -46786.13550817083,
+              "n": 167443.06692754859,
+              "z": 0.026887016312684864,
+              "side": 0.36,
+              "solid": 1.649999976158142,
+              "paving": null,
+              "sand": 1.684999942779541,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 1.684999942779541
+            },
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.116,
+              "at": [
+                -46764.022,
+                167454.682
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.151,
+              "at": [
+                -46764.022,
+                167454.682
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.242,
+              "at": [
+                -46761.942,
+                167455.952
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "povoa-de-varzim",
+      "zone": 0,
+      "before": {
+        "name": "povoa-de-varzim",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 697575051,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 312,
+            "paveHits": 312,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.149,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.014,
+              "at": [
+                -53423.863,
+                190835.059
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.292,
+              "at": [
+                -53379.676,
+                190728.5
+              ]
+            }
+          },
+          {
+            "id": 399138354,
+            "name": "",
+            "cls": 12,
+            "surface": 1,
+            "samples": 180,
+            "paveHits": 180,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.949,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.027,
+              "at": [
+                -53452.354,
+                190911.63
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.616,
+              "at": [
+                -53409.589,
+                190810.73
+              ]
+            }
+          },
+          {
+            "id": 1368803890,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.537,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.023,
+              "at": [
+                -53455.541,
+                190912.649
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.104,
+              "at": [
+                -53457.606,
+                190913.178
+              ]
+            }
+          },
+          {
+            "id": 886954122,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 99,
+            "paveHits": 99,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.306,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.023,
+              "at": [
+                -53490.874,
+                190914.106
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.172,
+              "at": [
+                -53507.495,
+                190908.573
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "povoa-de-varzim",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 697575051,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 312,
+            "paveHits": 312,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.149,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.014,
+              "at": [
+                -53423.863,
+                190835.059
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.292,
+              "at": [
+                -53379.676,
+                190728.5
+              ]
+            }
+          },
+          {
+            "id": 399138354,
+            "name": "",
+            "cls": 12,
+            "surface": 1,
+            "samples": 180,
+            "paveHits": 180,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.949,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.027,
+              "at": [
+                -53452.354,
+                190911.63
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.616,
+              "at": [
+                -53409.589,
+                190810.73
+              ]
+            }
+          },
+          {
+            "id": 1368803890,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.537,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.023,
+              "at": [
+                -53455.541,
+                190912.649
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.104,
+              "at": [
+                -53457.606,
+                190913.178
+              ]
+            }
+          },
+          {
+            "id": 886954122,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 99,
+            "paveHits": 99,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.306,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.023,
+              "at": [
+                -53490.874,
+                190914.106
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.172,
+              "at": [
+                -53507.495,
+                190908.573
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "espinho",
+      "zone": 0,
+      "before": {
+        "name": "espinho",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 759968507,
+            "name": "Rua 2",
+            "cls": 11,
+            "surface": 4,
+            "samples": 324,
+            "paveHits": 156,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.653,
+            "centreMisses": 56,
+            "missingExample": {
+              "e": -43131.95916492912,
+              "n": 148997.37521459788,
+              "z": 6.629034519195557,
+              "side": -0.36,
+              "solid": 6.519519568630015,
+              "paving": null,
+              "sand": null,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 6.519519568630015
+            },
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -43130.916,
+                148990.861
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43132.271,
+                148956.291
+              ]
+            }
+          },
+          {
+            "id": 1095650636,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 21,
+            "paveHits": 21,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.583,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -43144.518,
+                148935.728
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43140.89,
+                148935.01
+              ]
+            }
+          },
+          {
+            "id": 1095650635,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 18,
+            "paveHits": 18,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.444,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -43141.764,
+                148964.852
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43139.588,
+                148964.795
+              ]
+            }
+          },
+          {
+            "id": 1095650637,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.914,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.369,
+              "at": [
+                -43150.44,
+                148819.945
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.789,
+              "at": [
+                -43150.36,
+                148821.475
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "espinho",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 759968507,
+            "name": "Rua 2",
+            "cls": 11,
+            "surface": 4,
+            "samples": 324,
+            "paveHits": 324,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.653,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -43136.789,
+                148896.41
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43136.539,
+                148892.543
+              ]
+            }
+          },
+          {
+            "id": 1095650636,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 21,
+            "paveHits": 21,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.583,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -43144.518,
+                148935.728
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43140.89,
+                148935.01
+              ]
+            }
+          },
+          {
+            "id": 1095650635,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 18,
+            "paveHits": 18,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.444,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -43141.764,
+                148964.852
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -43139.552,
+                148966.09
+              ]
+            }
+          },
+          {
+            "id": 1095650637,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.914,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.369,
+              "at": [
+                -43150.44,
+                148819.945
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.789,
+              "at": [
+                -43150.36,
+                148821.475
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "figueira-da-foz",
+      "zone": 0,
+      "before": {
+        "name": "figueira-da-foz",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 760854615,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 162,
+            "paveHits": 162,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.887,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.009,
+              "at": [
+                -62647.3,
+                54482.332
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.082,
+              "at": [
+                -62648.55,
+                54478.018
+              ]
+            }
+          },
+          {
+            "id": 253788342,
+            "name": "",
+            "cls": 12,
+            "surface": 1,
+            "samples": 285,
+            "paveHits": 285,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.252,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.006,
+              "at": [
+                -62607.933,
+                54370.398
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.118,
+              "at": [
+                -62607.26,
+                54363.582
+              ]
+            }
+          },
+          {
+            "id": 1511628235,
+            "name": "",
+            "cls": 12,
+            "surface": 2,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.73,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.015,
+              "at": [
+                -62649.652,
+                54501.334
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.084,
+              "at": [
+                -62648.084,
+                54501.56
+              ]
+            }
+          },
+          {
+            "id": 1305746290,
+            "name": "",
+            "cls": 14,
+            "surface": 8,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.641,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.041,
+              "at": [
+                -62659.27,
+                54507.51
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.141,
+              "at": [
+                -62665.33,
+                54505.905
+              ]
+            }
+          },
+          {
+            "id": 177663119,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 75,
+            "paveHits": 75,
+            "wetHits": 7,
+            "sandHits": 0,
+            "minPavingM": -0.334,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": 0.422,
+              "at": [
+                -62714.234,
+                54492.574
+              ]
+            },
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 1.52,
+              "at": [
+                -62682.297,
+                54502.08
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.624,
+              "at": [
+                -62704.443,
+                54494.999
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "figueira-da-foz",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 760854615,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 162,
+            "paveHits": 162,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.887,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.009,
+              "at": [
+                -62647.3,
+                54482.332
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.082,
+              "at": [
+                -62648.55,
+                54478.018
+              ]
+            }
+          },
+          {
+            "id": 253788342,
+            "name": "",
+            "cls": 12,
+            "surface": 1,
+            "samples": 285,
+            "paveHits": 285,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.252,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.006,
+              "at": [
+                -62607.933,
+                54370.398
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.118,
+              "at": [
+                -62607.26,
+                54363.582
+              ]
+            }
+          },
+          {
+            "id": 1511628235,
+            "name": "",
+            "cls": 12,
+            "surface": 2,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.73,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.015,
+              "at": [
+                -62649.652,
+                54501.334
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.084,
+              "at": [
+                -62648.084,
+                54501.56
+              ]
+            }
+          },
+          {
+            "id": 1305746290,
+            "name": "",
+            "cls": 14,
+            "surface": 8,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.648,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.092,
+              "at": [
+                -62661.29,
+                54506.977
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.129,
+              "at": [
+                -62667.35,
+                54505.368
+              ]
+            }
+          },
+          {
+            "id": 177663119,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 75,
+            "paveHits": 75,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.196,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.12,
+              "at": [
+                -62682.297,
+                54502.08
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.235,
+              "at": [
+                -62683.802,
+                54500.341
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "nazare",
+      "zone": 0,
+      "before": {
+        "name": "nazare",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 461257855,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 510,
+            "paveHits": 510,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.782,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.021,
+              "at": [
+                -80761.998,
+                -7075.432
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.726,
+              "at": [
+                -80723.691,
+                -7211.666
+              ]
+            }
+          },
+          {
+            "id": 1033991381,
+            "name": "Rua do Alecrim",
+            "cls": 14,
+            "surface": 3,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.102,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.077,
+              "at": [
+                -80733.808,
+                -7121.207
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.191,
+              "at": [
+                -80729.562,
+                -7120.553
+              ]
+            }
+          },
+          {
+            "id": 1070278816,
+            "name": "Rua da Pátria",
+            "cls": 14,
+            "surface": 3,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.762,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.14,
+              "at": [
+                -80738.057,
+                -7110.828
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.244,
+              "at": [
+                -80733.305,
+                -7110.27
+              ]
+            }
+          },
+          {
+            "id": 243993768,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 12,
+            "paveHits": 12,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.296,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.039,
+              "at": [
+                -80732.603,
+                -7132.907
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.102,
+              "at": [
+                -80734.96,
+                -7133.349
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "nazare",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 461257855,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 510,
+            "paveHits": 510,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.782,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.021,
+              "at": [
+                -80761.998,
+                -7075.432
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.726,
+              "at": [
+                -80723.691,
+                -7211.666
+              ]
+            }
+          },
+          {
+            "id": 1033991381,
+            "name": "Rua do Alecrim",
+            "cls": 14,
+            "surface": 3,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.102,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.077,
+              "at": [
+                -80733.808,
+                -7121.207
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.191,
+              "at": [
+                -80729.562,
+                -7120.553
+              ]
+            }
+          },
+          {
+            "id": 1070278816,
+            "name": "Rua da Pátria",
+            "cls": 14,
+            "surface": 3,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 6.762,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.14,
+              "at": [
+                -80738.057,
+                -7110.828
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.244,
+              "at": [
+                -80733.305,
+                -7110.27
+              ]
+            }
+          },
+          {
+            "id": 243993768,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 12,
+            "paveHits": 12,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.296,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.039,
+              "at": [
+                -80732.603,
+                -7132.907
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.102,
+              "at": [
+                -80734.96,
+                -7133.349
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "cascais-estoril",
+      "zone": 0,
+      "before": {
+        "name": "cascais-estoril",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1138379604,
+            "name": "Paredão",
+            "cls": 10,
+            "surface": 2,
+            "samples": 270,
+            "paveHits": 270,
+            "wetHits": 3,
+            "sandHits": 0,
+            "minPavingM": -0.521,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": 0.448,
+              "at": [
+                -110399.75,
+                -106354.854
+              ]
+            },
+            "sandAbove": {
+              "m": -0.083,
+              "at": [
+                -110284.333,
+                -106383.93
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -110419.146,
+                -106353.165
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.577,
+              "at": [
+                -110315.807,
+                -106372.147
+              ]
+            }
+          },
+          {
+            "id": 451689175,
+            "name": "Ciclovia do Paredão",
+            "cls": 12,
+            "surface": 1,
+            "samples": 315,
+            "paveHits": 315,
+            "wetHits": 24,
+            "sandHits": 0,
+            "minPavingM": -0.474,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": 0.432,
+              "at": [
+                -110352.853,
+                -106360.899
+              ]
+            },
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0.595,
+              "at": [
+                -110416.923,
+                -106346.599
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.627,
+              "at": [
+                -110315.54,
+                -106372.29
+              ]
+            }
+          },
+          {
+            "id": 495845273,
+            "name": "Paredão",
+            "cls": 11,
+            "surface": 2,
+            "samples": 219,
+            "paveHits": 219,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.099,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -110266.92,
+                -106388.825
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.047,
+              "at": [
+                -110265.22,
+                -106390.177
+              ]
+            }
+          },
+          {
+            "id": 369437270,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.397,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.245,
+              "at": [
+                -110256.595,
+                -106401.472
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.213,
+              "at": [
+                -110254.355,
+                -106403.3
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.29,
+              "at": [
+                -110255.165,
+                -106402.638
+              ]
+            }
+          },
+          {
+            "id": 172505070,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 375,
+            "paveHits": 375,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.655,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.005,
+              "at": [
+                -110219.71,
+                -106340.505
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.713,
+              "at": [
+                -110343.867,
+                -106333.3
+              ]
+            }
+          }
+        ],
+        "wall": {
+          "probes": 195,
+          "faces": 9,
+          "maxRevealM": {
+            "m": 4.345,
+            "at": [
+              -110473.379,
+              -106351.084
+            ]
+          },
+          "firstGap": {
+            "e": -110265.05900878906,
+            "n": -106384.4610031128,
+            "h": 2.285,
+            "revealM": 0.2905966694667481,
+            "supported": false
+          }
+        }
+      },
+      "after": {
+        "name": "cascais-estoril",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1138379604,
+            "name": "Paredão",
+            "cls": 10,
+            "surface": 2,
+            "samples": 270,
+            "paveHits": 270,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.36,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": -2.271,
+              "at": [
+                -110399.75,
+                -106354.854
+              ]
+            },
+            "sandAbove": {
+              "m": -2.372,
+              "at": [
+                -110286.644,
+                -106383.337
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -110416.447,
+                -106349.755
+              ]
+            },
+            "supportedAbove": {
+              "m": 2.928,
+              "at": [
+                -110277.401,
+                -106385.71
+              ]
+            }
+          },
+          {
+            "id": 451689175,
+            "name": "Ciclovia do Paredão",
+            "cls": 12,
+            "surface": 1,
+            "samples": 315,
+            "paveHits": 315,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.36,
+            "centreMisses": 0,
+            "waterAbove": {
+              "m": -2.271,
+              "at": [
+                -110322.416,
+                -106369.63
+              ]
+            },
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.065,
+              "at": [
+                -110473.713,
+                -106344.439
+              ]
+            },
+            "supportedAbove": {
+              "m": 2.881,
+              "at": [
+                -110365.435,
+                -106356.356
+              ]
+            }
+          },
+          {
+            "id": 495845273,
+            "name": "Paredão",
+            "cls": 11,
+            "surface": 2,
+            "samples": 219,
+            "paveHits": 219,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.36,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.107,
+              "at": [
+                -110256.317,
+                -106396.428
+              ]
+            },
+            "supportedAbove": {
+              "m": 2.506,
+              "at": [
+                -110270.723,
+                -106386.632
+              ]
+            }
+          },
+          {
+            "id": 369437270,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.397,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.245,
+              "at": [
+                -110256.595,
+                -106401.472
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.213,
+              "at": [
+                -110254.355,
+                -106403.3
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.29,
+              "at": [
+                -110255.165,
+                -106402.638
+              ]
+            }
+          },
+          {
+            "id": 172505070,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 375,
+            "paveHits": 375,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.655,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.005,
+              "at": [
+                -110219.71,
+                -106340.505
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.713,
+              "at": [
+                -110343.867,
+                -106333.3
+              ]
+            }
+          }
+        ],
+        "wall": {
+          "probes": 195,
+          "faces": 195,
+          "maxRevealM": {
+            "m": 4.345,
+            "at": [
+              -110473.379,
+              -106351.084
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "costa-da-caparica",
+      "zone": 0,
+      "before": {
+        "name": "costa-da-caparica",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 490148435,
+            "name": "Frente Urbana de Praias (Paredão)",
+            "cls": 12,
+            "surface": 1,
+            "samples": 555,
+            "paveHits": 555,
+            "wetHits": 0,
+            "sandHits": 5,
+            "minPavingM": 3.917,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.137,
+              "at": [
+                -96373.759,
+                -113213.471
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.008,
+              "at": [
+                -96353.76,
+                -113219.195
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.224,
+              "at": [
+                -96231.285,
+                -113343.196
+              ]
+            }
+          },
+          {
+            "id": 493052372,
+            "name": "Ciclovia da Frente Urbana de Praias (Paredão)",
+            "cls": 12,
+            "surface": 1,
+            "samples": 114,
+            "paveHits": 114,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.536,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -96355.75,
+                -113221.515
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.133,
+              "at": [
+                -96383.435,
+                -113218.144
+              ]
+            }
+          },
+          {
+            "id": 221882171,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.695,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.091,
+              "at": [
+                -96324.807,
+                -113233.467
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.193,
+              "at": [
+                -96327.66,
+                -113240.005
+              ]
+            }
+          },
+          {
+            "id": 490148449,
+            "name": "",
+            "cls": 10,
+            "surface": 10,
+            "samples": 303,
+            "paveHits": 10,
+            "wetHits": 0,
+            "sandHits": 3,
+            "minPavingM": 4.06,
+            "centreMisses": 97,
+            "missingExample": {
+              "e": -96242.02879197463,
+              "n": -113230.37523978499,
+              "z": 6.068251430988312,
+              "side": -0.36,
+              "solid": 6.089218078329938,
+              "paving": null,
+              "sand": 6.148862020763059,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 6.148862020763059
+            },
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.101,
+              "at": [
+                -96374.988,
+                -113213.557
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.022,
+              "at": [
+                -96374.771,
+                -113211.77
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.372,
+              "at": [
+                -96164.53,
+                -113238.54
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "costa-da-caparica",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 490148435,
+            "name": "Frente Urbana de Praias (Paredão)",
+            "cls": 12,
+            "surface": 1,
+            "samples": 555,
+            "paveHits": 555,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.917,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.008,
+              "at": [
+                -96353.76,
+                -113219.195
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.224,
+              "at": [
+                -96231.285,
+                -113343.196
+              ]
+            }
+          },
+          {
+            "id": 493052372,
+            "name": "Ciclovia da Frente Urbana de Praias (Paredão)",
+            "cls": 12,
+            "surface": 1,
+            "samples": 114,
+            "paveHits": 114,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.536,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.035,
+              "at": [
+                -96355.75,
+                -113221.515
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.133,
+              "at": [
+                -96383.435,
+                -113218.144
+              ]
+            }
+          },
+          {
+            "id": 221882171,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 6,
+            "paveHits": 6,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.695,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.091,
+              "at": [
+                -96324.807,
+                -113233.467
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.193,
+              "at": [
+                -96327.66,
+                -113240.005
+              ]
+            }
+          },
+          {
+            "id": 490148449,
+            "name": "",
+            "cls": 10,
+            "surface": 10,
+            "samples": 303,
+            "paveHits": 10,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.06,
+            "centreMisses": 97,
+            "missingExample": {
+              "e": -96242.02879197463,
+              "n": -113230.37523978499,
+              "z": 6.068251430988312,
+              "side": -0.36,
+              "solid": 6.089218078329938,
+              "paving": null,
+              "sand": 6.148862020763059,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 6.148862020763059
+            },
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.121,
+              "at": [
+                -96162.319,
+                -113240.639
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.022,
+              "at": [
+                -96374.771,
+                -113211.77
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.372,
+              "at": [
+                -96164.53,
+                -113238.54
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "sesimbra",
+      "zone": 0,
+      "before": {
+        "name": "sesimbra",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1056407311,
+            "name": "Marginal",
+            "cls": 10,
+            "surface": 4,
+            "samples": 36,
+            "paveHits": 36,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 10.944,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -84072.805,
+                -135662.39
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.05,
+              "at": [
+                -84065.007,
+                -135662.47
+              ]
+            }
+          },
+          {
+            "id": 163654497,
+            "name": "Marginal",
+            "cls": 10,
+            "surface": 4,
+            "samples": 618,
+            "paveHits": 615,
+            "wetHits": 3,
+            "sandHits": 0,
+            "minPavingM": -0.546,
+            "centreMisses": 0,
+            "missingExample": {
+              "e": -84438.71506527215,
+              "n": -135604.9226090199,
+              "z": 3.435841917991638,
+              "side": 0.36,
+              "solid": 3.57972122572962,
+              "paving": null,
+              "sand": null,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 3.57972122572962
+            },
+            "waterAbove": {
+              "m": 0.635,
+              "at": [
+                -84358.062,
+                -135634.07
+              ]
+            },
+            "sandAbove": {
+              "m": -0.081,
+              "at": [
+                -84425.715,
+                -135613.057
+              ]
+            },
+            "terrainAbove": {
+              "m": 3.157,
+              "at": [
+                -84280.471,
+                -135658.473
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.833,
+              "at": [
+                -84157.259,
+                -135688.818
+              ]
+            }
+          },
+          {
+            "id": 450561794,
+            "name": "",
+            "cls": 13,
+            "surface": 3,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 9.593,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.049,
+              "at": [
+                -84525.192,
+                -135577.602
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.728,
+              "at": [
+                -84524.836,
+                -135575.705
+              ]
+            }
+          },
+          {
+            "id": 1557504741,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 9.031,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -84561.47,
+                -135565.384
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.242,
+              "at": [
+                -84562.36,
+                -135566.326
+              ]
+            }
+          },
+          {
+            "id": 450561793,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.047,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -84513.002,
+                -135595.36
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.05,
+              "at": [
+                -84513.365,
+                -135597.66
+              ]
+            }
+          },
+          {
+            "id": 450561798,
+            "name": "",
+            "cls": 13,
+            "surface": 8,
+            "samples": 51,
+            "paveHits": 51,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.33,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -84546.359,
+                -135602.145
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.744,
+              "at": [
+                -84544.691,
+                -135586.567
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "sesimbra",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1056407311,
+            "name": "Marginal",
+            "cls": 10,
+            "surface": 4,
+            "samples": 36,
+            "paveHits": 36,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 10.944,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -84072.805,
+                -135662.39
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.114,
+              "at": [
+                -84057.252,
+                -135666.15
+              ]
+            }
+          },
+          {
+            "id": 163654497,
+            "name": "Marginal",
+            "cls": 10,
+            "surface": 4,
+            "samples": 618,
+            "paveHits": 614,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.084,
+            "centreMisses": 0,
+            "missingExample": {
+              "e": -84440.99916371856,
+              "n": -135598.46527818966,
+              "z": 4.497508843739827,
+              "side": -0.36,
+              "solid": 4.378109236014486,
+              "paving": null,
+              "sand": null,
+              "water": null,
+              "bank": null,
+              "wet": false,
+              "high": 4.378109236014486
+            },
+            "waterAbove": {
+              "m": -2.641,
+              "at": [
+                -84358.062,
+                -135634.07
+              ]
+            },
+            "sandAbove": {
+              "m": -0.417,
+              "at": [
+                -84439.855,
+                -135608.337
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -84055.861,
+                -135666.383
+              ]
+            },
+            "supportedAbove": {
+              "m": 3.379,
+              "at": [
+                -84358.645,
+                -135635.773
+              ]
+            }
+          },
+          {
+            "id": 450561794,
+            "name": "",
+            "cls": 13,
+            "surface": 3,
+            "samples": 9,
+            "paveHits": 9,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 9.593,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.049,
+              "at": [
+                -84525.192,
+                -135577.602
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.728,
+              "at": [
+                -84524.836,
+                -135575.705
+              ]
+            }
+          },
+          {
+            "id": 1557504741,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 9.031,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -84561.47,
+                -135565.384
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.242,
+              "at": [
+                -84562.36,
+                -135566.326
+              ]
+            }
+          },
+          {
+            "id": 450561793,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.047,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -84513.002,
+                -135595.36
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.05,
+              "at": [
+                -84513.365,
+                -135597.66
+              ]
+            }
+          },
+          {
+            "id": 450561798,
+            "name": "",
+            "cls": 13,
+            "surface": 8,
+            "samples": 51,
+            "paveHits": 51,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.33,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.047,
+              "at": [
+                -84546.359,
+                -135602.145
+              ]
+            },
+            "supportedAbove": {
+              "m": 1.744,
+              "at": [
+                -84544.691,
+                -135586.567
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "albufeira",
+      "zone": 0,
+      "before": {
+        "name": "albufeira",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1580608833,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 87,
+            "paveHits": 87,
+            "wetHits": 0,
+            "sandHits": 3,
+            "minPavingM": -0.253,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.043,
+              "at": [
+                -10443.451,
+                -286559.571
+              ]
+            },
+            "terrainAbove": {
+              "m": 0.008,
+              "at": [
+                -10443.451,
+                -286559.571
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.562,
+              "at": [
+                -10441.943,
+                -286554.874
+              ]
+            }
+          },
+          {
+            "id": 1580608860,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.784,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.044,
+              "at": [
+                -10426.451,
+                -286527.154
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.079,
+              "at": [
+                -10426.451,
+                -286527.154
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.471,
+              "at": [
+                -10425.234,
+                -286529.192
+              ]
+            }
+          },
+          {
+            "id": 1580608793,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 174,
+            "paveHits": 174,
+            "wetHits": 0,
+            "sandHits": 4,
+            "minPavingM": 1.277,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.026,
+              "at": [
+                -10364.538,
+                -286551.16
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.009,
+              "at": [
+                -10364.538,
+                -286551.16
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.264,
+              "at": [
+                -10380.842,
+                -286551.276
+              ]
+            }
+          },
+          {
+            "id": 1580608826,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 39,
+            "paveHits": 39,
+            "wetHits": 0,
+            "sandHits": 1,
+            "minPavingM": 2.614,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.021,
+              "at": [
+                -10413.947,
+                -286538.03
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.014,
+              "at": [
+                -10413.947,
+                -286538.03
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.175,
+              "at": [
+                -10412.153,
+                -286528.635
+              ]
+            }
+          },
+          {
+            "id": 132219793,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.048,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.22,
+              "at": [
+                -10417.85,
+                -286516.008
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.285,
+              "at": [
+                -10415.49,
+                -286516.042
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "albufeira",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 1580608833,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 87,
+            "paveHits": 87,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": -0.253,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0.008,
+              "at": [
+                -10443.451,
+                -286559.571
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.562,
+              "at": [
+                -10441.943,
+                -286554.874
+              ]
+            }
+          },
+          {
+            "id": 1580608860,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 5.784,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.079,
+              "at": [
+                -10426.451,
+                -286527.154
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.471,
+              "at": [
+                -10425.234,
+                -286529.192
+              ]
+            }
+          },
+          {
+            "id": 1580608793,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 174,
+            "paveHits": 174,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 1.277,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.009,
+              "at": [
+                -10364.538,
+                -286551.16
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.264,
+              "at": [
+                -10380.842,
+                -286551.276
+              ]
+            }
+          },
+          {
+            "id": 1580608826,
+            "name": "",
+            "cls": 11,
+            "surface": 4,
+            "samples": 39,
+            "paveHits": 39,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.614,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.014,
+              "at": [
+                -10413.947,
+                -286538.03
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.175,
+              "at": [
+                -10412.153,
+                -286528.635
+              ]
+            }
+          },
+          {
+            "id": 132219793,
+            "name": "",
+            "cls": 14,
+            "surface": 4,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.048,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.22,
+              "at": [
+                -10417.85,
+                -286516.008
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.285,
+              "at": [
+                -10415.49,
+                -286516.042
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "praia-da-rocha",
+      "zone": 0,
+      "before": {
+        "name": "praia-da-rocha",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 837470448,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 489,
+            "paveHits": 489,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 7.027,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -3.868,
+              "at": [
+                -35932.18,
+                -283044.936
+              ]
+            },
+            "terrainAbove": {
+              "m": -2.431,
+              "at": [
+                -35848.151,
+                -283040.816
+              ]
+            },
+            "supportedAbove": {
+              "m": 4.558,
+              "at": [
+                -35918.772,
+                -283048.276
+              ]
+            }
+          },
+          {
+            "id": 130911393,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 99,
+            "paveHits": 99,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.299,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0.448,
+              "at": [
+                -35904.154,
+                -283021.521
+              ]
+            },
+            "supportedAbove": {
+              "m": 4.375,
+              "at": [
+                -35912.906,
+                -283047.595
+              ]
+            }
+          },
+          {
+            "id": 1182209293,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 174,
+            "paveHits": 174,
+            "wetHits": 0,
+            "sandHits": 7,
+            "minPavingM": 0.106,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.029,
+              "at": [
+                -35956.83,
+                -283067.269
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.006,
+              "at": [
+                -35956.83,
+                -283067.269
+              ]
+            },
+            "supportedAbove": {
+              "m": 3.468,
+              "at": [
+                -35952.83,
+                -283043.345
+              ]
+            }
+          },
+          {
+            "id": 1182209278,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 471,
+            "paveHits": 471,
+            "wetHits": 0,
+            "sandHits": 20,
+            "minPavingM": 0.526,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.031,
+              "at": [
+                -36028.108,
+                -283085.437
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.004,
+              "at": [
+                -36028.108,
+                -283085.437
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.127,
+              "at": [
+                -35846.74,
+                -283142.496
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "praia-da-rocha",
+        "zone": 0,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 837470448,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 489,
+            "paveHits": 489,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.438,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": -0.118,
+              "at": [
+                -35930.028,
+                -283045.264
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.238,
+              "at": [
+                -35887.948,
+                -283046.438
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.323,
+              "at": [
+                -35957.899,
+                -283042.327
+              ]
+            }
+          },
+          {
+            "id": 130911393,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 99,
+            "paveHits": 99,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.423,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.08,
+              "at": [
+                -35909.006,
+                -283037.587
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.28,
+              "at": [
+                -35892.144,
+                -282994.147
+              ]
+            }
+          },
+          {
+            "id": 1182209293,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 174,
+            "paveHits": 174,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.106,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.006,
+              "at": [
+                -35956.83,
+                -283067.269
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.377,
+              "at": [
+                -35972.661,
+                -283148.717
+              ]
+            }
+          },
+          {
+            "id": 1182209278,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 471,
+            "paveHits": 471,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.526,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": {
+              "m": 0.01,
+              "at": [
+                -35862.471,
+                -283135.734
+              ]
+            },
+            "terrainAbove": {
+              "m": -0.004,
+              "at": [
+                -36028.108,
+                -283085.437
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.127,
+              "at": [
+                -35846.74,
+                -283142.496
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "funchal-lido",
+      "zone": 1,
+      "before": {
+        "name": "funchal-lido",
+        "zone": 1,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 165784094,
+            "name": "Passeio Público Marítimo",
+            "cls": 11,
+            "surface": 2,
+            "samples": 42,
+            "paveHits": 42,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.38,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.037,
+              "at": [
+                -12604.096,
+                -23714.491
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.233,
+              "at": [
+                -12600.164,
+                -23716.359
+              ]
+            }
+          },
+          {
+            "id": 1483980786,
+            "name": "Passeio Público Marítimo",
+            "cls": 11,
+            "surface": 2,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.05,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.048,
+              "at": [
+                -12575.732,
+                -23706.675
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.083,
+              "at": [
+                -12588.365,
+                -23713.163
+              ]
+            }
+          },
+          {
+            "id": 1470235852,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 39,
+            "paveHits": 39,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.38,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -12595.268,
+                -23723.479
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.673,
+              "at": [
+                -12599.248,
+                -23725.223
+              ]
+            }
+          },
+          {
+            "id": 1483980787,
+            "name": "Passeio Público Marítimo",
+            "cls": 14,
+            "surface": 2,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.547,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.184,
+              "at": [
+                -12591.92,
+                -23715.735
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.306,
+              "at": [
+                -12590.12,
+                -23714.725
+              ]
+            }
+          },
+          {
+            "id": 1470235851,
+            "name": "",
+            "cls": 14,
+            "surface": 2,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.547,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.067,
+              "at": [
+                -12588.1,
+                -23718.428
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.299,
+              "at": [
+                -12589.8,
+                -23719.505
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "funchal-lido",
+        "zone": 1,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 165784094,
+            "name": "Passeio Público Marítimo",
+            "cls": 11,
+            "surface": 2,
+            "samples": 42,
+            "paveHits": 42,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.38,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.037,
+              "at": [
+                -12604.096,
+                -23714.491
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.233,
+              "at": [
+                -12600.164,
+                -23716.359
+              ]
+            }
+          },
+          {
+            "id": 1483980786,
+            "name": "Passeio Público Marítimo",
+            "cls": 11,
+            "surface": 2,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.05,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.048,
+              "at": [
+                -12575.732,
+                -23706.675
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.083,
+              "at": [
+                -12588.365,
+                -23713.163
+              ]
+            }
+          },
+          {
+            "id": 1470235852,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 39,
+            "paveHits": 39,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.38,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -12595.268,
+                -23723.479
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.673,
+              "at": [
+                -12599.248,
+                -23725.223
+              ]
+            }
+          },
+          {
+            "id": 1483980787,
+            "name": "Passeio Público Marítimo",
+            "cls": 14,
+            "surface": 2,
+            "samples": 2,
+            "paveHits": 2,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.547,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.184,
+              "at": [
+                -12591.92,
+                -23715.735
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.306,
+              "at": [
+                -12590.12,
+                -23714.725
+              ]
+            }
+          },
+          {
+            "id": 1470235851,
+            "name": "",
+            "cls": 14,
+            "surface": 2,
+            "samples": 3,
+            "paveHits": 3,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.547,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.067,
+              "at": [
+                -12588.1,
+                -23718.428
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.299,
+              "at": [
+                -12589.8,
+                -23719.505
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ponta-delgada",
+      "zone": 4,
+      "before": {
+        "name": "ponta-delgada",
+        "zone": 4,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 184624028,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 303,
+            "paveHits": 303,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.046,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -23215.07,
+                21065.349
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.483,
+              "at": [
+                -23187.745,
+                21062.228
+              ]
+            }
+          },
+          {
+            "id": 184620725,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 255,
+            "paveHits": 255,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.086,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.09,
+              "at": [
+                -23314.072,
+                21088.853
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.093,
+              "at": [
+                -23318.32,
+                21088.953
+              ]
+            }
+          },
+          {
+            "id": 184619881,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.964,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0.001,
+              "at": [
+                -23171.708,
+                21075.371
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.102,
+              "at": [
+                -23170.787,
+                21077.489
+              ]
+            }
+          },
+          {
+            "id": 184618366,
+            "name": "",
+            "cls": 14,
+            "surface": 2,
+            "samples": 13,
+            "paveHits": 13,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.931,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.097,
+              "at": [
+                -23172.575,
+                21083.26
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.265,
+              "at": [
+                -23173.355,
+                21087.22
+              ]
+            }
+          },
+          {
+            "id": 169827928,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 126,
+            "paveHits": 126,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.697,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0,
+              "at": [
+                -23181.962,
+                20995.173
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.181,
+              "at": [
+                -23172.452,
+                20950.879
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "name": "ponta-delgada",
+        "zone": 4,
+        "tideM": 0.08872655291515053,
+        "ways": [
+          {
+            "id": 184624028,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 303,
+            "paveHits": 303,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 3.046,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.05,
+              "at": [
+                -23215.07,
+                21065.349
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.483,
+              "at": [
+                -23187.745,
+                21062.228
+              ]
+            }
+          },
+          {
+            "id": 184620725,
+            "name": "",
+            "cls": 11,
+            "surface": 3,
+            "samples": 255,
+            "paveHits": 255,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.086,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.09,
+              "at": [
+                -23314.072,
+                21088.853
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.093,
+              "at": [
+                -23318.32,
+                21088.953
+              ]
+            }
+          },
+          {
+            "id": 184619881,
+            "name": "",
+            "cls": 11,
+            "surface": 2,
+            "samples": 24,
+            "paveHits": 24,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 2.964,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0.001,
+              "at": [
+                -23171.708,
+                21075.371
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.102,
+              "at": [
+                -23170.787,
+                21077.489
+              ]
+            }
+          },
+          {
+            "id": 184618366,
+            "name": "",
+            "cls": 14,
+            "surface": 2,
+            "samples": 13,
+            "paveHits": 13,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 4.931,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": -0.097,
+              "at": [
+                -23172.575,
+                21083.26
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.265,
+              "at": [
+                -23173.355,
+                21087.22
+              ]
+            }
+          },
+          {
+            "id": 169827928,
+            "name": "",
+            "cls": 11,
+            "surface": 8,
+            "samples": 126,
+            "paveHits": 126,
+            "wetHits": 0,
+            "sandHits": 0,
+            "minPavingM": 0.697,
+            "centreMisses": 0,
+            "waterAbove": null,
+            "sandAbove": null,
+            "terrainAbove": {
+              "m": 0,
+              "at": [
+                -23181.962,
+                20995.173
+              ]
+            },
+            "supportedAbove": {
+              "m": 0.181,
+              "at": [
+                -23172.452,
+                20950.879
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

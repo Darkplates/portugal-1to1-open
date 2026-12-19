@@ -1,0 +1,280 @@
+{
+  "feitosa-street": {
+    "facadePixels": 97751,
+    "meanDelta": -8.642332819101044,
+    "meanAbsoluteDelta": 14.231980744960119,
+    "p95Delta": 46,
+    "roofPixels": 27356,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 14,
+      "skylight": 2
+    },
+    "changed": 78006,
+    "moreThan20": 20064,
+    "framePercent": 2.1770833333333335,
+    "changedSurfaces": {
+      "32": 78006
+    }
+  },
+  "feitosa-150m": {
+    "facadePixels": 80544,
+    "meanDelta": -2.116553709773414,
+    "meanAbsoluteDelta": 5.512283462455204,
+    "p95Delta": 28,
+    "roofPixels": 133725,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 39,
+      "skylight": 8
+    },
+    "changed": 26449,
+    "moreThan20": 8710,
+    "framePercent": 0.9450954861111112,
+    "changedSurfaces": {
+      "32": 26449
+    }
+  },
+  "montesinho-street": {
+    "facadePixels": 39168,
+    "meanDelta": -0.8279256995509465,
+    "meanAbsoluteDelta": 7.437656163193201,
+    "p95Delta": 33,
+    "roofPixels": 3949,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {},
+    "changed": 25572,
+    "moreThan20": 5160,
+    "framePercent": 0.5598958333333334,
+    "changedSurfaces": {
+      "32": 25572
+    }
+  },
+  "montesinho-150m": {
+    "facadePixels": 10975,
+    "meanDelta": 4.736174305239312,
+    "meanAbsoluteDelta": 6.806381977220831,
+    "p95Delta": 30,
+    "roofPixels": 28398,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 3,
+      "skylight": 1
+    },
+    "changed": 7750,
+    "moreThan20": 1350,
+    "framePercent": 0.146484375,
+    "changedSurfaces": {
+      "32": 7750
+    }
+  },
+  "evora-monte-street": {
+    "facadePixels": 239358,
+    "meanDelta": -0.4158610717000545,
+    "meanAbsoluteDelta": 2.1375354540057696,
+    "p95Delta": 1,
+    "roofPixels": 10843,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 5,
+      "skylight": 1
+    },
+    "changed": 19751,
+    "moreThan20": 9893,
+    "framePercent": 1.0734592013888888,
+    "changedSurfaces": {
+      "32": 19751
+    }
+  },
+  "evora-monte-150m": {
+    "facadePixels": 12133,
+    "meanDelta": -2.1808612544300754,
+    "meanAbsoluteDelta": 3.4843258880738093,
+    "p95Delta": 18,
+    "roofPixels": 10545,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 6,
+      "skylight": 1
+    },
+    "changed": 2959,
+    "moreThan20": 418,
+    "framePercent": 0.045355902777777776,
+    "changedSurfaces": {
+      "32": 2959
+    }
+  },
+  "moncarapacho-street": {
+    "facadePixels": 198143,
+    "meanDelta": 16.78166644594629,
+    "meanAbsoluteDelta": 17.302069960578994,
+    "p95Delta": 65,
+    "roofPixels": 30279,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "tank": 39,
+      "solar": 8,
+      "algarve": 57,
+      "skylight": 9
+    },
+    "changed": 126635,
+    "moreThan20": 62816,
+    "framePercent": 6.815972222222222,
+    "changedSurfaces": {
+      "32": 126635
+    }
+  },
+  "moncarapacho-150m": {
+    "facadePixels": 81299,
+    "meanDelta": 9.16140981069868,
+    "meanAbsoluteDelta": 9.23791387593934,
+    "p95Delta": 43,
+    "roofPixels": 78511,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "tank": 55,
+      "solar": 15,
+      "algarve": 82,
+      "skylight": 11
+    },
+    "changed": 42015,
+    "moreThan20": 14284,
+    "framePercent": 1.5499131944444444,
+    "changedSurfaces": {
+      "32": 42015
+    }
+  },
+  "brejos-azeitao-street": {
+    "facadePixels": 70167,
+    "meanDelta": 3.6762718713921054,
+    "meanAbsoluteDelta": 9.99863205210303,
+    "p95Delta": 77,
+    "roofPixels": 18370,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 11,
+      "antenna": 36,
+      "solar": 41,
+      "ac": 18,
+      "skylight": 21,
+      "render": 75,
+      "dish": 8
+    },
+    "changed": 37304,
+    "moreThan20": 7731,
+    "framePercent": 0.8388671875,
+    "changedSurfaces": {
+      "32": 37304
+    }
+  },
+  "brejos-azeitao-150m": {
+    "facadePixels": 38528,
+    "meanDelta": -1.5846799314784137,
+    "meanAbsoluteDelta": 5.576423193521536,
+    "p95Delta": 20,
+    "roofPixels": 27323,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 105,
+      "skylight": 26,
+      "bulkhead": 13,
+      "antenna": 48,
+      "solar": 48,
+      "ac": 21,
+      "dish": 8
+    },
+    "changed": 20791,
+    "moreThan20": 1904,
+    "framePercent": 0.2065972222222222,
+    "changedSurfaces": {
+      "32": 20791
+    }
+  },
+  "sete-cidades-street": {
+    "facadePixels": 61827,
+    "meanDelta": 3.8043493004673237,
+    "meanAbsoluteDelta": 4.958936422598444,
+    "p95Delta": 25,
+    "roofPixels": 12212,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 37,
+      "skylight": 9
+    },
+    "changed": 15985,
+    "moreThan20": 6080,
+    "framePercent": 0.6597222222222222,
+    "changedSurfaces": {
+      "32": 15985
+    }
+  },
+  "sete-cidades-150m": {
+    "facadePixels": 57282,
+    "meanDelta": 2.067629077196991,
+    "meanAbsoluteDelta": 4.494648887957692,
+    "p95Delta": 24,
+    "roofPixels": 80960,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 51,
+      "skylight": 13
+    },
+    "changed": 23521,
+    "moreThan20": 4497,
+    "framePercent": 0.4879557291666667,
+    "changedSurfaces": {
+      "32": 23521
+    }
+  },
+  "curral-freiras-street": {
+    "facadePixels": 167849,
+    "meanDelta": 5.884485462532891,
+    "meanAbsoluteDelta": 6.594847235305991,
+    "p95Delta": 43,
+    "roofPixels": 10308,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 14,
+      "skylight": 1
+    },
+    "changed": 62448,
+    "moreThan20": 21061,
+    "framePercent": 2.2852647569444446,
+    "changedSurfaces": {
+      "32": 62448
+    }
+  },
+  "curral-freiras-150m": {
+    "facadePixels": 73001,
+    "meanDelta": 5.9165784002958315,
+    "meanAbsoluteDelta": 7.929183361871856,
+    "p95Delta": 35,
+    "roofPixels": 68859,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 61,
+      "skylight": 10,
+      "solar": 1
+    },
+    "changed": 36844,
+    "moreThan20": 10961,
+    "framePercent": 1.1893446180555556,
+    "changedSurfaces": {
+      "32": 36844
+    }
+  }
+}

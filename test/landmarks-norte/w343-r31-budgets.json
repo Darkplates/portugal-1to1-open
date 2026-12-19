@@ -1,0 +1,58 @@
+{
+  "barragem-da-regua": [
+    {
+      "triangles": 2494,
+      "draws": 6
+    },
+    {
+      "triangles": 1122,
+      "draws": 6
+    },
+    {
+      "triangles": 770,
+      "draws": 6
+    }
+  ],
+  "barragem-de-crestuma-lever": [
+    {
+      "triangles": 3266,
+      "draws": 6
+    },
+    {
+      "triangles": 1594,
+      "draws": 6
+    },
+    {
+      "triangles": 934,
+      "draws": 6
+    }
+  ],
+  "barragem-do-pocinho": [
+    {
+      "triangles": 3080,
+      "draws": 6
+    },
+    {
+      "triangles": 1488,
+      "draws": 6
+    },
+    {
+      "triangles": 868,
+      "draws": 6
+    }
+  ],
+  "barragem-da-canicada": [
+    {
+      "triangles": 2776,
+      "draws": 6
+    },
+    {
+      "triangles": 1216,
+      "draws": 6
+    },
+    {
+      "triangles": 520,
+      "draws": 6
+    }
+  ]
+}

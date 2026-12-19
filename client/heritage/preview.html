@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Heritage kit</title>
+  <style>
+    :root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #212527; }
+    body { margin: 0; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    .panel { position: absolute; z-index: 1; inset: 14px auto auto 14px; max-width: calc(100vw - 56px);
+      padding: 14px; border: 1px solid #6c756c; border-radius: 8px; background: #30362fee; color: #fff6db; }
+    h1 { margin: 0 0 10px; font-size: 19px; font-weight: 650; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+    select { padding: 4px; max-width: 100%; }
+    output { display: block; margin-top: 8px; max-width: 38rem; }
+    footer { position: absolute; inset: auto 0 0; padding: 6px 12px; background: #212527d9; font-size: 11px; }
+    a { color: #d7e6ff; }
+  </style>
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <header class="panel">
+    <h1>Heritage kit</h1>
+    <div class="controls">
+      <label>Place <select id="place"><option value="demo">Synthetic village</option></select></label>
+      <label>Quality <select id="quality">
+        <option>low</option><option>medium</option><option selected>high</option><option>ultra</option>
+      </select></label>
+      <label>Tile level <select id="level"><option value="0">L0</option><option value="1">L1</option></select></label>
+      <label><input id="kit" type="checkbox" checked> Heritage geometry</label>
+    </div>
+    <output id="status" role="status">Loading preview</output>
+  </header>
+  <footer>
+    Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).
+    Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH
+    2014–2018 provided under COPERNICUS by the European Union and ESA.
+  </footer>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

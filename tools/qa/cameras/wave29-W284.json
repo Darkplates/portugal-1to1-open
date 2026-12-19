@@ -1,0 +1,9 @@
+[
+  {"name":"povoa-varzim-almada-eye0","lat":41.38,"lon":-8.761,"h":7.94,"yaw":0.6,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"povoa-varzim-almada-eye1","lat":41.38,"lon":-8.761,"h":7.94,"yaw":2.2,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"povoa-varzim-almada-eye3","lat":41.38,"lon":-8.761,"h":7.94,"yaw":5.4,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"povoa-varzim-almada-air","lat":41.38,"lon":-8.761,"h":116.2,"yaw":0.6,"pitch":-0.75,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"vila-do-conde-sao-bento-eye","lat":41.3529699435,"lon":-8.7432337683,"h":13.02,"yaw":2.517,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"viana-rua-de-aveiro-eye","lat":41.6964696666,"lon":-8.8256688162,"h":12.19,"yaw":-0.980,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"soajo-riobom-eye","lat":41.8741749961,"lon":-8.2629009932,"h":303.56,"yaw":-1.867,"pitch":-0.05,"time":15,"wait":25,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

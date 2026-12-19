@@ -1,0 +1,645 @@
+diff --git a/build.js b/build.js
+index 51e1288..fb7988c 100644
+--- a/build.js
++++ b/build.js
+@@ -590,10 +590,12 @@ function walls(mesh, ring, bottom, top, ground, finish, sampleGround, groundAcce
+           else aAppearance.array[j * 4 + 3] |= word;
+         }
+       }
+-      if (relief && groundAccess && !depthBias && !inset && ua === 0 && Math.abs(width-length) < .001 &&
++      if (relief && groundAccess && !depthBias && !inset &&
++          (relief.streamed || ua === 0 && Math.abs(width-length) < .001) &&
+           !(wallBits & PORTO_WALL.arcade)) {
+         const wall = { a:left, b:right, length, ground, first:mesh.indexCount-6, bottom:wallBase-ground, ha:ha-ground,hb:hb-ground,
+-          nx,nz,leftGrade:(leftGrade-32768)*.01,rightGrade:(rightGrade-32768)*.01,wallBits };
++          nx,nz,leftGrade:(leftGrade-32768)*.01,rightGrade:(rightGrade-32768)*.01,wallBits,
++          uvOrigin:ua,frontageWidth:width };
+         const facade = a[5]?.finish ?? finish;
+         relief.defer?.(mesh,start,wall,facade);
+         const plan = relief.defer ? null : planFacadeRelief(facade,wall,relief);
+@@ -1734,7 +1736,8 @@ export function buildBuildings(tile, opts = {}) {
+   const north = northFabric(environment, opts, buildings);
+   const inland = inlandTownContext(environment, opts, mapped.length);
+   const rows = regionalFacadeRows(tile, mapped, { ...opts, detail });
+-  const facadeRelief = facadeReliefContext(tile,opts,mapped,opts.streamedFacadeRelief ? opts.detail : detail);
++  const facadeRelief = facadeReliefContext(tile,opts,opts.streamedFacadeRelief ? buildings : mapped,
++    opts.streamedFacadeRelief ? opts.detail : detail);
+   const exteriorAccess = new WeakSet();
+   // Trás-os-Montes uses the opening-aware pass with its own cell allowance.
+   environment.stairSite = (ring,b,f,g) => exteriorAccess.has(b) || transmontanoStairs(b,g)
+diff --git a/facade-maps.js b/facade-maps.js
+index 1adfd34..047c459 100644
+--- a/facade-maps.js
++++ b/facade-maps.js
+@@ -217,13 +217,12 @@ float bldMapWeight(vec2 footprint, float distance, bool modern, bool lime) {
+     (1.0-smoothstep(.038,.24,max(footprint.x,footprint.y)));
+ }
+ 
+-float bldLimePatina(vec2 p, float seed, float pavement, float roofline, float weather, vec4 climate) {
+-  const float patchLimit = ${limePatch.weatherAmplitude.toFixed(3)};
+-  vec2 seedShift = seed*vec2(17.0,29.0);
+-  float limeTone = patchLimit*(bldSurfaceNoise(p/${limePatch.cellMetres.toFixed(2)}+seedShift)-.5);
++float bldAtlasPatina(vec2 p, float seed, float pavement, float roofline, float weather, vec4 climate) {
++  // Packed albedo carries the grain, wash and repaint patches. Keep the
++  // remaining weather only where it follows the actual pavement or eave.
+   float damp = 0.0;
+   if (pavement < 1.30) {
+-    float waterline = .43+.68*bldSurfaceNoise(vec2(p.x*.91,7.0)+seedShift);
++    float waterline = .58+.38*seed;
+     float wet = 1.0-smoothstep(.04,waterline,pavement);
+     float splash = 1.0-smoothstep(.18,1.30,pavement);
+     damp=climate.y*(1.07*wet+.25*splash);
+@@ -231,8 +230,8 @@ float bldLimePatina(vec2 p, float seed, float pavement, float roofline, float we
+   float underEave = roofline-p.y;
+   float eaveRain = 0.0;
+   if (underEave>=0.0 && underEave<1.10)
+-    eaveRain = (1.0-smoothstep(.08,1.10,underEave))*bldSurfaceNoise(vec2(p.x*3.1,p.y*.65)+seedShift);
+-  return 1.0+weather*(limeTone-.8*damp-.49*climate.z*eaveRain);
++    eaveRain = (1.0-smoothstep(.08,1.10,underEave))*(.35+.40*seed);
++  return 1.0-weather*(.8*damp+.49*climate.z*eaveRain);
+ }
+ 
+ float bldModernDepth(float distance, vec2 footprint) {
+diff --git a/facade-relief.js b/facade-relief.js
+index cf3b573..70b304b 100644
+--- a/facade-relief.js
++++ b/facade-relief.js
+@@ -6,16 +6,21 @@ import { PERIOD_FRONT } from './period-fronts.js';
+ import { cleanRing } from './polygon.js';
+ import { PARTY_WALL_SHIFT, PORTO_BALCONY, PORTO_WALL, portoBayCount } from './porto.js';
+ import { MAX_TOWN_FRONT, MIN_TWO_TOWN_BAYS } from './town-roofs.js';
++import { decodeRegionalRow, linearTrim, rowTrimLinear } from './regional-row-finishes.js';
++import { southernBarraPigment } from './regional-finish.js';
+ 
+ // The profile index occupies the low 14 bits. Front and back retain the
+ // existing profile and room grid. Only the returns and mouldings are solid.
+ export const RELIEF_SOLID = 32768;
+ export const RELIEF_BACK = 16384;
++export const RELIEF_SHADED = RELIEF_SOLID | (RELIEF_BACK-1);
+ export const MAX_RELIEF_TRIANGLES = 2200;
+ export const MAX_RELIEF_VERTICES = 4400;
+ const trianglesPerBuilding = 110;
+ const streamedTrianglesPerBuilding = 54;
+-const trianglesPerSimpleReveal = 18;
++const focusedTrianglesPerBuilding = 104;
++const trianglesPerSimpleReveal = 28;
++const nearbyStreet = {};
+ const eligible = new Set([ARCH.GENERIC, ARCH.POMBALINE_BLOCK, ARCH.ART_DECO_APARTMENT,
+   ARCH.HISTORIC_TOWNHOUSE, ARCH.TERRACED_HOUSE, ARCH.DETACHED_HOUSE, ARCH.RURAL_HOUSE, ARCH.MODERN_APARTMENT]);
+ const protectedFlags = BF.PART | BF.LANDMARK | BF.OUTLINE_HAS_PARTS | BF.UNDERGROUND;
+@@ -24,6 +29,15 @@ const heavy = new Set([STYLE.PORTO_HISTORIC, STYLE.LISBOA_BAIXA_CHIADO, STYLE.MI
+ const light = new Set([STYLE.LISBOA_AVENIDAS, STYLE.LISBOA_MODERN, STYLE.PORTO_MODERN, STYLE.SUBURBAN_GENERIC]);
+ const order = (a,b) => a.distance-b.distance || (a.b.id ?? 0)-(b.b.id ?? 0) || a.b.seed-b.b.seed;
+ 
++export function reliefTrim(f, wallBits) {
++  const row=decodeRegionalRow(wallBits,f.appearance[2]);
++  if (f.style===STYLE.AZORES && f.material===MAT.PLASTER) return [.064,.061,.064];
++  if (f.style===STYLE.ALGARVE && f.material===MAT.PLASTER) return southernBarraPigment(f.seed);
++  if (f.style===STYLE.ALENTEJO_WHITE && f.material===MAT.PLASTER && !row) return southernBarraPigment(f.seed);
++  if (row && !f.porto) return rowTrimLinear(row.trim);
++  return linearTrim(f.trim);
++}
++
+ export function facadeReliefDimensions(style, arch) {
+   if (heavy.has(style)) return { reveal:.35, cornice:.55 };
+   if (light.has(style) || arch === ARCH.MODERN_APARTMENT) return { reveal:.12, cornice:.25 };
+@@ -85,19 +99,20 @@ export function facadeReliefContext(tile, opts, buildings, detail) {
+   if (detail !== 2 || (tile.level ?? 0) !== 0 || opts.quality === 'low' || opts.facadeRelief === false) return;
+   const centre = opts.detailCenter;
+   const radius = opts.detailRadius ?? 150;
+-  const streamed = opts.streamedFacadeRelief && !centre;
++  const streamed = opts.streamedFacadeRelief;
+   const streets = streamed && frontageIndex(tile,opts.neighbours,true);
+   const candidates = [];
+   for (const b of buildings) {
+     if (!(b.ring?.length >= 6) || !eligible.has(b.facadeArchetype ?? b.archetype) || b.flags & protectedFlags ||
+-        b.structureKind || b.landmark || b.userData?.synthetic || b.minHeight > .02 || b.material === MAT.GLASS) continue;
++        b.structureKind || b.landmark || !streamed && b.userData?.synthetic ||
++        b.minHeight > .02 || b.material === MAT.GLASS) continue;
+     let distance = 0;
+     if (centre) {
+       distance = Infinity;
+       for (let i=0; i<b.ring.length; i+=2)
+         distance = Math.min(distance, Math.hypot(b.ring[i]-centre[0], b.ring[i+1]-centre[1]));
+     }
+-    if (distance > radius) continue;
++    if (!streamed && distance > radius) continue;
+     if (!streets) {
+       candidates.push({ b,distance });
+       continue;
+@@ -106,21 +121,29 @@ export function facadeReliefContext(tile, opts, buildings, detail) {
+     if (!ring) continue;
+     const fronts = ring.flatMap((a,i)=>{
+       const end=ring[(i+1)%ring.length], len=Math.hypot(end[0]-a[0],end[1]-a[1]);
+-      if (len<2.6 || len>32) return [];
++      if (len<(centre ? 1.75 : 2.6) || len>32) return [];
+       const ux=(end[0]-a[0])/len, uy=(end[1]-a[1])/len;
++      const rx=centre && centre[0]-a[0], ry=centre && centre[1]-a[1];
++      const toward=centre ? rx*uy-ry*ux : 0;
++      const along=centre ? rx*ux+ry*uy : 0;
++      const eyeDistance=toward>.35 ? Math.hypot(toward,along-Math.max(0,Math.min(len,along))) : Infinity;
++      if (eyeDistance<48)
++        return [{a,ux,uy,len,setback:eyeDistance,priority:3,road:nearbyStreet,eyeDistance}];
+       const access=streets({a,ux,uy,len});
+-      return access ? [{a,ux,uy,len,...access}] : [];
+-    }).sort((a,b)=>b.priority-a.priority || a.setback-b.setback || b.len-a.len);
++      return access ? [{a,ux,uy,len,...access,eyeDistance:Infinity}] : [];
++    }).sort((a,b)=>a.eyeDistance-b.eyeDistance || b.priority-a.priority || a.setback-b.setback || b.len-a.len);
+     const front = fronts[0];
+     if (front) {
+       const x=front.a[0]+front.ux*front.len*.5, y=front.a[1]+front.uy*front.len*.5;
+-      candidates.push({b,distance:front.setback,front,x,y});
++      candidates.push({b,distance:front.setback,front,x,y,
++        fronts:front.eyeDistance<48 ? fronts.filter(f=>f.eyeDistance<48) : [front]});
+     }
+   }
+   candidates.sort(order);
+   const scale = opts.quality === 'medium' ? .5 : 1;
+   const allowance = scale * Math.min(MAX_RELIEF_TRIANGLES, MAX_RELIEF_VERTICES/2);
+-  const full = streamed ? Math.floor(allowance*.20/streamedTrianglesPerBuilding) : 0;
++  const decoratedBudget = centre ? focusedTrianglesPerBuilding : streamedTrianglesPerBuilding;
++  const full = streamed ? Math.floor(allowance*.32/decoratedBudget) : 0;
+   if (!streamed) {
+     const count=Math.floor(allowance/trianglesPerBuilding);
+     return new Map(candidates.slice(0,count).map(({b})=>[b.ring,{ centre,remaining:trianglesPerBuilding,triangles:0 }]));
+@@ -129,24 +152,31 @@ export function facadeReliefContext(tile, opts, buildings, detail) {
+   const result = new Map(candidates.map(candidate => [candidate.b.ring,{
+     streamed:true,front:candidate.front,triangles:0,
+     defer(mesh,start,wall,f) {
+-      if (candidate.simple) return;
+-      const simple=planFacadeRelief(f,wall,{streamed:true,simple:true,remaining:trianglesPerSimpleReveal,front:candidate.front});
++      const {a,nx,nz}=wall;
++      const front=candidate.fronts.find(front=>
++        nx*front.uy+nz*front.ux>=.99 && Math.hypot(a[0]-nz*wall.uvOrigin-front.a[0],
++          a[1]-nx*wall.uvOrigin-front.a[1])<=.08);
++      if (!front) return;
++      const simple=planFacadeRelief(f,wall,{streamed:true,simple:true,remaining:trianglesPerSimpleReveal,
++        front,eye:centre});
+       if (!simple) return;
+-      candidate.simple=simple;
+-      candidate.emit=decorate=>{
+-        const detailed = decorate && planFacadeRelief(f,wall,{streamed:true,remaining:streamedTrianglesPerBuilding,
+-          front:candidate.front});
++      const emit=decorate=>{
++        const detailed = decorate && planFacadeRelief(f,wall,{streamed:true,remaining:decoratedBudget,
++          front,eye:centre});
+         const before=mesh.indexCount;
+         emitFacadeRelief(mesh,start,wall,detailed?.openings?.length ? detailed : simple,wall.first);
+         return (mesh.indexCount-before)/3;
+       };
+-      ready.push(candidate);
++      ready.push({...candidate,front,distance:front.setback,emit,
++        x:front.a[0]+front.ux*front.len*.5,y:front.a[1]+front.uy*front.len*.5});
+     },
+   }]));
+   result.emit=()=>{
+     ready.sort(order);
+-    const count=full+Math.floor((allowance-full*streamedTrianglesPerBuilding)/trianglesPerSimpleReveal);
+-    const selected=spreadFronts(ready,count,tile.size ?? 512);
++    const count=full+Math.floor((allowance-full*decoratedBudget)/trianglesPerSimpleReveal);
++    const close = ready.filter(candidate=>candidate.front.eyeDistance<48).slice(0,Math.ceil(count*.6));
++    const featured = new Set(close);
++    const selected=[...close,...spreadFronts(ready.filter(candidate=>!featured.has(candidate)),count-close.length,tile.size ?? 512)];
+     return selected.reduce((sum,candidate,i)=>sum+candidate.emit(i<full),0);
+   };
+   return result;
+@@ -195,14 +225,9 @@ function plotOpenings(f, length, bottom, ceiling, leftGrade, rightGrade, seed, s
+       const kind = shop ? 'shop' : door ? 'door' : 'window';
+       if (f.porto && (shop || door) && seed > .47 || kind === 'window' && windowType(prop.window.type) === 1) continue;
+       let halfW = prop.window.width*.5, halfH = prop.window.height*.5, centreH = .55;
+-      if (period && !f.porto && row===1) {
+-        if (Math.abs(random-.37)<.018) continue;
+-        if (random>.37) {
+-          const sill=.19/floorH, lintel=Math.min(.86,.55+halfH);
+-          halfH=.5*(lintel-sill);
+-          centreH=.5*(lintel+sill);
+-        }
+-      }
++      // The balcony rail is still painted on these bays. Keep its continuous
++      // silhouette on one plane instead of slicing it at a recessed sash.
++      if (row>0 && (period && row===1 || f.balcony && balconyType(prop.balcony.type)>0)) continue;
+       if (f.porto && row > 0) {
+         const short = row > 1 && seed >= .45 && floor >= f.roofline - f.floor*1.18;
+         const sill = short ? .23 : PORTO_BALCONY.sill;
+@@ -210,7 +235,6 @@ function plotOpenings(f, length, bottom, ceiling, leftGrade, rightGrade, seed, s
+         centreH = sill+halfH;
+         halfW *= .88+.23*seed+.12*random;
+       }
+-      if (row > 0 && f.balcony && balconyType(prop.balcony.type) === 4) continue;
+       let low = floor+(centreH-halfH)*floorH, high = floor+(centreH+halfH)*floorH;
+       if (shop || door) {
+         low = threshold;
+@@ -261,8 +285,9 @@ function orthogonalPieces(length, bottom, ha, hb, openings) {
+ 
+ export function planFacadeRelief(f, wall, budget) {
+   const { a, b, length, bottom, ha, hb, nx, nz, leftGrade, rightGrade, wallBits } = wall;
++  const { uvOrigin=0, frontageWidth=length } = wall;
+   if (!budget || budget.remaining < 10 || f.key !== 'bld.facade' || f.utility || f.modern ||
+-      length < 2.3 || length > 32 || Math.min(ha,hb)-bottom < 2.5) return;
++      length < (budget.eye ? 1.75 : 2.3) || length > 32 || Math.min(ha,hb)-bottom < 2.5) return;
+   const { centre } = budget;
+   if (budget.front) {
+     const f = budget.front;
+@@ -272,11 +297,22 @@ export function planFacadeRelief(f, wall, budget) {
+   if (f.porto && (!(wallBits & PORTO_WALL.frontage) || wallBits >> PARTY_WALL_SHIFT)) return;
+   const { reveal, cornice } = facadeReliefDimensions(f.style,f.arch);
+   const complex = f.variant || f.coastalTown || f.fabric || f.schist || f.town ||
+-    f.profile.decoration.some(type => type === 'island-town-cantaria' || type === 'minho-town' || type === 'dry-stone-schist') ||
++    f.profile.decoration.some(type => (!budget.streamed && type === 'island-town-cantaria') ||
++      type === 'minho-town' || type === 'dry-stone-schist') ||
+     f.appearance[1] & (ANGRA_CANTARIA_FINISH | PORCH) ||
+     !budget.streamed && (f.appearance[1] & PERIOD_FRONT ||
+       f.appearance[1] & TOWN_BAY_FINISH && length>=MIN_TWO_TOWN_BAYS);
+-  const windows = complex ? [] : wallOpenings(f,length,bottom,Math.min(ha,hb),leftGrade,rightGrade);
++  const windows = complex ? [] : wallOpenings(f,frontageWidth,bottom,Math.min(ha,hb),leftGrade,rightGrade)
++    .filter(o=>o.x0>=uvOrigin+.08 && o.x1<=uvOrigin+length-.08)
++    .map(o=>({...o,x0:o.x0-uvOrigin,x1:o.x1-uvOrigin}));
++  if (budget.eye) {
++    const along=nz*(budget.eye[0]-a[0])+nx*(budget.eye[1]-a[1]);
++    const focus = budget.simple ? [along] : [along-length*.27,along,along+length*.27]
++      .map(value=>Math.max(1,Math.min(length-1,value)));
++    const score=o=>Math.min(...focus.map(value=>Math.abs((o.x0+o.x1)*.5-value)))+
++      Math.max(0,(o.z0+o.z1)*.5-2)*2.5;
++    windows.sort((a,b)=>score(a)-score(b));
++  }
+   const openings = [];
+   const corniceCost = budget.simple || budget.streamed && f.appearance[1] & PERIOD_FRONT ? 0 : 10;
+   let panels = [], used = corniceCost;
+@@ -284,7 +320,7 @@ export function planFacadeRelief(f, wall, budget) {
+     const trial = [...openings,opening];
+     const next = orthogonalPieces(length,bottom,ha,hb,trial);
+     const cost = corniceCost + next.length*2 + trial.reduce((sum,o) =>
+-      sum + (budget.simple ? 10 : o.kind==='window' ? 26 : 18),0);
++      sum + (budget.simple ? o.kind==='window' ? 20 : 18 : o.kind==='window' ? 26 : 18),0);
+     if (cost > budget.remaining-(budget.simple ? 0 : 8) || trial.some((o,i) => i<trial.length-1 &&
+         o.x0<opening.x1 && o.x1>opening.x0 && o.z0<opening.z1 && o.z1>opening.z0)) continue;
+     openings.push(opening);
+@@ -299,15 +335,16 @@ export function planFacadeRelief(f, wall, budget) {
+   if (plinth) used += 8;
+   budget.remaining -= used;
+   if (used===0) return;
+-  return { openings,panels,plinth,reveal,cornice:corniceCost ? cornice : 0,simple:budget.simple };
++  return { openings,panels,plinth,reveal,cornice:corniceCost ? cornice : 0,simple:budget.simple,
++    trim:budget.streamed ? reliefTrim(f,wallBits) : undefined };
+ }
+ 
+ export function emitFacadeRelief(mesh, source, wall, plan, first) {
+   const { a,b,length,bottom,ha,hb,nx,nz,leftGrade,rightGrade, ground } = wall;
+-  const { openings,panels,plinth,reveal,cornice,simple } = plan;
++  const { openings,panels,plinth,reveal,cornice,simple,trim } = plan;
+   const u = (b[0]-a[0])/length, v = (b[1]-a[1])/length;
+   const point = (s,h,d=0) => [s,h,d];
+-  const quad = (vertices, kind=0) => {
++  const quad = (vertices, kind=0, shade=1) => {
+     const world = vertices.map(([s,h,d])=>[a[0]+u*s+nx*d,ground+h,-a[1]-v*s+nz*d]);
+     const [p,q,r] = world;
+     const x=q.map((value,i)=>value-p[i]),y=r.map((value,i)=>value-p[i]);
+@@ -318,10 +355,16 @@ export function emitFacadeRelief(mesh, source, wall, plan, first) {
+     mesh.reserve(4,6);
+     for (const [i,[s,h]] of vertices.entries()) {
+       const [x,y,z] = world[i];
+-      mesh.vertex(x,-z,y,n[0]/span,n[1]/span,n[2]/span,s,h);
++      mesh.vertex(x,-z,y,n[0]/span,n[1]/span,n[2]/span,s+(wall.uvOrigin??0),h);
+       for (const {array,itemSize} of Object.values(mesh.attrs))
+         array.copyWithin((start+i)*itemSize,source*itemSize,(source+1)*itemSize);
+       mesh.attrs.aAppearance.array[(start+i)*4] |= kind;
++      if (trim && kind===RELIEF_SOLID) {
++        mesh.attrs.aAppearance.array[(start+i)*4]=RELIEF_SHADED;
++        const colors=mesh.attrs.aColor.array;
++        for (let channel=0;channel<3;channel++)
++          colors[(start+i)*3+channel]=Math.round(255*Math.min(1,trim[channel]*shade));
++      }
+     }
+     mesh.tri(start,start+1,start+2);
+     mesh.tri(start,start+2,start+3);
+@@ -344,23 +387,29 @@ export function emitFacadeRelief(mesh, source, wall, plan, first) {
+   }
+   for (const {x0:l,x1:r,z0:b,z1:t,kind} of openings) {
+     const d = -reveal;
+-    const a=point(l,b), f=point(r,b), c=point(r,t), e=point(l,t);
++    const lip=simple ? 0 : .035;
++    const a=point(l,b,lip), f=point(r,b,lip), c=point(r,t,lip), e=point(l,t,lip);
+     const j=point(l,b,d), k=point(r,b,d), n=point(r,t,d), m=point(l,t,d);
+     quad([j,k,n,m],RELIEF_BACK);
+-    quad([a,j,m,e],RELIEF_SOLID);
+-    quad([k,f,c,n],RELIEF_SOLID);
+-    quad([a,f,k,j],RELIEF_SOLID);
+-    quad([m,n,c,e],RELIEF_SOLID);
+-    if (!simple) {
+-      cap(l-.065,r+.065,t,t,t+.095,t+.095,.085,false);
+-      if (kind === 'window') cap(l-.065,r+.065,b-.095,b-.095,b-.015,b-.015,.13,false);
++    quad([a,j,m,e],RELIEF_SOLID,.62);
++    quad([k,f,c,n],RELIEF_SOLID,.76);
++    quad([a,f,k,j],RELIEF_SOLID,.79);
++    quad([m,n,c,e],RELIEF_SOLID,.48);
++    if (!simple && trim && kind==='window') {
++      quad([point(l-.07,b,lip),a,e,point(l-.07,t,lip)],RELIEF_SOLID);
++      quad([f,point(r+.07,b,lip),point(r+.07,t,lip),c],RELIEF_SOLID);
++      quad([point(l-.07,t,lip),point(r+.07,t,lip),point(r+.07,t+.085,lip),point(l-.07,t+.085,lip)],RELIEF_SOLID);
+     }
++    if (kind !== 'window')
++      cap(l-.045,r+.045,t,t,t+.085,t+.085,.045,false);
++    if (kind === 'window')
++      cap(l-.045,r+.045,b-.063,b-.063,b-.006,b-.006,.067);
+   }
+   const seat = Math.min(ha,hb)-.045;
+   if (cornice) cap(.035,length-.035,seat-.16,seat-.16,seat,seat,cornice);
+   if (plinth > .36) {
+-    const g0 = Math.max(bottom,leftGrade-.06);
+-    const g1 = Math.max(bottom,leftGrade+(rightGrade-leftGrade)*plinth/length-.06);
++    const g0 = Math.max(bottom,leftGrade+(rightGrade-leftGrade)*(wall.uvOrigin??0)/(wall.frontageWidth??length)-.06);
++    const g1 = Math.max(bottom,leftGrade+(rightGrade-leftGrade)*((wall.uvOrigin??0)+plinth)/(wall.frontageWidth??length)-.06);
+     cap(.035,plinth,g0,g1,g0+.26,g1+.26,.075,false);
+   }
+   if (first!==undefined && openings.length) {
+diff --git a/facade-surfaces.js b/facade-surfaces.js
+index 8814fea..70639cb 100644
+--- a/facade-surfaces.js
++++ b/facade-surfaces.js
+@@ -19,6 +19,13 @@ const fallback = [.18,.18,.20,.105];
+ const glslVector = values => `vec4(${values.map(v => v.toFixed(3)).join(',')})`;
+ const columnSalt = 0x9e3779b1, floorSalt = 0x85ebca77, widthSalt = 0xc2b2ae3d;
+ 
++export const facadeClimateGLSL = `
++vec4 bldWeatherProfile(int style) {
++  ${Object.entries(facadeWeatherProfiles).map(([style, values]) =>
++    `if (style == ${style}) return ${glslVector(values)};`).join('\n  ')}
++  return ${glslVector(fallback)};
++}`;
++
+ export function facadeBayState(seed, column, floor, width) {
+   let state = seed ^ Math.imul(column+1,columnSalt) ^ Math.imul(floor+1,floorSalt) ^
+     Math.imul(Math.round(width*10),widthSalt);
+@@ -42,12 +49,6 @@ vec2 bldFacadeBayState(float seed, float column, float storey, float width) {
+   return vec2(float(state & 65535u),float(state >> 16u)) / 65536.0;
+ }
+ 
+-vec4 bldWeatherProfile(int style) {
+-  ${Object.entries(facadeWeatherProfiles).map(([style, values]) =>
+-    `if (style == ${style}) return ${glslVector(values)};`).join('\n  ')}
+-  return ${glslVector(fallback)};
+-}
+-
+ float bldSurfaceNoise(vec2 p) {
+   vec2 cell = floor(p);
+   vec2 f = fract(p);
+@@ -78,25 +79,22 @@ float bldDressedStone(vec2 p, vec2 size, vec2 footprint, float seed) {
+ }
+ 
+ vec3 bldWeatherPaint(vec3 paint, vec2 p, float pavement, float roofline,
+-    float groundH, float floorH, float seed, vec4 climate) {
+-  vec2 salt = vec2(seed * 43.0, seed * 59.0);
+-  float broad = bldSurfaceNoise(p * vec2(.37,.45) + salt);
+-  float blotch = bldSurfaceNoise(p * vec2(.83,1.27) + salt.yx);
+-  float repaintPatch = bldSurfaceNoise(p * vec2(.22,.31) + salt.yx);
+-  float storey = max(0.0, 1.0 + (p.y-groundH) / max(.3,floorH));
+-  float repaint = bldSurfaceNoise(vec2(seed * 83.0, storey)) - .5;
+-  float freshPatch = smoothstep(.48,.66,repaintPatch + (blotch-.5)*.11);
+-  float field = 1.36 * (broad-.5) + .85 * (blotch-.5) +
+-    .66 * repaint + .27 * (seed-.5) + .59 * (freshPatch-.35);
+-  float waterline = mix(.30, 1.20, bldSurfaceNoise(vec2(p.x * 1.1 + salt.x, salt.y)));
+-  float damp = 1.0 - smoothstep(waterline * .28, waterline, pavement);
+-  float dirt = (1.0 - smoothstep(.25, min(2.4,groundH), pavement)) * (.34+.66*blotch);
++    float groundH, float seed, vec4 climate) {
++  // Close material detail, blotches and wash are already baked. Retain the
++  // building tint and align the remaining analytic bands to real heights.
++  float phase = p.x*1.72+seed*43.0;
++  float deposit = 0.0;
++  if (pavement<2.4) {
++    float waterline = mix(.30, 1.20, .5+.39*sin(phase));
++    float damp = 1.0-smoothstep(waterline*.28,waterline,pavement);
++    float dirt = (1.0-smoothstep(.25,min(2.4,groundH),pavement))*(.54+.17*sin(phase*1.74));
++    deposit=climate.y*.94*damp+climate.w*dirt;
++  }
+   float belowEave = roofline - p.y;
+-  float streak = smoothstep(.52,.84,bldSurfaceNoise(vec2(p.x * 4.2 + salt.x,
+-    p.y * .37 + salt.y)));
+-  float eaveDrip = step(0.0,belowEave) * (1.0 - smoothstep(.08,1.48,belowEave)) * streak;
+-  float deposit = climate.y * damp * (.72+.44*broad) + climate.w * dirt;
+-  return paint * (1.0 + climate.x * field - climate.z * eaveDrip * .74 -
++  float eaveDrip = 0.0;
++  if (belowEave>=0.0 && belowEave<1.48)
++    eaveDrip=(1.0-smoothstep(.08,1.48,belowEave))*(.37+.31*sin(phase*2.15+p.y*.37));
++  return paint * (1.0 + climate.x * .27*(seed-.5) - climate.z * eaveDrip * .74 -
+     deposit * vec3(1.0,.95,.82));
+ }
+ `,
+@@ -109,22 +107,21 @@ vec3 bldWeatherPaint(vec3 paint, vec2 p, float pavement, float roofline,
+     if (weatherable && (flags & ${BF.LANDMARK}) == 0)
+       surfaceWeather = uBldWeather * bldSurfaceFade(footprint, vec2(37.0,128.0));
+   #endif
+-  vec4 climate = bldWeatherProfile(style);
+-  if (arch == ${ARCH.MODERN_APARTMENT} || arch == ${ARCH.CONTEMPORARY}) climate *= vec4(.80,.65,.59,.63);
++  vec4 climate = vBldClimate;
+ `,
+   wall: `
+-  if (surfaceWeather > .001) {
+-    vec3 aged = bldWeatherPaint(paint, vBldMetres, abovePavement, roofline, groundH, storeyH, seed, climate);
++  if (surfaceWeather > .001 && (abovePavement < 2.4 || roofline-v < 1.48)) {
++    vec3 aged = bldWeatherPaint(paint, vBldMetres, abovePavement, roofline, groundH, seed, climate);
+     paint = mix(paint, aged, surfaceWeather * (wantsAtlas || rowCeramic ? .25 : 1.0));
+   }
+ `,
+   opening: `
+-  if (surfaceWeather > .001 && (!shop && !entry || roofline - v < .6)) {
+-    float down = (-center.y-halfSize.y) * baySize.y;
+-    float flow = bldSurfaceNoise(vec2(randomness*11.0+seed*21.0,down*2.7));
++  float down = (-center.y-halfSize.y) * baySize.y;
++  if (surfaceWeather > .001 && down > .015 && down < 1.2 && (!shop && !entry || roofline-v<.6)) {
++    float flow = .24+.62*randomness;
+     float taper = mix(1.0,.32,smoothstep(.04,1.14,down));
+     float stainWidth = taper * (.045+.10*randomness+.040*flow);
+-    float wobble = .032*sin(down*4.4+seed*3.1+randomness*7.0);
++    float wobble = .042*(flow-.5)*down;
+     float path = abs(center.x) * width - halfSize.x * width * .81 - wobble;
+     float drip = bldLine(path, stainWidth, footprint.x+.033) * step(.015,down) *
+       (1.0 - smoothstep(.16,1.20,down)) * mix(.35,1.0,flow) * (1.0-casing);
+diff --git a/materials.js b/materials.js
+index 660ccc7..2501642 100644
+--- a/materials.js
++++ b/materials.js
+@@ -35,8 +35,8 @@ import { slopeVertex, slopePaint } from './roof-flight.js';
+ import { periodGLSL } from './period-fronts.js';
+ import { northGLSL } from './north-fabric.js';
+ import { regionalGLSL } from './regional-finish.js';
+-import { facadeSurfacesGLSL } from './facade-surfaces.js';
+-import { RELIEF_BACK, RELIEF_SOLID } from './facade-relief.js';
++import { facadeClimateGLSL, facadeSurfacesGLSL } from './facade-surfaces.js';
++import { RELIEF_BACK, RELIEF_SHADED, RELIEF_SOLID } from './facade-relief.js';
+ import { houseGLSL, houseOpeningGLSL } from './house-details.js';
+ import { modernFacadeGLSL } from './modern-frontage.js';
+ import { utilityFacadeGLSL, utilityRoofGLSL, utilityVertexGLSL } from './utility-archetypes.js';
+@@ -51,6 +51,7 @@ flat varying vec4 vBldSurface;
+ flat varying vec3 vBldColor;
+ flat varying vec4 vBldAppearance;
+ flat varying vec3 vBldLegacyPaint;
++flat varying vec4 vBldClimate;
+ `;
+ 
+ const facadeVertex = `
+@@ -68,6 +69,7 @@ attribute float aRoofline;
+ attribute vec4 aAppearance;
+ attribute vec3 aLegacyPaint;
+ ${facadeVaryings}
++${facadeClimateGLSL}
+ `;
+ 
+ const facadeTransfer = `
+@@ -78,6 +80,9 @@ vBldSurface = vec4(aFinish, (aRoofline - 16384.0) * 0.02, (aSeedGrade.yz - 32768
+ vBldColor = aColor / 255.0;
+ vBldAppearance = aAppearance;
+ vBldLegacyPaint = aLegacyPaint / 255.0;
++vBldClimate = bldWeatherProfile(int(aStyle + 0.5));
++if (int(aArch + 0.5) == ${ARCH.MODERN_APARTMENT} || int(aArch + 0.5) == ${ARCH.CONTEMPORARY})
++  vBldClimate *= vec4(.80,.65,.59,.63);
+ `;
+ 
+ const facadeFunctions = `
+@@ -299,6 +304,8 @@ BldSurface bldFacade() {
+   float groundH = max(0.3, vBldGrid.y);
+   float roofline = vBldSurface.y;
+   int profileWord = int(vBldAppearance.x + 0.5);
++  if (profileWord == ${RELIEF_SHADED})
++    return BldSurface(vBldColor * bldNightAlbedo(uNight),vec3(0.0),0.0);
+   int profile = profileWord & ${RELIEF_BACK-1};
+   int finish = int(vBldAppearance.y + 0.5);
+   bool hotel = arch == ${ARCH.HOTEL};
+@@ -442,8 +449,10 @@ BldSurface bldFacade() {
+     vec2 stoneSize = substrate == ${MAT.BRICK} ? vec2(0.27, 0.095) :
+       inland == 2 ? vec2(0.48, 0.16) : vec2(0.82, 0.36);
+     float stoneFace = bldBrick(vBldMetres, stoneSize, footprint);
+-    if (surfaceWeather > .001 && substrate != ${MAT.BRICK})
+-      stoneFace = mix(stoneFace, bldDressedStone(vBldMetres,stoneSize,footprint,seed), surfaceWeather);
++    #ifndef BLD_MATERIAL_MAPS
++      if (surfaceWeather > .001 && substrate != ${MAT.BRICK})
++        stoneFace = mix(stoneFace, bldDressedStone(vBldMetres,stoneSize,footprint,seed), surfaceWeather);
++    #endif
+     paint *= mix(stoneFace,1.0,wallMapWeight);
+   } else if (material == ${MAT.METAL}) {
+     paint *= 1.09 - 0.29 * bldFineRepeat(u / 0.29 - 0.5, 0.185, footprint.x / 0.29, 0.32);
+@@ -471,8 +480,10 @@ BldSurface bldFacade() {
+     float stoneBand = bldLess(v, groundH - 0.12, footprint.y) * (portoFront ? 0.94 : 0.38);
+     vec2 plinthStone = vec2(.67,.35);
+     float stoneFace = bldBrick(vBldMetres,plinthStone,footprint);
+-    if (surfaceWeather > .001)
+-      stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,plinthStone,footprint,seed),surfaceWeather);
++    #ifndef BLD_MATERIAL_MAPS
++      if (surfaceWeather > .001)
++        stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,plinthStone,footprint,seed),surfaceWeather);
++    #endif
+     paint = mix(paint, trim * stoneFace, stoneBand);
+   }
+   paint *= mix(0.80, 1.0, smoothstep(-0.15, 0.42, abovePavement));
+@@ -580,17 +591,18 @@ BldSurface bldFacade() {
+   ${roofscapeGLSL.belt}
+   ${regionalRowGLSL.paint}
+   ${metroGLSL.weather}
+-  if (!limeField) {
++  #ifndef BLD_MATERIAL_MAPS
+     ${facadeSurfacesGLSL.wall}
+-  }
++  #endif
+   if (insetFloor && v >= roofline-storeyH) {
+     float cap = bldLine(v-roofline+storeyH-.853,.069,footprint.y);
+     return BldSurface(mix(trim,vec3(.132,.162,.178),cap),vec3(0.0),0.0);
+   }
+   #ifdef BLD_MATERIAL_MAPS
+     float fieldWeight = wallMapWeight*wallField;
+-    if (limeField && surfaceWeather > .001) {
+-      paint *= bldLimePatina(vBldMetres,seed,abovePavement,roofline,surfaceWeather*wallField,climate);
++    if (surfaceWeather > .001 && (abovePavement<1.3 || roofline-v<1.1)) {
++      float patina = surfaceWeather*wallField*(ceramicField ? .25 : 1.0);
++      paint *= bldAtlasPatina(vBldMetres,seed,abovePavement,roofline,patina,climate);
+     }
+     if (modernDepth > .008) {
+       float panel = bldModernPanelling(vBldMetres,footprint,seed,groundH,storeyH,buildingWidth,roofline,
+@@ -602,13 +614,6 @@ BldSurface bldFacade() {
+       bldMapInput = vec3(float(wallMap),seed,surfaceDistance);
+       bldMapGradients = vec4(uvDx,uvDy);
+     }
+-    if (!limeField && fieldWeight > .008 && surfaceWeather > .001 && abovePavement < 1.1) {
+-      // Meter-scale wetting remains aligned to the sloping pavement. The
+-      // stone pores and the interleaved joints retain their different tone.
+-      float waterline = .40+.70*bldSurfaceNoise(vec2(u*.83+seed*19.0,seed*43.0));
+-      float wet = 1.0-smoothstep(.03,waterline,max(0.0,abovePavement));
+-      paint *= 1.0-surfaceWeather*wallMapWeight*wet*climate.y*vec3(.59,.55,.49);
+-    }
+   #endif
+   result.color = paint;
+   if ((profileWord & ${RELIEF_SOLID}) != 0)
+diff --git a/regional-finish.js b/regional-finish.js
+index 0b1ba5e..b1767c6 100644
+--- a/regional-finish.js
++++ b/regional-finish.js
+@@ -2,13 +2,17 @@ import { ARCH, BF, MAT, STYLE } from '../../shared/enums.js';
+ import { PERIOD_FRONT } from './period-fronts.js';
+ import { PORCH } from './house-details.js';
+ 
++const barraPigments = [[.018,.096,.313],[.63,.258,.026],[.31,.052,.025],[.031,.153,.127]];
++export const southernBarraPigment = seed => barraPigments[seed<.46 ? 0 : seed<.80 ? 1 : seed<.91 ? 2 : 3];
++const pigmentGlsl = barraPigments.map(values=>`vec3(${values.map(value=>value.toFixed(3)).join(',')})`);
++
+ // Keep the existing wall, bay count, pavement and party-wall masks. The
+ // coloured reveals use the same opening as the night and shutter passes.
+ export const regionalGLSL = {
+   functions: `
+ vec3 bldSouthernPigment(float seed) {
+-  return seed < .46 ? vec3(.018,.096,.313) : seed < .80 ?
+-    vec3(.63,.258,.026) : seed < .91 ? vec3(.31,.052,.025) : vec3(.031,.153,.127);
++  return seed < .46 ? ${pigmentGlsl[0]} : seed < .80 ?
++    ${pigmentGlsl[1]} : seed < .91 ? ${pigmentGlsl[2]} : ${pigmentGlsl[3]};
+ }
+ 
+ float bldPlatibanda(float crown, float along, vec2 footprint) {
+@@ -19,9 +23,12 @@ float bldPlatibanda(float crown, float along, vec2 footprint) {
+   return max(max(cornice,panel*(1.0-hole)),bldLine(crown-.57,.042,footprint.y));
+ }`,
+   paint: `
+-  bool cottage = (vBldSurface.x < 48.0 || vBldSurface.x >= 64.0) && (arch == ${ARCH.DETACHED_HOUSE} || arch == ${ARCH.TERRACED_HOUSE} ||
+-    arch == ${ARCH.RURAL_HOUSE} || arch == ${ARCH.HISTORIC_TOWNHOUSE}) &&
+-    (flags & ${BF.PART | BF.LANDMARK}) == 0 && (finish & ${PERIOD_FRONT}) == 0 &&
++  bool whiteTownHouse = style == ${STYLE.ALGARVE} || style == ${STYLE.ALENTEJO_WHITE} || style == ${STYLE.AZORES};
++  bool houseFront = arch == ${ARCH.DETACHED_HOUSE} || arch == ${ARCH.TERRACED_HOUSE} ||
++    arch == ${ARCH.RURAL_HOUSE} || arch == ${ARCH.HISTORIC_TOWNHOUSE};
++  bool cottage = (vBldSurface.x < 48.0 || vBldSurface.x >= 64.0) &&
++    (houseFront || whiteTownHouse && arch == ${ARCH.GENERIC}) &&
++    (flags & ${BF.PART | BF.LANDMARK}) == 0 && ((finish & ${PERIOD_FRONT}) == 0 || whiteTownHouse) &&
+     !dryStoneSchist && roofline < 11.6 && roofline > 2.2;
+   bool limeCottage = cottage && material == ${MAT.PLASTER} && !wantsAtlas && (finish & 256) == 0;
+   bool southern = limeCottage && (style == ${STYLE.ALENTEJO_WHITE} || style == ${STYLE.ALGARVE});
+@@ -43,7 +50,8 @@ float bldPlatibanda(float crown, float along, vec2 footprint) {
+       float stripe = bldLine(abovePavement-skirting-.081,.024,pavementPx);
+       float cornice = style == ${STYLE.ALGARVE} ? bldPlatibanda(crown,buildingU,footprint) :
+         bldLine(crown-.112,.112,footprint.y);
+-      paint = mix(paint*.27+vec3(.676,.647,.585),localStone,max(max(curb,stripe),max(quoin,cornice)));
++      vec3 limeField = (finish & ${PERIOD_FRONT}) != 0 ? paint : paint*.27+vec3(.676,.647,.585);
++      paint = mix(limeField,localStone,max(max(curb,stripe),max(quoin,cornice)));
+     } else {
+       if (granite) {
+         float block = bldPeriodicLine(buildingU/.76+tooth*.48,.019,footprint.x/.76);
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index b2e7ee6..e2a393d 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -366,6 +366,8 @@ export function decodeRegionalRow(wall, motif = 0) {
+ 
+ const trimColours = [0x978c7a, 0xc3b496, 0x605850, 0xeae3d5, 0xd9a133, 0x4672a8, 0xa45449, 0x427553];
+ const linear = v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
++export const linearTrim = rgb => [16,8,0].map(shift=>linear((rgb>>shift&255)/255));
++export const rowTrimLinear = trim => linearTrim(trimColours[trim]);
+ const glslColour = rgb => `vec3(${[16, 8, 0].map(shift => linear((rgb >> shift & 255) / 255).toFixed(4)).join(',')})`;
+ const glslTrim = trimColours.map((rgb, i) => `rowTrim == ${i} ? ${glslColour(rgb)}`).join(' : ');
+ 
+@@ -409,8 +411,10 @@ export const regionalRowGLSL = {
+     if (rowKind == ${stone}) {
+       vec2 size = vec2(.74,.355);
+       float stoneFace = bldBrick(vBldMetres,size,footprint);
+-      if (surfaceWeather > .001)
+-        stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,size,footprint,seed),surfaceWeather);
++      #ifndef BLD_MATERIAL_MAPS
++        if (surfaceWeather > .001)
++          stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,size,footprint,seed),surfaceWeather);
++      #endif
+       paint *= mix(stoneFace,1.0,wallMapWeight);
+     }
+     if (rowKind == ${azulejo}) paint = bldAzulejo(field, vBldMetres, style, seed, footprint);

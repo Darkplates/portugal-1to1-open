@@ -1,0 +1,6 @@
+[
+  {"name":"cabo-girao","lat":32.6422,"lon":-17.005,"h":300,"yaw":0,"pitch":0,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"madeira-calheta-poios-near","lat":32.69492,"lon":-17.12487,"h":238,"yaw":0.09,"pitch":-0.51,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"funchal","lat":32.642,"lon":-16.91,"h":250,"yaw":0,"pitch":-0.15,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades","lat":37.855,"lon":-25.794,"h":525,"yaw":-1.44,"pitch":-0.42,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

@@ -1,0 +1,359 @@
+{
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 5454 ms",
+    "afterScrub OK 3494 ms",
+    "before OK 5649 ms",
+    "beforeScrub OK 3971 ms",
+    "greenery OK 36 ms",
+    "ground OK 10794 ms",
+    "azores-pasture-clearance-control: GPU ms p50/p95 before 0.779/0.904, after 0.780/1.208, paired delta p50/p95 0.000/0.321",
+    "cascais-conceicao-beach: GPU ms p50/p95 before 0.744/0.851, after 0.721/1.100, paired delta p50/p95 -0.028/0.096",
+    "estrela-mapped-roses: GPU ms p50/p95 before 1.406/1.795, after 1.372/1.459, paired delta p50/p95 -0.045/0.144",
+    "faro-garden-shrubs: GPU ms p50/p95 before 1.019/1.401, after 1.015/1.400, paired delta p50/p95 0.009/0.335",
+    "leonte-clearance-control: GPU ms p50/p95 before 1.470/1.851, after 1.456/1.879, paired delta p50/p95 -0.050/0.481",
+    "lisboa-baixa-paving: GPU ms p50/p95 before 1.412/2.037, after 1.428/1.793, paired delta p50/p95 0.029/0.156",
+    "parque-eduardo-vii-hedge: GPU ms p50/p95 before 1.281/1.711, after 1.287/1.646, paired delta p50/p95 -0.003/0.268",
+    "ponta-delgada-hydrangeas: GPU ms p50/p95 before 1.241/1.474, after 1.250/1.973, paired delta p50/p95 0.006/0.748",
+    "ponta-delgada-mapped-rose-garden: GPU ms p50/p95 before 0.989/1.378, after 0.962/1.446, paired delta p50/p95 -0.028/0.454",
+    "portimao-tres-castelos: GPU ms p50/p95 before 1.126/2.805, after 0.979/2.427, paired delta p50/p95 -0.063/1.437"
+  ],
+  "cameras": [
+    {
+      "name": "portimao-tres-castelos",
+      "changed": 0.058268229166666664,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 461,
+        "triangles": 5881,
+        "draws": 2,
+        "nearGrass": 34,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "4": 430,
+          "9": 19,
+          "10": 12
+        }
+      }
+    },
+    {
+      "name": "lisboa-baixa-paving",
+      "changed": 0,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 39,
+        "triangles": 441,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 36,
+          "6": 2,
+          "8": 1
+        }
+      }
+    },
+    {
+      "name": "cascais-conceicao-beach",
+      "changed": 0,
+      "count": 47,
+      "triangles": 470,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 47
+      },
+      "before": {
+        "count": 68,
+        "triangles": 680,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 68
+        }
+      }
+    },
+    {
+      "name": "estrela-mapped-roses",
+      "changed": 0.4410807291666667,
+      "count": 2354,
+      "triangles": 33018,
+      "draws": 5,
+      "nearGrass": 1,
+      "mappedBlooms": 58,
+      "soilTriangles": 900,
+      "species": {
+        "0": 2002,
+        "1": 16,
+        "6": 174,
+        "7": 83,
+        "8": 1,
+        "13": 23,
+        "15": 31,
+        "16": 4,
+        "27": 13,
+        "28": 4,
+        "29": 1,
+        "31": 2
+      },
+      "before": {
+        "count": 2978,
+        "triangles": 38670,
+        "draws": 3,
+        "nearGrass": 9,
+        "mappedBlooms": 92,
+        "soilTriangles": 900,
+        "species": {
+          "0": 2327,
+          "1": 181,
+          "6": 257,
+          "7": 111,
+          "8": 10,
+          "13": 28,
+          "15": 48,
+          "16": 16
+        }
+      }
+    },
+    {
+      "name": "parque-eduardo-vii-hedge",
+      "changed": 11.18185763888889,
+      "count": 9893,
+      "triangles": 128988,
+      "draws": 4,
+      "nearGrass": 1053,
+      "mappedBlooms": 44,
+      "soilTriangles": 0,
+      "species": {
+        "0": 9090,
+        "6": 476,
+        "7": 100,
+        "13": 10,
+        "15": 16,
+        "16": 18,
+        "27": 157,
+        "28": 16,
+        "29": 10
+      },
+      "before": {
+        "count": 9933,
+        "triangles": 109870,
+        "draws": 2,
+        "nearGrass": 1059,
+        "mappedBlooms": 70,
+        "soilTriangles": 0,
+        "species": {
+          "0": 9313,
+          "6": 450,
+          "7": 100,
+          "13": 18,
+          "15": 22,
+          "16": 30
+        }
+      }
+    },
+    {
+      "name": "faro-garden-shrubs",
+      "changed": 5.246961805555555,
+      "count": 1916,
+      "triangles": 58575,
+      "draws": 6,
+      "nearGrass": 15,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 997,
+        "4": 38,
+        "6": 415,
+        "7": 205,
+        "9": 1,
+        "18": 4,
+        "21": 3,
+        "27": 212,
+        "28": 26,
+        "29": 15
+      },
+      "before": {
+        "count": 1963,
+        "triangles": 31266,
+        "draws": 4,
+        "nearGrass": 45,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 1283,
+          "4": 45,
+          "6": 418,
+          "7": 202,
+          "9": 2,
+          "18": 8,
+          "21": 5
+        }
+      }
+    },
+    {
+      "name": "ponta-delgada-hydrangeas",
+      "changed": 1.5970052083333333,
+      "count": 14174,
+      "triangles": 176478,
+      "draws": 4,
+      "nearGrass": 1348,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 13341,
+        "6": 365,
+        "7": 255,
+        "27": 177,
+        "30": 36
+      },
+      "before": {
+        "count": 14216,
+        "triangles": 152700,
+        "draws": 2,
+        "nearGrass": 1348,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 13596,
+          "6": 361,
+          "7": 259
+        }
+      }
+    },
+    {
+      "name": "ponta-delgada-mapped-rose-garden",
+      "changed": 6.3828125,
+      "count": 14777,
+      "triangles": 213902,
+      "draws": 4,
+      "nearGrass": 803,
+      "mappedBlooms": 484,
+      "soilTriangles": 0,
+      "species": {
+        "0": 13783,
+        "6": 99,
+        "7": 37,
+        "13": 114,
+        "15": 185,
+        "16": 185,
+        "27": 260,
+        "30": 46,
+        "31": 68
+      },
+      "before": {
+        "count": 16044,
+        "triangles": 170980,
+        "draws": 2,
+        "nearGrass": 1360,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 15424,
+          "6": 436,
+          "7": 184
+        }
+      }
+    },
+    {
+      "name": "leonte-clearance-control",
+      "changed": 4.120659722222222,
+      "count": 18745,
+      "triangles": 255357,
+      "draws": 7,
+      "nearGrass": 3292,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "2": 8660,
+        "5": 2874,
+        "6": 3,
+        "8": 36,
+        "11": 83,
+        "12": 41,
+        "14": 400,
+        "17": 6197,
+        "19": 132,
+        "20": 140,
+        "21": 168,
+        "22": 3,
+        "23": 2,
+        "24": 6
+      },
+      "before": {
+        "count": 19116,
+        "triangles": 259541,
+        "draws": 7,
+        "nearGrass": 3456,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "2": 8794,
+          "5": 3098,
+          "6": 5,
+          "8": 36,
+          "11": 93,
+          "12": 41,
+          "14": 400,
+          "17": 6198,
+          "19": 124,
+          "20": 135,
+          "21": 181,
+          "22": 2,
+          "23": 3,
+          "24": 6
+        }
+      }
+    },
+    {
+      "name": "azores-pasture-clearance-control",
+      "changed": 0.06727430555555555,
+      "count": 16572,
+      "triangles": 175444,
+      "draws": 2,
+      "nearGrass": 1756,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "2": 16000,
+        "6": 31,
+        "8": 541
+      },
+      "before": {
+        "count": 16589,
+        "triangles": 175903,
+        "draws": 2,
+        "nearGrass": 1784,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "2": 16000,
+          "6": 40,
+          "8": 549
+        }
+      }
+    }
+  ]
+}

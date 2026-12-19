@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alentejo and Algarve landmarks</title>
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    {"imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }}
+  </script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Alentejo and Algarve landmarks</h1>
+      <div class="controls">
+        <label>Landmark <select id="landmark"></select></label>
+        <label>Detail
+          <select id="quality">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high" selected>High</option>
+            <option value="ultra">Ultra</option>
+          </select>
+        </label>
+        <label class="night"><input id="night" type="checkbox"> Night</label>
+        <button id="scale" type="button" aria-pressed="false">Focus on scale figure</button>
+      </div>
+    </header>
+    <section id="viewport" aria-label="Interactive three-dimensional preview">
+      <output id="metrics" aria-live="polite"></output>
+    </section>
+    <footer>
+      <span>Drag to orbit · Scroll to zoom · Scale figure 1.8 m</span>
+      <span id="terrain-status" role="status"></span>
+      <span>© OpenStreetMap contributors (ODbL) · Copernicus DEM GLO-30</span>
+    </footer>
+  </main>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

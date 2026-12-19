@@ -1,0 +1,67 @@
+{
+  "pose": "evora-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 2,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 1,
+      "frame": 2,
+      "both": 1
+    },
+    {
+      "tag": "R23",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R24",
+      "base": 1,
+      "frame": 2,
+      "both": 1
+    }
+  ],
+  "visible": [
+    {
+      "panel": "1163913131/14",
+      "variants": [
+        {
+          "pixels": 42616,
+          "base": "none",
+          "frame": "blue"
+        },
+        {
+          "pixels": 42616,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 42616,
+          "base": "none",
+          "frame": "blue"
+        }
+      ]
+    },
+    {
+      "panel": "93230990/21",
+      "variants": [
+        {
+          "pixels": 2199447,
+          "base": "blue",
+          "frame": "blue"
+        },
+        {
+          "pixels": 2199447,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 2199447,
+          "base": "blue",
+          "frame": "blue"
+        }
+      ]
+    }
+  ]
+}

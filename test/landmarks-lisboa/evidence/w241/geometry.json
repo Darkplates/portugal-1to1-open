@@ -1,0 +1,78 @@
+{
+  "palacio-nacional-de-sintra": {
+    "before": {
+      "triangles": 12294,
+      "draws": 9
+    },
+    "after": [
+      {
+        "triangles": 5449,
+        "draws": 8
+      },
+      {
+        "triangles": 4243,
+        "draws": 8
+      },
+      {
+        "triangles": 3406,
+        "draws": 5
+      }
+    ]
+  },
+  "palacio-de-monserrate": {
+    "before": {
+      "triangles": 17118,
+      "draws": 13
+    },
+    "after": [
+      {
+        "triangles": 4959,
+        "draws": 8
+      },
+      {
+        "triangles": 1718,
+        "draws": 8
+      },
+      {
+        "triangles": 1334,
+        "draws": 7
+      }
+    ]
+  },
+  "convento-dos-capuchos": {
+    "before": {
+      "triangles": 2846,
+      "draws": 7
+    },
+    "after": [
+      {
+        "triangles": 2846,
+        "draws": 7
+      }
+    ]
+  },
+  "palacio-de-mafra": {
+    "before": {
+      "triangles": 48076,
+      "draws": 20
+    },
+    "after": [
+      {
+        "triangles": 48076,
+        "draws": 20
+      }
+    ]
+  },
+  "ericeira-igreja-e-arriba": {
+    "before": {
+      "triangles": 4112,
+      "draws": 9
+    },
+    "after": [
+      {
+        "triangles": 4112,
+        "draws": 9
+      }
+    ]
+  }
+}

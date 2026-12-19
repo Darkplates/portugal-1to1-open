@@ -1,0 +1,50 @@
+{
+  "igreja-matriz-de-sao-sebastiao": {
+    "batchSize": 64,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.19180000000005748,
+      "cpu": 0.25
+    },
+    "after": {
+      "wall": 1.6467999999999847,
+      "cpu": 1.703125
+    },
+    "candidateToBaseline": {
+      "wall": 8.586027111571903,
+      "cpu": 6.8125
+    }
+  },
+  "se-de-angra": {
+    "batchSize": 64,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.1691000000000713,
+      "cpu": 0.25
+    },
+    "after": {
+      "wall": 1.3784999999998035,
+      "cpu": 1.46875
+    },
+    "candidateToBaseline": {
+      "wall": 8.151981076281622,
+      "cpu": 5.875
+    }
+  },
+  "igreja-do-monte": {
+    "batchSize": 64,
+    "pairCount": 12,
+    "before": {
+      "wall": 0.17299999999977445,
+      "cpu": 0.25
+    },
+    "after": {
+      "wall": 1.0039000000006126,
+      "cpu": 1.21875
+    },
+    "candidateToBaseline": {
+      "wall": 5.8028901734215115,
+      "cpu": 4.875
+    }
+  }
+}

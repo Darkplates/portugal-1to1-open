@@ -1,0 +1,15 @@
+{
+  "pose": "braganca-rainha-santa-isabel-street",
+  "axis": "season uniform only; January sun and geometry fixed",
+  "baselinePixelsChanged": 0,
+  "candidatePixelsChanged": 5099,
+  "moreThanFourLuma": 1222,
+  "meanLumaIncrease": 2.718,
+  "maxLumaIncrease": 9.787,
+  "boundingRect": {
+    "x0": 659,
+    "y0": 490,
+    "x1": 974,
+    "y1": 719
+  }
+}

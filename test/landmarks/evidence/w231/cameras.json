@@ -1,0 +1,93 @@
+[
+  {
+    "name": "belem-waterfront-eye",
+    "lat": 38.6920001,
+    "lon": -9.2153698,
+    "h": 3.47,
+    "yaw": 2.2688,
+    "pitch": 0.1357,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "belem-tower-aerial",
+    "lat": 38.6907428,
+    "lon": -9.2151845,
+    "h": 60,
+    "yaw": 0.5767,
+    "pitch": -0.3944,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fatima-esplanade-eye",
+    "lat": 39.6313755,
+    "lon": -8.6729536,
+    "h": 343.16,
+    "yaw": -0.8026,
+    "pitch": 0.3131,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fatima-sanctuary-aerial",
+    "lat": 39.6304643,
+    "lon": -8.6729445,
+    "h": 412.99,
+    "yaw": -0.4109,
+    "pitch": -0.2125,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fatima-recinto-and-trinity",
+    "lat": 39.6337544,
+    "lon": -8.6770228,
+    "h": 425.39,
+    "yaw": -2.3545,
+    "pitch": -0.1788,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "alcantara-valley-floor",
+    "lat": 38.7295526,
+    "lon": -9.1692645,
+    "h": 40.75,
+    "yaw": 2.1591,
+    "pitch": 0.5057,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "alcantara-arcade-aerial",
+    "lat": 38.7309896,
+    "lon": -9.1669472,
+    "h": 118.07,
+    "yaw": 1.9554,
+    "pitch": -0.1375,
+    "time": 15.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"name":"lisboa-augusta-arco","lat":38.71100850,"lon":-9.13781446,"h":24.13,"yaw":-2.856,"pitch":0.01,"time":16,"wait":60,"mode":"fly","date":"2026-06-22","weather":"clear_nortada"},
+  {"name":"porto-santa-catarina","lat":41.148923,"lon":-8.606105,"h":96.45,"yaw":2.859,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-22","weather":"clear_nortada"},
+  {"name":"rossio-eye","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"time":12,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-augusta-walker-3m","lat":38.71095066,"lon":-9.13780599,"h":24.16,"yaw":0.635525,"pitch":-0.14,"time":16,"wait":60,"mode":"fly","date":"2026-06-22","weather":"clear_nortada"}
+]

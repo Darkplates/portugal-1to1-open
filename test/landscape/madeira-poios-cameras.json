@@ -1,0 +1,54 @@
+[
+  {
+    "name": "camara-lobos-poio-eye",
+    "lat": 32.65986781,
+    "lon": -16.96995645,
+    "h": 196.014,
+    "yaw": 0.322,
+    "pitch": 0.241,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "estreito-latadas",
+    "lat": 32.67071441,
+    "lon": -17.00569882,
+    "h": 644.321,
+    "yaw": 0.432,
+    "pitch": -0.237,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "porto-moniz-latadas",
+    "lat": 32.85283145,
+    "lon": -17.1580493,
+    "h": 50.756,
+    "yaw": -0.266,
+    "pitch": -0.517,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "seixal-latadas",
+    "lat": 32.81686548,
+    "lon": -17.09717125,
+    "h": 102.364,
+    "yaw": -0.115,
+    "pitch": -0.857,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

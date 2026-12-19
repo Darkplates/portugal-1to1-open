@@ -1,0 +1,570 @@
+[
+  {
+    "id": "palacio-de-dom-manuel",
+    "area": 719.44,
+    "presets": {
+      "low": [
+        {
+          "triangles": 7285,
+          "draws": 4
+        },
+        {
+          "triangles": 4545,
+          "draws": 4
+        },
+        {
+          "triangles": 129,
+          "draws": 2
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 7285,
+          "draws": 4
+        },
+        {
+          "triangles": 4545,
+          "draws": 4
+        },
+        {
+          "triangles": 129,
+          "draws": 2
+        }
+      ],
+      "high": [
+        {
+          "triangles": 7285,
+          "draws": 4
+        },
+        {
+          "triangles": 4545,
+          "draws": 4
+        },
+        {
+          "triangles": 129,
+          "draws": 2
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 7285,
+          "draws": 4
+        },
+        {
+          "triangles": 4545,
+          "draws": 4
+        },
+        {
+          "triangles": 129,
+          "draws": 2
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -8.83,
+      "maxX": 12.37,
+      "minZ": -29.104,
+      "maxZ": 26.946,
+      "top": 15.2,
+      "bottom": -0.5
+    },
+    "heightM": 15.2
+  },
+  {
+    "id": "farol-da-ponta-do-altar",
+    "area": 195.75,
+    "presets": {
+      "low": [
+        {
+          "triangles": 2221,
+          "draws": 8
+        },
+        {
+          "triangles": 936,
+          "draws": 8
+        },
+        {
+          "triangles": 158,
+          "draws": 7
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 2221,
+          "draws": 8
+        },
+        {
+          "triangles": 936,
+          "draws": 8
+        },
+        {
+          "triangles": 158,
+          "draws": 7
+        }
+      ],
+      "high": [
+        {
+          "triangles": 2237,
+          "draws": 8
+        },
+        {
+          "triangles": 952,
+          "draws": 8
+        },
+        {
+          "triangles": 174,
+          "draws": 7
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 2237,
+          "draws": 8
+        },
+        {
+          "triangles": 952,
+          "draws": 8
+        },
+        {
+          "triangles": 174,
+          "draws": 7
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -9.38,
+      "maxX": 2.44,
+      "minZ": -16.19,
+      "maxZ": 3.93,
+      "top": 10,
+      "bottom": -1.95
+    },
+    "heightM": 10
+  },
+  {
+    "id": "misericordia-de-beja",
+    "area": 351,
+    "presets": {
+      "low": [
+        {
+          "triangles": 3943,
+          "draws": 8
+        },
+        {
+          "triangles": 1734,
+          "draws": 8
+        },
+        {
+          "triangles": 564,
+          "draws": 6
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 4063,
+          "draws": 8
+        },
+        {
+          "triangles": 1854,
+          "draws": 8
+        },
+        {
+          "triangles": 564,
+          "draws": 6
+        }
+      ],
+      "high": [
+        {
+          "triangles": 4263,
+          "draws": 8
+        },
+        {
+          "triangles": 1854,
+          "draws": 8
+        },
+        {
+          "triangles": 564,
+          "draws": 6
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 4263,
+          "draws": 8
+        },
+        {
+          "triangles": 1854,
+          "draws": 8
+        },
+        {
+          "triangles": 564,
+          "draws": 6
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -8.84,
+      "maxX": 8.79,
+      "minZ": -10.05,
+      "maxZ": 10.05,
+      "top": 10.05,
+      "bottom": -1.04
+    },
+    "heightM": 10.1
+  },
+  {
+    "id": "farol-da-ponta-da-piedade",
+    "area": 248.63,
+    "presets": {
+      "low": [
+        {
+          "triangles": 2796,
+          "draws": 12
+        },
+        {
+          "triangles": 1284,
+          "draws": 12
+        },
+        {
+          "triangles": 522,
+          "draws": 10
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 2796,
+          "draws": 12
+        },
+        {
+          "triangles": 1284,
+          "draws": 12
+        },
+        {
+          "triangles": 522,
+          "draws": 10
+        }
+      ],
+      "high": [
+        {
+          "triangles": 3036,
+          "draws": 12
+        },
+        {
+          "triangles": 1524,
+          "draws": 12
+        },
+        {
+          "triangles": 762,
+          "draws": 10
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 3036,
+          "draws": 12
+        },
+        {
+          "triangles": 1524,
+          "draws": 12
+        },
+        {
+          "triangles": 762,
+          "draws": 10
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -7.82,
+      "maxX": 9.02,
+      "minZ": -8.33,
+      "maxZ": 8.42,
+      "top": 8.82,
+      "bottom": -4.02
+    },
+    "heightM": 13
+  },
+  {
+    "id": "capela-dos-ossos-faro",
+    "area": 46.13,
+    "presets": {
+      "low": [
+        {
+          "triangles": 587,
+          "draws": 5
+        },
+        {
+          "triangles": 256,
+          "draws": 5
+        },
+        {
+          "triangles": 90,
+          "draws": 3
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 587,
+          "draws": 5
+        },
+        {
+          "triangles": 256,
+          "draws": 5
+        },
+        {
+          "triangles": 90,
+          "draws": 3
+        }
+      ],
+      "high": [
+        {
+          "triangles": 587,
+          "draws": 5
+        },
+        {
+          "triangles": 256,
+          "draws": 5
+        },
+        {
+          "triangles": 90,
+          "draws": 3
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 587,
+          "draws": 5
+        },
+        {
+          "triangles": 256,
+          "draws": 5
+        },
+        {
+          "triangles": 90,
+          "draws": 3
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -4.34,
+      "maxX": 4.03,
+      "minZ": -3.2,
+      "maxZ": 3.775,
+      "top": 5.75,
+      "bottom": -0.33
+    },
+    "heightM": 6
+  },
+  {
+    "id": "mercado-de-escravos-lagos",
+    "area": 141.75,
+    "presets": {
+      "low": [
+        {
+          "triangles": 1785,
+          "draws": 8
+        },
+        {
+          "triangles": 1086,
+          "draws": 8
+        },
+        {
+          "triangles": 495,
+          "draws": 7
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 1833,
+          "draws": 8
+        },
+        {
+          "triangles": 1134,
+          "draws": 8
+        },
+        {
+          "triangles": 543,
+          "draws": 7
+        }
+      ],
+      "high": [
+        {
+          "triangles": 1913,
+          "draws": 8
+        },
+        {
+          "triangles": 1214,
+          "draws": 8
+        },
+        {
+          "triangles": 623,
+          "draws": 7
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 2009,
+          "draws": 8
+        },
+        {
+          "triangles": 1310,
+          "draws": 8
+        },
+        {
+          "triangles": 719,
+          "draws": 7
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -7.86,
+      "maxX": 8.105,
+      "minZ": -4.27,
+      "maxZ": 4.515,
+      "top": 8.78,
+      "bottom": -0.45
+    },
+    "heightM": 9.5
+  },
+  {
+    "id": "farol-do-cabo-de-santa-maria",
+    "area": 411.75,
+    "presets": {
+      "low": [
+        {
+          "triangles": 3450,
+          "draws": 13
+        },
+        {
+          "triangles": 1841,
+          "draws": 13
+        },
+        {
+          "triangles": 1046,
+          "draws": 11
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 3450,
+          "draws": 13
+        },
+        {
+          "triangles": 1841,
+          "draws": 13
+        },
+        {
+          "triangles": 1046,
+          "draws": 11
+        }
+      ],
+      "high": [
+        {
+          "triangles": 6050,
+          "draws": 12
+        },
+        {
+          "triangles": 3557,
+          "draws": 12
+        },
+        {
+          "triangles": 1766,
+          "draws": 11
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 6050,
+          "draws": 12
+        },
+        {
+          "triangles": 3557,
+          "draws": 12
+        },
+        {
+          "triangles": 1766,
+          "draws": 11
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -21.77,
+      "maxX": 15.74,
+      "minZ": -24.51,
+      "maxZ": 4.485,
+      "top": 46,
+      "bottom": -0.43
+    },
+    "heightM": 46
+  },
+  {
+    "id": "fonte-do-giraldo",
+    "area": 100.69,
+    "presets": {
+      "low": [
+        {
+          "triangles": 4532,
+          "draws": 9
+        },
+        {
+          "triangles": 2982,
+          "draws": 9
+        },
+        {
+          "triangles": 2150,
+          "draws": 8
+        }
+      ],
+      "medium": [
+        {
+          "triangles": 4532,
+          "draws": 9
+        },
+        {
+          "triangles": 2982,
+          "draws": 9
+        },
+        {
+          "triangles": 2150,
+          "draws": 8
+        }
+      ],
+      "high": [
+        {
+          "triangles": 4532,
+          "draws": 9
+        },
+        {
+          "triangles": 2982,
+          "draws": 9
+        },
+        {
+          "triangles": 2150,
+          "draws": 8
+        }
+      ],
+      "ultra": [
+        {
+          "triangles": 4532,
+          "draws": 9
+        },
+        {
+          "triangles": 2982,
+          "draws": 9
+        },
+        {
+          "triangles": 2150,
+          "draws": 8
+        }
+      ]
+    },
+    "bounds": {
+      "minX": -5.69,
+      "maxX": 5.7,
+      "minZ": -5.7,
+      "maxZ": 5.64,
+      "top": 5.2,
+      "bottom": 0
+    },
+    "heightM": 5.2
+  }
+]

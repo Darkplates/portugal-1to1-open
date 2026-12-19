@@ -1,0 +1,255 @@
+{
+  "width": 320,
+  "height": 180,
+  "verticalFov": 67,
+  "views": [
+    {
+      "name": "museu-nacional-ferroviario-approach",
+      "pose": [
+        -8.474267244672562,
+        39.46452989346818,
+        37.8,
+        3.1997932657906305,
+        0.11744329172460774
+      ],
+      "rangeM": 32.02,
+      "altitudeM": 37.8,
+      "groundClearanceM": 1.75,
+      "frame": [
+        82,
+        57,
+        253,
+        98
+      ],
+      "frameWidth": 172,
+      "frameHeight": 42,
+      "visiblePixels": 5213,
+      "isolatedPixels": 5900,
+      "frontPixelsBefore": 3431,
+      "frontPixels": 3309,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "repair zone landmark.granite"
+    },
+    {
+      "name": "museu-jose-malhoa-approach",
+      "pose": [
+        -9.133565574234572,
+        39.40081171097917,
+        126.45,
+        1.3562486693634213,
+        -1.0370008839394154
+      ],
+      "rangeM": 78.06,
+      "altitudeM": 126.45,
+      "groundClearanceM": 71,
+      "frame": [
+        118,
+        4,
+        207,
+        128
+      ],
+      "frameWidth": 90,
+      "frameHeight": 125,
+      "visiblePixels": 6209,
+      "isolatedPixels": 6588,
+      "frontPixelsBefore": 373,
+      "frontPixels": 373,
+      "foregroundTrees": 309,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "repair zone landmark.tile"
+    },
+    {
+      "name": "casa-dos-patudos-approach",
+      "pose": [
+        -8.589818639244452,
+        39.24982983740372,
+        19.89,
+        0.7152359274673972,
+        0.11384811037919226
+      ],
+      "rangeM": 32.21,
+      "altitudeM": 19.89,
+      "groundClearanceM": 1.75,
+      "frame": [
+        71,
+        62,
+        255,
+        119
+      ],
+      "frameWidth": 185,
+      "frameHeight": 58,
+      "visiblePixels": 6698,
+      "isolatedPixels": 7077,
+      "frontPixelsBefore": 2750,
+      "frontPixels": 2750,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "repair zone landmark.sage"
+    },
+    {
+      "name": "se-da-guarda-approach",
+      "pose": [
+        -7.270158751764382,
+        40.53843351666813,
+        1035.38,
+        -1.570447260944402,
+        0.3426290727752171
+      ],
+      "rangeM": 38.64,
+      "altitudeM": 1035.38,
+      "groundClearanceM": 1.75,
+      "frame": [
+        117,
+        31,
+        218,
+        144
+      ],
+      "frameWidth": 102,
+      "frameHeight": 114,
+      "visiblePixels": 8204,
+      "isolatedPixels": 8238,
+      "frontPixelsBefore": 7750,
+      "frontPixels": 7750,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "repair zone landmark.sandstone"
+    },
+    {
+      "name": "aldeia-do-piodao-approach",
+      "pose": [
+        -7.824934592746527,
+        40.22952580200934,
+        686.57,
+        -2.039439329373147,
+        0.17653245701879686
+      ],
+      "rangeM": 38.6,
+      "altitudeM": 686.57,
+      "groundClearanceM": 5.2,
+      "frame": [
+        30,
+        0,
+        319,
+        179
+      ],
+      "frameWidth": 290,
+      "frameHeight": 180,
+      "visiblePixels": 22552,
+      "isolatedPixels": 22682,
+      "frontPixelsBefore": 339,
+      "frontPixels": 339,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "model landmarks-centro.schist"
+    },
+    {
+      "name": "aldeia-de-monsanto-approach",
+      "pose": [
+        -7.116054745612599,
+        40.039597919887676,
+        656.19,
+        -2.52031199399939,
+        -0.12379035434871781
+      ],
+      "rangeM": 32.25,
+      "altitudeM": 656.19,
+      "groundClearanceM": 19,
+      "frame": [
+        38,
+        35,
+        268,
+        124
+      ],
+      "frameWidth": 231,
+      "frameHeight": 90,
+      "visiblePixels": 3612,
+      "isolatedPixels": 4117,
+      "frontPixelsBefore": 2906,
+      "frontPixels": 2906,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 373,
+      "centreLayer": "Terrain"
+    },
+    {
+      "name": "palacio-da-quinta-da-cardiga-approach",
+      "pose": [
+        -8.450350004981944,
+        39.444883155417436,
+        43.97,
+        -2.0143951023964295,
+        -0.10168931956029366
+      ],
+      "rangeM": 73.27,
+      "altitudeM": 43.97,
+      "groundClearanceM": 18,
+      "frame": [
+        24,
+        16,
+        275,
+        101
+      ],
+      "frameWidth": 252,
+      "frameHeight": 86,
+      "visiblePixels": 12711,
+      "isolatedPixels": 16256,
+      "frontPixelsBefore": 219,
+      "frontPixels": 219,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "repair zone landmark.tile"
+    },
+    {
+      "name": "museu-santa-joana-approach",
+      "pose": [
+        -8.650832933296828,
+        40.63972154620957,
+        18.46,
+        1.7738101392033454,
+        0.0636461760182982
+      ],
+      "rangeM": 38.02,
+      "altitudeM": 18.46,
+      "groundClearanceM": 4.2,
+      "frame": [
+        0,
+        29,
+        295,
+        153
+      ],
+      "frameWidth": 296,
+      "frameHeight": 125,
+      "visiblePixels": 25808,
+      "isolatedPixels": 27602,
+      "frontPixelsBefore": 3390,
+      "frontPixels": 3390,
+      "foregroundTrees": 0,
+      "foregroundBuildings": 0,
+      "frontTrees": 0,
+      "frontBuildings": 0,
+      "heritagePixels": 0,
+      "centreLayer": "model landmarks-centro.whitewash"
+    }
+  ]
+}

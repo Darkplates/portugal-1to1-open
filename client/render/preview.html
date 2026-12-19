@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Render preview</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: dark; font: 14px/1.45 system-ui, sans-serif; color: #eee9dc; background: #182926; }
+    body { margin: 0; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+    aside { position: fixed; top: 16px; left: 16px; max-width: calc(100vw - 64px); max-height: calc(100vh - 64px);
+      overflow: auto; padding: 14px 17px; border: 1px solid #718a81; border-radius: 9px; background: #142422ed; }
+    h1 { font-size: 16px; margin: 0 0 8px; }
+    p { margin: 7px 0; font-size: 12px; }
+    .settings { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    label { cursor: pointer; }
+    details { margin-top: 9px; }
+    summary { cursor: pointer; }
+    #passes { display: grid; grid-template-columns: repeat(2, max-content); gap: 2px 9px; margin-top: 6px; }
+    pre { margin: 7px 0 0; font: 12px/1.45 ui-monospace, monospace; }
+    #status:empty { display: none; }
+  </style>
+  <script type="importmap">
+    {"imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }}
+  </script>
+</head>
+<body>
+  <aside class="overlay">
+    <h1 id="preview-title">City block · Render preview</h1>
+    <div class="settings">
+      <label>Quality <select id="quality">
+        <option value="low">Low</option><option value="medium">Medium</option>
+        <option value="high" selected>High</option><option value="ultra">Ultra</option>
+      </select></label>
+      <label>Tone mapping <select id="tone">
+        <option value="filmic" selected>Filmic</option>
+        <option value="agx">AgX</option><option value="aces">ACES</option>
+      </select></label>
+      <button id="photo" type="button">Photo mode · P</button>
+    </div>
+    <details open>
+      <summary>Passes</summary>
+      <div id="passes"></div>
+    </details>
+    <details id="debug" open>
+      <summary>Pass timings · F3</summary>
+      <pre data-render-timings></pre>
+    </details>
+    <p id="controls">Drag to orbit · scroll to zoom</p>
+    <p id="status" role="status"></p>
+  </aside>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

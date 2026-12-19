@@ -1,0 +1,41 @@
+[
+ {
+  "name": "k-nazare-fort-ne",
+  "lat": 39.606048004808635,
+  "lon": -9.083098897096892,
+  "yaw": 2.356194490192345,
+  "pitch": -0.15,
+  "time": 16,
+  "eye": 60,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-nazare-fort-n",
+  "lat": 39.607154933524974,
+  "lon": -9.08516,
+  "yaw": 3.141592653589793,
+  "pitch": -0.04,
+  "time": 16,
+  "eye": 20,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ },
+ {
+  "name": "k-nazare-fort-air",
+  "lat": 39.604179217822676,
+  "lon": -9.083093199165424,
+  "yaw": 1.3962634015954638,
+  "pitch": -0.4,
+  "time": 16,
+  "eye": 90,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 30,
+  "mode": "fly"
+ }
+]

@@ -1,0 +1,214 @@
+{
+  "castelo-de-santa-maria-da-feira": {
+    "key": "0/0/-68/271",
+    "pairs": 22,
+    "baseline": {
+      "worker": [
+        16,
+        32
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        16,
+        32
+      ],
+      "wall": [
+        18.48,
+        29.395
+      ]
+    },
+    "candidate": {
+      "worker": [
+        16,
+        31
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        16,
+        31
+      ],
+      "wall": [
+        19.482,
+        25.947
+      ]
+    },
+    "meanCpuMs": {
+      "baseline": {
+        "worker": 21.364,
+        "mount": 0,
+        "cpu": 21.364
+      },
+      "candidate": {
+        "worker": 17.773,
+        "mount": 0.682,
+        "cpu": 18.455
+      }
+    },
+    "meanCpuRatio": 0.864
+  },
+  "estadio-municipal-de-braga": {
+    "key": "0/0/-49/410",
+    "pairs": 22,
+    "baseline": {
+      "worker": [
+        47,
+        62
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        47,
+        63
+      ],
+      "wall": [
+        40.535,
+        56.64
+      ]
+    },
+    "candidate": {
+      "worker": [
+        46,
+        62
+      ],
+      "mount": [
+        0,
+        16
+      ],
+      "cpu": [
+        47,
+        63
+      ],
+      "wall": [
+        40.523,
+        64.145
+      ]
+    },
+    "meanCpuMs": {
+      "baseline": {
+        "worker": 41.227,
+        "mount": 0.727,
+        "cpu": 41.955
+      },
+      "candidate": {
+        "worker": 41.818,
+        "mount": 3.545,
+        "cpu": 45.364
+      }
+    },
+    "meanCpuRatio": 1.081
+  },
+  "citania-de-briteiros": {
+    "key": "0/0/-30/403",
+    "pairs": 22,
+    "baseline": {
+      "worker": [
+        16,
+        31
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        16,
+        31
+      ],
+      "wall": [
+        19.569,
+        23.174
+      ]
+    },
+    "candidate": {
+      "worker": [
+        16,
+        16
+      ],
+      "mount": [
+        0,
+        16
+      ],
+      "cpu": [
+        16,
+        31
+      ],
+      "wall": [
+        20.353,
+        29.361
+      ]
+    },
+    "meanCpuMs": {
+      "baseline": {
+        "worker": 21.318,
+        "mount": 0,
+        "cpu": 21.318
+      },
+      "candidate": {
+        "worker": 16.318,
+        "mount": 4.273,
+        "cpu": 20.591
+      }
+    },
+    "meanCpuRatio": 0.966
+  },
+  "livraria-lello": {
+    "key": "0/0/-79/320",
+    "pairs": 22,
+    "baseline": {
+      "worker": [
+        266,
+        297
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        266,
+        297
+      ],
+      "wall": [
+        275.301,
+        312.052
+      ]
+    },
+    "candidate": {
+      "worker": [
+        266,
+        297
+      ],
+      "mount": [
+        0,
+        0
+      ],
+      "cpu": [
+        266,
+        297
+      ],
+      "wall": [
+        283.531,
+        340.2
+      ]
+    },
+    "meanCpuMs": {
+      "baseline": {
+        "worker": 272.727,
+        "mount": 0.727,
+        "cpu": 273.455
+      },
+      "candidate": {
+        "worker": 263.455,
+        "mount": 0,
+        "cpu": 263.455
+      }
+    },
+    "meanCpuRatio": 0.963
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "capture": {
+    "date": "2026-06-14T11:00:00+01:00",
+    "native": [
+      2560,
+      1440
+    ],
+    "crop": [
+      790,
+      350,
+      980,
+      740
+    ],
+    "centreRayMetres": 10
+  },
+  "shaderSHA256": {
+    "materials.js": "212d89451cde63824eee3f52a907d81e5b167a8bf5e8c4cadccf2fd0e19affb5",
+    "facade-maps.js": "4d7b0f9e27c98581ca4f1f52c87da1044b4c4ce0be9bd49a23723e93bd122c51",
+    "facade-surfaces.js": "2e9d5477cf54c22a80092f44298354113e761c76d2000d233dd90114fd3a2dbc",
+    "regional-row-finishes.js": "4c3e5289f21c0df5a37380c537357866efa4ab64fc137f0b5cd6733a5789626f"
+  },
+  "textures": {
+    "seed": 1818848613,
+    "side": 256,
+    "layers": [
+      {
+        "name": "lime-plaster",
+        "metres": [
+          2.8,
+          2.8
+        ]
+      },
+      {
+        "name": "modern-render",
+        "metres": [
+          3.6,
+          3
+        ]
+      },
+      {
+        "name": "granite-ashlar",
+        "metres": [
+          4.6,
+          3
+        ]
+      },
+      {
+        "name": "limestone",
+        "metres": [
+          2.8,
+          2.4
+        ]
+      },
+      {
+        "name": "exposed-brick",
+        "metres": [
+          2.16,
+          0.96
+        ]
+      },
+      {
+        "name": "concrete",
+        "metres": [
+          3.4,
+          2.8
+        ]
+      },
+      {
+        "name": "schist-courses",
+        "metres": [
+          2.64,
+          1.3
+        ]
+      }
+    ],
+    "bytesIncludingMips": 4893336,
+    "albedoSHA256": "1b213cd9f467b8b91e218dde0b9bd01556935a85ec19c0a059365ea0cb7721aa",
+    "normalRoughnessSHA256": "09f9a586782d56f27d1ccfb4163bb2f1bcc5ee44435ae6f587f87450d1a4c388"
+  },
+  "views": [
+    {
+      "name": "lisboa-alfama-sao-miguel",
+      "owner": 1297779339,
+      "rect": [
+        580,
+        107,
+        91,
+        224
+      ],
+      "pixels": 20384,
+      "nativePanelSHA256": "2abde03a3ec854866239f949418302087a4b0474d07f034ac18c9d0536ca14b4",
+      "R27": {
+        "mean": 127.531,
+        "sigma": 5.626,
+        "minimum": 116.725,
+        "maximum": 136.002
+      },
+      "R28": {
+        "mean": 138.163,
+        "sigma": 15.687,
+        "minimum": 89.38,
+        "maximum": 164.275
+      }
+    },
+    {
+      "name": "lisboa-rua-augusta",
+      "owner": 482118313,
+      "rect": [
+        492,
+        426,
+        435,
+        96
+      ],
+      "pixels": 41760,
+      "nativePanelSHA256": "3586e12a9dc5002642cd060bb18decae3b99cdd5824c17d03439d8802dc1cd16",
+      "R27": {
+        "mean": 202.479,
+        "sigma": 1.816,
+        "minimum": 196.635,
+        "maximum": 206.422
+      },
+      "R28": {
+        "mean": 200.479,
+        "sigma": 14.338,
+        "minimum": 161.779,
+        "maximum": 242.563
+      }
+    },
+    {
+      "name": "porto-santa-catarina",
+      "owner": 228881904,
+      "rect": [
+        347,
+        14,
+        24,
+        176
+      ],
+      "pixels": 4224,
+      "nativePanelSHA256": "5a319e8aaf897ad3ff94f3fdc9e1b635089727591ddcd1fdfae57597b3504f6b",
+      "R27": {
+        "mean": 152.89,
+        "sigma": 2.224,
+        "minimum": 148.842,
+        "maximum": 157.408
+      },
+      "R28": {
+        "mean": 136.492,
+        "sigma": 15.107,
+        "minimum": 113.005,
+        "maximum": 176.326
+      }
+    },
+    {
+      "name": "amadora-suburb",
+      "owner": 813667487,
+      "rect": [
+        226,
+        18,
+        98,
+        165
+      ],
+      "pixels": 16170,
+      "nativePanelSHA256": "210e3420f418d60f1947e66eea6704f789c79af3a76da45df09e16975ec0ed3a",
+      "R27": {
+        "mean": 147.841,
+        "sigma": 1.201,
+        "minimum": 144.791,
+        "maximum": 149.076
+      },
+      "R28": {
+        "mean": 145.876,
+        "sigma": 7.056,
+        "minimum": 125.791,
+        "maximum": 164.864
+      }
+    }
+  ]
+}

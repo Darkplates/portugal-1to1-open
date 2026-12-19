@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Portugal 1:1 | Scene QA</title>
+  <style>
+    body { margin: 0; background: #192222; color: #fff; font: 14px system-ui, sans-serif }
+    iframe { display: block; width: 100vw; height: 100vh; border: 0 }
+    output { position: fixed; bottom: 1rem; left: 1rem; padding: .5rem .75rem; background: #192222; border-radius: .25rem }
+  </style>
+</head>
+<body>
+  <iframe title="Portugal 1:1 game"></iframe>
+  <output>Starting scene QA</output>
+  <script type="module">
+    window.__qa = { status: 'running', ok: false, scenes: [] };
+    import('./scenes.js').then(module => module.runScenes(window.__qa)).then(() => {
+      if (new URLSearchParams(location.search).get('selftest') === '1') {
+        if (window.__qa.ok) console.info('SELFTEST OK');
+        else console.error('SELFTEST FAILED', window.__qa);
+      }
+    }).catch(error => {
+      Object.assign(window.__qa, { status: 'done', ok: false, failure: error.message });
+      document.querySelector('output').textContent = error.message;
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

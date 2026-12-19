@@ -1,0 +1,180 @@
+{
+  "nativeSpans": 38243,
+  "sampledTiles": 25862,
+  "status": {
+    "Already smooth to tolerance": 24096,
+    "Smoothed": 3934,
+    "Scheduled rail needs a shared profile": 191,
+    "Fixed endpoints, clearance and grade are incompatible": 9993,
+    "Incomplete native span": 29
+  },
+  "alreadyRepaired": {
+    "Scheduled rail needs a shared profile": 1,
+    "Smoothed": 200,
+    "Fixed endpoints, clearance and grade are incompatible": 17,
+    "Already smooth to tolerance": 21
+  },
+  "junctionsScreened": 38965,
+  "newStepsAbove30cm": 0,
+  "openingsLost": 0,
+  "burialRegressions": 0,
+  "named": [
+    {
+      "zone": 0,
+      "id": 98309514,
+      "name": "Passadeiras",
+      "edited": true,
+      "spanM": 73.73147292709156,
+      "before": {
+        "maxGradePct": 15.19144399691357,
+        "maxGradeChangePctPt": 15.814607166687592,
+        "maxCurvaturePctPtPerM": 8.576327548823643
+      },
+      "after": {
+        "maxGradePct": 14.728379463887356,
+        "maxGradeChangePctPt": 1.6058563030070194,
+        "maxCurvaturePctPtPerM": 0.8708625832922361
+      },
+      "peakBeforeM": 4.018514902736811,
+      "peakAfterM": 4.019999999999996,
+      "offsetM": 1.194961561128423,
+      "at": {
+        "m": 1.194961561128423,
+        "s": 22.12309994873526,
+        "e": -15959.720001220703,
+        "n": -265527.1499938965,
+        "before": 95.63989838817756,
+        "after": 96.83485994930598
+      },
+      "status": "Smoothed",
+      "constantCurvaturePctPtPerM": 0.8708625832914783,
+      "tangentFraction": 0.28,
+      "apexM": 4.062026375129458
+    },
+    {
+      "zone": 0,
+      "id": 127350640,
+      "name": "EN 222 near Marmelal",
+      "edited": true,
+      "spanM": 77.04683835174417,
+      "before": {
+        "maxGradePct": 16.821490176441532,
+        "maxGradeChangePctPt": 29.97566976939462,
+        "maxCurvaturePctPtPerM": 15.567249995733775
+      },
+      "after": {
+        "maxGradePct": 16.786080891201614,
+        "maxGradeChangePctPt": 1.2668727750320992,
+        "maxCurvaturePctPtPerM": 0.6569915913922358
+      },
+      "peakBeforeM": 4.279632701057153,
+      "peakAfterM": 4.019999999999996,
+      "offsetM": 2.169182663864092,
+      "at": {
+        "m": 2.169182663864092,
+        "s": 52.00330262228853,
+        "e": 41252.16249084473,
+        "n": 165480.42999839783,
+        "before": 76.33289313630516,
+        "after": 78.50207580016925
+      },
+      "status": "Smoothed",
+      "constantCurvaturePctPtPerM": 0.6569915913914626,
+      "tangentFraction": 0.17,
+      "apexM": 4.311498129920476
+    },
+    {
+      "zone": 0,
+      "id": 142011029,
+      "name": "EN 369 at Vila Formosa",
+      "edited": false,
+      "spanM": 234.86972133504094,
+      "before": {
+        "maxGradePct": 0.7663851797230763,
+        "maxGradeChangePctPt": 0.12761253029012948,
+        "maxCurvaturePctPtPerM": 0.04890420854397031
+      },
+      "after": {
+        "maxGradePct": 0.7663851797230763,
+        "maxGradeChangePctPt": 0.12761253029012948,
+        "maxCurvaturePctPtPerM": 0.04890420854397031
+      },
+      "peakBeforeM": 17.115190540576208,
+      "peakAfterM": 17.115190540576208,
+      "offsetM": 0.0063153066100198885,
+      "at": {
+        "m": 0.0063153066100198885,
+        "s": 148.74808602918102,
+        "e": 30072.390014648438,
+        "n": -50037.82000732422,
+        "before": 155.02000427246094,
+        "after": 155.02631957907096
+      },
+      "status": "Already smooth to tolerance"
+    },
+    {
+      "zone": 0,
+      "id": 299167390,
+      "name": "Vista Alegre",
+      "edited": true,
+      "spanM": 75.3574694373505,
+      "before": {
+        "maxGradePct": 15.001810622053188,
+        "maxGradeChangePctPt": 9.492141461474487,
+        "maxCurvaturePctPtPerM": 5.037635566282238
+      },
+      "after": {
+        "maxGradePct": 13.735487523643442,
+        "maxGradeChangePctPt": 0.7031424338508605,
+        "maxCurvaturePctPtPerM": 0.3731685256674282
+      },
+      "peakBeforeM": 4.5,
+      "peakAfterM": 4.138910902082541,
+      "offsetM": 0.7927729136117374,
+      "at": {
+        "m": 0.7927729136117374,
+        "s": 65.93624263093125,
+        "e": -46792.372497558594,
+        "n": 102296.88499450684,
+        "before": 1.8487894900481738,
+        "after": 2.6415624036599112
+      },
+      "status": "Smoothed",
+      "constantCurvaturePctPtPerM": 0.3731685256673809,
+      "tangentFraction": 0,
+      "apexM": 2.648912616788433
+    },
+    {
+      "zone": 0,
+      "id": 677662111,
+      "name": "Fábrica das Palavras",
+      "edited": false,
+      "spanM": 46.55735065487215,
+      "before": {
+        "maxGradePct": 61.839065067313214,
+        "maxGradeChangePctPt": 62.998296362807,
+        "maxCurvaturePctPtPerM": 24.345815964885254
+      },
+      "after": {
+        "maxGradePct": 19.28012315575883,
+        "maxGradeChangePctPt": 3.8762514272499686,
+        "maxCurvaturePctPtPerM": 1.498148615712647
+      },
+      "peakBeforeM": 5.016299682807585,
+      "peakAfterM": 4.987900335407176,
+      "offsetM": 3.1822139049778073,
+      "at": {
+        "m": 3.1822139049778073,
+        "s": 15.519682232235104,
+        "e": -74146.25,
+        "n": -79122.30000305176,
+        "before": 3.5999999046325684,
+        "after": 6.782213809610376
+      },
+      "status": "Smoothed",
+      "constantCurvaturePctPtPerM": 1.4981486157126207,
+      "tangentFraction": 0.36,
+      "apexM": 1.954915122831084
+    }
+  ]
+}

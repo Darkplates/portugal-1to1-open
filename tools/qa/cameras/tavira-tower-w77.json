@@ -1,0 +1,54 @@
+[
+ {
+  "name": "k-tavira-tower-25",
+  "lat": 37.12407827844954,
+  "lon": -7.6553761489369965,
+  "yaw": -1.2217304763960308,
+  "pitch": 0.0,
+  "time": 16,
+  "eye": 25,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-tavira-tower-50",
+  "lat": 37.12407827844954,
+  "lon": -7.6553761489369965,
+  "yaw": -1.2217304763960308,
+  "pitch": 0.0,
+  "time": 16,
+  "eye": 50,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-tavira-tower-75",
+  "lat": 37.12407827844954,
+  "lon": -7.6553761489369965,
+  "yaw": -1.2217304763960308,
+  "pitch": 0.0,
+  "time": 16,
+  "eye": 75,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-tavira-tower-air",
+  "lat": 37.12377103793271,
+  "lon": -7.656434865249329,
+  "yaw": -1.2217304763960308,
+  "pitch": -0.25,
+  "time": 16,
+  "eye": 150,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ }
+]

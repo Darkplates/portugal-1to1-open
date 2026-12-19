@@ -1,0 +1,6 @@
+[
+  {"name":"fanal-horizon","lat":32.815,"lon":-17.144,"h":1250,"yaw":0,"pitch":-0.43,"time":13,"mode":"fly","wait":30},
+  {"name":"cape-shallows","lat":37.0232864,"lon":-8.9956054,"h":95,"yaw":2.0348,"pitch":-0.2461,"time":13,"mode":"fly","wait":30},
+  {"name":"alqueva","lat":38.25,"lon":-7.45,"h":240,"yaw":3.09,"pitch":-0.51,"time":13,"mode":"fly","wait":30},
+  {"name":"fogo","lat":37.764,"lon":-25.473,"h":690,"yaw":1.23,"pitch":-0.18,"time":13,"mode":"fly","wait":35}
+]

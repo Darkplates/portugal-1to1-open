@@ -1,0 +1,234 @@
+diff --git a/facade-maps.js b/facade-maps.js
+index d383b0b..1adfd34 100644
+--- a/facade-maps.js
++++ b/facade-maps.js
+@@ -4,7 +4,9 @@ import { hash32 } from '../../shared/hash.js';
+ export const FACADE_MAP_SIZE = 256;
+ export const FACADE_MAP_SEED = 0x6c696d65;
+ export const FACADE_MAP_ANISOTROPY = 4;
+-export const limePatch = Object.freeze({ atlasAmplitude:.026, weatherAmplitude:.035, cellMetres:.73 });
++export const limePatch = Object.freeze({
++  atlasAmplitude:.025, weatherAmplitude:.140, cellMetres:.73,
++});
+ export const facadeMapLayers = Object.freeze([
+   {name:'lime-plaster', metres:[2.6,2.6]},
+   {name:'modern-render', metres:[3.6,3.0]},
+@@ -35,15 +37,14 @@ function noise(seed,nx,ny) {
+ }
+ 
+ function lime(seed) {
+-  const sand=noise(seed,119,125), grain=noise(seed+1,94,89), trowel=noise(seed+2,23,59);
+-  const repairs=noise(seed+3,5,6), hair=noise(seed+4,15,17);
++  const trowel=noise(seed+2,9,13);
++  const repairs=noise(seed+3,5,6), crossStroke=noise(seed+4,11,8);
+   return (u,v) => {
+-    const pores=sand(u,v)-.5, grains=grain(u,v)-.5, strokes=trowel(u+v,v)-.5;
+-    const patch=smooth(.55,.79,repairs(u,v)+strokes*.07);
+-    const crack=(1-smooth(.002,.021,Math.abs(hair(u,v)-.49)))*smooth(.54,.79,repairs(u-v,v));
+-    const tone=.22*pores+.53*grains+.074*strokes+limePatch.atlasAmplitude*patch-.078*crack;
+-    const height=.00105*pores+.00150*grains+.00060*strokes-.0014*crack;
+-    return [tone,height,.78+.19*pores+.15*grains-.035*patch];
++    const strokes=.78*(trowel(u+v,v)-.5)+.57*(crossStroke(u,u-v)-.5);
++    const patch=smooth(.42,.78,repairs(u,v));
++    // Fine-grain albedo is zero at all viewing distances. The wide trowel
++    // strokes change the normal rather than creating bright pigment flecks.
++    return [limePatch.atlasAmplitude*patch, .051*strokes, .81+.13*strokes-.020*patch];
+   };
+ }
+ 
+@@ -219,7 +220,7 @@ float bldMapWeight(vec2 footprint, float distance, bool modern, bool lime) {
+ float bldLimePatina(vec2 p, float seed, float pavement, float roofline, float weather, vec4 climate) {
+   const float patchLimit = ${limePatch.weatherAmplitude.toFixed(3)};
+   vec2 seedShift = seed*vec2(17.0,29.0);
+-  float limeTone = patchLimit*(2.0*bldSurfaceNoise(p/${limePatch.cellMetres.toFixed(2)}+seedShift)-1.0);
++  float limeTone = patchLimit*(bldSurfaceNoise(p/${limePatch.cellMetres.toFixed(2)}+seedShift)-.5);
+   float damp = 0.0;
+   if (pavement < 1.30) {
+     float waterline = .43+.68*bldSurfaceNoise(vec2(p.x*.91,7.0)+seedShift);
+@@ -231,7 +232,7 @@ float bldLimePatina(vec2 p, float seed, float pavement, float roofline, float we
+   float eaveRain = 0.0;
+   if (underEave>=0.0 && underEave<1.10)
+     eaveRain = (1.0-smoothstep(.08,1.10,underEave))*bldSurfaceNoise(vec2(p.x*3.1,p.y*.65)+seedShift);
+-  return 1.0+weather*(limeTone-damp-.49*climate.z*eaveRain);
++  return 1.0+weather*(limeTone-.8*damp-.49*climate.z*eaveRain);
+ }
+ 
+ float bldModernDepth(float distance, vec2 footprint) {
+@@ -261,7 +262,7 @@ float bldModernPanelling(vec2 p, vec2 footprint, float seed, float ground, float
+     weather*(above*.13*slabSoil+.20*parapet);
+ }
+ 
+-vec3 bldMapPaint(vec3 paint, int layer, float weight, float seed, vec2 uvDx, vec2 uvDy, int style, float distance) {
++vec4 bldMapTexture(int layer, float seed, vec2 uvDx, vec2 uvDy) {
+   vec2 period = bldMaterialMetres[layer];
+   vec2 p = vBldMetres/period + fract(vec2(13.71,31.05)*seed);
+   // Keep the gradients unwrapped across repeats. Masonry uses directional
+@@ -270,14 +271,18 @@ vec3 bldMapPaint(vec3 paint, int layer, float weight, float seed, vec2 uvDx, vec
+   vec2 dx = uvDx/period*1.19, dy = uvDy/period*1.19;
+   bool directional = layer==2 || layer==4 || layer==6;
+   float footprint = .78*max(length(dx),length(dy));
+-  vec4 surface = textureGrad(uBldMaterialMap,vec3(p,float(layer)),
++  return textureGrad(uBldMaterialMap,vec3(p,float(layer)),
+     directional ? dx : vec2(footprint,0.0),directional ? dy : vec2(0.0,footprint));
++}
++
++vec3 bldMapPaint(vec3 paint, int layer, float weight, float seed, vec2 uvDx, vec2 uvDy, int style, float distance) {
++  vec4 surface = bldMapTexture(layer,seed,uvDx,uvDy);
+   float clean = style == ${STYLE.LISBOA_AVENIDAS} ? .67 : 1.0;
+-  float gain = layer == 0 ? 2.49 : layer == 1 ? 1.37 : layer == 2 ? 2.58 : layer == 5 ? 1.51 : 2.13;
++  float gain = layer == 0 ? 1.0 : layer == 1 ? 1.37 : layer == 2 ? 2.58 : layer == 5 ? 1.51 : 2.13;
+   float response = weight*(1.0-smoothstep(.019,.084,max(length(uvDx),length(uvDy)))) *
+     (1.0-smoothstep(26.0,43.0,distance));
+   if (response > .008) {
+-    float textureDepth = layer == 0 ? .50 : layer == 1 ? .35 : layer == 3 ? .70 : layer == 5 ? .62 : 1.0;
++    float textureDepth = layer == 0 ? .85 : layer == 1 ? .35 : layer == 3 ? .70 : layer == 5 ? .62 : 1.0;
+     // Code 188 decodes to 0.50288646, the flat component in the packed map.
+     bldWallResponse = response*vec3((surface.gb-vec2(.50288646))*2.0*textureDepth*clean,(surface.a-.84)*.55);
+   }
+diff --git a/materials.js b/materials.js
+index f5320d0..660ccc7 100644
+--- a/materials.js
++++ b/materials.js
+@@ -1,6 +1,6 @@
+ import { villageGLSL } from './village-houses.js';
+ import { metroGLSL, METRO_BITS } from './metro-apartments.js';
+-import { islandGLSL } from './island-houses.js';
++import { islandGLSL, PICO } from './island-houses.js';
+ import { southernTownGLSL } from './southern-towns.js';
+ import { inlandTownGLSL } from './inland-towns.js';
+ import { regionalRowGLSL } from './regional-row-finishes.js';
+@@ -402,39 +402,47 @@ BldSurface bldFacade() {
+ 
+   int motifWord = metro ? metroWord & ~${METRO_BITS} : metroWord;
+   ${inlandTownGLSL.kind}
++  ${islandGLSL.kind}
+   ${facadeSurfacesGLSL.settings}
+   int motif = (motifWord & 15360)==15360 ? -1 : (motifWord & 1023) - 1;
+   bool wantsAtlas = !regionalRow && uBldHasAtlas > 0.5 && (wall & 7) != 0;
+   float wallMapWeight = 0.0;
+   float wallField = 1.0;
+   bool limeField = false;
++  // The composed island paint is lime over the substrate. Pico's exposed
++  // basalt uses its own coursing, and needs neither lime nor mainland ashlar.
++  int substrate = madeiraHome ? ${MAT.PLASTER} : material;
++  int wallMaterial = madeiraHome ? ${MAT.PLASTER} :
++    regionalRow && !porto ? (rowStone ? ${MAT.GRANITE} : ${MAT.PLASTER}) : material;
+   #ifdef BLD_MATERIAL_MAPS
+     float surfaceDistance = 1.0/max(.00001,gl_FragCoord.w);
+     float modernDepth = 0.0;
+-    int wallMaterial = regionalRow && !porto ? (rowStone ? ${MAT.GRANITE} : ${MAT.PLASTER}) : material;
+     int wallMap = bldMaterialLayer(wallMaterial,style,arch);
+     bool modernField = wallMap == 1 || wallMap == 5;
+     bool ceramicField = rowCeramic || wantsAtlas || material == ${MAT.AZULEJO} ||
+       (porto && (wall & 7) != 0) || (!regionalRow && (finish & 256) != 0);
+-    if (wallMap >= 0 && !ceramicField && (flags & ${BF.LANDMARK}) == 0) {
++    if (wallMap >= 0 && !ceramicField && islandHome != ${PICO} && (flags & ${BF.LANDMARK}) == 0) {
+       float exposed = metro && material == ${MAT.PLASTER} ? smoothstep(groundH-.12,groundH+.08,v) : 1.0;
+       limeField = wallMap == 0;
+-      wallMapWeight = bldMapWeight(footprint,surfaceDistance,modernField,limeField)*exposed;
++      // The deep-night albedo is already dimmed. Keep geometric joints,
++      // banding and lit windows while fading out the near diffuse detail.
++      float atlasLight = 1.0-smoothstep(.72,.96,uNight);
++      wallMapWeight = atlasLight*bldMapWeight(footprint,surfaceDistance,modernField,limeField)*exposed;
+       if (modernField) modernDepth = bldModernDepth(surfaceDistance,footprint)*exposed;
+     }
+   #endif
+-  bool masonry = material == ${MAT.GRANITE} || material == ${MAT.SCHIST} || material == ${MAT.LIMESTONE} ||
+-    material == ${MAT.BASALT} || material == ${MAT.STONE} || material == ${MAT.BRICK};
+-  if (wallMapWeight < .999 && material == ${MAT.SCHIST} && inland != 2) {
++  bool masonry = substrate == ${MAT.GRANITE} || substrate == ${MAT.SCHIST} || substrate == ${MAT.LIMESTONE} ||
++    substrate == ${MAT.BASALT} || substrate == ${MAT.STONE} || substrate == ${MAT.BRICK};
++  if (wallMapWeight < .999 && substrate == ${MAT.SCHIST} && inland != 2) {
+     float stoneFace = dryStoneSchist
+       ? bldVillageStone(vBldMetres, footprint, vec2(0.43, 0.108), seed * 31.0, false)
+       : bldSchist(vBldMetres, footprint, seed);
+     paint *= mix(stoneFace,1.0,wallMapWeight);
+   } else if (wallMapWeight < .999 && masonry) {
+-    vec2 stoneSize = material == ${MAT.BRICK} ? vec2(0.27, 0.095) :
++    vec2 stoneSize = substrate == ${MAT.BRICK} ? vec2(0.27, 0.095) :
+       inland == 2 ? vec2(0.48, 0.16) : vec2(0.82, 0.36);
+     float stoneFace = bldBrick(vBldMetres, stoneSize, footprint);
+-    if (surfaceWeather > .001 && material != ${MAT.BRICK})
++    if (surfaceWeather > .001 && substrate != ${MAT.BRICK})
+       stoneFace = mix(stoneFace, bldDressedStone(vBldMetres,stoneSize,footprint,seed), surfaceWeather);
+     paint *= mix(stoneFace,1.0,wallMapWeight);
+   } else if (material == ${MAT.METAL}) {
+diff --git a/island-houses.js b/island-houses.js
+index 401af5d..1b383db 100644
+--- a/island-houses.js
++++ b/island-houses.js
+@@ -149,6 +149,10 @@ export function islandBatch(env,opts) {
+ // Metric island finishes reuse the opening grid, including its filtered
+ // silhouettes and night masks. A-frame gables have no normal storey grid.
+ export const islandGLSL={
++  kind:`
++  int islandHome=(motifWord & ${ISLAND})==${ISLAND} ? (motifWord & 7) : 0;
++  bool islandStreet=(motifWord & 8)!=0;
++  bool madeiraHome=islandHome==${MADEIRA} || islandHome==${HILLSIDE} || islandHome==${PORTO_SANTO};`,
+   gable:`
+   if ((int(vBldAppearance.z+.5) & 16383)==${ISLAND|SANTANA}) {
+     vec3 lime=vec3(.959,.945,.846);
+@@ -173,9 +177,6 @@ export const islandGLSL={
+     return BldSurface(wall*bldNightAlbedo(uNight),vec3(.9,.71,.41)*uNight*.41*glass,glass);
+   }`,
+   paint:`
+-  int islandHome=family==15 ? (motifWord & 7) : 0;
+-  bool islandStreet=(motifWord & 8)!=0;
+-  bool madeiraHome=islandHome==4 || islandHome==5 || islandHome==7;
+   vec3 islandInk=vec3(.043,.047,.052);
+   vec3 joinery=vec3(.016,.127,.067);
+   if(islandHome>0) {
+@@ -205,11 +206,16 @@ export const islandGLSL={
+     float joint=bldPeriodicLine(course,.036,pavementPx/.362);
+     vec3 block=islandInk*(.84+.21*bldHash(vec2(floor(course),seed))+.63*joint);
+     float plinth=islandHome==5 ? .96 : islandStreet ? .47 : .628;
+-    paint=mix(paint,block,max(quoin,bldLess(abovePavement,plinth,pavementPx)));
+-    paint=mix(paint,stripe,bldLine(abovePavement-plinth,.052,pavementPx));
++    float stoneBorder=max(quoin,bldLess(abovePavement,plinth,pavementPx));
++    float baseStripe=bldLine(abovePavement-plinth,.052,pavementPx);
++    paint=mix(paint,block,stoneBorder);
++    paint=mix(paint,stripe,baseStripe);
+     float lip=roofline-v;
+-    paint=mix(paint,islandInk,bldLine(lip-.105,.106,footprint.y));
+-    paint=mix(paint,stripe,bldLine(lip-.263,.058,footprint.y));
++    float cornice=bldLine(lip-.105,.106,footprint.y);
++    float eaveStripe=bldLine(lip-.263,.058,footprint.y);
++    paint=mix(paint,islandInk,cornice);
++    paint=mix(paint,stripe,eaveStripe);
++    wallField *= 1.0-max(max(stoneBorder,baseStripe),max(cornice,eaveStripe));
+     trim=islandHome==3 ? vec3(.224,.201,.183) : islandInk;
+     shutterColor=joinery;
+   }`,
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index bb60846..b2e7ee6 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -50,9 +50,11 @@ export const regionalRowPalettes = {
+   alentejo: finish([1, 87, 11, 1], limestone,
+     [0xf0dfb8, 0xebd2a3, 0xeedcd3], [[LIME, 61], [OCHRE, 21], [BLUE, 14], [OXIDE, 4]]),
+   algarve: finish([3, 73, 20, 4], limestone,
+-    [0xe7bf79, 0xe5cc8a, 0xdcb3a9, 0xb3c2b9], [[LIME, 46], [OCHRE, 23], [BLUE, 18], [OXIDE, 8], [GREEN, 5]]),
++    [0xe7bf79, 0xe5cc8a, 0xdcb3a9, 0xb3c2b9], [[LIME, 46], [OCHRE, 23], [BLUE, 18], [OXIDE, 8], [GREEN, 5]],
++    { whitewashInferredStone: true }),
+   madeira: finish([11, 59, 26, 4], basalt,
+-    [0xe5c484, 0xd0a290, 0xe7d2ab, 0xb1b99d], [[BASALT, 90], [GREEN, 10]]),
++    [0xe5c484, 0xd0a290, 0xe7d2ab, 0xb1b99d], [[BASALT, 90], [GREEN, 10]],
++    { whitewashInferredStone: true }),
+   azores: finish([14, 53, 31, 2], basalt,
+     [0xe9c480, 0xcfa297, 0xb3c1a8, 0xaabdcb], [[BASALT, 85], [BLUE, 5], [OXIDE, 5], [GREEN, 5]]),
+ };
+@@ -322,8 +324,12 @@ export function regionalRowPaint(row, f, home, linearBytes) {
+   // already picked it. The row mix supplies the remaining neutral fronts.
+   const inheritedLime = row.options.palette.retainColouredLime &&
+     f.material === MAT.PLASTER && !(f.appearance[3] & 7) && coloured(f.color);
+-  const kind = inheritedLime ? plaster : row.choice.kind;
+-  const color = inheritedLime ? f.color : row.choice.color;
++  // Keep the original adjacency picks and trim. Only the walls that
++  // actually drew untagged masonry receive an inferred lime field.
++  const whitewash = row.options.palette.whitewashInferredStone && row.choice.kind === stone;
++  const kind = inheritedLime ? plaster : whitewash ? white : row.choice.kind;
++  const color = inheritedLime ? f.color :
++    whitewash ? limewash[hash32(row.seed,0x6c696d65) % limewash.length] : row.choice.color;
+   const width = Math.min(row.rect.east - row.rect.west, row.rect.north - row.rect.south);
+   const graniteCasing = row.dressing === 'graniteCasing' && !f.porto && row.b.levels > 1 &&
+     (width < 10 || row.links.length > 0) && !(f.appearance[3] & 7) && f.material === MAT.PLASTER;

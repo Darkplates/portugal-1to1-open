@@ -1,0 +1,9 @@
+[
+  {"name":"braga-aerial-clear","lat":41.549,"lon":-8.4289,"h":275,"yaw":-0.77,"pitch":-0.38,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"},
+  {"name":"guimaraes-oliveira-eye","lat":41.44302,"lon":-8.29279,"h":196.21,"yaw":0.8,"pitch":0.1,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"viseu-se-aerial","lat":40.65883,"lon":-7.91453,"h":545.54,"yaw":-0.876,"pitch":-0.35,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-giraldo-open-gallery","lat":38.57081241,"lon":-7.90916221,"h":298.548,"yaw":-1.0763,"pitch":0.02,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"faial-verge-eye-july","lat":38.59563717,"lon":-28.67970999,"h":496.38,"yaw":-0.11142,"pitch":-0.05115,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"madeira-calheta-poios-near","lat":32.69492,"lon":-17.12487,"h":238,"yaw":0.09,"pitch":-0.51,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"madeira-north-sea-cliffs","lat":32.836,"lon":-17.112,"h":235,"yaw":3.14,"pitch":-0.02,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "castelo-de-ourem",
+    "area": 273.212,
+    "density": 26.024,
+    "lat": 39.6414853,
+    "lon": -8.59212982,
+    "rotationDeg": -31.09,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "fb85a9a2e4f40c6bf724c6bb159cb1ac9fbf4438c83ab872e81c04fe499c8099",
+    "score": 5.095,
+    "tier": [
+      {
+        "triangles": 7110,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.20562587904360055,
+        "digest": "e1ee037f100958521a47eafe17941c56618382df88e2c4fcf35ee8e6aade8f42"
+      },
+      {
+        "triangles": 5358,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.23254945875326613,
+        "digest": "c85c97d99ccedcec355144fb26865c6620881dcd023934c35dbfc98d2078bbfc"
+      },
+      {
+        "triangles": 3454,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3572669368847713,
+        "digest": "7f3348f4a8db93802ea61610674ff18b9b02f0a91e88e22b999664f9e0c2c865"
+      }
+    ]
+  },
+  {
+    "id": "castelo-rodrigo",
+    "area": 584.629,
+    "density": 22.129,
+    "lat": 40.87740263,
+    "lon": -6.96436111,
+    "rotationDeg": -0.18,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "3f2103feab3df7a916f3d3ba868d2a18ff3960ce5d17ebf520d294c4ca996f7c",
+    "score": 5.166,
+    "tier": [
+      {
+        "triangles": 12937,
+        "draws": 16,
+        "materials": 4,
+        "untextured": 0.1828862951225168,
+        "digest": "978ad2f48ee452a98def1768dc6d868dcf25f5013463d851fa51817e55f98066"
+      },
+      {
+        "triangles": 10669,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.13628268816196457,
+        "digest": "87b3a150a7569de090fca5b58ad7a8047dda963bbb6dd340dc9d8a45bc8561e4"
+      },
+      {
+        "triangles": 7363,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.1942143148173299,
+        "digest": "f2e6f8c375691192f13ce1a9d3a99cc71f42e15a947ef7a188ab9ffaf48022e3"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-pombal",
+    "area": 356.93,
+    "density": 27.375,
+    "lat": 39.91380888,
+    "lon": -8.62457129,
+    "rotationDeg": 43.96,
+    "heightM": 15.5,
+    "heightRef": "ground",
+    "footprint": "1a80999e58e50c3fb91e5bebc824a63ba5b478b6e9bf73542d8b8440cf242cd7",
+    "score": 5.174,
+    "tier": [
+      {
+        "triangles": 9771,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.20141234264660732,
+        "digest": "c7b048676a78dcbf9e50a95785cacadc1369536d792b762c8247cee40bf04cd9"
+      },
+      {
+        "triangles": 8475,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.22654867256637168,
+        "digest": "016e156611638ff3c65b2e71a04d527a7b5cac91f0588b61d6ddc17cbafe49a3"
+      },
+      {
+        "triangles": 5171,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3689808547669696,
+        "digest": "f081d03d3756a3ccc83b7357bde4d2566cb8e2852e70bc3e676abeb072237800"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-marialva",
+    "area": 699.119,
+    "density": 20.223,
+    "lat": 40.91349061,
+    "lon": -7.2318351,
+    "rotationDeg": -31.39,
+    "heightM": 33,
+    "heightRef": "ground",
+    "footprint": "3660a476c0c883c95cec672dccf111714eb6dc052671405cf050869a1636f8d1",
+    "score": 5.176,
+    "tier": [
+      {
+        "triangles": 14138,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.11571650869995756,
+        "digest": "ad1f2fe6040a4bac45a479086fbc159ec8b75a903bfd4968c34d04518115384d"
+      },
+      {
+        "triangles": 12622,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.10204405007130407,
+        "digest": "936cef676cdeb68c4a6920e6dff51c39493a3b4d060f53c31b965000240f4dc5"
+      },
+      {
+        "triangles": 10766,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.11852127066691436,
+        "digest": "01c2b4169e372e02bfd2fa9590e6d309a5963d4e9668c1b9b38f2286593ff9d8"
+      }
+    ]
+  },
+  {
+    "id": "arco-de-almedina",
+    "area": 216.947,
+    "density": 20.991,
+    "lat": 40.20885016,
+    "lon": -8.42873956,
+    "rotationDeg": 157.43,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "ccfbe84b8b40227128913769b882ffa096d78cc5d50076f5a7a089265514de7b",
+    "score": 5.207,
+    "tier": [
+      {
+        "triangles": 4554,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.12604303908651734,
+        "digest": "0bfef6c38c27f6718962bcd74a795bba12b829d2e454edef3266100b0512c8ea"
+      },
+      {
+        "triangles": 2846,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.12016865776528461,
+        "digest": "3d6968f1c41a2d001ae42439530d26498e43f1adb8d5b9e09087a74a9261a811"
+      },
+      {
+        "triangles": 1754,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.1949828962371722,
+        "digest": "1c29024fd47882970105ca26ec2f080571dd53c7b259bc5d1e8d2b33375b0bc9"
+      }
+    ]
+  },
+  {
+    "id": "castelo-da-lousa",
+    "area": 120.09,
+    "density": 26.655,
+    "lat": 40.10043545,
+    "lon": -8.23547119,
+    "rotationDeg": -130,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "b2b66e77c0f041557b0115ae2bc3b54c0b8d0617e8c43d7c6ef26208ed347774",
+    "score": 5.207,
+    "tier": [
+      {
+        "triangles": 3201,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.1661980631052796,
+        "digest": "9fa1e2e47be16d0ee08ba5c2730dc5187f31a51fa30d4e1dd461a33711407aa7"
+      },
+      {
+        "triangles": 2901,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.15029300241296104,
+        "digest": "dae5f17f340df5086ef7850bd2a0b7035999e3c9a4af57dbf1ee10d82f679923"
+      },
+      {
+        "triangles": 2029,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.20305569245933958,
+        "digest": "fc6b1351f2c50603d7a3c0c72cee93b83af8ace358954b7432a8f21689ddab0b"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-pinhel",
+    "area": 229.579,
+    "density": 22.376,
+    "lat": 40.77738291,
+    "lon": -7.062021207,
+    "rotationDeg": 0,
+    "heightM": 22,
+    "heightRef": "ground",
+    "footprint": "498996928494a32d66db03797af20dfe740abbc97cf3a984050d8cc6483c9af7",
+    "score": 5.256,
+    "tier": [
+      {
+        "triangles": 5137,
+        "draws": 13,
+        "materials": 3,
+        "untextured": 0.020245279345921744,
+        "digest": "bbe3a05fe95e001852fd33da193b7d5c09d095f4e60ac85db7ecab30782f0a5e"
+      },
+      {
+        "triangles": 4717,
+        "draws": 12,
+        "materials": 3,
+        "untextured": 0.022047911808352767,
+        "digest": "736d223ceb0d505bdccf70dbcb65aafc8eba988f11ec1676071057a441e0793c"
+      },
+      {
+        "triangles": 4621,
+        "draws": 11,
+        "materials": 3,
+        "untextured": 0.017312270071413113,
+        "digest": "06e75289105105f08fd38d6d3b9427752eb6e0546c324b0e2e5967a25c16678f"
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-abrantes",
+    "area": 867.546,
+    "density": 22.025,
+    "lat": 39.46444169,
+    "lon": -8.19482656,
+    "rotationDeg": 38.39,
+    "heightM": 36,
+    "heightRef": "ground",
+    "footprint": "97e2114894912b606fea31a48eab332dcc3934efba1dd449e02e2cfadf664b3e",
+    "score": 5.266,
+    "tier": [
+      {
+        "triangles": 19108,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.1297885702323634,
+        "digest": "030e3f407163bfbcf3831ec605627a91c015ab7a9a0385e67860c6ce45fded66"
+      },
+      {
+        "triangles": 15076,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.10559830193685328,
+        "digest": "d6926dac58fc91370420622fe211eb796bd92b4f8f7024b588e430687c1ed8a8"
+      },
+      {
+        "triangles": 11734,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.13362877109255156,
+        "digest": "1caa70a3f840c380cd8b97afb1b65bef14a41a4c407fbe82c362dc57da620fed"
+      }
+    ]
+  }
+]

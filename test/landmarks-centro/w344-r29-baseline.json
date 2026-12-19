@@ -1,0 +1,290 @@
+[
+  {
+    "id": "mosteiro-de-lorvao",
+    "area": 5207.78,
+    "density": 2.314,
+    "lat": 40.2593669,
+    "lon": -8.31804574,
+    "rotationDeg": -8.2,
+    "heightM": 34,
+    "heightRef": "ground",
+    "footprint": "ade13cfd5003fde7e81bb6954a75fb2bd40808cf283657bc9debcc6e9f396e1b",
+    "score": 2.108,
+    "tier": [
+      {
+        "triangles": 12051,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.3105136503194756,
+        "digest": "331bc115c7827a35741dd89acbbb4848a80b139bbaaeee65243e1dcca20feff0"
+      },
+      {
+        "triangles": 11459,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.32341391046339124,
+        "digest": "5e003ef0ad94f349abf94869e4214d1b9297de316e79480fa3cc426aa2845a6b"
+      },
+      {
+        "triangles": 7561,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48697262266895913,
+        "digest": "f8d43f2afc35fd9038bacb31b1fc91775f5b3defbfbb63313721df1c9f6da54e"
+      }
+    ],
+    "rank": 15
+  },
+  {
+    "id": "igreja-matriz-de-valega",
+    "area": 884.166,
+    "density": 7.658,
+    "lat": 40.83364438,
+    "lon": -8.58021311,
+    "rotationDeg": 71.02,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "47f495fb54959d97a446cdbb184dbe4351909e902e79e18acce109a7ce9ba86d",
+    "score": 2.139,
+    "tier": [
+      {
+        "triangles": 6771,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.9877418402008566,
+        "digest": "66fdbf35b60b07044039b5fbb15b8e998392b3dc33b679a9509c0199b2c23f4f"
+      },
+      {
+        "triangles": 5327,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.984418997559602,
+        "digest": "7d74e0293f2c86fbdd378ff9295129f2e924c3140219fb12175cfb92cd9bce96"
+      },
+      {
+        "triangles": 2649,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.9686674216685541,
+        "digest": "edaa5bf45a49926cf93cd110dafc05997902ee7797a875df19b0cf1933442354"
+      }
+    ],
+    "rank": 16
+  },
+  {
+    "id": "capelinha-das-aparicoes",
+    "area": 887.129,
+    "density": 3.111,
+    "lat": 39.63166189,
+    "lon": -8.67331525,
+    "rotationDeg": -54.47,
+    "heightM": 8,
+    "heightRef": "ground",
+    "footprint": "08a5e39566364150c179d876e39dc5b1f49c0d57a37433b91e6cb92181793d3c",
+    "score": 2.212,
+    "tier": [
+      {
+        "triangles": 2760,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 0.413768115942029,
+        "digest": "9f0744bf68e61555d405ba4803b9eed60933570a9c7d3f67384f2b302d05ccd7"
+      },
+      {
+        "triangles": 2168,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.46586715867158673,
+        "digest": "be6a43520aec4508d5c8cdc27c67ad132a132e43eb7c11e587c0025b312085d6"
+      },
+      {
+        "triangles": 1200,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.7116666666666667,
+        "digest": "a7678b7a61c96ee3aa9d20c008e4539c4baf008a1590b4cc3869817b5dd6983b"
+      }
+    ],
+    "rank": 17
+  },
+  {
+    "id": "torre-de-centum-cellas",
+    "area": 1173.58,
+    "density": 2.377,
+    "lat": 40.377635283,
+    "lon": -7.342777455,
+    "rotationDeg": 0,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "5e9c500bd986f2ccdb24aa125cca20440bddc724ff94ca79a437e8c51a722597",
+    "score": 2.256,
+    "tier": [
+      {
+        "triangles": 2790,
+        "draws": 3,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "a22cf3987e3da88be5b275abe0119e8012705a6645e0ad7dace45c8bd3d493f4"
+      },
+      {
+        "triangles": 2742,
+        "draws": 3,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "2d601a2c5366dc01e5cd4481cbd49444de7c781f9c77a846dfc6dcbcdad518c8"
+      },
+      {
+        "triangles": 2634,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 0,
+        "digest": "bf31ebc72eddf0c938e1f83f7867ee7d658886b98ccadcd01e359ad3adacaf03"
+      }
+    ],
+    "rank": 18
+  },
+  {
+    "id": "fortaleza-de-almeida",
+    "area": 2654.403,
+    "density": 2.52,
+    "lat": 40.72513494,
+    "lon": -6.90819601,
+    "rotationDeg": 43,
+    "heightM": 33,
+    "heightRef": "ground",
+    "footprint": "d435da2bd00197fa3264366cdba77168d8431de11cfceafe15d4b58ef6dbc5dd",
+    "score": 2.308,
+    "tier": [
+      {
+        "triangles": 6689,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2535506054716699,
+        "digest": "b84a0877cc3b421f4dde588e1a11c388bf7b91de4fdb31b015916f1661f09ff7"
+      },
+      {
+        "triangles": 6593,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.24268163203397544,
+        "digest": "857c61f15bbbd2b6d74cbc163a20774fa9989325597186c8f2f4d8bba6e4e5fb"
+      },
+      {
+        "triangles": 6029,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.25543207828827336,
+        "digest": "f9e713f460e02c4b8b29321e3c4c32c3cc36170a8b5926ca919f233c08de4e17"
+      }
+    ],
+    "rank": 19
+  },
+  {
+    "id": "biblioteca-universidade-aveiro",
+    "area": 2464.644,
+    "density": 2.745,
+    "lat": 40.631247741,
+    "lon": -8.659986817,
+    "rotationDeg": 0,
+    "heightM": 16.2,
+    "heightRef": "ground",
+    "footprint": "9916bfc47078c6b440125e8bcf69eaad4c1a57ccdebba10b176193dcad7a3b96",
+    "score": 2.405,
+    "tier": [
+      {
+        "triangles": 6765,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.2501108647450111,
+        "digest": "cde1638d0079caf87846cece74023f01a8fc517b8c3d14d0a02286b90482726a"
+      },
+      {
+        "triangles": 5901,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2867310625317743,
+        "digest": "c2f3a317e88f09f150d493afa7d1b1fe0894cf87ed728fb68363d49d5f83ffe3"
+      },
+      {
+        "triangles": 3561,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.4751474304970514,
+        "digest": "83d0ff6f9c57eab271e96577b9919a3f8badb524ce6227f5bd7a96a61ecd884c"
+      }
+    ],
+    "rank": 20
+  },
+  {
+    "id": "castelo-de-castelo-novo",
+    "area": 1901.079,
+    "density": 3.415,
+    "lat": 40.07796972,
+    "lon": -7.49625848,
+    "rotationDeg": 3.86,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "2b2f6e75f7a5926b5b3eb8115613cb310d4db953570ecb34b9e6158d8cc19e56",
+    "score": 2.412,
+    "tier": [
+      {
+        "triangles": 6492,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.23998767714109673,
+        "digest": "74179b9fc248d502ddecd69b7ffafbe0752f37df16b6c646446ccf46862ab227"
+      },
+      {
+        "triangles": 5436,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.264532744665195,
+        "digest": "0fee9af3af0a47ed3854a4ad14c93b0641921b285abf802d38f1ddda9e8acbff"
+      },
+      {
+        "triangles": 3528,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.3089569160997732,
+        "digest": "2f2f45f30fcc500a7ca26c9d6bf3c6d7c5814b38b1384cbb2737ba349f72851f"
+      }
+    ],
+    "rank": 21
+  },
+  {
+    "id": "forte-de-santa-catarina-figueira",
+    "area": 869.203,
+    "density": 5.441,
+    "lat": 40.14808722,
+    "lon": -8.86628503,
+    "rotationDeg": -25.99,
+    "heightM": 14,
+    "heightRef": "ground",
+    "footprint": "b9c6af55128ad29da941cb19e23029072d4d864245b0313cf184604ce3848203",
+    "score": 2.49,
+    "tier": [
+      {
+        "triangles": 4729,
+        "draws": 18,
+        "materials": 4,
+        "untextured": 0.5984351871431592,
+        "digest": "75a4d9acd6314ce88a10e37707740bc861bbce54aa92b7a726e5eb2c68897dc1"
+      },
+      {
+        "triangles": 3809,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.6421632974533998,
+        "digest": "57e650557df62b36f55db2d2625a61b13f01180c55228c4b385e12227ad1b3e1"
+      },
+      {
+        "triangles": 1717,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.6208503203261503,
+        "digest": "1163deb4362dd44d1bcdec7088adadb7b26743e592a1693d99036d8174d69fd7"
+      }
+    ],
+    "rank": 22
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "pacos-do-concelho-viseu-ember-s0-r58",
+    "lon": -7.9137235,
+    "lat": 40.65753928,
+    "h": 473.956,
+    "yaw": 1.48014,
+    "pitch": 0.18042,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -7.91411362,
+      "lat": 40.65756703,
+      "h": 480
+    }
+  },
+  {
+    "name": "museu-nacional-ferroviario-ember-s0-r58",
+    "lon": -8.47426724,
+    "lat": 39.46452989,
+    "h": 37.8,
+    "yaw": 3.199793,
+    "pitch": 0.117443,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.47436212,
+      "lat": 39.46425121,
+      "h": 38.999
+    }
+  },
+  {
+    "name": "casa-dos-patudos-ember-s0-r58",
+    "lon": -8.58981864,
+    "lat": 39.24982984,
+    "h": 19.89,
+    "yaw": 0.715236,
+    "pitch": 0.113848,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.59006315,
+      "lat": 39.25004648,
+      "h": 23.549
+    }
+  },
+  {
+    "name": "palacio-da-quinta-da-cardiga-ember-s0-r58",
+    "lon": -8.45013076,
+    "lat": 39.44476684,
+    "h": 39.65,
+    "yaw": -2.014395,
+    "pitch": -0.186689,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.44965973,
+      "lat": 39.44451694,
+      "h": 30.37
+    }
+  },
+  {
+    "name": "museu-santa-joana-ember-s0-r58",
+    "lon": -8.65083293,
+    "lat": 40.63972155,
+    "h": 18.46,
+    "yaw": 1.77381,
+    "pitch": 0.063646,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.65121797,
+      "lat": 40.6398978,
+      "h": 19.739
+    }
+  }
+]

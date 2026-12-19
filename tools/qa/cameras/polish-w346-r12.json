@@ -1,0 +1,80 @@
+[
+  {
+    "name": "savoy-palace",
+    "lat": 32.6418655081379,
+    "lon": -16.919977337592126,
+    "h": 81.369,
+    "yaw": 0.1825598531309068,
+    "pitch": -0.09627461603617092,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "pestana-casino-park",
+    "lat": 32.642384843135,
+    "lon": -16.916111225524197,
+    "h": 86.67,
+    "yaw": 0.6102564808556272,
+    "pitch": -0.18462218197282562,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "centro-das-artes-casa-das-mudas",
+    "lat": 32.72186341283353,
+    "lon": -17.17987566036181,
+    "h": 176.193,
+    "yaw": 0.40024065703397416,
+    "pitch": -0.07738352436754041,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "assembleia-legislativa-dos-acores",
+    "lat": 38.53458905024859,
+    "lon": -28.62952870115382,
+    "h": 56.046,
+    "yaw": 1.019570485549825,
+    "pitch": -0.1676630303594032,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "terra-nostra-garden-hotel",
+    "lat": 37.771765853243025,
+    "lon": -25.314546903840196,
+    "h": 228.538,
+    "yaw": 0.10809149419132069,
+    "pitch": -0.20217444990766553,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "moinho-do-pico-vermelho",
+    "lat": 37.895019836335116,
+    "lon": -25.74745765727746,
+    "h": 168.653,
+    "yaw": 0.5911496862632439,
+    "pitch": 0.0363123797416391,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Portugal 1:1 | Shader QA</title>
+  <style>
+    body { margin: 1.5rem; color: #e6eceb; background: #192222; font: 15px system-ui, sans-serif }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere }
+    canvas { width: 320px; height: 180px; border: 1px solid #6a8583 }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1>Shader QA</h1>
+  <p id="status">Starting WebGL</p>
+  <div id="viewport"></div>
+  <pre id="results"></pre>
+  <script type="module">
+    const report = window.__qa = { status: 'running', ok: false, runs: [], issues: [] };
+    import('./shaders.js').then(module => module.runShaders(report)).then(() => {
+      if (new URLSearchParams(location.search).get('selftest') === '1') {
+        if (report.ok) console.info('SELFTEST OK');
+        else console.error('SELFTEST FAILED', report);
+      }
+    }).catch(error => {
+      Object.assign(report, { status: 'done', ok: false, failure: error.message });
+      document.querySelector('#status').textContent = error.message;
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

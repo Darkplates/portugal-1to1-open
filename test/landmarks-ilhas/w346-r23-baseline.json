@@ -1,0 +1,276 @@
+{
+  "fortaleza-de-sao-tiago": {
+    "low": [{"triangles":2562,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"dc73e57d79cbff1ff372659b7e5fdd03c99f9d83500b2897020dc694a46e3a2c"},{"triangles":1108,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"b934d6f69ef417355635ffcf13feca6861f54f1c34b3ae578c533e4f7aed8123"},{"triangles":1028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"2c30f9442ea6c0b9a6586c9a2e4127b65370864ad0c384537e429a166dea64c8"}],
+    "medium": [{"triangles":5654,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"6334e5c31704710a2eb08d907289e0eeb0f383a7c87f8a8f2b2736cc062baccc"},{"triangles":2028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"943d6c774089e75749783d57158471d4f434032f16fd6fa4cb278b79331a166e"},{"triangles":1028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"2c30f9442ea6c0b9a6586c9a2e4127b65370864ad0c384537e429a166dea64c8"}],
+    "high": [{"triangles":5654,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"6334e5c31704710a2eb08d907289e0eeb0f383a7c87f8a8f2b2736cc062baccc"},{"triangles":2028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"943d6c774089e75749783d57158471d4f434032f16fd6fa4cb278b79331a166e"},{"triangles":1028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"2c30f9442ea6c0b9a6586c9a2e4127b65370864ad0c384537e429a166dea64c8"}],
+    "ultra": [{"triangles":5654,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"6334e5c31704710a2eb08d907289e0eeb0f383a7c87f8a8f2b2736cc062baccc"},{"triangles":2028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"943d6c774089e75749783d57158471d4f434032f16fd6fa4cb278b79331a166e"},{"triangles":1028,"draws":4,"slots":["basalt","dark","ochre","tile"],"digest":"2c30f9442ea6c0b9a6586c9a2e4127b65370864ad0c384537e429a166dea64c8"}]
+  },
+  "palacio-de-sao-lourenco": {
+    "low": [{"triangles":2092,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a24a7beaf95784fe2837ae1cdad920f77beefbcc1d0ecfe2187c445535ed5eb4"},{"triangles":882,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"2acdacd967359e702697d9002209f18b34dde5ee2b076d3c2bf02953c787bba6"},{"triangles":762,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a18f9d760b347377dd212504891c5302434b684d17a757588c1d7e2d53d60650"}],
+    "medium": [{"triangles":2092,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a24a7beaf95784fe2837ae1cdad920f77beefbcc1d0ecfe2187c445535ed5eb4"},{"triangles":882,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"2acdacd967359e702697d9002209f18b34dde5ee2b076d3c2bf02953c787bba6"},{"triangles":762,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a18f9d760b347377dd212504891c5302434b684d17a757588c1d7e2d53d60650"}],
+    "high": [{"triangles":2092,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a24a7beaf95784fe2837ae1cdad920f77beefbcc1d0ecfe2187c445535ed5eb4"},{"triangles":882,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"2acdacd967359e702697d9002209f18b34dde5ee2b076d3c2bf02953c787bba6"},{"triangles":762,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a18f9d760b347377dd212504891c5302434b684d17a757588c1d7e2d53d60650"}],
+    "ultra": [{"triangles":2092,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a24a7beaf95784fe2837ae1cdad920f77beefbcc1d0ecfe2187c445535ed5eb4"},{"triangles":882,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"2acdacd967359e702697d9002209f18b34dde5ee2b076d3c2bf02953c787bba6"},{"triangles":762,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"a18f9d760b347377dd212504891c5302434b684d17a757588c1d7e2d53d60650"}]
+  },
+  "aquario-da-madeira": {
+    "low": [{"triangles":915,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7bec8adfe2420bf9c3c520be6af3e02eca49bd89dd9defc9408b2b87ddc9db2c"},{"triangles":621,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"0c65baccf5ab6f655adc6dd1d28d5b3bdce515ed57190cfb0c4e1430d523375e"},{"triangles":329,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"57bde1d627eca0c305a86ace69f03c8b1b9ba20fe31ba256493cbe0e3925f8e5"}],
+    "medium": [{"triangles":915,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7bec8adfe2420bf9c3c520be6af3e02eca49bd89dd9defc9408b2b87ddc9db2c"},{"triangles":621,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"0c65baccf5ab6f655adc6dd1d28d5b3bdce515ed57190cfb0c4e1430d523375e"},{"triangles":329,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"57bde1d627eca0c305a86ace69f03c8b1b9ba20fe31ba256493cbe0e3925f8e5"}],
+    "high": [{"triangles":915,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7bec8adfe2420bf9c3c520be6af3e02eca49bd89dd9defc9408b2b87ddc9db2c"},{"triangles":621,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"0c65baccf5ab6f655adc6dd1d28d5b3bdce515ed57190cfb0c4e1430d523375e"},{"triangles":329,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"57bde1d627eca0c305a86ace69f03c8b1b9ba20fe31ba256493cbe0e3925f8e5"}],
+    "ultra": [{"triangles":915,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7bec8adfe2420bf9c3c520be6af3e02eca49bd89dd9defc9408b2b87ddc9db2c"},{"triangles":621,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"0c65baccf5ab6f655adc6dd1d28d5b3bdce515ed57190cfb0c4e1430d523375e"},{"triangles":329,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"57bde1d627eca0c305a86ace69f03c8b1b9ba20fe31ba256493cbe0e3925f8e5"}]
+  },
+  "fortaleza-do-pico": {
+    "low": [{"triangles":2308,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6265bb03aa050adb54709ee582225466da0a030a996af7b10eda1720ee18c5fe"},{"triangles":1278,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"726b6f99f8c55305b7cd871ea223919e15eab6bf27b3cca38ef13bf3fd18e958"},{"triangles":578,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"c8c17ddf9f32e314fbc2ff8364db2b64622bf796103a048cf7e9c80afb2ca9e9"}],
+    "medium": [{"triangles":2308,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6265bb03aa050adb54709ee582225466da0a030a996af7b10eda1720ee18c5fe"},{"triangles":1278,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"726b6f99f8c55305b7cd871ea223919e15eab6bf27b3cca38ef13bf3fd18e958"},{"triangles":578,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"c8c17ddf9f32e314fbc2ff8364db2b64622bf796103a048cf7e9c80afb2ca9e9"}],
+    "high": [{"triangles":2308,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6265bb03aa050adb54709ee582225466da0a030a996af7b10eda1720ee18c5fe"},{"triangles":1278,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"726b6f99f8c55305b7cd871ea223919e15eab6bf27b3cca38ef13bf3fd18e958"},{"triangles":578,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"c8c17ddf9f32e314fbc2ff8364db2b64622bf796103a048cf7e9c80afb2ca9e9"}],
+    "ultra": [{"triangles":2308,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6265bb03aa050adb54709ee582225466da0a030a996af7b10eda1720ee18c5fe"},{"triangles":1278,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"726b6f99f8c55305b7cd871ea223919e15eab6bf27b3cca38ef13bf3fd18e958"},{"triangles":578,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"c8c17ddf9f32e314fbc2ff8364db2b64622bf796103a048cf7e9c80afb2ca9e9"}]
+  },
+  "forte-de-nossa-senhora-do-amparo": {
+    "low": [{"triangles":721,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"57d1215c449da7f2f5e21d3bf4304535d55683fbb6ec0723ebe730cb9fa84fe2"},{"triangles":433,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c0a5c7f29d0e04543589b9b0fea20d32ea4b8751c25ca3c7d940604d18a36971"},{"triangles":189,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c6c6bbfc56f4c99428f12bd76da2ef40364c438fee44c039fcc9b18399b5d606"}],
+    "medium": [{"triangles":721,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"57d1215c449da7f2f5e21d3bf4304535d55683fbb6ec0723ebe730cb9fa84fe2"},{"triangles":433,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c0a5c7f29d0e04543589b9b0fea20d32ea4b8751c25ca3c7d940604d18a36971"},{"triangles":189,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c6c6bbfc56f4c99428f12bd76da2ef40364c438fee44c039fcc9b18399b5d606"}],
+    "high": [{"triangles":721,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"57d1215c449da7f2f5e21d3bf4304535d55683fbb6ec0723ebe730cb9fa84fe2"},{"triangles":433,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c0a5c7f29d0e04543589b9b0fea20d32ea4b8751c25ca3c7d940604d18a36971"},{"triangles":189,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c6c6bbfc56f4c99428f12bd76da2ef40364c438fee44c039fcc9b18399b5d606"}],
+    "ultra": [{"triangles":721,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"57d1215c449da7f2f5e21d3bf4304535d55683fbb6ec0723ebe730cb9fa84fe2"},{"triangles":433,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c0a5c7f29d0e04543589b9b0fea20d32ea4b8751c25ca3c7d940604d18a36971"},{"triangles":189,"draws":8,"slots":["concrete","dark","ochre","tile","white"],"digest":"c6c6bbfc56f4c99428f12bd76da2ef40364c438fee44c039fcc9b18399b5d606"}]
+  },
+  "fortaleza-do-monte-brasil": {
+    "low": [{"triangles":4480,"draws":3,"slots":["basalt","ruin","white"],"digest":"4c87830adaec23236e78ce773318ae3aa103576284f7fb9b00ab6a239e2b4f4f"},{"triangles":778,"draws":3,"slots":["basalt","ruin","white"],"digest":"3a4546e9067438e90e8928872daf942db0830fba80c4aed88b65497684baaee4"},{"triangles":466,"draws":2,"slots":["basalt","ruin"],"digest":"4513670c44cdfa90cf0dcc2347eac012f3726a9c77a314d68c4099cdbb413e07"}],
+    "medium": [{"triangles":4480,"draws":3,"slots":["basalt","ruin","white"],"digest":"4c87830adaec23236e78ce773318ae3aa103576284f7fb9b00ab6a239e2b4f4f"},{"triangles":778,"draws":3,"slots":["basalt","ruin","white"],"digest":"3a4546e9067438e90e8928872daf942db0830fba80c4aed88b65497684baaee4"},{"triangles":466,"draws":2,"slots":["basalt","ruin"],"digest":"4513670c44cdfa90cf0dcc2347eac012f3726a9c77a314d68c4099cdbb413e07"}],
+    "high": [{"triangles":4480,"draws":3,"slots":["basalt","ruin","white"],"digest":"4c87830adaec23236e78ce773318ae3aa103576284f7fb9b00ab6a239e2b4f4f"},{"triangles":778,"draws":3,"slots":["basalt","ruin","white"],"digest":"3a4546e9067438e90e8928872daf942db0830fba80c4aed88b65497684baaee4"},{"triangles":466,"draws":2,"slots":["basalt","ruin"],"digest":"4513670c44cdfa90cf0dcc2347eac012f3726a9c77a314d68c4099cdbb413e07"}],
+    "ultra": [{"triangles":4480,"draws":3,"slots":["basalt","ruin","white"],"digest":"4c87830adaec23236e78ce773318ae3aa103576284f7fb9b00ab6a239e2b4f4f"},{"triangles":778,"draws":3,"slots":["basalt","ruin","white"],"digest":"3a4546e9067438e90e8928872daf942db0830fba80c4aed88b65497684baaee4"},{"triangles":466,"draws":2,"slots":["basalt","ruin"],"digest":"4513670c44cdfa90cf0dcc2347eac012f3726a9c77a314d68c4099cdbb413e07"}]
+  },
+  "forte-de-sao-bras": {
+    "low": [{"triangles":2776,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"ff436fafc0f8b70b83f6f2aeb2741a31392d7ae164c7300f517f85e63c8f9921"},{"triangles":1216,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"5740be56e6987746d4a6357fcbc1bcb5505c215650eb3ef4556201185a2a6ffa"},{"triangles":746,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"21d4e709c95e0fa030959f5a4380cc939f7e87936c640df135cce23b47ff3e4e"}],
+    "medium": [{"triangles":2776,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"ff436fafc0f8b70b83f6f2aeb2741a31392d7ae164c7300f517f85e63c8f9921"},{"triangles":1216,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"5740be56e6987746d4a6357fcbc1bcb5505c215650eb3ef4556201185a2a6ffa"},{"triangles":746,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"21d4e709c95e0fa030959f5a4380cc939f7e87936c640df135cce23b47ff3e4e"}],
+    "high": [{"triangles":3506,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"190215279124c8b21167582d7218fd8c5f58510c06081da6ceebc9054b698b4f"},{"triangles":1216,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"5740be56e6987746d4a6357fcbc1bcb5505c215650eb3ef4556201185a2a6ffa"},{"triangles":746,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"21d4e709c95e0fa030959f5a4380cc939f7e87936c640df135cce23b47ff3e4e"}],
+    "ultra": [{"triangles":3506,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"190215279124c8b21167582d7218fd8c5f58510c06081da6ceebc9054b698b4f"},{"triangles":1216,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"5740be56e6987746d4a6357fcbc1bcb5505c215650eb3ef4556201185a2a6ffa"},{"triangles":746,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"21d4e709c95e0fa030959f5a4380cc939f7e87936c640df135cce23b47ff3e4e"}]
+  },
+  "forte-de-sao-bras-santa-maria": {
+    "low": [{"triangles":1068,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"8d3383bce4038ec456bdb93b6a3d6229e2c0ea09374c0d071e45c9be8854733a"},{"triangles":448,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"cc03562a5172f05834417c11c5549d7e858444837ca0b3dbc8159f063668304c"},{"triangles":200,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"809b99056e3ad64daa2b215210eec01568766e69cd4f75d3bd406be7639e52f9"}],
+    "medium": [{"triangles":1068,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"8d3383bce4038ec456bdb93b6a3d6229e2c0ea09374c0d071e45c9be8854733a"},{"triangles":448,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"cc03562a5172f05834417c11c5549d7e858444837ca0b3dbc8159f063668304c"},{"triangles":200,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"809b99056e3ad64daa2b215210eec01568766e69cd4f75d3bd406be7639e52f9"}],
+    "high": [{"triangles":1068,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"8d3383bce4038ec456bdb93b6a3d6229e2c0ea09374c0d071e45c9be8854733a"},{"triangles":448,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"cc03562a5172f05834417c11c5549d7e858444837ca0b3dbc8159f063668304c"},{"triangles":200,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"809b99056e3ad64daa2b215210eec01568766e69cd4f75d3bd406be7639e52f9"}],
+    "ultra": [{"triangles":1068,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"8d3383bce4038ec456bdb93b6a3d6229e2c0ea09374c0d071e45c9be8854733a"},{"triangles":448,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"cc03562a5172f05834417c11c5549d7e858444837ca0b3dbc8159f063668304c"},{"triangles":200,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"809b99056e3ad64daa2b215210eec01568766e69cd4f75d3bd406be7639e52f9"}]
+  },
+  "forte-de-santa-cruz-horta": {
+    "low": [{"triangles":1614,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"30325af15621ad751933b848688ae31a9760f0b98810f4fb86d9f0c7fc97b276"},{"triangles":486,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6bf55f51ead78ca2b490e03c681bad2e689e05a127a92721508b00daad7ae0d1"},{"triangles":328,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7fda7b3d4ba855a030b9bb06ad7b4324b59f4cbd0cac990f8a131bfed1751719"}],
+    "medium": [{"triangles":1614,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"30325af15621ad751933b848688ae31a9760f0b98810f4fb86d9f0c7fc97b276"},{"triangles":486,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6bf55f51ead78ca2b490e03c681bad2e689e05a127a92721508b00daad7ae0d1"},{"triangles":328,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7fda7b3d4ba855a030b9bb06ad7b4324b59f4cbd0cac990f8a131bfed1751719"}],
+    "high": [{"triangles":2470,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"bae6e8d0d4a8fa1c76935db2beb41fae8d56e7567bbc3a1b19a67a3ca9ae6c9c"},{"triangles":486,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6bf55f51ead78ca2b490e03c681bad2e689e05a127a92721508b00daad7ae0d1"},{"triangles":328,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7fda7b3d4ba855a030b9bb06ad7b4324b59f4cbd0cac990f8a131bfed1751719"}],
+    "ultra": [{"triangles":2470,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"bae6e8d0d4a8fa1c76935db2beb41fae8d56e7567bbc3a1b19a67a3ca9ae6c9c"},{"triangles":486,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6bf55f51ead78ca2b490e03c681bad2e689e05a127a92721508b00daad7ae0d1"},{"triangles":328,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"7fda7b3d4ba855a030b9bb06ad7b4324b59f4cbd0cac990f8a131bfed1751719"}]
+  },
+  "portas-da-cidade": {
+    "low": [{"triangles":1110,"draws":2,"slots":["basalt","white"],"digest":"cf997d1fdfbeece13752adaec6456909cc7f969539cca95bfb180cdca0a86c30"},{"triangles":746,"draws":2,"slots":["basalt","white"],"digest":"8e99696524393b838212ebab6ffd364cb1a29dcc5667032d8c7be7ed95fc4b4f"},{"triangles":452,"draws":2,"slots":["basalt","white"],"digest":"dc138d5debca48c0f351dd26894901d2fea7b24b03d7d817deefc3a0de4b1031"}],
+    "medium": [{"triangles":1110,"draws":2,"slots":["basalt","white"],"digest":"cf997d1fdfbeece13752adaec6456909cc7f969539cca95bfb180cdca0a86c30"},{"triangles":746,"draws":2,"slots":["basalt","white"],"digest":"8e99696524393b838212ebab6ffd364cb1a29dcc5667032d8c7be7ed95fc4b4f"},{"triangles":452,"draws":2,"slots":["basalt","white"],"digest":"dc138d5debca48c0f351dd26894901d2fea7b24b03d7d817deefc3a0de4b1031"}],
+    "high": [{"triangles":1110,"draws":2,"slots":["basalt","white"],"digest":"cf997d1fdfbeece13752adaec6456909cc7f969539cca95bfb180cdca0a86c30"},{"triangles":746,"draws":2,"slots":["basalt","white"],"digest":"8e99696524393b838212ebab6ffd364cb1a29dcc5667032d8c7be7ed95fc4b4f"},{"triangles":452,"draws":2,"slots":["basalt","white"],"digest":"dc138d5debca48c0f351dd26894901d2fea7b24b03d7d817deefc3a0de4b1031"}],
+    "ultra": [{"triangles":1110,"draws":2,"slots":["basalt","white"],"digest":"cf997d1fdfbeece13752adaec6456909cc7f969539cca95bfb180cdca0a86c30"},{"triangles":746,"draws":2,"slots":["basalt","white"],"digest":"8e99696524393b838212ebab6ffd364cb1a29dcc5667032d8c7be7ed95fc4b4f"},{"triangles":452,"draws":2,"slots":["basalt","white"],"digest":"dc138d5debca48c0f351dd26894901d2fea7b24b03d7d817deefc3a0de4b1031"}]
+  },
+  "ponte-dos-oito-arcos": {
+    "low": [{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"},{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"},{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"}],
+    "medium": [{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"},{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"},{"triangles":2220,"draws":10,"slots":["basalt","ruin"],"digest":"8a5457d5e1117c54ec1da05e3358893d4e507dd1661561585503086bd5a278b7"}],
+    "high": [{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"},{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"},{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"}],
+    "ultra": [{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"},{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"},{"triangles":4012,"draws":10,"slots":["basalt","ruin"],"digest":"be3cc0eeb1734c84d950c943a990958e9e8a1dbe4fd15b3f5d9cbd028c0f1833"}]
+  },
+  "ermida-da-mae-de-deus": {
+    "low": [
+      {
+        "triangles": 1356,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "b17c88e35d86b634e4c31fe8ec64aa4bcb7a6801be89a52cbee4bbc3aeea6c5f"
+      },
+      {
+        "triangles": 544,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "41c7383a6919aab6395e70233918f5b1106e784211028aa721f015ba16cb9116"
+      },
+      {
+        "triangles": 286,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "5ef0af862ef03283db9528cb5cef1d2d51b26a02009507aae238298294fc7705"
+      }
+    ],
+    "medium": [
+      {
+        "triangles": 1356,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "b17c88e35d86b634e4c31fe8ec64aa4bcb7a6801be89a52cbee4bbc3aeea6c5f"
+      },
+      {
+        "triangles": 544,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "41c7383a6919aab6395e70233918f5b1106e784211028aa721f015ba16cb9116"
+      },
+      {
+        "triangles": 286,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "5ef0af862ef03283db9528cb5cef1d2d51b26a02009507aae238298294fc7705"
+      }
+    ],
+    "high": [
+      {
+        "triangles": 1356,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "b17c88e35d86b634e4c31fe8ec64aa4bcb7a6801be89a52cbee4bbc3aeea6c5f"
+      },
+      {
+        "triangles": 544,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "41c7383a6919aab6395e70233918f5b1106e784211028aa721f015ba16cb9116"
+      },
+      {
+        "triangles": 286,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "5ef0af862ef03283db9528cb5cef1d2d51b26a02009507aae238298294fc7705"
+      }
+    ],
+    "ultra": [
+      {
+        "triangles": 1356,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "b17c88e35d86b634e4c31fe8ec64aa4bcb7a6801be89a52cbee4bbc3aeea6c5f"
+      },
+      {
+        "triangles": 544,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "41c7383a6919aab6395e70233918f5b1106e784211028aa721f015ba16cb9116"
+      },
+      {
+        "triangles": 286,
+        "draws": 4,
+        "slots": [
+          "basalt",
+          "dark",
+          "tile",
+          "white"
+        ],
+        "digest": "5ef0af862ef03283db9528cb5cef1d2d51b26a02009507aae238298294fc7705"
+      }
+    ]
+  },
+  "se-do-funchal": {
+    "low": [{"triangles":1794,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"7d258f9575b1813bc0d406727274cfdef5c6a324d82f210ca39e210cd64aef55"},{"triangles":442,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"7cb79f41ef218e1bcdea2ba2d3b790ad0c023d6a220ba6eee9ecc7df9ad2a840"},{"triangles":382,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"17c8d6441876f40cbdd1c4c5390503c11117afe2d5e7452cd74b9d520a4439b2"}],
+    "medium": [{"triangles":2132,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"2e950795a6e3aeee232cb15cdab6a7d4e202bc86f00306af567e5c5760aebe3e"},{"triangles":1340,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"c75b5aa1a252f7fe33982a14235d2c0ed10df8b61c643c7ac3d8617c783b366e"},{"triangles":382,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"17c8d6441876f40cbdd1c4c5390503c11117afe2d5e7452cd74b9d520a4439b2"}],
+    "high": [{"triangles":2132,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"2e950795a6e3aeee232cb15cdab6a7d4e202bc86f00306af567e5c5760aebe3e"},{"triangles":1340,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"c75b5aa1a252f7fe33982a14235d2c0ed10df8b61c643c7ac3d8617c783b366e"},{"triangles":382,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"17c8d6441876f40cbdd1c4c5390503c11117afe2d5e7452cd74b9d520a4439b2"}],
+    "ultra": [{"triangles":2132,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"2e950795a6e3aeee232cb15cdab6a7d4e202bc86f00306af567e5c5760aebe3e"},{"triangles":1340,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"c75b5aa1a252f7fe33982a14235d2c0ed10df8b61c643c7ac3d8617c783b366e"},{"triangles":382,"draws":4,"slots":["azulejo","basalt","tile","white"],"digest":"17c8d6441876f40cbdd1c4c5390503c11117afe2d5e7452cd74b9d520a4439b2"}]
+  },
+  "se-de-angra": {
+    "low": [{"triangles":6053,"draws":22,"slots":["azulejo","basalt","tile","white"],"digest":"fd0e1f7e2e0322a589d3a4fcf97af9d72de2933a4e96af04a5974b3c186aa125"},{"triangles":5309,"draws":21,"slots":["azulejo","basalt","tile","white"],"digest":"b43bb6d61e74e675a1ca1176ec3ee5e2cda25920a8174da957072ba035c088d7"},{"triangles":697,"draws":12,"slots":["azulejo","basalt","tile","white"],"digest":"286d3774a9362f454e762014aba38525af12a69d9202436ebc4304e382b09eea"}],
+    "medium": [{"triangles":6157,"draws":22,"slots":["azulejo","basalt","tile","white"],"digest":"b5ec0ffeda14d1470aac4cf416904904b921c9078218dd0e54738f23754ddaf3"},{"triangles":5309,"draws":21,"slots":["azulejo","basalt","tile","white"],"digest":"b43bb6d61e74e675a1ca1176ec3ee5e2cda25920a8174da957072ba035c088d7"},{"triangles":697,"draws":12,"slots":["azulejo","basalt","tile","white"],"digest":"286d3774a9362f454e762014aba38525af12a69d9202436ebc4304e382b09eea"}],
+    "high": [{"triangles":6157,"draws":22,"slots":["azulejo","basalt","tile","white"],"digest":"b5ec0ffeda14d1470aac4cf416904904b921c9078218dd0e54738f23754ddaf3"},{"triangles":5309,"draws":21,"slots":["azulejo","basalt","tile","white"],"digest":"b43bb6d61e74e675a1ca1176ec3ee5e2cda25920a8174da957072ba035c088d7"},{"triangles":697,"draws":12,"slots":["azulejo","basalt","tile","white"],"digest":"286d3774a9362f454e762014aba38525af12a69d9202436ebc4304e382b09eea"}],
+    "ultra": [{"triangles":6157,"draws":22,"slots":["azulejo","basalt","tile","white"],"digest":"b5ec0ffeda14d1470aac4cf416904904b921c9078218dd0e54738f23754ddaf3"},{"triangles":5309,"draws":21,"slots":["azulejo","basalt","tile","white"],"digest":"b43bb6d61e74e675a1ca1176ec3ee5e2cda25920a8174da957072ba035c088d7"},{"triangles":697,"draws":12,"slots":["azulejo","basalt","tile","white"],"digest":"286d3774a9362f454e762014aba38525af12a69d9202436ebc4304e382b09eea"}]
+  },
+  "igreja-matriz-de-sao-sebastiao": {
+    "low": [{"triangles":6624,"draws":28,"slots":["basalt","sandstone","tile","white"],"digest":"7f859497a5418f3782f48c462b273f1d538464735f50c106c435ecfb81e05912"},{"triangles":2804,"draws":21,"slots":["basalt","sandstone","tile","white"],"digest":"a7725456a7e54625d099832951318e34b8749c23ec5eba5f87858d28e7a0eae7"},{"triangles":500,"draws":9,"slots":["basalt","tile","white"],"digest":"4c5c94af49fde9b74ed6c0e4ed334fce648bea5be79edc3caf2fb9b76af14213"}],
+    "medium": [{"triangles":6728,"draws":28,"slots":["basalt","sandstone","tile","white"],"digest":"63fdfcfab4594978b55708b7ec2425ac43f811e278e56c2093c3e4daa9377457"},{"triangles":2804,"draws":21,"slots":["basalt","sandstone","tile","white"],"digest":"a7725456a7e54625d099832951318e34b8749c23ec5eba5f87858d28e7a0eae7"},{"triangles":500,"draws":9,"slots":["basalt","tile","white"],"digest":"4c5c94af49fde9b74ed6c0e4ed334fce648bea5be79edc3caf2fb9b76af14213"}],
+    "high": [{"triangles":6728,"draws":28,"slots":["basalt","sandstone","tile","white"],"digest":"63fdfcfab4594978b55708b7ec2425ac43f811e278e56c2093c3e4daa9377457"},{"triangles":2804,"draws":21,"slots":["basalt","sandstone","tile","white"],"digest":"a7725456a7e54625d099832951318e34b8749c23ec5eba5f87858d28e7a0eae7"},{"triangles":500,"draws":9,"slots":["basalt","tile","white"],"digest":"4c5c94af49fde9b74ed6c0e4ed334fce648bea5be79edc3caf2fb9b76af14213"}],
+    "ultra": [{"triangles":6728,"draws":28,"slots":["basalt","sandstone","tile","white"],"digest":"63fdfcfab4594978b55708b7ec2425ac43f811e278e56c2093c3e4daa9377457"},{"triangles":2804,"draws":21,"slots":["basalt","sandstone","tile","white"],"digest":"a7725456a7e54625d099832951318e34b8749c23ec5eba5f87858d28e7a0eae7"},{"triangles":500,"draws":9,"slots":["basalt","tile","white"],"digest":"4c5c94af49fde9b74ed6c0e4ed334fce648bea5be79edc3caf2fb9b76af14213"}]
+  },
+  "vila-do-porto-matriz": {
+    "low": [{"triangles":1712,"draws":4,"slots":["dark","tile","trim","white"],"digest":"8156172567a4ce0a43df3fb55c2ff5a58921e26bf1a26492ad68c0b3af5c3c69"},{"triangles":630,"draws":4,"slots":["dark","tile","trim","white"],"digest":"fbb11ad554de458c0d27f77695d1c5e014091d523fc207558611a44858eac4a1"},{"triangles":374,"draws":4,"slots":["dark","tile","trim","white"],"digest":"ee8cab726c538579d4f44e5984fc67d96befb90523dae8d346e47ba60f58f7f3"}],
+    "medium": [{"triangles":1712,"draws":4,"slots":["dark","tile","trim","white"],"digest":"8156172567a4ce0a43df3fb55c2ff5a58921e26bf1a26492ad68c0b3af5c3c69"},{"triangles":630,"draws":4,"slots":["dark","tile","trim","white"],"digest":"fbb11ad554de458c0d27f77695d1c5e014091d523fc207558611a44858eac4a1"},{"triangles":374,"draws":4,"slots":["dark","tile","trim","white"],"digest":"ee8cab726c538579d4f44e5984fc67d96befb90523dae8d346e47ba60f58f7f3"}],
+    "high": [{"triangles":1712,"draws":4,"slots":["dark","tile","trim","white"],"digest":"8156172567a4ce0a43df3fb55c2ff5a58921e26bf1a26492ad68c0b3af5c3c69"},{"triangles":630,"draws":4,"slots":["dark","tile","trim","white"],"digest":"fbb11ad554de458c0d27f77695d1c5e014091d523fc207558611a44858eac4a1"},{"triangles":374,"draws":4,"slots":["dark","tile","trim","white"],"digest":"ee8cab726c538579d4f44e5984fc67d96befb90523dae8d346e47ba60f58f7f3"}],
+    "ultra": [{"triangles":1712,"draws":4,"slots":["dark","tile","trim","white"],"digest":"8156172567a4ce0a43df3fb55c2ff5a58921e26bf1a26492ad68c0b3af5c3c69"},{"triangles":630,"draws":4,"slots":["dark","tile","trim","white"],"digest":"fbb11ad554de458c0d27f77695d1c5e014091d523fc207558611a44858eac4a1"},{"triangles":374,"draws":4,"slots":["dark","tile","trim","white"],"digest":"ee8cab726c538579d4f44e5984fc67d96befb90523dae8d346e47ba60f58f7f3"}]
+  },
+  "igreja-matriz-de-machico": {
+    "low": [{"triangles":1106,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6c23ccec75c5e7ca66a343fbdbc6a3b89f568514f661b99a5dfc80f11915bac0"},{"triangles":422,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"e55f4e246afc556f5e4e86399382ebe99ef17a09852494591f2633ee6ac02e5a"},{"triangles":100,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"88c0de721f587d74a6316d676f9cce85bb061eb1c92e643d6d80e2d3859b58a1"}],
+    "medium": [{"triangles":1106,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"6c23ccec75c5e7ca66a343fbdbc6a3b89f568514f661b99a5dfc80f11915bac0"},{"triangles":422,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"e55f4e246afc556f5e4e86399382ebe99ef17a09852494591f2633ee6ac02e5a"},{"triangles":100,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"88c0de721f587d74a6316d676f9cce85bb061eb1c92e643d6d80e2d3859b58a1"}],
+    "high": [{"triangles":1280,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"45cf2e4dd16bb220f743df833a7f7968ad399e46dc272c61af5af7e4550ff494"},{"triangles":452,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"196220083014d93c57bfe05c00ffc9039b407479be5773021269852d87fa540e"},{"triangles":100,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"88c0de721f587d74a6316d676f9cce85bb061eb1c92e643d6d80e2d3859b58a1"}],
+    "ultra": [{"triangles":1280,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"45cf2e4dd16bb220f743df833a7f7968ad399e46dc272c61af5af7e4550ff494"},{"triangles":452,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"196220083014d93c57bfe05c00ffc9039b407479be5773021269852d87fa540e"},{"triangles":100,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"88c0de721f587d74a6316d676f9cce85bb061eb1c92e643d6d80e2d3859b58a1"}]
+  },
+  "igreja-de-sao-miguel-arcanjo": {
+    "low": [{"triangles":1239,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"71d7dd54edcab3b6b788cc91a8df2b614eb4b5dd5d924dedd56a12d20f5ee38d"},{"triangles":491,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"0227573c1ac4ddab8502c1fc4525f9266c6cd8dd1089ddde6139122841ce9df3"},{"triangles":173,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"2847e9709c541b19647d1eb50887a4aa3df2a7ec52ffb00a29b2698f77c4f839"}],
+    "medium": [{"triangles":1239,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"71d7dd54edcab3b6b788cc91a8df2b614eb4b5dd5d924dedd56a12d20f5ee38d"},{"triangles":491,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"0227573c1ac4ddab8502c1fc4525f9266c6cd8dd1089ddde6139122841ce9df3"},{"triangles":173,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"2847e9709c541b19647d1eb50887a4aa3df2a7ec52ffb00a29b2698f77c4f839"}],
+    "high": [{"triangles":1239,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"71d7dd54edcab3b6b788cc91a8df2b614eb4b5dd5d924dedd56a12d20f5ee38d"},{"triangles":491,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"0227573c1ac4ddab8502c1fc4525f9266c6cd8dd1089ddde6139122841ce9df3"},{"triangles":173,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"2847e9709c541b19647d1eb50887a4aa3df2a7ec52ffb00a29b2698f77c4f839"}],
+    "ultra": [{"triangles":1239,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"71d7dd54edcab3b6b788cc91a8df2b614eb4b5dd5d924dedd56a12d20f5ee38d"},{"triangles":491,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"0227573c1ac4ddab8502c1fc4525f9266c6cd8dd1089ddde6139122841ce9df3"},{"triangles":173,"draws":4,"slots":["basalt","dark","ruin","tile"],"digest":"2847e9709c541b19647d1eb50887a4aa3df2a7ec52ffb00a29b2698f77c4f839"}]
+  },
+  "igreja-de-sao-salvador-santa-cruz": {
+    "low": [{"triangles":748,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"97c1f5b360f79cb0876739777ac4216fe5e76d5b7db108ac17daaf7fc9b9b6d3"},{"triangles":412,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"28a8924cfc09a433da5316b5e6562624b8531ef09d63c99e223a88b590ec022e"},{"triangles":138,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"19e6b259850da213fa4027941f1fc5f4ae31693f9e45313e5e65e5a76b35d943"}],
+    "medium": [{"triangles":748,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"97c1f5b360f79cb0876739777ac4216fe5e76d5b7db108ac17daaf7fc9b9b6d3"},{"triangles":412,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"28a8924cfc09a433da5316b5e6562624b8531ef09d63c99e223a88b590ec022e"},{"triangles":138,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"19e6b259850da213fa4027941f1fc5f4ae31693f9e45313e5e65e5a76b35d943"}],
+    "high": [{"triangles":1032,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"384d7e3fff9c455e0a49daf873f452a36e49b219c7b7816e39931e40d62af71b"},{"triangles":422,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"b27991fc58156e855d9a713dd988938460ce68198d3d138c4c7141eb4b7857a3"},{"triangles":138,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"19e6b259850da213fa4027941f1fc5f4ae31693f9e45313e5e65e5a76b35d943"}],
+    "ultra": [{"triangles":1032,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"384d7e3fff9c455e0a49daf873f452a36e49b219c7b7816e39931e40d62af71b"},{"triangles":422,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"b27991fc58156e855d9a713dd988938460ce68198d3d138c4c7141eb4b7857a3"},{"triangles":138,"draws":4,"slots":["basalt","dark","tile","white"],"digest":"19e6b259850da213fa4027941f1fc5f4ae31693f9e45313e5e65e5a76b35d943"}]
+  },
+  "currais-da-criacao-velha": {
+    "low": [{"triangles":7052,"draws":3,"slots":["basalt","lajido","vine"],"digest":"cf726c3f53458d74678c887aed341740f198a5f2112774021ffcf989f8dbb8e7"},{"triangles":7052,"draws":3,"slots":["basalt","lajido","vine"],"digest":"cf726c3f53458d74678c887aed341740f198a5f2112774021ffcf989f8dbb8e7"},{"triangles":7052,"draws":3,"slots":["basalt","lajido","vine"],"digest":"cf726c3f53458d74678c887aed341740f198a5f2112774021ffcf989f8dbb8e7"}],
+    "medium": [{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"}],
+    "high": [{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"}],
+    "ultra": [{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"},{"triangles":8702,"draws":3,"slots":["basalt","lajido","vine"],"digest":"a51fb4eee230d04fb9ae82e31b8bcd7bec48eea6f97934e1b748e9e5468adde2"}]
+  },
+  "cais-da-ponta-do-sol": {
+    "low": [{"triangles":788,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":788,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":788,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"}],
+    "medium": [{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"}],
+    "high": [{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"}],
+    "ultra": [{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"},{"triangles":932,"draws":4,"slots":["basalt","granite","iron"],"digest":"d31e9ed82fe6624ffe82b73db52a7b798f649a593d7699f583a1cd003d3467e7"}]
+  },
+  "torre-da-urzelina": {
+    "low": [{"triangles":578,"draws":3,"slots":["basalt","tile","white"],"digest":"f3cffd2c014325dcd6454611526e305f16b69cd0428f57167f9b719b3f10d7f8"},{"triangles":434,"draws":3,"slots":["basalt","tile","white"],"digest":"45e79e059ffe83f20c68feab426e4cf84213184a56cf0c4d37707186a8a14a02"},{"triangles":266,"draws":3,"slots":["basalt","tile","white"],"digest":"27c583c5afb2aefe58ab0bff3f7ecfc19c4ecbee224639fe6d7ba9d2ec747146"}],
+    "medium": [{"triangles":578,"draws":3,"slots":["basalt","tile","white"],"digest":"f3cffd2c014325dcd6454611526e305f16b69cd0428f57167f9b719b3f10d7f8"},{"triangles":434,"draws":3,"slots":["basalt","tile","white"],"digest":"45e79e059ffe83f20c68feab426e4cf84213184a56cf0c4d37707186a8a14a02"},{"triangles":266,"draws":3,"slots":["basalt","tile","white"],"digest":"27c583c5afb2aefe58ab0bff3f7ecfc19c4ecbee224639fe6d7ba9d2ec747146"}],
+    "high": [{"triangles":578,"draws":3,"slots":["basalt","tile","white"],"digest":"f3cffd2c014325dcd6454611526e305f16b69cd0428f57167f9b719b3f10d7f8"},{"triangles":434,"draws":3,"slots":["basalt","tile","white"],"digest":"45e79e059ffe83f20c68feab426e4cf84213184a56cf0c4d37707186a8a14a02"},{"triangles":266,"draws":3,"slots":["basalt","tile","white"],"digest":"27c583c5afb2aefe58ab0bff3f7ecfc19c4ecbee224639fe6d7ba9d2ec747146"}],
+    "ultra": [{"triangles":578,"draws":3,"slots":["basalt","tile","white"],"digest":"f3cffd2c014325dcd6454611526e305f16b69cd0428f57167f9b719b3f10d7f8"},{"triangles":434,"draws":3,"slots":["basalt","tile","white"],"digest":"45e79e059ffe83f20c68feab426e4cf84213184a56cf0c4d37707186a8a14a02"},{"triangles":266,"draws":3,"slots":["basalt","tile","white"],"digest":"27c583c5afb2aefe58ab0bff3f7ecfc19c4ecbee224639fe6d7ba9d2ec747146"}]
+  },
+  "torre-do-relogio-da-horta": {
+    "low": [{"triangles":1218,"draws":3,"slots":["basalt","dark","white"],"digest":"e639587045419f6d97ed2bb3af8ba485be77017fd8ed12f7647f7483d5cec066"},{"triangles":858,"draws":3,"slots":["basalt","dark","white"],"digest":"ecffb4b944c266952dba382cbf66b236366d292cf3dffaf46a7aa92d646a9c90"},{"triangles":258,"draws":3,"slots":["basalt","dark","white"],"digest":"29a492e6f82079b5449d15068c842f93dec0284461e0b7608cf807edb802f480"}],
+    "medium": [{"triangles":1218,"draws":3,"slots":["basalt","dark","white"],"digest":"e639587045419f6d97ed2bb3af8ba485be77017fd8ed12f7647f7483d5cec066"},{"triangles":858,"draws":3,"slots":["basalt","dark","white"],"digest":"ecffb4b944c266952dba382cbf66b236366d292cf3dffaf46a7aa92d646a9c90"},{"triangles":258,"draws":3,"slots":["basalt","dark","white"],"digest":"29a492e6f82079b5449d15068c842f93dec0284461e0b7608cf807edb802f480"}],
+    "high": [{"triangles":1218,"draws":3,"slots":["basalt","dark","white"],"digest":"e639587045419f6d97ed2bb3af8ba485be77017fd8ed12f7647f7483d5cec066"},{"triangles":858,"draws":3,"slots":["basalt","dark","white"],"digest":"ecffb4b944c266952dba382cbf66b236366d292cf3dffaf46a7aa92d646a9c90"},{"triangles":258,"draws":3,"slots":["basalt","dark","white"],"digest":"29a492e6f82079b5449d15068c842f93dec0284461e0b7608cf807edb802f480"}],
+    "ultra": [{"triangles":1218,"draws":3,"slots":["basalt","dark","white"],"digest":"e639587045419f6d97ed2bb3af8ba485be77017fd8ed12f7647f7483d5cec066"},{"triangles":858,"draws":3,"slots":["basalt","dark","white"],"digest":"ecffb4b944c266952dba382cbf66b236366d292cf3dffaf46a7aa92d646a9c90"},{"triangles":258,"draws":3,"slots":["basalt","dark","white"],"digest":"29a492e6f82079b5449d15068c842f93dec0284461e0b7608cf807edb802f480"}]
+  }
+}

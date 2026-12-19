@@ -1,0 +1,80 @@
+[
+  {
+    "name": "catedral-de-idanha-a-velha",
+    "lat": 39.99630268289532,
+    "lon": -7.144983319448331,
+    "h": 284.9864125264899,
+    "yaw": -1.512965281613806,
+    "pitch": -0.11487660541689915,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "se-de-leiria",
+    "lat": 39.746009778702586,
+    "lon": -8.80729864527039,
+    "h": 54.6,
+    "yaw": -1.3384567256912303,
+    "pitch": -0.31099828060554097,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "museu-do-vidro",
+    "lat": 39.74983568135553,
+    "lon": -8.933742442070768,
+    "h": 97.17,
+    "yaw": 3.5423239085052614,
+    "pitch": -0.11065722117389563,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "igreja-de-marvila-santarem",
+    "lat": 39.235070169056016,
+    "lon": -8.681809613867518,
+    "h": 119.54,
+    "yaw": -1.221052822875404,
+    "pitch": -0.16514867741462683,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "museu-jose-malhoa",
+    "lat": 39.40138914292556,
+    "lon": -9.13398896563817,
+    "h": 65.11,
+    "yaw": 3.167461642677382,
+    "pitch": -0.13640260440094745,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "termas-de-luso",
+    "lat": 40.38422854890308,
+    "lon": -8.376686594646078,
+    "h": 216.02,
+    "yaw": 2.2209992473862084,
+    "pitch": -0.2825549524695875,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  }
+]

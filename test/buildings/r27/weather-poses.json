@@ -1,0 +1,42 @@
+[
+  {
+    "name": "lisboa-rua-augusta-weather",
+    "source": "lisboa-rua-augusta",
+    "owner": 482118313,
+    "lon": -9.136807253097812,
+    "lat": 38.70970390799379,
+    "h": 19.513293081234078,
+    "yaw": 1.3765945267006712,
+    "pitch": 0.1933633290890039
+  },
+  {
+    "name": "lisboa-alfama-sao-miguel-weather",
+    "source": "lisboa-alfama-sao-miguel",
+    "owner": 1297779339,
+    "lon": -9.129203935974406,
+    "lat": 38.71148836102468,
+    "h": 25.00103808735224,
+    "yaw": -0.5997038581099201,
+    "pitch": 0.13032537508750192
+  },
+  {
+    "name": "porto-santa-catarina-weather",
+    "source": "porto-santa-catarina",
+    "owner": 228881904,
+    "lon": -8.606116948206779,
+    "lat": 41.14891934065703,
+    "h": 96.69806840261067,
+    "yaw": 2.0508820990849257,
+    "pitch": 0.14238485430139558
+  },
+  {
+    "name": "amadora-suburb-weather",
+    "source": "amadora-suburb",
+    "owner": 813667487,
+    "lon": -9.230314457352693,
+    "lat": 38.75361863278935,
+    "h": 131.5901165069111,
+    "yaw": 1.3538310249393506,
+    "pitch": 0.17468497531518032
+  }
+]

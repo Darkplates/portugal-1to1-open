@@ -1,0 +1,92 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "baseline": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.067,
+      "p95": 3.7131
+    },
+    "candidate": {
+      "draws": 50,
+      "frames": 120,
+      "p50": 0.0671,
+      "p95": 0.0894
+    },
+    "deltaP95": -3.6237
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.088,
+      "p95": 0.1131
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0887,
+      "p95": 0.5835
+    },
+    "deltaP95": 0.4704
+  },
+  "odivelas-amorosa-down-street": {
+    "baseline": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 0.0457,
+      "p95": 0.0595
+    },
+    "candidate": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 0.0457,
+      "p95": 0.0603
+    },
+    "deltaP95": 0.0008
+  },
+  "odivelas-facades-street": {
+    "baseline": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 0.0562,
+      "p95": 0.077
+    },
+    "candidate": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 0.056,
+      "p95": 0.0788
+    },
+    "deltaP95": 0.0018
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.121,
+      "p95": 3.1809
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1211,
+      "p95": 0.1366
+    },
+    "deltaP95": -3.0443
+  },
+  "setubal-bela-vista-estate-street": {
+    "baseline": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0497,
+      "p95": 0.0606
+    },
+    "candidate": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0499,
+      "p95": 0.0681
+    },
+    "deltaP95": 0.0075
+  }
+}

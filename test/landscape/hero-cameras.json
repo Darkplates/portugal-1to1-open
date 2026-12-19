@@ -1,0 +1,17 @@
+[
+  {"name":"arrabida-forest-15h","lat":38.475,"lon":-8.981,"h":230,"yaw":0.72,"pitch":-0.16,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"arrabida","lat":38.475,"lon":-8.981,"h":230,"yaw":0.72,"pitch":-0.16,"time":19.95,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsanto","lat":40.039,"lon":-7.115,"h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+ {"name":"monsanto-tors-eye","lat":40.03804,"lon":-7.11423,"h":693.878380,"yaw":1.920,"pitch":-0.230,"time":12,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"estrela-tors-eye","lat":40.3232524758,"lon":-7.6081817944,"h":1956.417374,"yaw":-3.097,"pitch":-0.159,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-girao","lat":32.6422,"lon":-17.005,"h":300,"yaw":0,"pitch":0,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"braganca-cidadela-eye","lat":41.802797,"lon":-6.755524,"h":701.256,"yaw":1.5,"pitch":-0.04,"time":11,"wait":70,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"braganca-cidadela-aerial","lat":41.802797,"lon":-6.755524,"h":835,"yaw":1.5,"pitch":-0.72,"time":11,"wait":45,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sintra-overcast","lat":38.786,"lon":-9.388,"h":540,"yaw":2.3562,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"fog_sintra"},
+  {"name":"mouros-north-60m","lat":38.7946213,"lon":-9.3901559,"h":493.3,"yaw":-2.7925,"pitch":-0.2085,"time":11,"wait":30,"mode":"fly","date":"2026-05-15","weather":"clear_nortada"},
+  {"name":"evora-montado","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"pico-cone-14h","lat":38.499,"lon":-28.406,"h":1450,"yaw":-2.973,"pitch":0.22,"time":14,"wait":55,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"pico-coast","lat":38.570,"lon":-28.341,"h":135,"yaw":3.14,"pitch":-0.2,"time":14,"wait":45,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sao-jorge-north-coast","lat":38.669,"lon":-27.928,"h":230,"yaw":3.14,"pitch":-0.09,"time":14,"wait":45,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "name": "k-ponte25-se",
+  "lat": 38.68486266618757,
+  "lon": -9.162449231784404,
+  "yaw": 1.0471975511965979,
+  "pitch": -0.05,
+  "time": 16,
+  "eye": 100,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-ponte25-docas",
+  "lat": 38.70144382112739,
+  "lon": -9.17850339322077,
+  "yaw": -3.0543261909900767,
+  "pitch": 0.02,
+  "time": 16,
+  "eye": 10,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-ponte25-tower",
+  "lat": 38.687,
+  "lon": -9.173747489967889,
+  "yaw": 1.5707963267948968,
+  "pitch": 0.05,
+  "time": 16,
+  "eye": 60,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-ponte25-belem",
+  "lat": 38.68660831684752,
+  "lon": -9.213669624148189,
+  "yaw": -1.3962634015954636,
+  "pitch": 0.04,
+  "time": 16,
+  "eye": 3,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-ponte25-cristorei",
+  "lat": 38.68070855582736,
+  "lon": -9.169343625283059,
+  "yaw": 0.5235987755982988,
+  "pitch": -0.03,
+  "time": 16,
+  "eye": 90,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-costanova-palheiros",
+  "lat": 40.612,
+  "lon": -8.748079997734076,
+  "yaw": 1.5707963267948968,
+  "pitch": -0.05,
+  "time": 16,
+  "eye": 8,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ },
+ {
+  "name": "k-oceanario",
+  "lat": 38.76282407086299,
+  "lon": -9.096081700605023,
+  "yaw": -1.2217304763960308,
+  "pitch": -0.03,
+  "time": 16,
+  "eye": 15,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 35,
+  "mode": "fly"
+ }
+]

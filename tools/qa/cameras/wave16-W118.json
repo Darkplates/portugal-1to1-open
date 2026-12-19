@@ -1,0 +1,5 @@
+[
+  {"name":"boavista-blinds","lat":41.1591,"lon":-8.6388,"mode":"fly","h":95,"yaw":-1.48,"pitch":-0.32,"time":12,"wait":30},
+  {"name":"ribeira-slats-dusk","lat":41.1405,"lon":-8.6130,"mode":"fly","h":20,"yaw":0,"pitch":-0.40,"time":17.5,"wait":30},
+  {"name":"ribeira-close-dusk","lat":41.1405,"lon":-8.6125,"mode":"fly","h":8.79,"yaw":-0.15,"pitch":0.28,"time":17.5,"wait":30}
+]

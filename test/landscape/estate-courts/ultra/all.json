@@ -1,0 +1,407 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier and scene bounds. Both arms use approved tiers2 foliage. The control omits the new estate courtyard placement pass. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "ultra",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2278 ms",
+    "afterScrub OK 1885 ms",
+    "before OK 2263 ms",
+    "beforeScrub OK 1809 ms",
+    "greenery OK 24 ms",
+    "ground OK 5712 ms",
+    "leaf-greenery OK 23 ms",
+    "lisbon-olivais-sul-estate: GPU ms p50/p95 before 1.456/1.462, after 1.489/1.498, paired delta p50/p95 0.033/0.044",
+    "porto-aldoar-estate: GPU ms p50/p95 before 1.848/1.864, after 1.885/1.909, paired delta p50/p95 0.036/0.059",
+    "setubal-bela-vista-estate-150m: GPU ms p50/p95 before 1.456/1.460, after 1.494/1.504, paired delta p50/p95 0.039/0.053",
+    "setubal-bela-vista-estate-street: GPU ms p50/p95 before 1.241/1.245, after 1.276/1.285, paired delta p50/p95 0.036/0.048"
+  ],
+  "cameras": [
+    {
+      "name": "setubal-bela-vista-estate-street",
+      "changed": 4.087782118055555,
+      "count": 16,
+      "triangles": 160,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "3": 16
+      },
+      "before": {
+        "count": 16,
+        "triangles": 160,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "3": 16
+        }
+      },
+      "staticDraws": [
+        189,
+        190
+      ],
+      "staticTriangles": [
+        973521,
+        978721
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 28327,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 28327,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "holm-oak": 151,
+          "lamp-modern": 742,
+          "hatchback": 393,
+          "van": 114,
+          "crossover": 186,
+          "saloon": 90,
+          "bus-regional": 34,
+          "traffic-signals": 4,
+          "windmill": 1,
+          "ecoponto": 3,
+          "charge-post": 2,
+          "estate": 102,
+          "fuel": 1,
+          "pharmacy-cross": 4,
+          "public-clock": 1,
+          "tree-grate": 9,
+          "crossing-signals": 1,
+          "waste-basket": 16,
+          "bench": 3,
+          "no-entry": 1,
+          "street-gym": 1,
+          "play-slide": 1
+        },
+        {
+          "holm-oak": 158,
+          "lamp-modern": 742,
+          "hatchback": 393,
+          "van": 114,
+          "crossover": 186,
+          "saloon": 90,
+          "bus-regional": 34,
+          "traffic-signals": 4,
+          "windmill": 1,
+          "ecoponto": 3,
+          "charge-post": 2,
+          "estate": 102,
+          "fuel": 1,
+          "pharmacy-cross": 4,
+          "public-clock": 1,
+          "tree-grate": 9,
+          "crossing-signals": 1,
+          "waste-basket": 16,
+          "bench": 3,
+          "no-entry": 1,
+          "street-gym": 1,
+          "play-slide": 1,
+          "stone-pine": 1
+        }
+      ]
+    },
+    {
+      "name": "setubal-bela-vista-estate-150m",
+      "changed": 0.7884114583333334,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 0,
+        "triangles": 0,
+        "draws": 0,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {}
+      },
+      "staticDraws": [
+        188,
+        188
+      ],
+      "staticTriangles": [
+        1043012,
+        1079936
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 40717,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 40717,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "bus-regional": 39,
+          "pharmacy-cross": 3,
+          "bench": 3,
+          "broadleaf": 4,
+          "holm-oak": 191,
+          "lamp-modern": 658,
+          "ecoponto": 3,
+          "tree-grate": 17,
+          "waste-basket": 13,
+          "hatchback": 378,
+          "van": 107,
+          "estate": 109,
+          "crossover": 187,
+          "saloon": 78,
+          "fuel": 1,
+          "traffic-signals": 1,
+          "public-clock": 1,
+          "crossing-signals": 1,
+          "charge-post": 1,
+          "no-entry": 1,
+          "street-gym": 1,
+          "play-slide": 1
+        },
+        {
+          "bus-regional": 39,
+          "pharmacy-cross": 3,
+          "bench": 3,
+          "broadleaf": 6,
+          "holm-oak": 236,
+          "lamp-modern": 658,
+          "ecoponto": 3,
+          "tree-grate": 17,
+          "waste-basket": 13,
+          "hatchback": 378,
+          "van": 107,
+          "estate": 109,
+          "crossover": 187,
+          "saloon": 78,
+          "fuel": 1,
+          "traffic-signals": 1,
+          "public-clock": 1,
+          "crossing-signals": 1,
+          "charge-post": 1,
+          "no-entry": 1,
+          "street-gym": 1,
+          "play-slide": 1
+        }
+      ]
+    },
+    {
+      "name": "lisbon-olivais-sul-estate",
+      "changed": 1.1956380208333333,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 0,
+        "triangles": 0,
+        "draws": 0,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {}
+      },
+      "staticDraws": [
+        195,
+        197
+      ],
+      "staticTriangles": [
+        1008591,
+        1032625
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 2,
+          "triangles": 3596,
+          "walls": 0
+        },
+        {
+          "draws": 2,
+          "triangles": 3596,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 206,
+          "conifer": 18,
+          "cypress": 12,
+          "olive": 19,
+          "poplar": 66,
+          "palm": 5,
+          "plane": 236,
+          "stone-pine": 14,
+          "eucalyptus": 3,
+          "bus-shelter": 9,
+          "traffic-signals": 3,
+          "lisbon-post": 16,
+          "bench": 10,
+          "waste-basket": 10,
+          "lamp-modern": 346,
+          "tree-grate": 6,
+          "ecoponto": 3,
+          "estate": 17,
+          "hatchback": 53,
+          "saloon": 11,
+          "van": 23,
+          "crossover": 22,
+          "parking-meter": 1,
+          "drinking-fountain": 1,
+          "cycle-dock": 1,
+          "pharmacy-cross": 1,
+          "statue": 2,
+          "lamp-wall": 1
+        },
+        {
+          "broadleaf": 213,
+          "conifer": 18,
+          "cypress": 12,
+          "olive": 42,
+          "poplar": 66,
+          "palm": 5,
+          "plane": 244,
+          "stone-pine": 18,
+          "eucalyptus": 3,
+          "bus-shelter": 9,
+          "traffic-signals": 3,
+          "lisbon-post": 16,
+          "bench": 13,
+          "waste-basket": 10,
+          "lamp-modern": 346,
+          "tree-grate": 6,
+          "ecoponto": 3,
+          "estate": 17,
+          "hatchback": 53,
+          "saloon": 11,
+          "van": 23,
+          "crossover": 22,
+          "parking-meter": 1,
+          "drinking-fountain": 1,
+          "cycle-dock": 1,
+          "pharmacy-cross": 1,
+          "statue": 2,
+          "lamp-wall": 1
+        }
+      ]
+    },
+    {
+      "name": "porto-aldoar-estate",
+      "changed": 1.2721354166666667,
+      "count": 5,
+      "triangles": 135,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "6": 5
+      },
+      "before": {
+        "count": 5,
+        "triangles": 135,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "6": 5
+        }
+      },
+      "staticDraws": [
+        203,
+        206
+      ],
+      "staticTriangles": [
+        1296999,
+        1330983
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 40526,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 40526,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 270,
+          "plane": 406,
+          "lamp-modern": 554,
+          "crossover": 38,
+          "estate": 34,
+          "palm": 12,
+          "oak": 5,
+          "cypress": 14,
+          "conifer": 20,
+          "olive": 5,
+          "bus-stcp": 16,
+          "waste-basket": 19,
+          "tree-grate": 19,
+          "van": 25,
+          "hatchback": 75,
+          "saloon": 19,
+          "traffic-signals": 7,
+          "bus-regional": 5,
+          "ecoponto": 5,
+          "bench": 3,
+          "crossing-signals": 2
+        },
+        {
+          "broadleaf": 277,
+          "oak": 8,
+          "plane": 435,
+          "bench": 6,
+          "lamp-modern": 554,
+          "crossover": 38,
+          "estate": 34,
+          "palm": 12,
+          "cypress": 14,
+          "conifer": 20,
+          "olive": 5,
+          "bus-stcp": 16,
+          "waste-basket": 19,
+          "tree-grate": 19,
+          "van": 25,
+          "hatchback": 77,
+          "saloon": 19,
+          "traffic-signals": 7,
+          "bus-regional": 5,
+          "ecoponto": 5,
+          "crossing-signals": 2
+        }
+      ]
+    }
+  ]
+}

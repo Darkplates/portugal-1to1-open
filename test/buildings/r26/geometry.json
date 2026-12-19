@@ -1,0 +1,2417 @@
+[
+  {
+    "name": "lisboa-rua-augusta",
+    "cell": "0/-171/-207",
+    "h": 19.404970507658984,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-172/-208",
+        "base": {
+          "triangles": 15069,
+          "groups": 4,
+          "bytes": 1345810
+        },
+        "result": {
+          "triangles": 15069,
+          "groups": 4,
+          "bytes": 1345810
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-172/-207",
+        "base": {
+          "triangles": 27865,
+          "groups": 4,
+          "bytes": 2805524
+        },
+        "result": {
+          "triangles": 27865,
+          "groups": 4,
+          "bytes": 2805524
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-172/-206",
+        "base": {
+          "triangles": 21464,
+          "groups": 4,
+          "bytes": 1917812
+        },
+        "result": {
+          "triangles": 21464,
+          "groups": 4,
+          "bytes": 1917812
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-171/-208",
+        "base": {
+          "triangles": 21639,
+          "groups": 5,
+          "bytes": 1603592
+        },
+        "result": {
+          "triangles": 23441,
+          "groups": 5,
+          "bytes": 1896944
+        },
+        "vertices": 3672,
+        "returns": 1382,
+        "backings": 100,
+        "nearest": 69.09
+      },
+      {
+        "key": "0/-171/-207",
+        "base": {
+          "triangles": 48272,
+          "groups": 5,
+          "bytes": 4482018
+        },
+        "result": {
+          "triangles": 50320,
+          "groups": 5,
+          "bytes": 4815618
+        },
+        "vertices": 4176,
+        "returns": 1522,
+        "backings": 114,
+        "nearest": 6.4
+      },
+      {
+        "key": "0/-171/-206",
+        "base": {
+          "triangles": 27013,
+          "groups": 4,
+          "bytes": 2634940
+        },
+        "result": {
+          "triangles": 27013,
+          "groups": 4,
+          "bytes": 2634940
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-170/-208",
+        "base": {
+          "triangles": 2337,
+          "groups": 4,
+          "bytes": 237676
+        },
+        "result": {
+          "triangles": 2337,
+          "groups": 4,
+          "bytes": 237676
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-170/-207",
+        "base": {
+          "triangles": 29647,
+          "groups": 4,
+          "bytes": 3460350
+        },
+        "result": {
+          "triangles": 29647,
+          "groups": 4,
+          "bytes": 3460350
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-170/-206",
+        "base": {
+          "triangles": 18402,
+          "groups": 3,
+          "bytes": 1915948
+        },
+        "result": {
+          "triangles": 18402,
+          "groups": 3,
+          "bytes": 1915948
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "lisboa-alfama-sao-miguel",
+    "cell": "0/-170/-207",
+    "h": 25.67714552862338,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-171/-208",
+        "base": {
+          "triangles": 15305,
+          "groups": 4,
+          "bytes": 1058868
+        },
+        "result": {
+          "triangles": 15305,
+          "groups": 4,
+          "bytes": 1058868
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-171/-207",
+        "base": {
+          "triangles": 29542,
+          "groups": 4,
+          "bytes": 2871238
+        },
+        "result": {
+          "triangles": 29542,
+          "groups": 4,
+          "bytes": 2871238
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-171/-206",
+        "base": {
+          "triangles": 25923,
+          "groups": 4,
+          "bytes": 2540110
+        },
+        "result": {
+          "triangles": 25923,
+          "groups": 4,
+          "bytes": 2540110
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-170/-208",
+        "base": {
+          "triangles": 2337,
+          "groups": 4,
+          "bytes": 237676
+        },
+        "result": {
+          "triangles": 2337,
+          "groups": 4,
+          "bytes": 237676
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-170/-207",
+        "base": {
+          "triangles": 74121,
+          "groups": 5,
+          "bytes": 7285114
+        },
+        "result": {
+          "triangles": 75989,
+          "groups": 5,
+          "bytes": 7589322
+        },
+        "vertices": 3808,
+        "returns": 1444,
+        "backings": 100,
+        "nearest": 3.7
+      },
+      {
+        "key": "0/-170/-206",
+        "base": {
+          "triangles": 20896,
+          "groups": 4,
+          "bytes": 2129806
+        },
+        "result": {
+          "triangles": 20896,
+          "groups": 4,
+          "bytes": 2129806
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-169/-208",
+        "base": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "result": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-169/-207",
+        "base": {
+          "triangles": 15437,
+          "groups": 4,
+          "bytes": 1685932
+        },
+        "result": {
+          "triangles": 17333,
+          "groups": 4,
+          "bytes": 1995212
+        },
+        "vertices": 3872,
+        "returns": 1458,
+        "backings": 94,
+        "nearest": 105.03
+      },
+      {
+        "key": "0/-169/-206",
+        "base": {
+          "triangles": 19144,
+          "groups": 4,
+          "bytes": 1742906
+        },
+        "result": {
+          "triangles": 19144,
+          "groups": 4,
+          "bytes": 1742906
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "porto-santa-catarina",
+    "cell": "0/-78/321",
+    "h": 96.57322587659536,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-79/320",
+        "base": {
+          "triangles": 102739,
+          "groups": 4,
+          "bytes": 10516614
+        },
+        "result": {
+          "triangles": 102739,
+          "groups": 4,
+          "bytes": 10516614
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-79/321",
+        "base": {
+          "triangles": 70569,
+          "groups": 4,
+          "bytes": 7259504
+        },
+        "result": {
+          "triangles": 70569,
+          "groups": 4,
+          "bytes": 7259504
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-79/322",
+        "base": {
+          "triangles": 61583,
+          "groups": 4,
+          "bytes": 6141016
+        },
+        "result": {
+          "triangles": 61583,
+          "groups": 4,
+          "bytes": 6141016
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-78/320",
+        "base": {
+          "triangles": 81075,
+          "groups": 4,
+          "bytes": 8318382
+        },
+        "result": {
+          "triangles": 81075,
+          "groups": 4,
+          "bytes": 8318382
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-78/321",
+        "base": {
+          "triangles": 82240,
+          "groups": 5,
+          "bytes": 8262476
+        },
+        "result": {
+          "triangles": 82592,
+          "groups": 5,
+          "bytes": 8319980
+        },
+        "vertices": 720,
+        "returns": 280,
+        "backings": 18,
+        "nearest": 16.38
+      },
+      {
+        "key": "0/-78/322",
+        "base": {
+          "triangles": 42321,
+          "groups": 4,
+          "bytes": 4185640
+        },
+        "result": {
+          "triangles": 42321,
+          "groups": 4,
+          "bytes": 4185640
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-77/320",
+        "base": {
+          "triangles": 43813,
+          "groups": 4,
+          "bytes": 4533810
+        },
+        "result": {
+          "triangles": 43813,
+          "groups": 4,
+          "bytes": 4533810
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-77/321",
+        "base": {
+          "triangles": 24184,
+          "groups": 4,
+          "bytes": 2391122
+        },
+        "result": {
+          "triangles": 24184,
+          "groups": 4,
+          "bytes": 2391122
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-77/322",
+        "base": {
+          "triangles": 12490,
+          "groups": 4,
+          "bytes": 1397406
+        },
+        "result": {
+          "triangles": 12490,
+          "groups": 4,
+          "bytes": 1397406
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "porto-cais-ribeira",
+    "cell": "0/-79/319",
+    "h": 5.718774743697862,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-80/318",
+        "base": {
+          "triangles": 21988,
+          "groups": 4,
+          "bytes": 2083250
+        },
+        "result": {
+          "triangles": 21988,
+          "groups": 4,
+          "bytes": 2083250
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-80/319",
+        "base": {
+          "triangles": 26398,
+          "groups": 4,
+          "bytes": 2665170
+        },
+        "result": {
+          "triangles": 26398,
+          "groups": 4,
+          "bytes": 2665170
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-80/320",
+        "base": {
+          "triangles": 48537,
+          "groups": 4,
+          "bytes": 4952910
+        },
+        "result": {
+          "triangles": 48537,
+          "groups": 4,
+          "bytes": 4952910
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-79/318",
+        "base": {
+          "triangles": 24375,
+          "groups": 4,
+          "bytes": 2261804
+        },
+        "result": {
+          "triangles": 24375,
+          "groups": 4,
+          "bytes": 2261804
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-79/319",
+        "base": {
+          "triangles": 47704,
+          "groups": 5,
+          "bytes": 4908486
+        },
+        "result": {
+          "triangles": 48194,
+          "groups": 5,
+          "bytes": 4988662
+        },
+        "vertices": 1004,
+        "returns": 390,
+        "backings": 24,
+        "nearest": 11.92
+      },
+      {
+        "key": "0/-79/320",
+        "base": {
+          "triangles": 102565,
+          "groups": 4,
+          "bytes": 10501158
+        },
+        "result": {
+          "triangles": 102565,
+          "groups": 4,
+          "bytes": 10501158
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-78/318",
+        "base": {
+          "triangles": 23650,
+          "groups": 4,
+          "bytes": 2167976
+        },
+        "result": {
+          "triangles": 23650,
+          "groups": 4,
+          "bytes": 2167976
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-78/319",
+        "base": {
+          "triangles": 19442,
+          "groups": 4,
+          "bytes": 2002884
+        },
+        "result": {
+          "triangles": 19442,
+          "groups": 4,
+          "bytes": 2002884
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-78/320",
+        "base": {
+          "triangles": 81381,
+          "groups": 4,
+          "bytes": 8346030
+        },
+        "result": {
+          "triangles": 81381,
+          "groups": 4,
+          "bytes": 8346030
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "coimbra-ferreira-borges",
+    "cell": "0/-50/117",
+    "h": 31.11250377540024,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-51/116",
+        "base": {
+          "triangles": 5151,
+          "groups": 4,
+          "bytes": 568820
+        },
+        "result": {
+          "triangles": 5151,
+          "groups": 4,
+          "bytes": 568820
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-51/117",
+        "base": {
+          "triangles": 2400,
+          "groups": 4,
+          "bytes": 235588
+        },
+        "result": {
+          "triangles": 2400,
+          "groups": 4,
+          "bytes": 235588
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-51/118",
+        "base": {
+          "triangles": 7735,
+          "groups": 4,
+          "bytes": 743022
+        },
+        "result": {
+          "triangles": 7735,
+          "groups": 4,
+          "bytes": 743022
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-50/116",
+        "base": {
+          "triangles": 3736,
+          "groups": 4,
+          "bytes": 446774
+        },
+        "result": {
+          "triangles": 3736,
+          "groups": 4,
+          "bytes": 446774
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-50/117",
+        "base": {
+          "triangles": 149675,
+          "groups": 5,
+          "bytes": 14273252
+        },
+        "result": {
+          "triangles": 150787,
+          "groups": 5,
+          "bytes": 14454428
+        },
+        "vertices": 2268,
+        "returns": 846,
+        "backings": 54,
+        "nearest": 3.96
+      },
+      {
+        "key": "0/-50/118",
+        "base": {
+          "triangles": 26033,
+          "groups": 4,
+          "bytes": 2514744
+        },
+        "result": {
+          "triangles": 26033,
+          "groups": 4,
+          "bytes": 2514744
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-49/116",
+        "base": {
+          "triangles": 9368,
+          "groups": 4,
+          "bytes": 987896
+        },
+        "result": {
+          "triangles": 9368,
+          "groups": 4,
+          "bytes": 987896
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-49/117",
+        "base": {
+          "triangles": 23700,
+          "groups": 4,
+          "bytes": 2585298
+        },
+        "result": {
+          "triangles": 23700,
+          "groups": 4,
+          "bytes": 2585298
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-49/118",
+        "base": {
+          "triangles": 20111,
+          "groups": 4,
+          "bytes": 2305392
+        },
+        "result": {
+          "triangles": 20111,
+          "groups": 4,
+          "bytes": 2305392
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "setubal-bocage",
+    "cell": "0/-130/-248",
+    "h": 8.131557631946373,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-131/-249",
+        "base": {
+          "triangles": 4102,
+          "groups": 3,
+          "bytes": 420558
+        },
+        "result": {
+          "triangles": 4102,
+          "groups": 3,
+          "bytes": 420558
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-131/-248",
+        "base": {
+          "triangles": 14280,
+          "groups": 3,
+          "bytes": 1506296
+        },
+        "result": {
+          "triangles": 14280,
+          "groups": 3,
+          "bytes": 1506296
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-131/-247",
+        "base": {
+          "triangles": 5212,
+          "groups": 3,
+          "bytes": 521680
+        },
+        "result": {
+          "triangles": 5212,
+          "groups": 3,
+          "bytes": 521680
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-130/-249",
+        "base": {
+          "triangles": 1766,
+          "groups": 3,
+          "bytes": 168452
+        },
+        "result": {
+          "triangles": 1766,
+          "groups": 3,
+          "bytes": 168452
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-130/-248",
+        "base": {
+          "triangles": 34826,
+          "groups": 4,
+          "bytes": 3634934
+        },
+        "result": {
+          "triangles": 36270,
+          "groups": 4,
+          "bytes": 3870710
+        },
+        "vertices": 2952,
+        "returns": 1144,
+        "backings": 66,
+        "nearest": null
+      },
+      {
+        "key": "0/-130/-247",
+        "base": {
+          "triangles": 6865,
+          "groups": 4,
+          "bytes": 691878
+        },
+        "result": {
+          "triangles": 6865,
+          "groups": 4,
+          "bytes": 691878
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-129/-249",
+        "base": {
+          "triangles": 1325,
+          "groups": 3,
+          "bytes": 125404
+        },
+        "result": {
+          "triangles": 1325,
+          "groups": 3,
+          "bytes": 125404
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-129/-248",
+        "base": {
+          "triangles": 38534,
+          "groups": 3,
+          "bytes": 4336392
+        },
+        "result": {
+          "triangles": 38534,
+          "groups": 3,
+          "bytes": 4336392
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-129/-247",
+        "base": {
+          "triangles": 9871,
+          "groups": 3,
+          "bytes": 1034468
+        },
+        "result": {
+          "triangles": 9871,
+          "groups": 3,
+          "bytes": 1034468
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "faro-cidade-velha",
+    "cell": "0/34/-576",
+    "h": 5.77,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/33/-577",
+        "base": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "result": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/33/-576",
+        "base": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "result": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/33/-575",
+        "base": {
+          "triangles": 3923,
+          "groups": 3,
+          "bytes": 355186
+        },
+        "result": {
+          "triangles": 3923,
+          "groups": 3,
+          "bytes": 355186
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/34/-577",
+        "base": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "result": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/34/-576",
+        "base": {
+          "triangles": 16026,
+          "groups": 4,
+          "bytes": 1455088
+        },
+        "result": {
+          "triangles": 17816,
+          "groups": 4,
+          "bytes": 1747704
+        },
+        "vertices": 3664,
+        "returns": 1448,
+        "backings": 76,
+        "nearest": 32.59
+      },
+      {
+        "key": "0/34/-575",
+        "base": {
+          "triangles": 14509,
+          "groups": 3,
+          "bytes": 1327260
+        },
+        "result": {
+          "triangles": 14509,
+          "groups": 3,
+          "bytes": 1327260
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/35/-577",
+        "base": {
+          "triangles": 92,
+          "groups": 3,
+          "bytes": 11408
+        },
+        "result": {
+          "triangles": 92,
+          "groups": 3,
+          "bytes": 11408
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/35/-576",
+        "base": {
+          "triangles": 4776,
+          "groups": 4,
+          "bytes": 423480
+        },
+        "result": {
+          "triangles": 4776,
+          "groups": 4,
+          "bytes": 423480
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/35/-575",
+        "base": {
+          "triangles": 16035,
+          "groups": 4,
+          "bytes": 1450200
+        },
+        "result": {
+          "triangles": 16035,
+          "groups": 4,
+          "bytes": 1450200
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "funchal-santa-maria",
+    "cell": "1/-19/-44",
+    "h": 13.514105789770674,
+    "inside": false,
+    "cells": [
+      {
+        "key": "1/-20/-45",
+        "base": {
+          "triangles": 220,
+          "groups": 4,
+          "bytes": 22660
+        },
+        "result": {
+          "triangles": 220,
+          "groups": 4,
+          "bytes": 22660
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-20/-44",
+        "base": {
+          "triangles": 27743,
+          "groups": 5,
+          "bytes": 2789140
+        },
+        "result": {
+          "triangles": 28427,
+          "groups": 5,
+          "bytes": 2898580
+        },
+        "vertices": 1368,
+        "returns": 684,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-20/-43",
+        "base": {
+          "triangles": 12179,
+          "groups": 4,
+          "bytes": 1282338
+        },
+        "result": {
+          "triangles": 12179,
+          "groups": 4,
+          "bytes": 1282338
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-19/-45",
+        "base": {
+          "triangles": 78,
+          "groups": 3,
+          "bytes": 8388
+        },
+        "result": {
+          "triangles": 78,
+          "groups": 3,
+          "bytes": 8388
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-19/-44",
+        "base": {
+          "triangles": 25189,
+          "groups": 4,
+          "bytes": 2511650
+        },
+        "result": {
+          "triangles": 25765,
+          "groups": 4,
+          "bytes": 2603810
+        },
+        "vertices": 1152,
+        "returns": 576,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-19/-43",
+        "base": {
+          "triangles": 10898,
+          "groups": 4,
+          "bytes": 1248800
+        },
+        "result": {
+          "triangles": 10898,
+          "groups": 4,
+          "bytes": 1248800
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-18/-45",
+        "base": {
+          "triangles": 110,
+          "groups": 3,
+          "bytes": 9700
+        },
+        "result": {
+          "triangles": 110,
+          "groups": 3,
+          "bytes": 9700
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-18/-44",
+        "base": {
+          "triangles": 9908,
+          "groups": 4,
+          "bytes": 1161746
+        },
+        "result": {
+          "triangles": 9908,
+          "groups": 4,
+          "bytes": 1161746
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "1/-18/-43",
+        "base": {
+          "triangles": 9841,
+          "groups": 4,
+          "bytes": 1216224
+        },
+        "result": {
+          "triangles": 9841,
+          "groups": 4,
+          "bytes": 1216224
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "aveiro-canal",
+    "cell": "0/-87/211",
+    "h": 7.389319915771484,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-88/210",
+        "base": {
+          "triangles": 84,
+          "groups": 3,
+          "bytes": 10308
+        },
+        "result": {
+          "triangles": 84,
+          "groups": 3,
+          "bytes": 10308
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-88/211",
+        "base": {
+          "triangles": 102,
+          "groups": 2,
+          "bytes": 13964
+        },
+        "result": {
+          "triangles": 102,
+          "groups": 2,
+          "bytes": 13964
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-88/212",
+        "base": {
+          "triangles": 505,
+          "groups": 4,
+          "bytes": 56208
+        },
+        "result": {
+          "triangles": 505,
+          "groups": 4,
+          "bytes": 56208
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-87/210",
+        "base": {
+          "triangles": 6413,
+          "groups": 3,
+          "bytes": 670334
+        },
+        "result": {
+          "triangles": 6413,
+          "groups": 3,
+          "bytes": 670334
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-87/211",
+        "base": {
+          "triangles": 45029,
+          "groups": 4,
+          "bytes": 4699786
+        },
+        "result": {
+          "triangles": 45833,
+          "groups": 4,
+          "bytes": 4832570
+        },
+        "vertices": 1664,
+        "returns": 660,
+        "backings": 34,
+        "nearest": 19.33
+      },
+      {
+        "key": "0/-87/212",
+        "base": {
+          "triangles": 1369,
+          "groups": 3,
+          "bytes": 168386
+        },
+        "result": {
+          "triangles": 1369,
+          "groups": 3,
+          "bytes": 168386
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-86/210",
+        "base": {
+          "triangles": 7890,
+          "groups": 4,
+          "bytes": 870108
+        },
+        "result": {
+          "triangles": 7890,
+          "groups": 4,
+          "bytes": 870108
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-86/211",
+        "base": {
+          "triangles": 32132,
+          "groups": 5,
+          "bytes": 3148910
+        },
+        "result": {
+          "triangles": 32566,
+          "groups": 5,
+          "bytes": 3220126
+        },
+        "vertices": 892,
+        "returns": 362,
+        "backings": 16,
+        "nearest": 38.54
+      },
+      {
+        "key": "0/-86/212",
+        "base": {
+          "triangles": 4391,
+          "groups": 3,
+          "bytes": 516546
+        },
+        "result": {
+          "triangles": 4391,
+          "groups": 3,
+          "bytes": 516546
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "braga-rua-souto",
+    "cell": "0/-48/408",
+    "h": 196.9632827431657,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-49/407",
+        "base": {
+          "triangles": 22114,
+          "groups": 4,
+          "bytes": 2219174
+        },
+        "result": {
+          "triangles": 22114,
+          "groups": 4,
+          "bytes": 2219174
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-49/408",
+        "base": {
+          "triangles": 24698,
+          "groups": 4,
+          "bytes": 2513054
+        },
+        "result": {
+          "triangles": 24698,
+          "groups": 4,
+          "bytes": 2513054
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-49/409",
+        "base": {
+          "triangles": 5624,
+          "groups": 4,
+          "bytes": 540796
+        },
+        "result": {
+          "triangles": 5624,
+          "groups": 4,
+          "bytes": 540796
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-48/407",
+        "base": {
+          "triangles": 12653,
+          "groups": 4,
+          "bytes": 1233480
+        },
+        "result": {
+          "triangles": 12653,
+          "groups": 4,
+          "bytes": 1233480
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-48/408",
+        "base": {
+          "triangles": 37107,
+          "groups": 5,
+          "bytes": 3564162
+        },
+        "result": {
+          "triangles": 37455,
+          "groups": 5,
+          "bytes": 3620138
+        },
+        "vertices": 700,
+        "returns": 340,
+        "backings": 2,
+        "nearest": 26.26
+      },
+      {
+        "key": "0/-48/409",
+        "base": {
+          "triangles": 5205,
+          "groups": 4,
+          "bytes": 514734
+        },
+        "result": {
+          "triangles": 5205,
+          "groups": 4,
+          "bytes": 514734
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-47/407",
+        "base": {
+          "triangles": 6232,
+          "groups": 4,
+          "bytes": 586426
+        },
+        "result": {
+          "triangles": 6232,
+          "groups": 4,
+          "bytes": 586426
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-47/408",
+        "base": {
+          "triangles": 13536,
+          "groups": 4,
+          "bytes": 1448524
+        },
+        "result": {
+          "triangles": 13536,
+          "groups": 4,
+          "bytes": 1448524
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-47/409",
+        "base": {
+          "triangles": 5997,
+          "groups": 4,
+          "bytes": 572038
+        },
+        "result": {
+          "triangles": 5997,
+          "groups": 4,
+          "bytes": 572038
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "ponta-delgada-portas",
+    "cell": "4/-47/41",
+    "h": 10.508756973492803,
+    "inside": false,
+    "cells": [
+      {
+        "key": "4/-48/40",
+        "base": {
+          "triangles": 4761,
+          "groups": 3,
+          "bytes": 579666
+        },
+        "result": {
+          "triangles": 4761,
+          "groups": 3,
+          "bytes": 579666
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-48/41",
+        "base": {
+          "triangles": 7505,
+          "groups": 4,
+          "bytes": 895128
+        },
+        "result": {
+          "triangles": 7505,
+          "groups": 4,
+          "bytes": 895128
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-48/42",
+        "base": {
+          "triangles": 4483,
+          "groups": 4,
+          "bytes": 557176
+        },
+        "result": {
+          "triangles": 4483,
+          "groups": 4,
+          "bytes": 557176
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-47/40",
+        "base": {
+          "triangles": 959,
+          "groups": 4,
+          "bytes": 108118
+        },
+        "result": {
+          "triangles": 959,
+          "groups": 4,
+          "bytes": 108118
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-47/41",
+        "base": {
+          "triangles": 9885,
+          "groups": 5,
+          "bytes": 924658
+        },
+        "result": {
+          "triangles": 10345,
+          "groups": 5,
+          "bytes": 998258
+        },
+        "vertices": 920,
+        "returns": 460,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-47/42",
+        "base": {
+          "triangles": 7562,
+          "groups": 3,
+          "bytes": 902090
+        },
+        "result": {
+          "triangles": 7562,
+          "groups": 3,
+          "bytes": 902090
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-46/40",
+        "base": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "result": {
+          "triangles": 0,
+          "groups": 0,
+          "bytes": 0
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "4/-46/41",
+        "base": {
+          "triangles": 3332,
+          "groups": 4,
+          "bytes": 364444
+        },
+        "result": {
+          "triangles": 3434,
+          "groups": 4,
+          "bytes": 381356
+        },
+        "vertices": 212,
+        "returns": 86,
+        "backings": 4,
+        "nearest": 147.11
+      },
+      {
+        "key": "4/-46/42",
+        "base": {
+          "triangles": 8282,
+          "groups": 3,
+          "bytes": 1040420
+        },
+        "result": {
+          "triangles": 8282,
+          "groups": 3,
+          "bytes": 1040420
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "tavira-ponte",
+    "cell": "0/83/-551",
+    "h": 3.105239864483848,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/82/-552",
+        "base": {
+          "triangles": 2168,
+          "groups": 4,
+          "bytes": 210742
+        },
+        "result": {
+          "triangles": 2168,
+          "groups": 4,
+          "bytes": 210742
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/82/-551",
+        "base": {
+          "triangles": 2250,
+          "groups": 3,
+          "bytes": 205838
+        },
+        "result": {
+          "triangles": 2250,
+          "groups": 3,
+          "bytes": 205838
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/82/-550",
+        "base": {
+          "triangles": 3452,
+          "groups": 3,
+          "bytes": 327704
+        },
+        "result": {
+          "triangles": 3452,
+          "groups": 3,
+          "bytes": 327704
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/83/-552",
+        "base": {
+          "triangles": 38409,
+          "groups": 4,
+          "bytes": 3965240
+        },
+        "result": {
+          "triangles": 39871,
+          "groups": 4,
+          "bytes": 4203896
+        },
+        "vertices": 2988,
+        "returns": 1182,
+        "backings": 60,
+        "nearest": null
+      },
+      {
+        "key": "0/83/-551",
+        "base": {
+          "triangles": 17816,
+          "groups": 4,
+          "bytes": 1742796
+        },
+        "result": {
+          "triangles": 19452,
+          "groups": 4,
+          "bytes": 2009884
+        },
+        "vertices": 3344,
+        "returns": 1292,
+        "backings": 74,
+        "nearest": null
+      },
+      {
+        "key": "0/83/-550",
+        "base": {
+          "triangles": 2933,
+          "groups": 4,
+          "bytes": 262522
+        },
+        "result": {
+          "triangles": 2933,
+          "groups": 4,
+          "bytes": 262522
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/84/-552",
+        "base": {
+          "triangles": 22968,
+          "groups": 4,
+          "bytes": 2404044
+        },
+        "result": {
+          "triangles": 23458,
+          "groups": 4,
+          "bytes": 2483628
+        },
+        "vertices": 996,
+        "returns": 398,
+        "backings": 20,
+        "nearest": null
+      },
+      {
+        "key": "0/84/-551",
+        "base": {
+          "triangles": 8892,
+          "groups": 4,
+          "bytes": 825844
+        },
+        "result": {
+          "triangles": 10544,
+          "groups": 4,
+          "bytes": 1095788
+        },
+        "vertices": 3380,
+        "returns": 1288,
+        "backings": 80,
+        "nearest": 112.71
+      },
+      {
+        "key": "0/84/-550",
+        "base": {
+          "triangles": 12904,
+          "groups": 4,
+          "bytes": 1171902
+        },
+        "result": {
+          "triangles": 12904,
+          "groups": 4,
+          "bytes": 1171902
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "amadora-suburb",
+    "cell": "0/-187/-198",
+    "h": 129.79647681866757,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-188/-199",
+        "base": {
+          "triangles": 2990,
+          "groups": 4,
+          "bytes": 264272
+        },
+        "result": {
+          "triangles": 2990,
+          "groups": 4,
+          "bytes": 264272
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-188/-198",
+        "base": {
+          "triangles": 4240,
+          "groups": 3,
+          "bytes": 354312
+        },
+        "result": {
+          "triangles": 4240,
+          "groups": 3,
+          "bytes": 354312
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-188/-197",
+        "base": {
+          "triangles": 15301,
+          "groups": 4,
+          "bytes": 1363192
+        },
+        "result": {
+          "triangles": 15301,
+          "groups": 4,
+          "bytes": 1363192
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-187/-199",
+        "base": {
+          "triangles": 8499,
+          "groups": 4,
+          "bytes": 734710
+        },
+        "result": {
+          "triangles": 8499,
+          "groups": 4,
+          "bytes": 734710
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-187/-198",
+        "base": {
+          "triangles": 7454,
+          "groups": 4,
+          "bytes": 652968
+        },
+        "result": {
+          "triangles": 8096,
+          "groups": 4,
+          "bytes": 757760
+        },
+        "vertices": 1312,
+        "returns": 496,
+        "backings": 34,
+        "nearest": 34.73
+      },
+      {
+        "key": "0/-187/-197",
+        "base": {
+          "triangles": 8662,
+          "groups": 4,
+          "bytes": 756236
+        },
+        "result": {
+          "triangles": 8662,
+          "groups": 4,
+          "bytes": 756236
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-186/-199",
+        "base": {
+          "triangles": 5752,
+          "groups": 4,
+          "bytes": 478580
+        },
+        "result": {
+          "triangles": 5752,
+          "groups": 4,
+          "bytes": 478580
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-186/-198",
+        "base": {
+          "triangles": 4863,
+          "groups": 4,
+          "bytes": 439278
+        },
+        "result": {
+          "triangles": 4863,
+          "groups": 4,
+          "bytes": 439278
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-186/-197",
+        "base": {
+          "triangles": 9219,
+          "groups": 4,
+          "bytes": 826460
+        },
+        "result": {
+          "triangles": 9219,
+          "groups": 4,
+          "bytes": 826460
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "lisboa-campo-ourique-air",
+    "cell": "0/-176/-206",
+    "h": 130,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-177/-207",
+        "base": {
+          "triangles": 7503,
+          "groups": 4,
+          "bytes": 689426
+        },
+        "result": {
+          "triangles": 7503,
+          "groups": 4,
+          "bytes": 689426
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-177/-206",
+        "base": {
+          "triangles": 13069,
+          "groups": 4,
+          "bytes": 1163298
+        },
+        "result": {
+          "triangles": 13069,
+          "groups": 4,
+          "bytes": 1163298
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-177/-205",
+        "base": {
+          "triangles": 10090,
+          "groups": 4,
+          "bytes": 914156
+        },
+        "result": {
+          "triangles": 10090,
+          "groups": 4,
+          "bytes": 914156
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-176/-207",
+        "base": {
+          "triangles": 13065,
+          "groups": 4,
+          "bytes": 1152594
+        },
+        "result": {
+          "triangles": 13065,
+          "groups": 4,
+          "bytes": 1152594
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-176/-206",
+        "base": {
+          "triangles": 29148,
+          "groups": 4,
+          "bytes": 2531400
+        },
+        "result": {
+          "triangles": 29574,
+          "groups": 4,
+          "bytes": 2600744
+        },
+        "vertices": 868,
+        "returns": 320,
+        "backings": 24,
+        "nearest": 36.32
+      },
+      {
+        "key": "0/-176/-205",
+        "base": {
+          "triangles": 25009,
+          "groups": 4,
+          "bytes": 2212180
+        },
+        "result": {
+          "triangles": 25137,
+          "groups": 4,
+          "bytes": 2233252
+        },
+        "vertices": 264,
+        "returns": 100,
+        "backings": 6,
+        "nearest": 146.16
+      },
+      {
+        "key": "0/-175/-207",
+        "base": {
+          "triangles": 24561,
+          "groups": 4,
+          "bytes": 2169800
+        },
+        "result": {
+          "triangles": 24561,
+          "groups": 4,
+          "bytes": 2169800
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-175/-206",
+        "base": {
+          "triangles": 18349,
+          "groups": 4,
+          "bytes": 1592638
+        },
+        "result": {
+          "triangles": 18535,
+          "groups": 4,
+          "bytes": 1622990
+        },
+        "vertices": 380,
+        "returns": 140,
+        "backings": 10,
+        "nearest": null
+      },
+      {
+        "key": "0/-175/-205",
+        "base": {
+          "triangles": 22334,
+          "groups": 4,
+          "bytes": 1996348
+        },
+        "result": {
+          "triangles": 22334,
+          "groups": 4,
+          "bytes": 1996348
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  },
+  {
+    "name": "porto-bonfim-air",
+    "cell": "0/-76/320",
+    "h": 160,
+    "inside": false,
+    "cells": [
+      {
+        "key": "0/-77/319",
+        "base": {
+          "triangles": 8462,
+          "groups": 4,
+          "bytes": 867832
+        },
+        "result": {
+          "triangles": 8462,
+          "groups": 4,
+          "bytes": 867832
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-77/320",
+        "base": {
+          "triangles": 47661,
+          "groups": 4,
+          "bytes": 4864886
+        },
+        "result": {
+          "triangles": 49453,
+          "groups": 4,
+          "bytes": 5157822
+        },
+        "vertices": 3668,
+        "returns": 1376,
+        "backings": 92,
+        "nearest": 83.19
+      },
+      {
+        "key": "0/-77/321",
+        "base": {
+          "triangles": 24376,
+          "groups": 4,
+          "bytes": 2407298
+        },
+        "result": {
+          "triangles": 24376,
+          "groups": 4,
+          "bytes": 2407298
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-76/319",
+        "base": {
+          "triangles": 3569,
+          "groups": 4,
+          "bytes": 339632
+        },
+        "result": {
+          "triangles": 3569,
+          "groups": 4,
+          "bytes": 339632
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-76/320",
+        "base": {
+          "triangles": 12106,
+          "groups": 4,
+          "bytes": 1190472
+        },
+        "result": {
+          "triangles": 13514,
+          "groups": 4,
+          "bytes": 1420488
+        },
+        "vertices": 2880,
+        "returns": 1086,
+        "backings": 74,
+        "nearest": 69.92
+      },
+      {
+        "key": "0/-76/321",
+        "base": {
+          "triangles": 19306,
+          "groups": 4,
+          "bytes": 1955864
+        },
+        "result": {
+          "triangles": 19306,
+          "groups": 4,
+          "bytes": 1955864
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-75/319",
+        "base": {
+          "triangles": 415,
+          "groups": 4,
+          "bytes": 34988
+        },
+        "result": {
+          "triangles": 415,
+          "groups": 4,
+          "bytes": 34988
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-75/320",
+        "base": {
+          "triangles": 20248,
+          "groups": 4,
+          "bytes": 2126910
+        },
+        "result": {
+          "triangles": 20248,
+          "groups": 4,
+          "bytes": 2126910
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      },
+      {
+        "key": "0/-75/321",
+        "base": {
+          "triangles": 19087,
+          "groups": 4,
+          "bytes": 1791536
+        },
+        "result": {
+          "triangles": 19087,
+          "groups": 4,
+          "bytes": 1791536
+        },
+        "vertices": 0,
+        "returns": 0,
+        "backings": 0,
+        "nearest": null
+      }
+    ]
+  }
+]

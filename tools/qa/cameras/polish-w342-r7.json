@@ -1,0 +1,80 @@
+[
+  {
+    "name": "farol-de-santa-marta",
+    "lat": 38.690200511896094,
+    "lon": -9.420719918183707,
+    "h": 17.575572247518927,
+    "yaw": 0.8426360082042225,
+    "pitch": -0.1460122577112754,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "oceanario-de-lisboa",
+    "lat": 38.762862577436934,
+    "lon": -9.092191027852467,
+    "h": 33.73185901349706,
+    "yaw": 1.1055953747598155,
+    "pitch": -0.15460348037175914,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "igreja-de-sao-domingos",
+    "lat": 38.714633660665356,
+    "lon": -9.13906335114472,
+    "h": 34.39219438526184,
+    "yaw": -1.357728519221999,
+    "pitch": 0,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "fortaleza-de-santiago",
+    "lat": 38.442147269623675,
+    "lon": -9.100782652685695,
+    "h": 22.243893163177834,
+    "yaw": 0.33444088447566594,
+    "pitch": -0.18422614293346104,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-do-oriente",
+    "lat": 38.70206744124919,
+    "lon": -9.170622252610587,
+    "h": 18.509999999999998,
+    "yaw": -0.09681925438844652,
+    "pitch": -0.049368932649468115,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "igreja-de-sao-nicolau-lisboa",
+    "lat": 38.71117834848185,
+    "lon": -9.136973202044791,
+    "h": 33.52,
+    "yaw": -1.8575905082129667,
+    "pitch": -0.09963772629732356,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  }
+]

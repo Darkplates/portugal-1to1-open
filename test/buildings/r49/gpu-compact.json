@@ -1,0 +1,77 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0899,
+      "p95": 0.1119
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0902,
+      "p95": 0.1108
+    },
+    "deltaP95": -0.0011
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0865,
+      "p95": 0.1052
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0868,
+      "p95": 0.1091
+    },
+    "deltaP95": 0.0039
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1188,
+      "p95": 0.135
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1192,
+      "p95": 0.1371
+    },
+    "deltaP95": 0.0021
+  },
+  "setubal-bela-vista-estate-150m": {
+    "baseline": {
+      "draws": 30,
+      "frames": 120,
+      "p50": 0.0542,
+      "p95": 0.0748
+    },
+    "candidate": {
+      "draws": 30,
+      "frames": 120,
+      "p50": 0.0559,
+      "p95": 0.0712
+    },
+    "deltaP95": -0.0036
+  },
+  "setubal-bela-vista-estate-street": {
+    "baseline": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0409,
+      "p95": 0.0514
+    },
+    "candidate": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 0.0463,
+      "p95": 0.0556
+    },
+    "deltaP95": 0.0042
+  }
+}

@@ -1,0 +1,6 @@
+[{"name":"douro-milkyway","lat":41.1600,"lon":-7.5400,"eye":5,"yaw":0.0,"pitch":0.6,"time":0.5,"date":"2026-08-12","weather":"clear_nortada"},
+{"name":"douro-south-sagittarius","lat":41.1600,"lon":-7.5400,"eye":5,"yaw":3.14,"pitch":0.35,"time":22.5,"date":"2026-08-12","weather":"clear_nortada"},
+{"name":"alqueva-winter-orion","lat":38.3000,"lon":-7.4800,"eye":3,"yaw":3.0,"pitch":0.4,"time":22,"date":"2026-01-18","weather":"clear_nortada"},
+{"name":"lisboa-night-city","lat":38.7139,"lon":-9.1394,"eye":1.7,"yaw":0,"pitch":0.3,"time":23,"date":"2026-08-12","weather":"clear_nortada"},
+{"name":"lisboa-dusk-air","lat":38.7050,"lon":-9.1400,"eye":250,"yaw":1.9,"pitch":-0.05,"time":20.4,"date":"2026-06-21"},
+{"name":"baixa-noon","lat":38.7108,"lon":-9.1372,"eye":30,"yaw":0,"pitch":-0.1,"time":12,"date":"2026-06-21"}]

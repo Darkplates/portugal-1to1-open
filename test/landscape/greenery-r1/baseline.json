@@ -1,0 +1,86 @@
+{
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 3079 ms",
+    "afterScrub OK 3025 ms",
+    "before OK 3010 ms",
+    "beforeScrub OK 2172 ms",
+    "ground OK 7383 ms",
+    "alentejo-montado: GPU ms p50/p95 before 0.642/0.834, after 0.641/0.893, paired delta p50/p95 -0.002/0.262",
+    "alentejo-wheat-air: GPU ms p50/p95 before 0.668/0.730, after 0.679/0.773, paired delta p50/p95 0.010/0.108",
+    "algarve-roadside: GPU ms p50/p95 before 0.845/1.045, after 0.828/0.931, paired delta p50/p95 0.001/0.085",
+    "azores-pasture: GPU ms p50/p95 before 0.304/0.330, after 0.307/0.399, paired delta p50/p95 0.003/0.089",
+    "coimbra-botanico: GPU ms p50/p95 before 0.931/1.184, after 0.917/1.207, paired delta p50/p95 0.002/0.218",
+    "douro-vineyards-air: GPU ms p50/p95 before 0.795/0.894, after 0.801/1.064, paired delta p50/p95 0.009/0.244",
+    "geres-meadow: GPU ms p50/p95 before 0.526/0.598, after 0.521/0.683, paired delta p50/p95 0.000/0.162",
+    "janeiro-de-baixo-ground: GPU ms p50/p95 before 0.762/1.023, after 0.763/0.839, paired delta p50/p95 -0.001/0.085",
+    "lisboa-estrela-garden: GPU ms p50/p95 before 1.297/1.610, after 1.291/1.838, paired delta p50/p95 -0.013/0.347",
+    "lisboa-parque-eduardo-vii: GPU ms p50/p95 before 0.996/2.363, after 1.020/1.523, paired delta p50/p95 0.015/0.439",
+    "madeira-levada: GPU ms p50/p95 before 0.456/0.462, after 0.459/0.469, paired delta p50/p95 0.004/0.013",
+    "minho-fields: GPU ms p50/p95 before 0.607/0.731, after 0.589/1.028, paired delta p50/p95 -0.030/0.384",
+    "porto-serralves: GPU ms p50/p95 before 0.906/1.676, after 0.858/2.289, paired delta p50/p95 0.001/1.439",
+    "sintra-pena-woods: GPU ms p50/p95 before 1.670/2.170, after 1.533/2.130, paired delta p50/p95 -0.052/0.535"
+  ],
+  "cameras": [
+    {
+      "name": "lisboa-parque-eduardo-vii",
+      "changed": 0
+    },
+    {
+      "name": "lisboa-estrela-garden",
+      "changed": 0
+    },
+    {
+      "name": "porto-serralves",
+      "changed": 0
+    },
+    {
+      "name": "coimbra-botanico",
+      "changed": 0
+    },
+    {
+      "name": "sintra-pena-woods",
+      "changed": 0
+    },
+    {
+      "name": "geres-meadow",
+      "changed": 0
+    },
+    {
+      "name": "minho-fields",
+      "changed": 0
+    },
+    {
+      "name": "alentejo-montado",
+      "changed": 0
+    },
+    {
+      "name": "alentejo-wheat-air",
+      "changed": 0
+    },
+    {
+      "name": "algarve-roadside",
+      "changed": 0
+    },
+    {
+      "name": "azores-pasture",
+      "changed": 0
+    },
+    {
+      "name": "madeira-levada",
+      "changed": 0
+    },
+    {
+      "name": "douro-vineyards-air",
+      "changed": 0
+    },
+    {
+      "name": "janeiro-de-baixo-ground",
+      "changed": 0
+    }
+  ]
+}

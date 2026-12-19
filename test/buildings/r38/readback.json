@@ -1,0 +1,389 @@
+{
+  "lisboa-rua-augusta-0": {
+    "facadePixels": 2029388,
+    "meanDelta": -0.009282679014559357,
+    "meanAbsoluteDelta": 0.02615130403845592,
+    "p95Delta": 0,
+    "changed": 39609,
+    "moreThan20": 191,
+    "framePercent": 0.005181206597222222
+  },
+  "lisboa-rua-augusta-20": {
+    "facadePixels": 2110651,
+    "meanDelta": -0.007354093689576036,
+    "meanAbsoluteDelta": 0.023041396990784516,
+    "p95Delta": 0,
+    "changed": 35401,
+    "moreThan20": 207,
+    "framePercent": 0.005615234375
+  },
+  "lisboa-rua-augusta-27": {
+    "facadePixels": 1522200,
+    "meanDelta": -0.00771300525555279,
+    "meanAbsoluteDelta": 0.023249870319269932,
+    "p95Delta": 0,
+    "changed": 23513,
+    "moreThan20": 195,
+    "framePercent": 0.005289713541666667
+  },
+  "lisboa-rua-augusta-28": {
+    "facadePixels": 1479172,
+    "meanDelta": -0.005785124786029464,
+    "meanAbsoluteDelta": 0.01496637321420191,
+    "p95Delta": 0,
+    "changed": 13695,
+    "moreThan20": 107,
+    "framePercent": 0.002902560763888889
+  },
+  "lisboa-rua-augusta-29": {
+    "facadePixels": 1896113,
+    "meanDelta": -0.007083756822512204,
+    "meanAbsoluteDelta": 0.016180792494956173,
+    "p95Delta": 0,
+    "changed": 21278,
+    "moreThan20": 162,
+    "framePercent": 0.00439453125
+  },
+  "lisboa-rua-augusta-39": {
+    "facadePixels": 2122839,
+    "meanDelta": -0.009371461330790408,
+    "meanAbsoluteDelta": 0.027755804561713233,
+    "p95Delta": 0,
+    "changed": 55271,
+    "moreThan20": 103,
+    "framePercent": 0.0027940538194444445
+  },
+  "lisboa-rua-augusta-40": {
+    "facadePixels": 2141470,
+    "meanDelta": -0.008937814491912197,
+    "meanAbsoluteDelta": 0.02783246704365941,
+    "p95Delta": 0,
+    "changed": 54537,
+    "moreThan20": 111,
+    "framePercent": 0.0030110677083333335
+  },
+  "lisboa-rua-augusta-41": {
+    "facadePixels": 2155033,
+    "meanDelta": -0.00886705855548185,
+    "meanAbsoluteDelta": 0.028302344790074017,
+    "p95Delta": 0,
+    "changed": 55260,
+    "moreThan20": 100,
+    "framePercent": 0.002712673611111111
+  },
+  "lisboa-rua-augusta-75": {
+    "facadePixels": 2232106,
+    "meanDelta": 0.005898358411294095,
+    "meanAbsoluteDelta": 0.0337622786731596,
+    "p95Delta": 0,
+    "changed": 49857,
+    "moreThan20": 98,
+    "framePercent": 0.002658420138888889
+  },
+  "lisboa-rua-augusta-76": {
+    "facadePixels": 2234366,
+    "meanDelta": 0.005961287900012659,
+    "meanAbsoluteDelta": 0.0340286550189327,
+    "p95Delta": 0,
+    "changed": 51355,
+    "moreThan20": 132,
+    "framePercent": 0.0035807291666666665
+  },
+  "lisboa-rua-augusta-77": {
+    "facadePixels": 2236176,
+    "meanDelta": 0.006108176637258961,
+    "meanAbsoluteDelta": 0.03391820232398115,
+    "p95Delta": 0,
+    "changed": 52446,
+    "moreThan20": 137,
+    "framePercent": 0.003716362847222222
+  },
+  "lisboa-rua-augusta-107": {
+    "facadePixels": 976203,
+    "meanDelta": -0.013045873860251623,
+    "meanAbsoluteDelta": 0.02845573553861034,
+    "p95Delta": 0,
+    "changed": 19172,
+    "moreThan20": 102,
+    "framePercent": 0.0027669270833333335
+  },
+  "lisboa-rua-augusta-108": {
+    "facadePixels": 1062746,
+    "meanDelta": -0.007147853014738539,
+    "meanAbsoluteDelta": 0.0352034019417534,
+    "p95Delta": 0,
+    "changed": 24325,
+    "moreThan20": 100,
+    "framePercent": 0.002712673611111111
+  },
+  "lisboa-rua-augusta-109": {
+    "facadePixels": 1021175,
+    "meanDelta": -0.009865915636399747,
+    "meanAbsoluteDelta": 0.04251396283691075,
+    "p95Delta": 0,
+    "changed": 29995,
+    "moreThan20": 92,
+    "framePercent": 0.002495659722222222
+  },
+  "lisboa-rua-augusta-149": {
+    "facadePixels": 236207,
+    "meanDelta": -0.021045175629849543,
+    "meanAbsoluteDelta": 0.13958454660530753,
+    "p95Delta": 1,
+    "changed": 20954,
+    "moreThan20": 18,
+    "framePercent": 0.00048828125
+  },
+  "lisboa-rua-augusta-150": {
+    "facadePixels": 219020,
+    "meanDelta": -0.022442431741393088,
+    "meanAbsoluteDelta": 0.1493536508081436,
+    "p95Delta": 1,
+    "changed": 20717,
+    "moreThan20": 19,
+    "framePercent": 0.0005154079861111111
+  },
+  "lisboa-rua-augusta-151": {
+    "facadePixels": 203401,
+    "meanDelta": -0.023284992699149794,
+    "meanAbsoluteDelta": 0.15523105786107114,
+    "p95Delta": 1,
+    "changed": 20067,
+    "moreThan20": 24,
+    "framePercent": 0.0006510416666666666
+  },
+  "lisboa-rua-augusta-200": {
+    "facadePixels": 1572689,
+    "meanDelta": -0.001902332374677914,
+    "meanAbsoluteDelta": 0.00895791882565478,
+    "p95Delta": 0,
+    "changed": 7596,
+    "moreThan20": 36,
+    "framePercent": 0.0009765625
+  },
+  "lisboa-rua-augusta-250": {
+    "facadePixels": 1208572,
+    "meanDelta": -0.012145952413261985,
+    "meanAbsoluteDelta": 0.028774559066399606,
+    "p95Delta": 0,
+    "changed": 24011,
+    "moreThan20": 34,
+    "framePercent": 0.0009223090277777778
+  },
+  "lisboa-rua-augusta-300": {
+    "facadePixels": 1933068,
+    "meanDelta": -0.0040996257762283455,
+    "meanAbsoluteDelta": 0.012364764302132616,
+    "p95Delta": 0,
+    "changed": 16848,
+    "moreThan20": 75,
+    "framePercent": 0.0020345052083333335
+  },
+  "porto-santa-catarina-0": {
+    "facadePixels": 2120102,
+    "meanDelta": 0.0015797772937341456,
+    "meanAbsoluteDelta": 0.02141460259930631,
+    "p95Delta": 0,
+    "changed": 38684,
+    "moreThan20": 8,
+    "framePercent": 0.00021701388888888888
+  },
+  "porto-santa-catarina-20": {
+    "facadePixels": 1882510,
+    "meanDelta": 0.005149952882056383,
+    "meanAbsoluteDelta": 0.025482158076182312,
+    "p95Delta": 0,
+    "changed": 38111,
+    "moreThan20": 3,
+    "framePercent": 0.00008138020833333333
+  },
+  "porto-santa-catarina-27": {
+    "facadePixels": 1990923,
+    "meanDelta": 0.006286294246437441,
+    "meanAbsoluteDelta": 0.02432730678182638,
+    "p95Delta": 0,
+    "changed": 36424,
+    "moreThan20": 3,
+    "framePercent": 0.00008138020833333333
+  },
+  "porto-santa-catarina-28": {
+    "facadePixels": 2009159,
+    "meanDelta": 0.00606920029723881,
+    "meanAbsoluteDelta": 0.0242270185684627,
+    "p95Delta": 0,
+    "changed": 36608,
+    "moreThan20": 3,
+    "framePercent": 0.00008138020833333333
+  },
+  "porto-santa-catarina-29": {
+    "facadePixels": 2021299,
+    "meanDelta": 0.006448239671617224,
+    "meanAbsoluteDelta": 0.02415129439038673,
+    "p95Delta": 0,
+    "changed": 36861,
+    "moreThan20": 2,
+    "framePercent": 0.00005425347222222222
+  },
+  "porto-santa-catarina-39": {
+    "facadePixels": 1919608,
+    "meanDelta": 0.011881987676649976,
+    "meanAbsoluteDelta": 0.027351269946777893,
+    "p95Delta": 0,
+    "changed": 40458,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-40": {
+    "facadePixels": 1893211,
+    "meanDelta": 0.012543169144907386,
+    "meanAbsoluteDelta": 0.02799028877393712,
+    "p95Delta": 0,
+    "changed": 40461,
+    "moreThan20": 2,
+    "framePercent": 0.00005425347222222222
+  },
+  "porto-santa-catarina-41": {
+    "facadePixels": 1865103,
+    "meanDelta": 0.01348281440756868,
+    "meanAbsoluteDelta": 0.028581754680569497,
+    "p95Delta": 0,
+    "changed": 40297,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-75": {
+    "facadePixels": 1875152,
+    "meanDelta": 0.013133089584203355,
+    "meanAbsoluteDelta": 0.01865186672866986,
+    "p95Delta": 0,
+    "changed": 24175,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-76": {
+    "facadePixels": 1892059,
+    "meanDelta": 0.012673086410095057,
+    "meanAbsoluteDelta": 0.018414404836211595,
+    "p95Delta": 0,
+    "changed": 24535,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-77": {
+    "facadePixels": 1883806,
+    "meanDelta": 0.013070385167048976,
+    "meanAbsoluteDelta": 0.018386422805744002,
+    "p95Delta": 0,
+    "changed": 24629,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-107": {
+    "facadePixels": 1916380,
+    "meanDelta": 0.014893175779334085,
+    "meanAbsoluteDelta": 0.020058828311711793,
+    "p95Delta": 0,
+    "changed": 31826,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-108": {
+    "facadePixels": 1898944,
+    "meanDelta": 0.014771647189174798,
+    "meanAbsoluteDelta": 0.020295381854334906,
+    "p95Delta": 0,
+    "changed": 31307,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-109": {
+    "facadePixels": 1860011,
+    "meanDelta": 0.015383625580708812,
+    "meanAbsoluteDelta": 0.021296816416676138,
+    "p95Delta": 0,
+    "changed": 31822,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-149": {
+    "facadePixels": 2323087,
+    "meanDelta": 0.005417697486146577,
+    "meanAbsoluteDelta": 0.02019292458698103,
+    "p95Delta": 0,
+    "changed": 26658,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-150": {
+    "facadePixels": 2350145,
+    "meanDelta": 0.0052171083911841925,
+    "meanAbsoluteDelta": 0.019741543947287058,
+    "p95Delta": 0,
+    "changed": 26574,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-151": {
+    "facadePixels": 2357264,
+    "meanDelta": 0.004981889851963797,
+    "meanAbsoluteDelta": 0.019272646084612072,
+    "p95Delta": 0,
+    "changed": 26330,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-200": {
+    "facadePixels": 2143700,
+    "meanDelta": 0.003298541773569031,
+    "meanAbsoluteDelta": 0.01628327191304607,
+    "p95Delta": 0,
+    "changed": 27684,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-250": {
+    "facadePixels": 1411646,
+    "meanDelta": 0.014495315681127207,
+    "meanAbsoluteDelta": 0.03912178152312707,
+    "p95Delta": 0,
+    "changed": 36625,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "porto-santa-catarina-300": {
+    "facadePixels": 2504531,
+    "meanDelta": 0.012755936979815906,
+    "meanAbsoluteDelta": 0.01880238879055476,
+    "p95Delta": 0,
+    "changed": 37791,
+    "moreThan20": 0,
+    "framePercent": 0
+  },
+  "amadora-suburb-150": {
+    "facadePixels": 1095838,
+    "meanDelta": 0.009565133167494978,
+    "meanAbsoluteDelta": 1.1696626399151118,
+    "p95Delta": 6,
+    "changed": 336282,
+    "moreThan20": 16821,
+    "framePercent": 0.456298828125
+  },
+  "amadora-suburb-200": {
+    "facadePixels": 1093305,
+    "meanDelta": -0.02403540841752676,
+    "meanAbsoluteDelta": 1.2893940935043022,
+    "p95Delta": 7,
+    "changed": 372384,
+    "moreThan20": 16749,
+    "framePercent": 0.454345703125
+  },
+  "amadora-suburb-300": {
+    "facadePixels": 829974,
+    "meanDelta": -0.022358473156990792,
+    "meanAbsoluteDelta": 1.2534087653339503,
+    "p95Delta": 7,
+    "changed": 197790,
+    "moreThan20": 14326,
+    "framePercent": 0.3886176215277778
+  }
+}

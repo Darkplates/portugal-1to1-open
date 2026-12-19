@@ -1,0 +1,62 @@
+{
+  "castelo-de-almourol": {
+    "before": {
+      "triangles": 4230,
+      "draws": 5
+    },
+    "after": [
+      {
+        "triangles": 6270,
+        "draws": 15
+      },
+      {
+        "triangles": 5958,
+        "draws": 15
+      },
+      {
+        "triangles": 4938,
+        "draws": 11
+      }
+    ]
+  },
+  "palace-hotel-do-bucaco": {
+    "before": {
+      "triangles": 19172,
+      "draws": 13
+    },
+    "after": [
+      {
+        "triangles": 17400,
+        "draws": 25
+      },
+      {
+        "triangles": 10188,
+        "draws": 23
+      },
+      {
+        "triangles": 6860,
+        "draws": 18
+      }
+    ]
+  },
+  "aldeia-do-piodao": {
+    "before": {
+      "triangles": 2951,
+      "draws": 10
+    },
+    "after": [
+      {
+        "triangles": 7752,
+        "draws": 21
+      },
+      {
+        "triangles": 3108,
+        "draws": 19
+      },
+      {
+        "triangles": 2052,
+        "draws": 15
+      }
+    ]
+  }
+}

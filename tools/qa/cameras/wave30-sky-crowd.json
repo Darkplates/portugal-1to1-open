@@ -1,0 +1,10 @@
+[{"name":"nazare-storm-sky","lat":39.6050,"lon":-9.0790,"eye":40,"yaw":1.57,"pitch":0.05,"time":16,"date":"2026-11-20","weather":"storm"},
+{"name":"porto-front-sky","lat":41.1400,"lon":-8.6110,"eye":60,"yaw":1.8,"pitch":0.1,"time":14,"date":"2026-02-10","weather":"atlantic_front"},
+{"name":"lisboa-dusk-air","lat":38.7050,"lon":-9.1400,"eye":250,"yaw":1.9,"pitch":-0.05,"time":20.4,"date":"2026-06-21"},
+{"name":"alentejo-heat-sky","lat":38.5700,"lon":-7.9100,"eye":2,"yaw":0.0,"pitch":0.15,"time":15,"date":"2026-08-05","weather":"alentejo_heat"},
+{"name":"algarve-levante","lat":37.0890,"lon":-8.2500,"eye":20,"yaw":-1.57,"pitch":0.0,"time":11,"date":"2026-08-10","weather":"levante"},
+{"name":"rossio-crowd-close","lat":38.7140,"lon":-9.1395,"eye":1.7,"yaw":0.0,"pitch":-0.05,"time":17,"date":"2026-05-15"},
+{"name":"praia-rocha-crowd","lat":37.1180,"lon":-8.5370,"eye":1.7,"yaw":3.14,"pitch":-0.08,"time":15,"date":"2026-08-10"},
+{"name":"porto-santa-catarina-crowd","lat":41.1490,"lon":-8.6060,"eye":1.7,"yaw":0.0,"pitch":-0.03,"time":11,"date":"2026-12-20"},
+{"name":"sintra-sunrise","lat":38.7880,"lon":-9.3900,"eye":120,"yaw":-1.2,"pitch":0.0,"time":7.6,"date":"2026-03-20","weather":"fog_sintra"},
+{"name":"douro-milkyway","lat":41.1600,"lon":-7.5400,"eye":5,"yaw":0.0,"pitch":0.6,"time":0.5,"date":"2026-08-12"}]

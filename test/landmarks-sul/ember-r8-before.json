@@ -1,0 +1,202 @@
+[
+  {
+    "id": "museu-da-tapecaria-de-portalegre",
+    "area": 511.88,
+    "density": 4.421,
+    "budget": [
+      {
+        "triangles": 2263,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 430
+      },
+      {
+        "triangles": 1003,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 290
+      },
+      {
+        "triangles": 38,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 28
+      }
+    ]
+  },
+  {
+    "id": "praca-de-touros-de-beja",
+    "area": 1697.63,
+    "density": 4.556,
+    "budget": [
+      {
+        "triangles": 7734,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 2632
+      },
+      {
+        "triangles": 5196,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 2026
+      },
+      {
+        "triangles": 684,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 530
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz-de-portimao",
+    "area": 905.63,
+    "density": 5.18,
+    "budget": [
+      {
+        "triangles": 4691,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 921
+      },
+      {
+        "triangles": 3069,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 593
+      },
+      {
+        "triangles": 1232,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 112
+      }
+    ]
+  },
+  {
+    "id": "sao-sebastiao-de-lagos",
+    "area": 729,
+    "density": 5.224,
+    "budget": [
+      {
+        "triangles": 3808,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1196
+      },
+      {
+        "triangles": 2192,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 846
+      },
+      {
+        "triangles": 346,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 184
+      }
+    ]
+  },
+  {
+    "id": "mae-soberana-loule",
+    "area": 789.75,
+    "density": 5.338,
+    "budget": [
+      {
+        "triangles": 4216,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 2568
+      },
+      {
+        "triangles": 2792,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 1864
+      },
+      {
+        "triangles": 1176,
+        "draws": 4,
+        "materials": 2,
+        "untextured": 1176
+      }
+    ]
+  },
+  {
+    "id": "matriz-de-olhao",
+    "area": 834.75,
+    "density": 5.59,
+    "budget": [
+      {
+        "triangles": 4666,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 1296
+      },
+      {
+        "triangles": 2630,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 938
+      },
+      {
+        "triangles": 402,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 172
+      }
+    ]
+  },
+  {
+    "id": "matriz-de-santa-barbara-de-nexe",
+    "area": 642.94,
+    "density": 5.801,
+    "budget": [
+      {
+        "triangles": 3730,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 1604
+      },
+      {
+        "triangles": 2436,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 1064
+      },
+      {
+        "triangles": 468,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 184
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-sao-mamede-evora",
+    "area": 542.81,
+    "density": 6.389,
+    "budget": [
+      {
+        "triangles": 3468,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 896
+      },
+      {
+        "triangles": 1968,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 696
+      },
+      {
+        "triangles": 1132,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 268
+      }
+    ]
+  }
+]

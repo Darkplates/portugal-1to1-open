@@ -1,0 +1,11 @@
+[
+  {"name":"rocha-air","lat":37.09584517,"lon":-8.38493884,"h":78,"yaw":1.3992,"pitch":-0.4218,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":78,"clear":0,"clearMargin":78},
+  {"name":"rocha-porch-eye","lat":37.09613684,"lon":-8.3864731,"h":27.18,"yaw":-3.0437,"pitch":0.0271,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"rocha-beach-eye","lat":37.09710969,"lon":-8.38587698,"h":5.02,"yaw":2.7648,"pitch":0.1637,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":1.7,"clear":0,"clearMargin":1.7},
+  {"name":"loios-cadaval-air","lat":38.57262378,"lon":-7.90787203,"h":380.47,"yaw":-0.8472,"pitch":-0.6404,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":72,"clear":0,"clearMargin":72},
+  {"name":"loios-cadaval-eye","lat":38.57270273,"lon":-7.90720756,"h":311.3,"yaw":-0.7279,"pitch":0.2079,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":1.7,"clear":0,"clearMargin":1.7},
+  {"name":"flor-da-rosa-air","lat":39.30591115,"lon":-7.64822167,"h":360.51,"yaw":-0.0204,"pitch":-0.5234,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":63,"clear":0,"clearMargin":63},
+  {"name":"flor-da-rosa-eye","lat":39.30637226,"lon":-7.64815194,"h":299.05,"yaw":-0.1057,"pitch":0.2606,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":1.7,"clear":0,"clearMargin":1.7},
+  {"name":"vila-formosa-air","lat":39.21502845,"lon":-7.78565814,"h":204.08,"yaw":-0.4794,"pitch":-0.4817,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":64,"clear":0,"clearMargin":64},
+  {"name":"vila-formosa-eye","lat":39.21541969,"lon":-7.78508885,"h":137.7,"yaw":-0.1423,"pitch":0.0028,"time":15,"mode":"fly","wait":25,"date":"2026-06-21","weather":"clear_nortada","eye":1.7,"clear":0,"clearMargin":1.7}
+]

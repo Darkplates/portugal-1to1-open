@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "ponte-do-freixo",
+    "area": 25380,
+    "density": 0.139,
+    "materials": 2,
+    "flat": 2880,
+    "triangles": 3520,
+    "draws": 3
+  },
+  {
+    "id": "ponte-sao-joao",
+    "area": 13220,
+    "density": 0.382,
+    "materials": 2,
+    "flat": 4656,
+    "triangles": 5048,
+    "draws": 3
+  },
+  {
+    "id": "estadio-do-dragao",
+    "area": 60470,
+    "density": 0.288,
+    "materials": 4,
+    "flat": 12488,
+    "triangles": 17432,
+    "draws": 7
+  },
+  {
+    "id": "barragem-da-valeira",
+    "area": 13192,
+    "density": 0.228,
+    "materials": 4,
+    "flat": 1194,
+    "triangles": 3014,
+    "draws": 6
+  },
+  {
+    "id": "terminal-de-cruzeiros-de-leixoes",
+    "area": 4505,
+    "density": 0.819,
+    "materials": 3,
+    "flat": 2952,
+    "triangles": 3688,
+    "draws": 3
+  },
+  {
+    "id": "barragem-do-alto-rabagao",
+    "area": 103587,
+    "density": 0.082,
+    "materials": 3,
+    "flat": 430,
+    "triangles": 8512,
+    "draws": 6
+  },
+  {
+    "id": "barragem-do-carrapatelo",
+    "area": 14754,
+    "density": 0.229,
+    "materials": 4,
+    "flat": 1282,
+    "triangles": 3376,
+    "draws": 6
+  },
+  {
+    "id": "barragem-da-regua",
+    "area": 9896,
+    "density": 0.267,
+    "materials": 4,
+    "flat": 1102,
+    "triangles": 2646,
+    "draws": 6
+  },
+  {
+    "id": "barragem-do-pocinho",
+    "area": 12902,
+    "density": 0.257,
+    "materials": 4,
+    "flat": 972,
+    "triangles": 3316,
+    "draws": 6
+  },
+  {
+    "id": "barragem-de-crestuma-lever",
+    "area": 13906,
+    "density": 0.248,
+    "materials": 4,
+    "flat": 942,
+    "triangles": 3446,
+    "draws": 6
+  },
+  {
+    "id": "ponte-do-infante",
+    "area": 7898,
+    "density": 0.299,
+    "materials": 2,
+    "flat": 0,
+    "triangles": 2364,
+    "draws": 2
+  },
+  {
+    "id": "barragem-do-alto-lindoso",
+    "area": 10586,
+    "density": 0.324,
+    "materials": 3,
+    "flat": 242,
+    "triangles": 3426,
+    "draws": 6
+  },
+  {
+    "id": "barragem-da-canicada",
+    "area": 8223,
+    "density": 0.357,
+    "materials": 3,
+    "flat": 264,
+    "triangles": 2936,
+    "draws": 6
+  },
+  {
+    "id": "estadio-municipal-de-braga",
+    "area": 32885,
+    "density": 0.431,
+    "materials": 4,
+    "flat": 3612,
+    "triangles": 14184,
+    "draws": 6
+  },
+  {
+    "id": "museu-de-serralves",
+    "area": 6306,
+    "density": 1.02,
+    "materials": 4,
+    "flat": 3350,
+    "triangles": 6434,
+    "draws": 5
+  },
+  {
+    "id": "ponte-eiffel-viana",
+    "area": 3888,
+    "density": 2.42,
+    "materials": 2,
+    "flat": 9192,
+    "triangles": 9408,
+    "draws": 2
+  },
+  {
+    "id": "sao-bento",
+    "area": 7076,
+    "density": 0.917,
+    "materials": 4,
+    "flat": 2848,
+    "triangles": 6490,
+    "draws": 7
+  },
+  {
+    "id": "piscina-das-mares",
+    "area": 2079,
+    "density": 1.417,
+    "materials": 3,
+    "flat": 1745,
+    "triangles": 2946,
+    "draws": 6
+  },
+  {
+    "id": "mercado-municipal-de-matosinhos",
+    "area": 5357,
+    "density": 1.368,
+    "materials": 4,
+    "flat": 4942,
+    "triangles": 7328,
+    "draws": 7
+  },
+  {
+    "id": "ponte-metalica-da-regua",
+    "area": 1791,
+    "density": 2.7,
+    "materials": 2,
+    "flat": 4716,
+    "triangles": 4836,
+    "draws": 2
+  },
+  {
+    "id": "mercado-do-bom-sucesso",
+    "area": 8454,
+    "density": 1.732,
+    "materials": 3,
+    "flat": 9558,
+    "triangles": 14644,
+    "draws": 6
+  },
+  {
+    "id": "museu-do-coa",
+    "area": 4102,
+    "density": 0.933,
+    "materials": 3,
+    "flat": 368,
+    "triangles": 3828,
+    "draws": 6
+  },
+  {
+    "id": "fortaleza-de-valenca",
+    "area": 27950,
+    "density": 1.148,
+    "materials": 2,
+    "flat": 3062,
+    "triangles": 32078,
+    "draws": 3
+  },
+  {
+    "id": "ponte-maria-pia",
+    "area": 2205,
+    "density": 3.042,
+    "materials": 2,
+    "flat": 6636,
+    "triangles": 6708,
+    "draws": 2
+  },
+  {
+    "id": "catedral-de-braganca",
+    "area": 4368,
+    "density": 1.823,
+    "materials": 4,
+    "flat": 5820,
+    "triangles": 7962,
+    "draws": 7
+  },
+  {
+    "id": "ponte-rodoviaria-da-regua",
+    "area": 4140,
+    "density": 1.588,
+    "materials": 2,
+    "flat": 1440,
+    "triangles": 6576,
+    "draws": 2
+  },
+  {
+    "id": "ponte-sao-goncalo",
+    "area": 448,
+    "density": 1.233,
+    "materials": 2,
+    "flat": 0,
+    "triangles": 552,
+    "draws": 7
+  },
+  {
+    "id": "mosteiro-de-tibaes",
+    "area": 6450,
+    "density": 1.108,
+    "materials": 4,
+    "flat": 1229,
+    "triangles": 7146,
+    "draws": 23
+  },
+  {
+    "id": "casa-de-cha-da-boa-nova",
+    "area": 458,
+    "density": 2.692,
+    "materials": 4,
+    "flat": 1190,
+    "triangles": 1234,
+    "draws": 5
+  },
+  {
+    "id": "alfandega-do-porto",
+    "area": 10814,
+    "density": 1.663,
+    "materials": 4,
+    "flat": 5880,
+    "triangles": 17988,
+    "draws": 7
+  },
+  {
+    "id": "santuario-da-peneda",
+    "area": 5735,
+    "density": 1.376,
+    "materials": 4,
+    "flat": 1173,
+    "triangles": 7891,
+    "draws": 25
+  },
+  {
+    "id": "mercado-do-bolhao",
+    "area": 7871,
+    "density": 1.983,
+    "materials": 4,
+    "flat": 7124,
+    "triangles": 15606,
+    "draws": 11
+  },
+  {
+    "id": "ponte-516-arouca",
+    "area": 1351,
+    "density": 3.689,
+    "materials": 3,
+    "flat": 4538,
+    "triangles": 4984,
+    "draws": 5
+  },
+  {
+    "id": "edificio-transparente",
+    "area": 1575,
+    "density": 3.34,
+    "materials": 3,
+    "flat": 4034,
+    "triangles": 5260,
+    "draws": 4
+  },
+  {
+    "id": "forte-de-sao-joao-da-foz",
+    "area": 5479,
+    "density": 1.918,
+    "materials": 3,
+    "flat": 1896,
+    "triangles": 10512,
+    "draws": 5
+  },
+  {
+    "id": "coliseu-do-porto",
+    "area": 3794,
+    "density": 4.195,
+    "materials": 3,
+    "flat": 15916,
+    "triangles": 15916,
+    "draws": 4
+  },
+  {
+    "id": "forte-santiago-da-barra",
+    "area": 5457,
+    "density": 1.997,
+    "materials": 3,
+    "flat": 1338,
+    "triangles": 10898,
+    "draws": 6
+  },
+  {
+    "id": "ponte-de-lima",
+    "area": 1769,
+    "density": 2.291,
+    "materials": 2,
+    "flat": 0,
+    "triangles": 4051,
+    "draws": 4
+  },
+  {
+    "id": "batalha-centro-de-cinema",
+    "area": 923,
+    "density": 3.451,
+    "materials": 4,
+    "flat": 1876,
+    "triangles": 3184,
+    "draws": 5
+  },
+  {
+    "id": "jardim-de-santa-barbara",
+    "area": 1011,
+    "density": 4.487,
+    "materials": 4,
+    "flat": 4028,
+    "triangles": 4536,
+    "draws": 4
+  },
+  {
+    "id": "ponte-de-trajano",
+    "area": 585,
+    "density": 3.077,
+    "materials": 1,
+    "flat": 0,
+    "triangles": 1800,
+    "draws": 28
+  },
+  {
+    "id": "palacio-de-cristal-porto",
+    "area": 9059,
+    "density": 2.737,
+    "materials": 4,
+    "flat": 7132,
+    "triangles": 24793,
+    "draws": 7
+  },
+  {
+    "id": "teatro-jordao",
+    "area": 1431,
+    "density": 2.79,
+    "materials": 4,
+    "flat": 1150,
+    "triangles": 3992,
+    "draws": 7
+  },
+  {
+    "id": "teatro-municipal-rivoli",
+    "area": 1650,
+    "density": 5.571,
+    "materials": 4,
+    "flat": 9194,
+    "triangles": 9194,
+    "draws": 6
+  },
+  {
+    "id": "caves-de-gaia",
+    "area": 2300,
+    "density": 3.174,
+    "materials": 4,
+    "flat": 2301,
+    "triangles": 7298,
+    "draws": 8
+  },
+  {
+    "id": "mercado-ferreira-borges",
+    "area": 1967,
+    "density": 5.802,
+    "materials": 4,
+    "flat": 11380,
+    "triangles": 11410,
+    "draws": 7
+  },
+  {
+    "id": "hospital-de-santo-antonio",
+    "area": 7183,
+    "density": 3.216,
+    "materials": 4,
+    "flat": 5436,
+    "triangles": 23098,
+    "draws": 7
+  },
+  {
+    "id": "gil-eannes",
+    "area": 1128,
+    "density": 6.246,
+    "materials": 4,
+    "flat": 7048,
+    "triangles": 7048,
+    "draws": 7
+  },
+  {
+    "id": "castelo-de-numao",
+    "area": 1368,
+    "density": 3.522,
+    "materials": 3,
+    "flat": 576,
+    "triangles": 4818,
+    "draws": 5
+  },
+  {
+    "id": "mosteiro-de-arouca",
+    "area": 6611,
+    "density": 2.999,
+    "materials": 5,
+    "flat": 4079,
+    "triangles": 19824,
+    "draws": 8
+  },
+  {
+    "id": "escadario-dos-remedios",
+    "area": 6074,
+    "density": 4.242,
+    "materials": 3,
+    "flat": 6288,
+    "triangles": 25768,
+    "draws": 12
+  },
+  {
+    "id": "palacio-da-bolsa",
+    "area": 3603,
+    "density": 3.934,
+    "materials": 4,
+    "flat": 4275,
+    "triangles": 14173,
+    "draws": 18
+  },
+  {
+    "id": "convento-de-sao-francisco-guimaraes",
+    "area": 3986,
+    "density": 3.6,
+    "materials": 4,
+    "flat": 2364,
+    "triangles": 14350,
+    "draws": 6
+  },
+  {
+    "id": "citania-de-briteiros",
+    "area": 5032,
+    "density": 3.631,
+    "materials": 3,
+    "flat": 100,
+    "triangles": 18274,
+    "draws": 12
+  },
+  {
+    "id": "avenida-aliados",
+    "area": 291,
+    "density": 5.11,
+    "materials": 5,
+    "flat": 1030,
+    "triangles": 1486,
+    "draws": 8
+  },
+  {
+    "id": "se-de-braga",
+    "area": 2644,
+    "density": 4.095,
+    "materials": 3,
+    "flat": 1025,
+    "triangles": 10826,
+    "draws": 21
+  },
+  {
+    "id": "casino-da-povoa",
+    "area": 4235,
+    "density": 4.775,
+    "materials": 4,
+    "flat": 8085,
+    "triangles": 20222,
+    "draws": 7
+  },
+  {
+    "id": "elevador-do-bom-jesus",
+    "area": 1676,
+    "density": 4.045,
+    "materials": 8,
+    "flat": 5232,
+    "triangles": 6778,
+    "draws": 13
+  },
+  {
+    "id": "museu-do-douro",
+    "area": 1752,
+    "density": 4.67,
+    "materials": 4,
+    "flat": 2092,
+    "triangles": 8182,
+    "draws": 6
+  },
+  {
+    "id": "mosteiro-santa-clara-vila-do-conde",
+    "area": 3056,
+    "density": 4.798,
+    "materials": 4,
+    "flat": 4044,
+    "triangles": 14664,
+    "draws": 7
+  },
+  {
+    "id": "castelo-do-queijo",
+    "area": 1176,
+    "density": 4.811,
+    "materials": 3,
+    "flat": 520,
+    "triangles": 5656,
+    "draws": 5
+  },
+  {
+    "id": "igreja-da-trindade-porto",
+    "area": 4312,
+    "density": 4.76,
+    "materials": 4,
+    "flat": 3632,
+    "triangles": 20524,
+    "draws": 7
+  },
+  {
+    "id": "paco-dos-duques",
+    "area": 2901,
+    "density": 6.824,
+    "materials": 4,
+    "flat": 11166,
+    "triangles": 19798,
+    "draws": 6
+  },
+  {
+    "id": "igreja-da-lapa-porto",
+    "area": 2295,
+    "density": 4.786,
+    "materials": 4,
+    "flat": 1404,
+    "triangles": 10984,
+    "draws": 7
+  },
+  {
+    "id": "castelo-de-santa-maria-da-feira",
+    "area": 947,
+    "density": 5.682,
+    "materials": 2,
+    "flat": 156,
+    "triangles": 5382,
+    "draws": 13
+  },
+  {
+    "id": "estacao-do-pinhao",
+    "area": 279,
+    "density": 8.674,
+    "materials": 4,
+    "flat": 2044,
+    "triangles": 2420,
+    "draws": 5
+  },
+  {
+    "id": "se-de-lamego",
+    "area": 2701,
+    "density": 4.962,
+    "materials": 4,
+    "flat": 1488,
+    "triangles": 13400,
+    "draws": 7
+  },
+  {
+    "id": "convento-de-corpus-christi",
+    "area": 2518,
+    "density": 5.605,
+    "materials": 4,
+    "flat": 3255,
+    "triangles": 14116,
+    "draws": 6
+  },
+  {
+    "id": "mosteiro-de-travanca",
+    "area": 2723,
+    "density": 5.461,
+    "materials": 4,
+    "flat": 2448,
+    "triangles": 14870,
+    "draws": 7
+  },
+  {
+    "id": "muralhas-fernandinas",
+    "area": 1345,
+    "density": 7.953,
+    "materials": 2,
+    "flat": 3432,
+    "triangles": 10696,
+    "draws": 2
+  },
+  {
+    "id": "theatro-circo",
+    "area": 1990,
+    "density": 5.874,
+    "materials": 4,
+    "flat": 2785,
+    "triangles": 11686,
+    "draws": 6
+  },
+  {
+    "id": "basilica-de-sao-bento-da-porta-aberta",
+    "area": 557,
+    "density": 9.478,
+    "materials": 4,
+    "flat": 4440,
+    "triangles": 5278,
+    "draws": 7
+  },
+  {
+    "id": "cine-teatro-de-fafe",
+    "area": 1013,
+    "density": 6.088,
+    "materials": 4,
+    "flat": 1456,
+    "triangles": 6164,
+    "draws": 7
+  },
+  {
+    "id": "mosteiro-de-salzedas",
+    "area": 3648,
+    "density": 6.004,
+    "materials": 4,
+    "flat": 4771,
+    "triangles": 21900,
+    "draws": 6
+  },
+  {
+    "id": "mosteiro-de-rendufe",
+    "area": 2592,
+    "density": 5.965,
+    "materials": 4,
+    "flat": 3030,
+    "triangles": 15460,
+    "draws": 6
+  },
+  {
+    "id": "funicular-dos-guindais",
+    "area": 774,
+    "density": 7.649,
+    "materials": 4,
+    "flat": 2496,
+    "triangles": 5920,
+    "draws": 8
+  },
+  {
+    "id": "igreja-de-santa-marinha-gaia",
+    "area": 751,
+    "density": 6.907,
+    "materials": 4,
+    "flat": 1429,
+    "triangles": 5187,
+    "draws": 7
+  },
+  {
+    "id": "carmo-carmelitas",
+    "area": 961,
+    "density": 6.533,
+    "materials": 4,
+    "flat": 1152,
+    "triangles": 6280,
+    "draws": 7
+  },
+  {
+    "id": "castelo-de-braganca",
+    "area": 1203,
+    "density": 8.142,
+    "materials": 2,
+    "flat": 1428,
+    "triangles": 9792,
+    "draws": 4
+  },
+  {
+    "id": "sao-goncalo-amarante",
+    "area": 1841,
+    "density": 6.494,
+    "materials": 4,
+    "flat": 1872,
+    "triangles": 11952,
+    "draws": 7
+  },
+  {
+    "id": "casa-de-serralves",
+    "area": 971,
+    "density": 10.778,
+    "materials": 4,
+    "flat": 8136,
+    "triangles": 10470,
+    "draws": 4
+  },
+  {
+    "id": "se-de-viana-do-castelo",
+    "area": 1396,
+    "density": 6.407,
+    "materials": 4,
+    "flat": 952,
+    "triangles": 8942,
+    "draws": 7
+  },
+  {
+    "id": "camara-de-vila-real",
+    "area": 1399,
+    "density": 6.744,
+    "materials": 5,
+    "flat": 2823,
+    "triangles": 9435,
+    "draws": 10
+  },
+  {
+    "id": "matriz-vila-do-conde",
+    "area": 1243,
+    "density": 6.615,
+    "materials": 4,
+    "flat": 884,
+    "triangles": 8220,
+    "draws": 7
+  },
+  {
+    "id": "aqueduto-santa-clara-vila-do-conde",
+    "area": 6060,
+    "density": 8.73,
+    "materials": 1,
+    "flat": 0,
+    "triangles": 52904,
+    "draws": 1
+  },
+  {
+    "id": "igreja-do-bonfim",
+    "area": 1040,
+    "density": 7.738,
+    "materials": 4,
+    "flat": 2354,
+    "triangles": 8048,
+    "draws": 7
+  },
+  {
+    "id": "palacio-dos-carrancas",
+    "area": 2274,
+    "density": 7.466,
+    "materials": 4,
+    "flat": 3851,
+    "triangles": 16976,
+    "draws": 6
+  },
+  {
+    "id": "basilica-de-torre-de-moncorvo",
+    "area": 1239,
+    "density": 6.841,
+    "materials": 4,
+    "flat": 708,
+    "triangles": 8474,
+    "draws": 7
+  },
+  {
+    "id": "igreja-de-santa-clara-porto",
+    "area": 689,
+    "density": 6.873,
+    "materials": 4,
+    "flat": 396,
+    "triangles": 4732,
+    "draws": 6
+  },
+  {
+    "id": "paco-arquiepiscopal-braga",
+    "area": 3591,
+    "density": 7.987,
+    "materials": 4,
+    "flat": 7572,
+    "triangles": 28682,
+    "draws": 7
+  },
+  {
+    "id": "sameiro",
+    "area": 1518,
+    "density": 7.181,
+    "materials": 4,
+    "flat": 1118,
+    "triangles": 10902,
+    "draws": 7
+  },
+  {
+    "id": "vidago-palace-hotel",
+    "area": 1946,
+    "density": 14.337,
+    "materials": 4,
+    "flat": 27904,
+    "triangles": 27904,
+    "draws": 7
+  },
+  {
+    "id": "mosteiro-de-santa-maria-de-pombeiro",
+    "area": 2591,
+    "density": 7.518,
+    "materials": 4,
+    "flat": 2940,
+    "triangles": 19482,
+    "draws": 7
+  },
+  {
+    "id": "se-de-miranda-do-douro",
+    "area": 1469,
+    "density": 7.202,
+    "materials": 4,
+    "flat": 900,
+    "triangles": 10582,
+    "draws": 7
+  },
+  {
+    "id": "paco-episcopal-do-porto",
+    "area": 1937,
+    "density": 8.385,
+    "materials": 4,
+    "flat": 4483,
+    "triangles": 16240,
+    "draws": 6
+  },
+  {
+    "id": "castelo-de-montalegre",
+    "area": 778,
+    "density": 9.032,
+    "materials": 3,
+    "flat": 1548,
+    "triangles": 7026,
+    "draws": 5
+  },
+  {
+    "id": "matriz-barcelos",
+    "area": 958,
+    "density": 7.182,
+    "materials": 4,
+    "flat": 508,
+    "triangles": 6880,
+    "draws": 7
+  },
+  {
+    "id": "livraria-lello",
+    "area": 145,
+    "density": 13.671,
+    "materials": 4,
+    "flat": 1808,
+    "triangles": 1984,
+    "draws": 17
+  },
+  {
+    "id": "bom-jesus-de-matosinhos",
+    "area": 1350,
+    "density": 8.319,
+    "materials": 4,
+    "flat": 2793,
+    "triangles": 11230,
+    "draws": 7
+  },
+  {
+    "id": "serra-do-pilar",
+    "area": 1894,
+    "density": 8.031,
+    "materials": 4,
+    "flat": 2498,
+    "triangles": 15210,
+    "draws": 7
+  },
+  {
+    "id": "sao-francisco-porto",
+    "area": 1295,
+    "density": 8.266,
+    "materials": 3,
+    "flat": 488,
+    "triangles": 10704,
+    "draws": 19
+  },
+  {
+    "id": "forte-do-cao",
+    "area": 507,
+    "density": 7.608,
+    "materials": 4,
+    "flat": 336,
+    "triangles": 3860,
+    "draws": 7
+  },
+  {
+    "id": "reitoria-universidade-porto",
+    "area": 4385,
+    "density": 8.255,
+    "materials": 4,
+    "flat": 4896,
+    "triangles": 36194,
+    "draws": 7
+  },
+  {
+    "id": "castelo-de-lindoso",
+    "area": 812,
+    "density": 9.465,
+    "materials": 3,
+    "flat": 1140,
+    "triangles": 7688,
+    "draws": 5
+  },
+  {
+    "id": "mosteiro-de-paco-de-sousa",
+    "area": 2334,
+    "density": 8.466,
+    "materials": 4,
+    "flat": 2472,
+    "triangles": 19758,
+    "draws": 7
+  },
+  {
+    "id": "igreja-dos-grilos",
+    "area": 979,
+    "density": 8.294,
+    "materials": 4,
+    "flat": 612,
+    "triangles": 8118,
+    "draws": 7
+  },
+  {
+    "id": "congregados-porto",
+    "area": 653,
+    "density": 8.601,
+    "materials": 4,
+    "flat": 612,
+    "triangles": 5612,
+    "draws": 6
+  },
+  {
+    "id": "mosteiro-de-grijo",
+    "area": 2138,
+    "density": 9.258,
+    "materials": 4,
+    "flat": 3812,
+    "triangles": 19794,
+    "draws": 7
+  },
+  {
+    "id": "castelo-de-lanhoso",
+    "area": 378,
+    "density": 10.402,
+    "materials": 4,
+    "flat": 1320,
+    "triangles": 3932,
+    "draws": 6
+  },
+  {
+    "id": "casa-museu-de-camilo-castelo-branco",
+    "area": 220,
+    "density": 17.55,
+    "materials": 4,
+    "flat": 3842,
+    "triangles": 3860,
+    "draws": 5
+  },
+  {
+    "id": "santuario-da-penha",
+    "area": 611,
+    "density": 9.003,
+    "materials": 4,
+    "flat": 492,
+    "triangles": 5500,
+    "draws": 5
+  },
+  {
+    "id": "sinagoga-kadoorie",
+    "area": 519,
+    "density": 11.533,
+    "materials": 4,
+    "flat": 2436,
+    "triangles": 5988,
+    "draws": 8
+  },
+  {
+    "id": "largo-da-oliveira",
+    "area": 882,
+    "density": 6.007,
+    "materials": 8,
+    "flat": 823,
+    "triangles": 5298,
+    "draws": 16
+  },
+  {
+    "id": "se-de-vila-real",
+    "area": 763,
+    "density": 5.805,
+    "materials": 8,
+    "flat": 303,
+    "triangles": 4431,
+    "draws": 16
+  },
+  {
+    "id": "castelo-de-algoso",
+    "area": 252,
+    "density": 12.389,
+    "materials": 3,
+    "flat": 864,
+    "triangles": 3122,
+    "draws": 6
+  },
+  {
+    "id": "sao-miguel-do-castelo",
+    "area": 192,
+    "density": 11.083,
+    "materials": 3,
+    "flat": 132,
+    "triangles": 2132,
+    "draws": 5
+  },
+  {
+    "id": "casa-do-penedo",
+    "area": 50,
+    "density": 10.384,
+    "materials": 4,
+    "flat": 48,
+    "triangles": 514,
+    "draws": 5
+  },
+  {
+    "id": "palacio-do-raio",
+    "area": 753,
+    "density": 11.416,
+    "materials": 4,
+    "flat": 1838,
+    "triangles": 8592,
+    "draws": 6
+  },
+  {
+    "id": "santuario-dos-remedios",
+    "area": 698,
+    "density": 12.099,
+    "materials": 4,
+    "flat": 2375,
+    "triangles": 8446,
+    "draws": 7
+  },
+  {
+    "id": "mosteiro-de-leca-do-balio",
+    "area": 841,
+    "density": 11.083,
+    "materials": 4,
+    "flat": 1488,
+    "triangles": 9320,
+    "draws": 7
+  },
+  {
+    "id": "estacao-de-viana-do-castelo",
+    "area": 1058,
+    "density": 11.281,
+    "materials": 4,
+    "flat": 1892,
+    "triangles": 11930,
+    "draws": 7
+  },
+  {
+    "id": "palacio-da-brejoeira",
+    "area": 1638,
+    "density": 12.661,
+    "materials": 4,
+    "flat": 5913,
+    "triangles": 20738,
+    "draws": 6
+  },
+  {
+    "id": "teatro-nacional-sao-joao",
+    "area": 1476,
+    "density": 11.691,
+    "materials": 4,
+    "flat": 2862,
+    "triangles": 17256,
+    "draws": 7
+  },
+  {
+    "id": "casa-do-infante",
+    "area": 1546,
+    "density": 12.45,
+    "materials": 4,
+    "flat": 4345,
+    "triangles": 19252,
+    "draws": 6
+  },
+  {
+    "id": "igreja-dos-santos-passos",
+    "area": 888,
+    "density": 11.728,
+    "materials": 4,
+    "flat": 1164,
+    "triangles": 10410,
+    "draws": 7
+  },
+  {
+    "id": "paco-dos-condes-barcelos",
+    "area": 262,
+    "density": 13.997,
+    "materials": 2,
+    "flat": 97,
+    "triangles": 3661,
+    "draws": 4
+  },
+  {
+    "id": "basilica-de-sao-torcato",
+    "area": 1664,
+    "density": 12.204,
+    "materials": 4,
+    "flat": 2544,
+    "triangles": 20306,
+    "draws": 6
+  },
+  {
+    "id": "igreja-de-sao-nicolau-porto",
+    "area": 447,
+    "density": 11.816,
+    "materials": 4,
+    "flat": 360,
+    "triangles": 5284,
+    "draws": 6
+  },
+  {
+    "id": "castelo-de-mogadouro",
+    "area": 190,
+    "density": 15.316,
+    "materials": 2,
+    "flat": 152,
+    "triangles": 2912,
+    "draws": 4
+  },
+  {
+    "id": "santo-ildefonso",
+    "area": 521,
+    "density": 13.616,
+    "materials": 4,
+    "flat": 732,
+    "triangles": 7092,
+    "draws": 6
+  },
+  {
+    "id": "camara-porto",
+    "area": 2242,
+    "density": 14.422,
+    "materials": 4,
+    "flat": 4928,
+    "triangles": 32336,
+    "draws": 7
+  },
+  {
+    "id": "museu-dos-biscainhos",
+    "area": 962,
+    "density": 15.561,
+    "materials": 4,
+    "flat": 3320,
+    "triangles": 14968,
+    "draws": 6
+  },
+  {
+    "id": "castelo-da-dona-chica",
+    "area": 656,
+    "density": 16.675,
+    "materials": 4,
+    "flat": 2722,
+    "triangles": 10946,
+    "draws": 6
+  },
+  {
+    "id": "torre-de-lapela",
+    "area": 126,
+    "density": 18.746,
+    "materials": 2,
+    "flat": 240,
+    "triangles": 2362,
+    "draws": 4
+  },
+  {
+    "id": "palacio-de-mateus",
+    "area": 1523,
+    "density": 17.01,
+    "materials": 4,
+    "flat": 3477,
+    "triangles": 25910,
+    "draws": 6
+  },
+  {
+    "id": "congregados-braga",
+    "area": 642,
+    "density": 16.682,
+    "materials": 4,
+    "flat": 1148,
+    "triangles": 10716,
+    "draws": 7
+  },
+  {
+    "id": "antigos-pacos-viana",
+    "area": 163,
+    "density": 19.175,
+    "materials": 3,
+    "flat": 432,
+    "triangles": 3128,
+    "draws": 5
+  },
+  {
+    "id": "torre-de-ucanha",
+    "area": 114,
+    "density": 20.282,
+    "materials": 3,
+    "flat": 440,
+    "triangles": 2316,
+    "draws": 5
+  },
+  {
+    "id": "cafe-majestic",
+    "area": 194,
+    "density": 19.581,
+    "materials": 4,
+    "flat": 1046,
+    "triangles": 3800,
+    "draws": 7
+  },
+  {
+    "id": "torre-lidador",
+    "area": 556,
+    "density": 33.209,
+    "materials": 4,
+    "flat": 18456,
+    "triangles": 18456,
+    "draws": 7
+  },
+  {
+    "id": "palacio-do-freixo",
+    "area": 821,
+    "density": 18.704,
+    "materials": 4,
+    "flat": 2880,
+    "triangles": 15350,
+    "draws": 6
+  },
+  {
+    "id": "estacao-de-campanha",
+    "area": 1369,
+    "density": 19.123,
+    "materials": 4,
+    "flat": 4832,
+    "triangles": 26182,
+    "draws": 7
+  },
+  {
+    "id": "santa-luzia-viana",
+    "area": 877,
+    "density": 19.985,
+    "materials": 3,
+    "flat": 1608,
+    "triangles": 17526,
+    "draws": 6
+  },
+  {
+    "id": "antigos-pacos-guimaraes",
+    "area": 267,
+    "density": 20.847,
+    "materials": 3,
+    "flat": 720,
+    "triangles": 5570,
+    "draws": 8
+  },
+  {
+    "id": "igreja-de-castro-de-avelas",
+    "area": 308,
+    "density": 28.337,
+    "materials": 4,
+    "flat": 5896,
+    "triangles": 8719,
+    "draws": 8
+  },
+  {
+    "id": "capela-das-almas",
+    "area": 219,
+    "density": 18.462,
+    "materials": 4,
+    "flat": 300,
+    "triangles": 4050,
+    "draws": 6
+  },
+  {
+    "id": "santuario-de-nossa-senhora-da-graca",
+    "area": 181,
+    "density": 21.843,
+    "materials": 3,
+    "flat": 552,
+    "triangles": 3944,
+    "draws": 6
+  },
+  {
+    "id": "igreja-romanica-cedofeita",
+    "area": 233,
+    "density": 22.199,
+    "materials": 3,
+    "flat": 598,
+    "triangles": 5182,
+    "draws": 5
+  },
+  {
+    "id": "torre-da-cadeia",
+    "area": 147,
+    "density": 22.151,
+    "materials": 3,
+    "flat": 216,
+    "triangles": 3252,
+    "draws": 6
+  },
+  {
+    "id": "castelo-de-lamego",
+    "area": 166,
+    "density": 21.948,
+    "materials": 3,
+    "flat": 180,
+    "triangles": 3642,
+    "draws": 5
+  },
+  {
+    "id": "capela-do-senhor-da-pedra",
+    "area": 105,
+    "density": 21.916,
+    "materials": 4,
+    "flat": 304,
+    "triangles": 2293,
+    "draws": 6
+  },
+  {
+    "id": "torre-de-quintela",
+    "area": 110,
+    "density": 27.084,
+    "materials": 3,
+    "flat": 744,
+    "triangles": 2986,
+    "draws": 5
+  },
+  {
+    "id": "hotel-dom-henrique",
+    "area": 327,
+    "density": 33.552,
+    "materials": 4,
+    "flat": 6700,
+    "triangles": 10984,
+    "draws": 6
+  },
+  {
+    "id": "capela-de-sao-frutuoso",
+    "area": 116,
+    "density": 26.023,
+    "materials": 3,
+    "flat": 96,
+    "triangles": 3030,
+    "draws": 4
+  },
+  {
+    "id": "torre-de-vilar",
+    "area": 54,
+    "density": 30.556,
+    "materials": 3,
+    "flat": 336,
+    "triangles": 1650,
+    "draws": 5
+  },
+  {
+    "id": "perola-do-bolhao",
+    "area": 71,
+    "density": 47.902,
+    "materials": 4,
+    "flat": 3349,
+    "triangles": 3422,
+    "draws": 6
+  },
+  {
+    "id": "misericordia-de-viana",
+    "area": 477,
+    "density": 20.694,
+    "materials": 6,
+    "flat": 193,
+    "triangles": 9871,
+    "draws": 15
+  },
+  {
+    "id": "castelo-de-penedono",
+    "area": 172,
+    "density": 34.74,
+    "materials": 3,
+    "flat": 1368,
+    "triangles": 5960,
+    "draws": 6
+  },
+  {
+    "id": "torre-da-porta-nova-barcelos",
+    "area": 161,
+    "density": 34.039,
+    "materials": 2,
+    "flat": 216,
+    "triangles": 5476,
+    "draws": 4
+  },
+  {
+    "id": "torre-do-relogio-caminha",
+    "area": 71,
+    "density": 32.705,
+    "materials": 4,
+    "flat": 604,
+    "triangles": 2318,
+    "draws": 7
+  },
+  {
+    "id": "domus-municipalis",
+    "area": 146,
+    "density": 33.091,
+    "materials": 3,
+    "flat": 569,
+    "triangles": 4821,
+    "draws": 5
+  },
+  {
+    "id": "torre-de-menagem-de-braga",
+    "area": 81,
+    "density": 37.728,
+    "materials": 3,
+    "flat": 744,
+    "triangles": 3056,
+    "draws": 6
+  },
+  {
+    "id": "torre-de-menagem-chaves",
+    "area": 162,
+    "density": 37.481,
+    "materials": 2,
+    "flat": 168,
+    "triangles": 6072,
+    "draws": 4
+  },
+  {
+    "id": "farol-de-montedor",
+    "area": 36,
+    "density": 56.333,
+    "materials": 4,
+    "flat": 1796,
+    "triangles": 2028,
+    "draws": 8
+  },
+  {
+    "id": "farol-de-leca",
+    "area": 50,
+    "density": 51.232,
+    "materials": 4,
+    "flat": 1308,
+    "triangles": 2536,
+    "draws": 7
+  },
+  {
+    "id": "she-changes",
+    "area": 409,
+    "density": 80.795,
+    "materials": 3,
+    "flat": 33040,
+    "triangles": 33040,
+    "draws": 3
+  },
+  {
+    "id": "farolim-de-felgueiras",
+    "area": 23,
+    "density": 63.289,
+    "materials": 4,
+    "flat": 968,
+    "triangles": 1424,
+    "draws": 7
+  },
+  {
+    "id": "espigueiros-de-lindoso",
+    "area": 613,
+    "density": 61.133,
+    "materials": 2,
+    "flat": 636,
+    "triangles": 37482,
+    "draws": 2
+  },
+  {
+    "id": "espigueiros-de-soajo",
+    "area": 197,
+    "density": 72.381,
+    "materials": 2,
+    "flat": 756,
+    "triangles": 14250,
+    "draws": 2
+  },
+  {
+    "id": "arco-da-porta-nova-braga",
+    "area": 27,
+    "density": 89.926,
+    "materials": 3,
+    "flat": 28,
+    "triangles": 2428,
+    "draws": 6
+  },
+  {
+    "id": "farol-de-regufe",
+    "area": 9,
+    "density": 310.222,
+    "materials": 4,
+    "flat": 2792,
+    "triangles": 2792,
+    "draws": 5
+  },
+  {
+    "id": "chafariz-praca-da-rainha",
+    "area": 29,
+    "density": 324.923,
+    "materials": 2,
+    "flat": 1152,
+    "triangles": 9504,
+    "draws": 7
+  }
+]

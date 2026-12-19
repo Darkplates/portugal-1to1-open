@@ -1,0 +1,1 @@
+[{"name": "vf-air-close", "lat": 39.2165, "lon": -7.785, "yaw": 2.8, "pitch": -0.45, "time": 15, "eye": 45, "clear": 80, "clearMargin": 30, "wait": 30, "mode": "fly"}, {"name": "vf-bank-eye", "lat": 39.2142, "lon": -7.7858, "yaw": 3.0, "pitch": 0.02, "time": 15, "eye": 1.7, "clear": 0, "wait": 30, "mode": "fly"}]

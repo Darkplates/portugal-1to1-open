@@ -1,0 +1,67 @@
+{
+  "pose": "guimaraes-oliveira-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 2,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R23",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R24",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    }
+  ],
+  "visible": [
+    {
+      "panel": "473672515/2",
+      "variants": [
+        {
+          "pixels": 755899,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 755899,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 755899,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    },
+    {
+      "panel": "473672516/0",
+      "variants": [
+        {
+          "pixels": 514296,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 514296,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 514296,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    }
+  ]
+}

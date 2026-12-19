@@ -1,0 +1,203 @@
+[
+  {
+    "name": "lisboa-alfama-sao-miguel",
+    "R30": {
+      "name": "lisboa-alfama-sao-miguel",
+      "key": "0/0/-170/-207",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": null,
+      "backs": 212,
+      "solids": 1032,
+      "near": 0,
+      "direct": null,
+      "nearest": 25.82,
+      "nearestUncut": 4.6,
+      "vertices": 79929,
+      "triangles": 39596,
+      "draws": 4
+    },
+    "R31": {
+      "name": "lisboa-alfama-sao-miguel",
+      "key": "0/0/-170/-207",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": [
+        404.4433651995787,
+        239.5269807466102
+      ],
+      "backs": 144,
+      "solids": 1362,
+      "near": 28,
+      "direct": {
+        "distance": 4.27,
+        "replayDistance": 4.27,
+        "pose": {
+          "lon": -9.129171,
+          "lat": 38.711527,
+          "h": 25.67714552862338,
+          "yaw": -0.1671343522142588,
+          "pitch": 0.22145867022092353
+        }
+      },
+      "nearest": 4.26,
+      "nearestUncut": 3.4,
+      "vertices": 79877,
+      "triangles": 39658,
+      "draws": 4
+    },
+    "beyond": {
+      "name": "lisboa-alfama-sao-miguel",
+      "key": "0/0/-170/-207",
+      "distance": 512,
+      "detail": 1,
+      "streamed": false,
+      "detailCenter": null,
+      "backs": 0,
+      "solids": 0,
+      "near": 0,
+      "direct": null,
+      "nearest": null,
+      "nearestUncut": 4.6,
+      "vertices": 75745,
+      "triangles": 37716,
+      "draws": 4
+    }
+  },
+  {
+    "name": "faro-cidade-velha",
+    "R30": {
+      "name": "faro-cidade-velha",
+      "key": "0/0/34/-576",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": null,
+      "backs": 204,
+      "solids": 1024,
+      "near": 0,
+      "direct": null,
+      "nearest": 137.49,
+      "nearestUncut": 11.99,
+      "vertices": 31571,
+      "triangles": 15529,
+      "draws": 4
+    },
+    "R31": {
+      "name": "faro-cidade-velha",
+      "key": "0/0/34/-576",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": [
+        185.39541955788445,
+        364.47410081670387
+      ],
+      "backs": 134,
+      "solids": 1206,
+      "near": 0,
+      "direct": {
+        "distance": 17.9,
+        "replayDistance": 9,
+        "pose": {
+          "lon": -7.935433321909066,
+          "lat": 37.01450482415686,
+          "h": 5.3287392242382285,
+          "yaw": 2.9897134574486177,
+          "pitch": -0.049583923663430736
+        }
+      },
+      "nearest": 17.22,
+      "nearestUncut": 11.99,
+      "vertices": 30679,
+      "triangles": 15163,
+      "draws": 4
+    },
+    "beyond": {
+      "name": "faro-cidade-velha",
+      "key": "0/0/34/-576",
+      "distance": 512,
+      "detail": 1,
+      "streamed": false,
+      "detailCenter": null,
+      "backs": 0,
+      "solids": 0,
+      "near": 0,
+      "direct": null,
+      "nearest": null,
+      "nearestUncut": 11.99,
+      "vertices": 27483,
+      "triangles": 13689,
+      "draws": 4
+    }
+  },
+  {
+    "name": "ponta-delgada-portas",
+    "R30": {
+      "name": "ponta-delgada-portas",
+      "key": "4/0/-47/41",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": null,
+      "backs": 0,
+      "solids": 0,
+      "near": 0,
+      "direct": null,
+      "nearest": null,
+      "nearestUncut": 11.47,
+      "vertices": 11911,
+      "triangles": 6063,
+      "draws": 4
+    },
+    "R31": {
+      "name": "ponta-delgada-portas",
+      "key": "4/0/-47/41",
+      "distance": 0,
+      "detail": 2,
+      "streamed": true,
+      "detailCenter": [
+        386.98119247371505,
+        87.62970417867109
+      ],
+      "backs": 142,
+      "solids": 1338,
+      "near": 2,
+      "direct": {
+        "distance": 10.51,
+        "replayDistance": 9,
+        "pose": {
+          "lon": -25.668620527759458,
+          "lat": 37.73963142421598,
+          "h": 10.551627446082533,
+          "yaw": -0.1480898750299582,
+          "pitch": 0.028461876141446366
+        }
+      },
+      "nearest": 10.51,
+      "nearestUncut": 10.16,
+      "vertices": 16019,
+      "triangles": 7993,
+      "draws": 4
+    },
+    "beyond": {
+      "name": "ponta-delgada-portas",
+      "key": "4/0/-47/41",
+      "distance": 512,
+      "detail": 1,
+      "streamed": false,
+      "detailCenter": null,
+      "backs": 0,
+      "solids": 0,
+      "near": 0,
+      "direct": null,
+      "nearest": null,
+      "nearestUncut": 11.47,
+      "vertices": 11911,
+      "triangles": 6063,
+      "draws": 4
+    }
+  }
+]

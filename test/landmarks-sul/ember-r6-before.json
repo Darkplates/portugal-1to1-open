@@ -1,0 +1,202 @@
+[
+  {
+    "id": "forte-de-sao-clemente",
+    "area": 1826.44,
+    "density": 2.023,
+    "budget": [
+      {
+        "triangles": 3694,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 734
+      },
+      {
+        "triangles": 2344,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 558
+      },
+      {
+        "triangles": 1088,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 228
+      }
+    ]
+  },
+  {
+    "id": "convento-das-bernardas",
+    "area": 2467.69,
+    "density": 2.451,
+    "budget": [
+      {
+        "triangles": 6049,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1409
+      },
+      {
+        "triangles": 3223,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1397
+      },
+      {
+        "triangles": 80,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 56
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-misericordia-evora",
+    "area": 385.88,
+    "density": 2.488,
+    "budget": [
+      {
+        "triangles": 960,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 76
+      },
+      {
+        "triangles": 510,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 76
+      },
+      {
+        "triangles": 332,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 88
+      }
+    ]
+  },
+  {
+    "id": "camara-municipal-de-evora",
+    "area": 1140.75,
+    "density": 2.813,
+    "budget": [
+      {
+        "triangles": 3209,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 473
+      },
+      {
+        "triangles": 1775,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 425
+      },
+      {
+        "triangles": 42,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 36
+      }
+    ]
+  },
+  {
+    "id": "se-de-faro",
+    "area": 1527.75,
+    "density": 2.832,
+    "budget": [
+      {
+        "triangles": 4327,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 1881
+      },
+      {
+        "triangles": 2412,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 731
+      },
+      {
+        "triangles": 1564,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 284
+      }
+    ]
+  },
+  {
+    "id": "convento-da-conceicao-beja",
+    "area": 1369.13,
+    "density": 2.965,
+    "budget": [
+      {
+        "triangles": 4059,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 793
+      },
+      {
+        "triangles": 2227,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 403
+      },
+      {
+        "triangles": 1200,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 32
+      }
+    ]
+  },
+  {
+    "id": "se-de-portalegre",
+    "area": 2491.88,
+    "density": 3.096,
+    "budget": [
+      {
+        "triangles": 7714,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 1298
+      },
+      {
+        "triangles": 5382,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 994
+      },
+      {
+        "triangles": 2738,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 304
+      }
+    ]
+  },
+  {
+    "id": "forte-de-cacela-velha",
+    "area": 578.81,
+    "density": 3.106,
+    "budget": [
+      {
+        "triangles": 1798,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 812
+      },
+      {
+        "triangles": 1458,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 772
+      },
+      {
+        "triangles": 632,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 172
+      }
+    ]
+  }
+]

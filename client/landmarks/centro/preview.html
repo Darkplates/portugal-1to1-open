@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centro landmarks · Portugal 1:1</title>
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <div id="viewport" aria-label="Interactive 3D landmark"></div>
+    <header>
+      <h1>Centro landmarks</h1>
+      <label for="landmark">Landmark</label>
+      <select id="landmark"></select>
+      <div class="controls">
+        <label for="quality">Quality</label>
+        <select id="quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high" selected>High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+        <button id="night" type="button" aria-pressed="false">Night</button>
+      </div>
+      <output id="metrics" aria-live="polite"></output>
+      <div id="tile-status" role="status" hidden></div>
+      <div id="failure" role="alert" hidden></div>
+    </header>
+    <footer>
+      <span>Drag to orbit · Scroll to zoom</span>
+      <span>© OpenStreetMap contributors · Copernicus DEM GLO-30</span>
+    </footer>
+  </main>
+  <script type="module">
+    import('./preview.js').catch(error => {
+      const failure = document.querySelector('#failure');
+      failure.hidden = false;
+      failure.textContent = error.message;
+      console.error(new URLSearchParams(location.search).has('selftest') ? 'SELFTEST FAILED' : 'Preview failed', error);
+    });
+  </script>
+</body>
+</html>

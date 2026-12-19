@@ -1,0 +1,5 @@
+[
+  {"name":"tomar-eye","lat":39.603759,"lon":-8.415143,"h":58.66,"yaw":-1.368,"pitch":-0.04,"time":23,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"tomar-plaza-60m","lat":39.6035910,"lon":-8.4153545,"h":116.77,"yaw":-1.3365,"pitch":-0.9168,"time":23,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"rossio-eye","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"time":23,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"}
+]

@@ -1,0 +1,5711 @@
+{
+  "summary": {
+    "screened": 5497,
+    "fixed": 12,
+    "remaining": 13,
+    "newSteps": 0,
+    "scheduledRailCases": 10,
+    "sectionContacts": 1107,
+    "terrainAndWaterRays": 3069,
+    "maximumContactErrorM": 0.027,
+    "minimumMountedPeakClearanceM": 4.204
+  },
+  "cases": [
+    {
+      "zone": 0,
+      "id": 39679892,
+      "name": "Muro dos Bacalhoeiros",
+      "category": "footway",
+      "before": {
+        "stepM": 5,
+        "burialM": 4.075,
+        "sampledPeakClearanceM": 5,
+        "maximumSpanGradePct": 84.211
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 4.075,
+        "sampledPeakClearanceM": 5,
+        "maximumSpanGradePct": 84.211
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "protected terrain",
+        "marginM": 0.2748962760917486,
+        "runM": 0,
+        "requiredAt": [
+          -40367.36000061035,
+          163576.1199951172,
+          8.494896066283399
+        ],
+        "permittedAt": [
+          -40367.36000061035,
+          163576.1199951172,
+          8.21999979019165
+        ]
+      },
+      "outerTies": [
+        [
+          -40417.44,
+          163585.73,
+          5.5
+        ],
+        [
+          -40300.53,
+          163584.98,
+          4
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 88499920,
+      "name": "EN 222",
+      "category": "primary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5,
+        "maximumSpanGradePct": 0
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 14.028
+      },
+      "status": "repaired",
+      "approaches": [
+        127205034,
+        88499921
+      ],
+      "outerTies": [
+        [
+          36435.31,
+          163569.5,
+          71.9
+        ],
+        [
+          36306.79,
+          163607.95,
+          71.39
+        ]
+      ],
+      "mounted": {
+        "rays": 270,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 7.908,
+        "sectionContacts": 90,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 97673991,
+      "name": "Linha de Vendas Novas",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.012,
+        "maximumSpanGradePct": 67.162
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.012,
+        "maximumSpanGradePct": 67.162
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "span clearance",
+        "marginM": 0.09838392290551567,
+        "achievableM": 4.131616077094485
+      },
+      "outerTies": [
+        [
+          -34032.44,
+          -79993.77,
+          16.541
+        ],
+        [
+          -33721.94,
+          -80281.15,
+          15.074
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 118931627,
+      "name": "Linha do Alentejo",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.053,
+        "maximumSpanGradePct": 57.579
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.053,
+        "maximumSpanGradePct": 57.579
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "independent lower crossing",
+        "marginM": 0.054204489584037674,
+        "runM": 10.485494985944271,
+        "requiredAt": [
+          6086.063323974609,
+          -144443.39666748047,
+          169.23605847781872
+        ],
+        "permittedAt": [
+          6090.899993896484,
+          -144452.70001220703,
+          168.7100067138672
+        ]
+      },
+      "outerTies": [
+        [
+          5970.04,
+          -144223.46,
+          167.141
+        ],
+        [
+          6228.43,
+          -144704.9,
+          166.859
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 127350639,
+      "name": "EN 222",
+      "category": "primary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.077,
+        "maximumSpanGradePct": 20.26
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.077,
+        "maximumSpanGradePct": 20.26
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "water surface",
+        "marginM": 0.527773969928873,
+        "runM": 7.55166004813303,
+        "requiredAt": [
+          46223.690002441406,
+          165517.02000427246,
+          75.53
+        ],
+        "permittedAt": [
+          46216.53999328613,
+          165514.5899963379,
+          73.94499362333251
+        ]
+      },
+      "outerTies": [
+        [
+          46305.89,
+          165544.93,
+          79.19
+        ],
+        [
+          46206.93,
+          165511.38,
+          72.66
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 143489073,
+      "category": "unclassified",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 6.44,
+        "maximumSpanGradePct": 34.699
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 14.034
+      },
+      "status": "repaired",
+      "approaches": [],
+      "outerTies": [
+        [
+          -6586.19,
+          -77539.97,
+          37.85
+        ],
+        [
+          -6581.73,
+          -77703.47,
+          46.36
+        ]
+      ],
+      "mounted": {
+        "rays": 567,
+        "missing": 0,
+        "errorM": 0.027,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.348,
+        "sectionContacts": 189,
+        "maximumContactErrorM": 0.027
+      }
+    },
+    {
+      "zone": 0,
+      "id": 143721873,
+      "name": "IC 3;EN 118",
+      "category": "primary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.028,
+        "maximumSpanGradePct": 40.089
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.662,
+        "maximumSpanGradePct": 14.028
+      },
+      "status": "repaired",
+      "approaches": [
+        440871745,
+        825168691
+      ],
+      "outerTies": [
+        [
+          -68450.8,
+          -101810.32,
+          3.699
+        ],
+        [
+          -68525.01,
+          -101905.15,
+          2.39
+        ]
+      ],
+      "mounted": {
+        "rays": 207,
+        "missing": 0,
+        "errorM": 0.005,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.622,
+        "sectionContacts": 69,
+        "maximumContactErrorM": 0.005
+      }
+    },
+    {
+      "zone": 0,
+      "id": 145411177,
+      "name": "EM 537",
+      "category": "tertiary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.067,
+        "maximumSpanGradePct": 23.253
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.706,
+        "maximumSpanGradePct": 14.024
+      },
+      "status": "repaired",
+      "approaches": [
+        182566716,
+        1510755739
+      ],
+      "outerTies": [
+        [
+          23591.36,
+          -59775.04,
+          131.319
+        ],
+        [
+          23595.05,
+          -59949.61,
+          128.916
+        ]
+      ],
+      "mounted": {
+        "rays": 405,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 5.089,
+        "sectionContacts": 135,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 146277722,
+      "name": "Linha do Leste",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.029,
+        "maximumSpanGradePct": 46.833
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 4.514
+      },
+      "status": "repaired",
+      "approaches": [
+        161962036,
+        146277732
+      ],
+      "outerTies": [
+        [
+          14546.51,
+          -41063.68,
+          135.185
+        ],
+        [
+          14658.25,
+          -41003.82,
+          132.705
+        ]
+      ],
+      "mounted": {
+        "rays": 72,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.437,
+        "sectionContacts": 48,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 153954827,
+      "name": "Linha da Beira Baixa",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 6.38,
+        "maximumSpanGradePct": 39.12
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 9.998,
+        "maximumSpanGradePct": 4.536
+      },
+      "status": "repaired",
+      "approaches": [
+        153954828,
+        150196364
+      ],
+      "outerTies": [
+        [
+          36754.77,
+          -3362.45,
+          87.873
+        ],
+        [
+          37081.6,
+          -3191.42,
+          89.535
+        ]
+      ],
+      "mounted": {
+        "rays": 90,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 9.987,
+        "sectionContacts": 60,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 179648918,
+      "name": "Ponte Real",
+      "category": "living_street",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.076,
+        "maximumSpanGradePct": 23.009
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.076,
+        "maximumSpanGradePct": 23.009
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "independent lower crossing",
+        "marginM": 0.2964040338311804,
+        "runM": 13.945061593719158,
+        "requiredAt": [
+          1767.8999989827473,
+          54026.61666870117,
+          197.15871631906123
+        ],
+        "permittedAt": [
+          1754.770004272461,
+          54021.940002441406,
+          194.91000366210938
+        ]
+      },
+      "outerTies": [
+        [
+          1754.77,
+          54021.94,
+          194.91
+        ],
+        [
+          1831.51,
+          54048.3,
+          193.09
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 180598316,
+      "name": "Rua da Ponte de Marianaia",
+      "category": "residential",
+      "before": {
+        "stepM": 5,
+        "burialM": 0.959,
+        "sampledPeakClearanceM": 5.037,
+        "maximumSpanGradePct": 77.437
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 14.006
+      },
+      "status": "repaired",
+      "approaches": [
+        180598318
+      ],
+      "outerTies": [
+        [
+          -21887.78,
+          -11518.99,
+          41.01
+        ],
+        [
+          -21792.74,
+          -11489.42,
+          46.05
+        ]
+      ],
+      "mounted": {
+        "rays": 270,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 6.757,
+        "sectionContacts": 90,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 194170637,
+      "category": "unclassified",
+      "before": {
+        "stepM": 5,
+        "burialM": 0.15,
+        "sampledPeakClearanceM": 5.008,
+        "maximumSpanGradePct": 40.096
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.138,
+        "maximumSpanGradePct": 14.031
+      },
+      "status": "repaired",
+      "approaches": [
+        159585586,
+        194170636
+      ],
+      "outerTies": [
+        [
+          68323.13,
+          -131913.34,
+          148.296
+        ],
+        [
+          68182.63,
+          -131886.31,
+          156.066
+        ]
+      ],
+      "mounted": {
+        "rays": 297,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 8.028,
+        "sectionContacts": 99,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 229046848,
+      "name": "Ponte do Inha",
+      "category": "secondary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0.636,
+        "sampledPeakClearanceM": 17.93,
+        "maximumSpanGradePct": 31.763
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0.636,
+        "sampledPeakClearanceM": 17.93,
+        "maximumSpanGradePct": 31.763
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "terrain",
+        "marginM": 3.3493353215815205,
+        "runM": 22.002373549779477,
+        "requiredAt": [
+          -24980.943331400555,
+          150640.18333180746,
+          26.683323490808295
+        ],
+        "permittedAt": [
+          -24976.33999633789,
+          150661.61000061035,
+          20.253655872257646
+        ]
+      },
+      "outerTies": [
+        [
+          -25019.84,
+          150912.19,
+          40.94
+        ],
+        [
+          -25034.31,
+          150443.4,
+          50.815
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 229338637,
+      "name": "Linha da Beira Baixa",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.034,
+        "maximumSpanGradePct": 47.572
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.034,
+        "maximumSpanGradePct": 47.572
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "span clearance",
+        "marginM": 0.6986587068571692,
+        "achievableM": 3.421341293142831
+      },
+      "outerTies": [
+        [
+          35666.41,
+          -4802.72,
+          84.265
+        ],
+        [
+          35876.11,
+          -4409.26,
+          85.013
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 230304986,
+      "name": "Linha da Beira Baixa",
+      "category": "rail without matching scheduled service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.015,
+        "maximumSpanGradePct": 47.808
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.96,
+        "maximumSpanGradePct": 4.522
+      },
+      "status": "repaired",
+      "approaches": [
+        230304979,
+        230304980
+      ],
+      "outerTies": [
+        [
+          32854.64,
+          -8582.69,
+          79.171
+        ],
+        [
+          33041.95,
+          -8562.44,
+          84.331
+        ]
+      ],
+      "mounted": {
+        "rays": 90,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 5.997,
+        "sectionContacts": 60,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 256598810,
+      "category": "path",
+      "before": {
+        "stepM": 5,
+        "burialM": 1.196,
+        "sampledPeakClearanceM": 4.985,
+        "maximumSpanGradePct": 54.503
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.23,
+        "maximumSpanGradePct": 18.005
+      },
+      "status": "repaired",
+      "approaches": [
+        331408830,
+        331408871
+      ],
+      "outerTies": [
+        [
+          -29759.68,
+          134043.11,
+          149.02
+        ],
+        [
+          -29818.48,
+          134022.99,
+          143.05
+        ]
+      ],
+      "mounted": {
+        "rays": 216,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.204,
+        "sectionContacts": 72,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 295216394,
+      "name": "Rua Marquês de Pombal",
+      "category": "secondary",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.039,
+        "maximumSpanGradePct": 133.109
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 14.033
+      },
+      "status": "repaired",
+      "approaches": [
+        94829127,
+        94829240
+      ],
+      "outerTies": [
+        [
+          -23840.72,
+          -7030.72,
+          50.59
+        ],
+        [
+          -23932.63,
+          -7041.06,
+          50.44
+        ]
+      ],
+      "mounted": {
+        "rays": 288,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.434,
+        "sectionContacts": 96,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 525861952,
+      "category": "cycleway",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.9,
+        "maximumSpanGradePct": 67.657
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.9,
+        "maximumSpanGradePct": 67.657
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "independent lower crossing",
+        "marginM": 1.0922420542468183,
+        "runM": 11.253005799119997,
+        "requiredAt": [
+          42633.140004475914,
+          -281802.8933308919,
+          6.928320233063553
+        ],
+        "permittedAt": [
+          42624.15999984741,
+          -281809.4100036621,
+          4.485717482922335
+        ]
+      },
+      "outerTies": [
+        [
+          42621.64,
+          -281824.09,
+          2.639
+        ],
+        [
+          42713.55,
+          -281788.22,
+          2.199
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 533430197,
+      "category": "path",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.997,
+        "maximumSpanGradePct": 0.255
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.997,
+        "maximumSpanGradePct": 0.255
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "water surface",
+        "marginM": 0.2885917808906129,
+        "runM": 2.618934550607853,
+        "requiredAt": [
+          421.6233317057292,
+          213586.2300008138,
+          331.76000000000005
+        ],
+        "permittedAt": [
+          419.4100036621094,
+          213584.83000183105,
+          331
+        ]
+      },
+      "outerTies": [
+        [
+          413.97,
+          213576.38,
+          331
+        ],
+        [
+          529.63,
+          213558.04,
+          331
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 1190823246,
+      "category": "footway",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.057,
+        "maximumSpanGradePct": 19.961
+      },
+      "after": {
+        "stepM": 0,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.5,
+        "maximumSpanGradePct": 18.023
+      },
+      "status": "repaired",
+      "approaches": [],
+      "outerTies": [
+        [
+          67970.7,
+          -144070.37,
+          151.914
+        ],
+        [
+          68054.97,
+          -144067.2,
+          152.024
+        ]
+      ],
+      "mounted": {
+        "rays": 297,
+        "missing": 0,
+        "errorM": 0,
+        "terrainAboveM": 0,
+        "waterAboveM": 0,
+        "peakClearanceM": 4.483,
+        "sectionContacts": 99,
+        "maximumContactErrorM": 0
+      }
+    },
+    {
+      "zone": 0,
+      "id": 1224542505,
+      "category": "footway",
+      "before": {
+        "stepM": 5,
+        "burialM": 1.05,
+        "sampledPeakClearanceM": 5.004,
+        "maximumSpanGradePct": 63.141
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 1.05,
+        "sampledPeakClearanceM": 5.004,
+        "maximumSpanGradePct": 63.141
+      },
+      "status": "retained",
+      "reason": "No single mapped continuation on both banks"
+    },
+    {
+      "zone": 0,
+      "id": 1303536386,
+      "category": "service",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.98,
+        "maximumSpanGradePct": 16.658
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.98,
+        "maximumSpanGradePct": 16.658
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "water surface",
+        "marginM": 0.8427868614191709,
+        "runM": 3.6943904604267814,
+        "requiredAt": [
+          50935.490005493164,
+          -328.4499969482422,
+          114.46000000000001
+        ],
+        "permittedAt": [
+          50931.80000305176,
+          -328.6300048828125,
+          113.0999984741211
+        ]
+      },
+      "outerTies": [
+        [
+          50995.8,
+          -323.61,
+          119.21
+        ],
+        [
+          50931.8,
+          -328.63,
+          113.1
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 1495489343,
+      "category": "footway",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.033,
+        "maximumSpanGradePct": 31.79
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 5.033,
+        "maximumSpanGradePct": 31.79
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "independent lower crossing",
+        "marginM": 1.3468132257334204,
+        "runM": 4.361902701445445,
+        "requiredAt": [
+          -27453.796661376953,
+          214008.17333984375,
+          28.755616501660406
+        ],
+        "permittedAt": [
+          -27451.869995117188,
+          214004.26000976562,
+          26.623660789666804
+        ]
+      },
+      "outerTies": [
+        [
+          -27541.48,
+          214198.09,
+          25.34
+        ],
+        [
+          -27447.08,
+          213995.55,
+          27.81
+        ]
+      ]
+    },
+    {
+      "zone": 0,
+      "id": 1495489352,
+      "category": "footway",
+      "before": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.988,
+        "maximumSpanGradePct": 27.699
+      },
+      "after": {
+        "stepM": 5,
+        "burialM": 0,
+        "sampledPeakClearanceM": 4.988,
+        "maximumSpanGradePct": 27.699
+      },
+      "status": "retained",
+      "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+      "blocker": {
+        "type": "grade envelope",
+        "support": "independent lower crossing",
+        "marginM": 0.29061787386663696,
+        "runM": 7.1630364777500155,
+        "requiredAt": [
+          -27457.5199991862,
+          214006.0533243815,
+          27.97196733674269
+        ],
+        "permittedAt": [
+          -27454.940002441406,
+          213999.3733215332,
+          26.39200289688105
+        ]
+      },
+      "outerTies": [
+        [
+          -27451.8,
+          213990.71,
+          27.42
+        ],
+        [
+          -27499.55,
+          214093.11,
+          24
+        ]
+      ]
+    }
+  ],
+  "crep": {
+    "id": 150639236,
+    "lengthM": 98.552,
+    "riseM": 17.25,
+    "stepM": 0,
+    "baked": 21.246,
+    "mounted": 18.007,
+    "minimumMeanGradePct": 17.503,
+    "additionalRunAt14PctM": 24.662,
+    "connectedWays": [
+      {
+        "id": 944464895,
+        "elevationM": 135.37
+      },
+      {
+        "id": 138974840,
+        "elevationM": 118.12
+      }
+    ]
+  },
+  "railway": {
+    "knots": "[easting, northing, base elevation], metres in PT-TM06 and the v10 vertical datum",
+    "interpolation": "Piecewise linear on the matched OSM way chain. Use only visible segments of the named route and selected path.",
+    "railheadLiftM": 0.175,
+    "currentTrainSubmissionLiftM": 0.067,
+    "targetPoseOffsetM": 0.108,
+    "validation": "Fit centre and pitch from the same corrected path. All wheels within 0.30 m of mounted steel in both directions. Deploy the new rail mesh and Life grades together.",
+    "cases": [
+      {
+        "zone": 0,
+        "id": 24816802,
+        "name": "Linha do Algarve",
+        "services": [
+          "CP-Algarve-Oeste"
+        ],
+        "terminals": [
+          {
+            "east": -35070.69,
+            "north": -280598.11,
+            "currentDeckBaseM": 5.03,
+            "adjacentWay": 1178799225,
+            "currentAdjacentBaseM": 0.03,
+            "currentAdjacentHeadM": 0.205,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": -35276.5,
+            "north": -280357.61,
+            "currentDeckBaseM": 1.46,
+            "adjacentWay": 93153021,
+            "currentAdjacentBaseM": 1.46,
+            "currentAdjacentHeadM": 1.635,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Algarve-Oeste",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 65583.687,
+                "offsetM": 0.006
+              },
+              {
+                "stationM": 65960.647,
+                "offsetM": 0.001
+              }
+            ]
+          },
+          {
+            "route": "CP-Algarve-Oeste",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 17919.575,
+                "offsetM": 0.006
+              },
+              {
+                "stationM": 17542.615,
+                "offsetM": 0.001
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            -35050.24,
+            -280621.62,
+            1.46
+          ],
+          [
+            -35295.23,
+            -280335.13,
+            1.57
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 1178799225,
+            "points": [
+              [
+                -35050.24,
+                -280621.62,
+                1.46
+              ],
+              [
+                -35051.943,
+                -280619.66,
+                1.343
+              ],
+              [
+                -35053.647,
+                -280617.7,
+                1.226
+              ],
+              [
+                -35055.35,
+                -280615.74,
+                1.109
+              ],
+              [
+                -35057.057,
+                -280613.78,
+                0.992
+              ],
+              [
+                -35058.763,
+                -280611.82,
+                0.875
+              ],
+              [
+                -35060.47,
+                -280609.86,
+                0.758
+              ],
+              [
+                -35062.173,
+                -280607.903,
+                0.642
+              ],
+              [
+                -35063.877,
+                -280605.947,
+                0.541
+              ],
+              [
+                -35065.58,
+                -280603.99,
+                0.487
+              ],
+              [
+                -35067.283,
+                -280602.03,
+                0.474
+              ],
+              [
+                -35068.987,
+                -280600.07,
+                0.503
+              ],
+              [
+                -35070.69,
+                -280598.11,
+                0.589
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 24816802,
+            "points": [
+              [
+                -35070.69,
+                -280598.11,
+                0.589
+              ],
+              [
+                -35072.267,
+                -280596.267,
+                0.686
+              ],
+              [
+                -35073.843,
+                -280594.423,
+                0.755
+              ],
+              [
+                -35075.42,
+                -280592.58,
+                0.809
+              ],
+              [
+                -35076.997,
+                -280590.737,
+                0.864
+              ],
+              [
+                -35078.573,
+                -280588.893,
+                0.918
+              ],
+              [
+                -35080.15,
+                -280587.05,
+                0.966
+              ],
+              [
+                -35081.727,
+                -280585.21,
+                0.993
+              ],
+              [
+                -35083.303,
+                -280583.37,
+                1
+              ],
+              [
+                -35084.88,
+                -280581.53,
+                1
+              ],
+              [
+                -35086.457,
+                -280579.687,
+                1
+              ],
+              [
+                -35088.033,
+                -280577.843,
+                1
+              ],
+              [
+                -35089.61,
+                -280576,
+                1
+              ],
+              [
+                -35091.34,
+                -280573.977,
+                1
+              ],
+              [
+                -35093.07,
+                -280571.953,
+                1
+              ],
+              [
+                -35094.8,
+                -280569.93,
+                1
+              ],
+              [
+                -35096.53,
+                -280567.91,
+                1
+              ],
+              [
+                -35098.26,
+                -280565.89,
+                1
+              ],
+              [
+                -35099.99,
+                -280563.87,
+                1
+              ],
+              [
+                -35101.72,
+                -280561.847,
+                1
+              ],
+              [
+                -35103.45,
+                -280559.823,
+                1
+              ],
+              [
+                -35105.18,
+                -280557.8,
+                1
+              ],
+              [
+                -35106.913,
+                -280555.777,
+                1
+              ],
+              [
+                -35108.647,
+                -280553.753,
+                1.007
+              ],
+              [
+                -35110.38,
+                -280551.73,
+                1.05
+              ],
+              [
+                -35112.11,
+                -280549.71,
+                1.147
+              ],
+              [
+                -35113.84,
+                -280547.69,
+                1.266
+              ],
+              [
+                -35115.57,
+                -280545.67,
+                1.386
+              ],
+              [
+                -35117.3,
+                -280543.647,
+                1.506
+              ],
+              [
+                -35119.03,
+                -280541.623,
+                1.626
+              ],
+              [
+                -35120.76,
+                -280539.6,
+                1.745
+              ],
+              [
+                -35122.49,
+                -280537.58,
+                1.865
+              ],
+              [
+                -35124.22,
+                -280535.56,
+                1.985
+              ],
+              [
+                -35125.95,
+                -280533.54,
+                2.105
+              ],
+              [
+                -35127.68,
+                -280531.517,
+                2.224
+              ],
+              [
+                -35129.41,
+                -280529.493,
+                2.344
+              ],
+              [
+                -35131.14,
+                -280527.47,
+                2.464
+              ],
+              [
+                -35132.87,
+                -280525.447,
+                2.584
+              ],
+              [
+                -35134.6,
+                -280523.423,
+                2.704
+              ],
+              [
+                -35136.33,
+                -280521.4,
+                2.823
+              ],
+              [
+                -35138.06,
+                -280519.38,
+                2.943
+              ],
+              [
+                -35139.79,
+                -280517.36,
+                3.063
+              ],
+              [
+                -35141.52,
+                -280515.34,
+                3.182
+              ],
+              [
+                -35143.253,
+                -280513.317,
+                3.302
+              ],
+              [
+                -35144.987,
+                -280511.293,
+                3.422
+              ],
+              [
+                -35146.72,
+                -280509.27,
+                3.542
+              ],
+              [
+                -35148.45,
+                -280507.247,
+                3.662
+              ],
+              [
+                -35150.18,
+                -280505.223,
+                3.782
+              ],
+              [
+                -35151.91,
+                -280503.2,
+                3.901
+              ],
+              [
+                -35153.64,
+                -280501.18,
+                4.021
+              ],
+              [
+                -35155.37,
+                -280499.16,
+                4.141
+              ],
+              [
+                -35157.1,
+                -280497.14,
+                4.26
+              ],
+              [
+                -35158.83,
+                -280495.117,
+                4.38
+              ],
+              [
+                -35160.56,
+                -280493.093,
+                4.5
+              ],
+              [
+                -35162.29,
+                -280491.07,
+                4.38
+              ],
+              [
+                -35164.02,
+                -280489.047,
+                4.26
+              ],
+              [
+                -35165.75,
+                -280487.023,
+                4.141
+              ],
+              [
+                -35167.48,
+                -280485,
+                4.021
+              ],
+              [
+                -35169.21,
+                -280482.98,
+                3.901
+              ],
+              [
+                -35170.94,
+                -280480.96,
+                3.781
+              ],
+              [
+                -35172.67,
+                -280478.94,
+                3.662
+              ],
+              [
+                -35174.4,
+                -280476.917,
+                3.542
+              ],
+              [
+                -35176.13,
+                -280474.893,
+                3.422
+              ],
+              [
+                -35177.86,
+                -280472.87,
+                3.302
+              ],
+              [
+                -35179.593,
+                -280470.85,
+                3.183
+              ],
+              [
+                -35181.327,
+                -280468.83,
+                3.063
+              ],
+              [
+                -35183.06,
+                -280466.81,
+                2.943
+              ],
+              [
+                -35184.79,
+                -280464.787,
+                2.823
+              ],
+              [
+                -35186.52,
+                -280462.763,
+                2.703
+              ],
+              [
+                -35188.25,
+                -280460.74,
+                2.584
+              ],
+              [
+                -35189.98,
+                -280458.717,
+                2.464
+              ],
+              [
+                -35191.71,
+                -280456.693,
+                2.344
+              ],
+              [
+                -35193.44,
+                -280454.67,
+                2.224
+              ],
+              [
+                -35195.17,
+                -280452.65,
+                2.105
+              ],
+              [
+                -35196.9,
+                -280450.63,
+                1.985
+              ],
+              [
+                -35198.63,
+                -280448.61,
+                1.865
+              ],
+              [
+                -35200.36,
+                -280446.587,
+                1.745
+              ],
+              [
+                -35202.09,
+                -280444.563,
+                1.626
+              ],
+              [
+                -35203.82,
+                -280442.54,
+                1.506
+              ],
+              [
+                -35205.55,
+                -280440.517,
+                1.386
+              ],
+              [
+                -35207.28,
+                -280438.493,
+                1.266
+              ],
+              [
+                -35209.01,
+                -280436.47,
+                1.147
+              ],
+              [
+                -35210.74,
+                -280434.45,
+                1.05
+              ],
+              [
+                -35212.47,
+                -280432.43,
+                1.007
+              ],
+              [
+                -35214.2,
+                -280430.41,
+                1
+              ],
+              [
+                -35215.93,
+                -280428.387,
+                1
+              ],
+              [
+                -35217.66,
+                -280426.363,
+                1
+              ],
+              [
+                -35219.39,
+                -280424.34,
+                1
+              ],
+              [
+                -35221.123,
+                -280422.317,
+                1
+              ],
+              [
+                -35222.857,
+                -280420.293,
+                1
+              ],
+              [
+                -35224.59,
+                -280418.27,
+                1
+              ],
+              [
+                -35226.32,
+                -280416.25,
+                1
+              ],
+              [
+                -35228.05,
+                -280414.23,
+                1
+              ],
+              [
+                -35229.78,
+                -280412.21,
+                1
+              ],
+              [
+                -35231.51,
+                -280410.187,
+                1
+              ],
+              [
+                -35233.24,
+                -280408.163,
+                1
+              ],
+              [
+                -35234.97,
+                -280406.14,
+                1
+              ],
+              [
+                -35236.7,
+                -280404.117,
+                1
+              ],
+              [
+                -35238.43,
+                -280402.093,
+                1
+              ],
+              [
+                -35240.16,
+                -280400.07,
+                1
+              ],
+              [
+                -35241.89,
+                -280398.05,
+                1
+              ],
+              [
+                -35243.62,
+                -280396.03,
+                1
+              ],
+              [
+                -35245.35,
+                -280394.01,
+                1
+              ],
+              [
+                -35247.08,
+                -280391.987,
+                1
+              ],
+              [
+                -35248.81,
+                -280389.963,
+                1
+              ],
+              [
+                -35250.54,
+                -280387.94,
+                1
+              ],
+              [
+                -35252.27,
+                -280385.92,
+                1.01
+              ],
+              [
+                -35254,
+                -280383.9,
+                1.058
+              ],
+              [
+                -35255.73,
+                -280381.88,
+                1.153
+              ],
+              [
+                -35257.463,
+                -280379.857,
+                1.271
+              ],
+              [
+                -35259.197,
+                -280377.833,
+                1.391
+              ],
+              [
+                -35260.93,
+                -280375.81,
+                1.51
+              ],
+              [
+                -35262.66,
+                -280373.787,
+                1.63
+              ],
+              [
+                -35264.39,
+                -280371.763,
+                1.733
+              ],
+              [
+                -35266.12,
+                -280369.74,
+                1.787
+              ],
+              [
+                -35267.85,
+                -280367.72,
+                1.8
+              ],
+              [
+                -35269.58,
+                -280365.7,
+                1.798
+              ],
+              [
+                -35271.31,
+                -280363.68,
+                1.798
+              ],
+              [
+                -35273.04,
+                -280361.657,
+                1.808
+              ],
+              [
+                -35274.77,
+                -280359.633,
+                1.788
+              ],
+              [
+                -35276.5,
+                -280357.61,
+                1.702
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 93153021,
+            "points": [
+              [
+                -35276.5,
+                -280357.61,
+                1.702
+              ],
+              [
+                -35278.06,
+                -280355.737,
+                1.601
+              ],
+              [
+                -35279.62,
+                -280353.863,
+                1.541
+              ],
+              [
+                -35281.18,
+                -280351.99,
+                1.53
+              ],
+              [
+                -35282.74,
+                -280350.117,
+                1.542
+              ],
+              [
+                -35284.3,
+                -280348.243,
+                1.555
+              ],
+              [
+                -35285.86,
+                -280346.37,
+                1.561
+              ],
+              [
+                -35287.423,
+                -280344.497,
+                1.567
+              ],
+              [
+                -35288.987,
+                -280342.623,
+                1.57
+              ],
+              [
+                -35290.55,
+                -280340.75,
+                1.571
+              ],
+              [
+                -35292.11,
+                -280338.877,
+                1.568
+              ],
+              [
+                -35293.67,
+                -280337.003,
+                1.568
+              ],
+              [
+                -35295.23,
+                -280335.13,
+                1.57
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 83742488,
+        "name": "Linha do Sul",
+        "services": [
+          "Alfa-Sul"
+        ],
+        "terminals": [
+          {
+            "east": -20731.12,
+            "north": -257340.61,
+            "currentDeckBaseM": 104.99,
+            "adjacentWay": 531073429,
+            "currentAdjacentBaseM": 99.99,
+            "currentAdjacentHeadM": 100.165,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": -20706.54,
+            "north": -257426.32,
+            "currentDeckBaseM": 103.42,
+            "adjacentWay": 531073427,
+            "currentAdjacentBaseM": 103.42,
+            "currentAdjacentHeadM": 103.595,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "Alfa-Sul",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 239584.656,
+                "offsetM": 0.007
+              },
+              {
+                "stationM": 239730.097,
+                "offsetM": 0.004
+              }
+            ]
+          },
+          {
+            "route": "Alfa-Sul",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 63878.608,
+                "offsetM": 0.007
+              },
+              {
+                "stationM": 63733.167,
+                "offsetM": 0.004
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            -20739.21,
+            -257311.8,
+            102.66
+          ],
+          [
+            -20697.76,
+            -257451.16,
+            105.92
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 531073429,
+            "points": [
+              [
+                -20739.21,
+                -257311.8,
+                102.66
+              ],
+              [
+                -20738.533,
+                -257314.2,
+                102.548
+              ],
+              [
+                -20737.857,
+                -257316.6,
+                102.436
+              ],
+              [
+                -20737.18,
+                -257319,
+                102.323
+              ],
+              [
+                -20736.507,
+                -257321.4,
+                102.239
+              ],
+              [
+                -20735.833,
+                -257323.8,
+                102.211
+              ],
+              [
+                -20735.16,
+                -257326.2,
+                102.185
+              ],
+              [
+                -20734.487,
+                -257328.603,
+                102.105
+              ],
+              [
+                -20733.813,
+                -257331.007,
+                101.995
+              ],
+              [
+                -20733.14,
+                -257333.41,
+                101.883
+              ],
+              [
+                -20732.467,
+                -257335.81,
+                101.77
+              ],
+              [
+                -20731.793,
+                -257338.21,
+                101.675
+              ],
+              [
+                -20731.12,
+                -257340.61,
+                101.623
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 83742488,
+            "points": [
+              [
+                -20731.12,
+                -257340.61,
+                101.623
+              ],
+              [
+                -20730.437,
+                -257342.99,
+                101.626
+              ],
+              [
+                -20729.753,
+                -257345.37,
+                101.682
+              ],
+              [
+                -20729.07,
+                -257347.75,
+                101.779
+              ],
+              [
+                -20728.387,
+                -257350.133,
+                101.891
+              ],
+              [
+                -20727.703,
+                -257352.517,
+                102.002
+              ],
+              [
+                -20727.02,
+                -257354.9,
+                102.114
+              ],
+              [
+                -20726.34,
+                -257357.28,
+                102.225
+              ],
+              [
+                -20725.66,
+                -257359.66,
+                102.337
+              ],
+              [
+                -20724.98,
+                -257362.04,
+                102.448
+              ],
+              [
+                -20724.297,
+                -257364.42,
+                102.56
+              ],
+              [
+                -20723.613,
+                -257366.8,
+                102.671
+              ],
+              [
+                -20722.93,
+                -257369.18,
+                102.782
+              ],
+              [
+                -20722.247,
+                -257371.56,
+                102.894
+              ],
+              [
+                -20721.563,
+                -257373.94,
+                103.005
+              ],
+              [
+                -20720.88,
+                -257376.32,
+                103.117
+              ],
+              [
+                -20720.197,
+                -257378.7,
+                103.228
+              ],
+              [
+                -20719.513,
+                -257381.08,
+                103.34
+              ],
+              [
+                -20718.83,
+                -257383.46,
+                103.451
+              ],
+              [
+                -20718.147,
+                -257385.843,
+                103.563
+              ],
+              [
+                -20717.463,
+                -257388.227,
+                103.674
+              ],
+              [
+                -20716.78,
+                -257390.61,
+                103.786
+              ],
+              [
+                -20716.097,
+                -257392.99,
+                103.897
+              ],
+              [
+                -20715.413,
+                -257395.37,
+                104.009
+              ],
+              [
+                -20714.73,
+                -257397.75,
+                104.12
+              ],
+              [
+                -20714.047,
+                -257400.13,
+                104.009
+              ],
+              [
+                -20713.363,
+                -257402.51,
+                103.897
+              ],
+              [
+                -20712.68,
+                -257404.89,
+                103.828
+              ],
+              [
+                -20712,
+                -257407.273,
+                103.856
+              ],
+              [
+                -20711.32,
+                -257409.657,
+                103.955
+              ],
+              [
+                -20710.64,
+                -257412.04,
+                104.067
+              ],
+              [
+                -20709.957,
+                -257414.42,
+                104.178
+              ],
+              [
+                -20709.273,
+                -257416.8,
+                104.29
+              ],
+              [
+                -20708.59,
+                -257419.18,
+                104.401
+              ],
+              [
+                -20707.907,
+                -257421.56,
+                104.513
+              ],
+              [
+                -20707.223,
+                -257423.94,
+                104.624
+              ],
+              [
+                -20706.54,
+                -257426.32,
+                104.735
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 531073427,
+            "points": [
+              [
+                -20706.54,
+                -257426.32,
+                104.735
+              ],
+              [
+                -20705.733,
+                -257428.733,
+                104.85
+              ],
+              [
+                -20704.927,
+                -257431.147,
+                104.965
+              ],
+              [
+                -20704.12,
+                -257433.56,
+                105.079
+              ],
+              [
+                -20703.317,
+                -257435.97,
+                105.193
+              ],
+              [
+                -20702.513,
+                -257438.38,
+                105.308
+              ],
+              [
+                -20701.71,
+                -257440.79,
+                105.422
+              ],
+              [
+                -20700.725,
+                -257443.385,
+                105.546
+              ],
+              [
+                -20699.74,
+                -257445.98,
+                105.67
+              ],
+              [
+                -20698.75,
+                -257448.57,
+                105.795
+              ],
+              [
+                -20697.76,
+                -257451.16,
+                105.92
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 88507534,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 69445.66,
+            "north": 163616.77,
+            "currentDeckBaseM": 114.68,
+            "adjacentWay": 88507570,
+            "currentAdjacentBaseM": 109.68,
+            "currentAdjacentHeadM": 109.855,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": 69503.61,
+            "north": 163585.32,
+            "currentDeckBaseM": 109.2,
+            "adjacentWay": 88507557,
+            "currentAdjacentBaseM": 109.2,
+            "currentAdjacentHeadM": 109.375,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 154109.591,
+                "offsetM": 0
+              },
+              {
+                "stationM": 154175.525,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 17050.522,
+                "offsetM": 0
+              },
+              {
+                "stationM": 16984.587,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "joint survey required before selecting a grade",
+        "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+        "blocker": {
+          "type": "span clearance",
+          "marginM": 1.0375590932120913,
+          "achievableM": 3.082440906787909
+        },
+        "trialOuterTies": [
+          [
+            69294.27,
+            163798.07,
+            115.4
+          ],
+          [
+            69734.36,
+            163519.34,
+            114.96
+          ]
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 88507572,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 66882.93,
+            "north": 164253.06,
+            "currentDeckBaseM": 107.77,
+            "adjacentWay": 88507531,
+            "currentAdjacentBaseM": 107.77,
+            "currentAdjacentHeadM": 107.945,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          },
+          {
+            "east": 67261.89,
+            "north": 164234.91,
+            "currentDeckBaseM": 110.85,
+            "adjacentWay": 88507578,
+            "currentAdjacentBaseM": 105.85,
+            "currentAdjacentHeadM": 106.025,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 150893.103,
+                "offsetM": 0
+              },
+              {
+                "stationM": 151272.525,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 20267.01,
+                "offsetM": 0
+              },
+              {
+                "stationM": 19887.588,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            66882.93,
+            164253.06,
+            107.77
+          ],
+          [
+            67261.89,
+            164234.91,
+            105.85
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 88507572,
+            "points": [
+              [
+                66882.93,
+                164253.06,
+                107.77
+              ],
+              [
+                66885.557,
+                164252.92,
+                107.663
+              ],
+              [
+                66888.183,
+                164252.78,
+                107.569
+              ],
+              [
+                66890.81,
+                164252.64,
+                107.462
+              ],
+              [
+                66893.437,
+                164252.5,
+                107.344
+              ],
+              [
+                66896.063,
+                164252.36,
+                107.225
+              ],
+              [
+                66898.69,
+                164252.22,
+                107.107
+              ],
+              [
+                66901.313,
+                164252.08,
+                106.989
+              ],
+              [
+                66903.937,
+                164251.94,
+                106.871
+              ],
+              [
+                66906.56,
+                164251.8,
+                106.8
+              ],
+              [
+                66909.187,
+                164251.657,
+                106.836
+              ],
+              [
+                66911.813,
+                164251.513,
+                106.943
+              ],
+              [
+                66914.44,
+                164251.37,
+                107.061
+              ],
+              [
+                66917.067,
+                164251.23,
+                107.18
+              ],
+              [
+                66919.693,
+                164251.09,
+                107.298
+              ],
+              [
+                66922.32,
+                164250.95,
+                107.417
+              ],
+              [
+                66924.947,
+                164250.81,
+                107.535
+              ],
+              [
+                66927.573,
+                164250.67,
+                107.653
+              ],
+              [
+                66930.2,
+                164250.53,
+                107.772
+              ],
+              [
+                66932.827,
+                164250.39,
+                107.89
+              ],
+              [
+                66935.453,
+                164250.25,
+                108.008
+              ],
+              [
+                66938.08,
+                164250.11,
+                108.127
+              ],
+              [
+                66940.703,
+                164249.97,
+                108.245
+              ],
+              [
+                66943.327,
+                164249.83,
+                108.363
+              ],
+              [
+                66945.95,
+                164249.69,
+                108.481
+              ],
+              [
+                66948.577,
+                164249.55,
+                108.6
+              ],
+              [
+                66951.203,
+                164249.41,
+                108.718
+              ],
+              [
+                66953.83,
+                164249.27,
+                108.837
+              ],
+              [
+                66956.457,
+                164249.13,
+                108.955
+              ],
+              [
+                66959.083,
+                164248.99,
+                109.073
+              ],
+              [
+                66961.71,
+                164248.85,
+                109.192
+              ],
+              [
+                66964.337,
+                164248.707,
+                109.31
+              ],
+              [
+                66966.963,
+                164248.563,
+                109.192
+              ],
+              [
+                66969.59,
+                164248.42,
+                109.073
+              ],
+              [
+                66972.213,
+                164248.28,
+                108.955
+              ],
+              [
+                66974.837,
+                164248.14,
+                108.837
+              ],
+              [
+                66977.46,
+                164248,
+                108.719
+              ],
+              [
+                66980.087,
+                164247.86,
+                108.6
+              ],
+              [
+                66982.713,
+                164247.72,
+                108.482
+              ],
+              [
+                66985.34,
+                164247.58,
+                108.364
+              ],
+              [
+                66987.967,
+                164247.44,
+                108.245
+              ],
+              [
+                66990.593,
+                164247.3,
+                108.127
+              ],
+              [
+                66993.22,
+                164247.16,
+                108.008
+              ],
+              [
+                66995.847,
+                164247.02,
+                107.89
+              ],
+              [
+                66998.473,
+                164246.88,
+                107.772
+              ],
+              [
+                67001.1,
+                164246.74,
+                107.653
+              ],
+              [
+                67003.727,
+                164246.6,
+                107.535
+              ],
+              [
+                67006.353,
+                164246.46,
+                107.417
+              ],
+              [
+                67008.98,
+                164246.32,
+                107.298
+              ],
+              [
+                67011.603,
+                164246.18,
+                107.18
+              ],
+              [
+                67014.227,
+                164246.04,
+                107.062
+              ],
+              [
+                67016.85,
+                164245.9,
+                106.944
+              ],
+              [
+                67019.477,
+                164245.757,
+                106.825
+              ],
+              [
+                67022.103,
+                164245.613,
+                106.707
+              ],
+              [
+                67024.73,
+                164245.47,
+                106.588
+              ],
+              [
+                67027.357,
+                164245.33,
+                106.47
+              ],
+              [
+                67029.983,
+                164245.19,
+                106.352
+              ],
+              [
+                67032.61,
+                164245.05,
+                106.233
+              ],
+              [
+                67035.237,
+                164244.91,
+                106.115
+              ],
+              [
+                67037.863,
+                164244.77,
+                105.997
+              ],
+              [
+                67040.49,
+                164244.63,
+                105.891
+              ],
+              [
+                67043.117,
+                164244.49,
+                105.827
+              ],
+              [
+                67045.743,
+                164244.35,
+                105.81
+              ],
+              [
+                67048.37,
+                164244.21,
+                105.81
+              ],
+              [
+                67050.993,
+                164244.07,
+                105.81
+              ],
+              [
+                67053.617,
+                164243.93,
+                105.81
+              ],
+              [
+                67056.24,
+                164243.79,
+                105.81
+              ],
+              [
+                67058.867,
+                164243.65,
+                105.81
+              ],
+              [
+                67061.493,
+                164243.51,
+                105.808
+              ],
+              [
+                67064.12,
+                164243.37,
+                105.79
+              ],
+              [
+                67066.747,
+                164243.227,
+                105.743
+              ],
+              [
+                67069.373,
+                164243.083,
+                105.669
+              ],
+              [
+                67072,
+                164242.94,
+                105.581
+              ],
+              [
+                67074.58,
+                164242.803,
+                105.508
+              ],
+              [
+                67077.16,
+                164242.667,
+                105.462
+              ],
+              [
+                67079.74,
+                164242.53,
+                105.442
+              ],
+              [
+                67082.32,
+                164242.393,
+                105.44
+              ],
+              [
+                67084.9,
+                164242.257,
+                105.44
+              ],
+              [
+                67087.48,
+                164242.12,
+                105.44
+              ],
+              [
+                67090.06,
+                164241.98,
+                105.44
+              ],
+              [
+                67092.64,
+                164241.84,
+                105.44
+              ],
+              [
+                67095.22,
+                164241.7,
+                105.44
+              ],
+              [
+                67097.8,
+                164241.563,
+                105.44
+              ],
+              [
+                67100.38,
+                164241.427,
+                105.44
+              ],
+              [
+                67102.96,
+                164241.29,
+                105.44
+              ],
+              [
+                67105.54,
+                164241.15,
+                105.44
+              ],
+              [
+                67108.12,
+                164241.01,
+                105.44
+              ],
+              [
+                67110.7,
+                164240.87,
+                105.44
+              ],
+              [
+                67113.28,
+                164240.733,
+                105.44
+              ],
+              [
+                67115.86,
+                164240.597,
+                105.44
+              ],
+              [
+                67118.44,
+                164240.46,
+                105.44
+              ],
+              [
+                67121.02,
+                164240.323,
+                105.44
+              ],
+              [
+                67123.6,
+                164240.187,
+                105.44
+              ],
+              [
+                67126.18,
+                164240.05,
+                105.44
+              ],
+              [
+                67128.76,
+                164239.91,
+                105.44
+              ],
+              [
+                67131.34,
+                164239.77,
+                105.44
+              ],
+              [
+                67133.92,
+                164239.63,
+                105.44
+              ],
+              [
+                67136.497,
+                164239.493,
+                105.44
+              ],
+              [
+                67139.073,
+                164239.357,
+                105.44
+              ],
+              [
+                67141.65,
+                164239.22,
+                105.44
+              ],
+              [
+                67144.23,
+                164239.08,
+                105.44
+              ],
+              [
+                67146.81,
+                164238.94,
+                105.44
+              ],
+              [
+                67149.39,
+                164238.8,
+                105.44
+              ],
+              [
+                67151.97,
+                164238.663,
+                105.44
+              ],
+              [
+                67154.55,
+                164238.527,
+                105.44
+              ],
+              [
+                67157.13,
+                164238.39,
+                105.44
+              ],
+              [
+                67159.71,
+                164238.253,
+                105.44
+              ],
+              [
+                67162.29,
+                164238.117,
+                105.44
+              ],
+              [
+                67164.87,
+                164237.98,
+                105.44
+              ],
+              [
+                67167.45,
+                164237.84,
+                105.44
+              ],
+              [
+                67170.03,
+                164237.7,
+                105.44
+              ],
+              [
+                67172.61,
+                164237.56,
+                105.44
+              ],
+              [
+                67175.19,
+                164237.423,
+                105.44
+              ],
+              [
+                67177.77,
+                164237.287,
+                105.44
+              ],
+              [
+                67180.35,
+                164237.15,
+                105.44
+              ],
+              [
+                67182.93,
+                164237.01,
+                105.44
+              ],
+              [
+                67185.51,
+                164236.87,
+                105.44
+              ],
+              [
+                67188.09,
+                164236.73,
+                105.44
+              ],
+              [
+                67190.67,
+                164236.593,
+                105.44
+              ],
+              [
+                67193.25,
+                164236.457,
+                105.44
+              ],
+              [
+                67195.83,
+                164236.32,
+                105.44
+              ],
+              [
+                67198.277,
+                164236.267,
+                105.44
+              ],
+              [
+                67200.723,
+                164236.213,
+                105.44
+              ],
+              [
+                67203.17,
+                164236.16,
+                105.44
+              ],
+              [
+                67205.617,
+                164236.11,
+                105.44
+              ],
+              [
+                67208.063,
+                164236.06,
+                105.44
+              ],
+              [
+                67210.51,
+                164236.01,
+                105.44
+              ],
+              [
+                67212.957,
+                164235.957,
+                105.44
+              ],
+              [
+                67215.403,
+                164235.903,
+                105.44
+              ],
+              [
+                67217.85,
+                164235.85,
+                105.44
+              ],
+              [
+                67220.297,
+                164235.797,
+                105.44
+              ],
+              [
+                67222.743,
+                164235.743,
+                105.44
+              ],
+              [
+                67225.19,
+                164235.69,
+                105.44
+              ],
+              [
+                67227.637,
+                164235.64,
+                105.44
+              ],
+              [
+                67230.083,
+                164235.59,
+                105.44
+              ],
+              [
+                67232.53,
+                164235.54,
+                105.44
+              ],
+              [
+                67234.977,
+                164235.487,
+                105.44
+              ],
+              [
+                67237.423,
+                164235.433,
+                105.44
+              ],
+              [
+                67239.87,
+                164235.38,
+                105.44
+              ],
+              [
+                67242.317,
+                164235.327,
+                105.44
+              ],
+              [
+                67244.763,
+                164235.273,
+                105.444
+              ],
+              [
+                67247.21,
+                164235.22,
+                105.465
+              ],
+              [
+                67249.657,
+                164235.17,
+                105.51
+              ],
+              [
+                67252.103,
+                164235.12,
+                105.575
+              ],
+              [
+                67254.55,
+                164235.07,
+                105.664
+              ],
+              [
+                67256.997,
+                164235.017,
+                105.763
+              ],
+              [
+                67259.443,
+                164234.963,
+                105.83
+              ],
+              [
+                67261.89,
+                164234.91,
+                105.85
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 88507576,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 76443.89,
+            "north": 163195.64,
+            "currentDeckBaseM": 120.91,
+            "adjacentWay": 127350679,
+            "currentAdjacentBaseM": 115.91,
+            "currentAdjacentHeadM": 116.085,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": 76546.77,
+            "north": 163176.71,
+            "currentDeckBaseM": 108.13,
+            "adjacentWay": 1179853075,
+            "currentAdjacentBaseM": 108.13,
+            "currentAdjacentHeadM": 108.305,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 161707.08,
+                "offsetM": 0
+              },
+              {
+                "stationM": 161811.687,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 9453.033,
+                "offsetM": 0
+              },
+              {
+                "stationM": 9348.426,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "joint survey required before selecting a grade",
+        "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+        "blocker": {
+          "type": "span clearance",
+          "marginM": 0.1127627331357246,
+          "achievableM": 4.387237266864275
+        },
+        "trialOuterTies": [
+          [
+            76205.2,
+            163250.11,
+            130.633
+          ],
+          [
+            76546.77,
+            163176.71,
+            108.13
+          ]
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 88508986,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 52249.47,
+            "north": 169995.68,
+            "currentDeckBaseM": 84.841,
+            "adjacentWay": 127670081,
+            "currentAdjacentBaseM": 84.841,
+            "currentAdjacentHeadM": 85.016,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          },
+          {
+            "east": 52300,
+            "north": 170039.8,
+            "currentDeckBaseM": 87.281,
+            "adjacentWay": 1168608118,
+            "currentAdjacentBaseM": 82.281,
+            "currentAdjacentHeadM": 82.456,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 130972.928,
+                "offsetM": 0
+              },
+              {
+                "stationM": 131040.097,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 40187.185,
+                "offsetM": 0
+              },
+              {
+                "stationM": 40120.016,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            52249.47,
+            169995.68,
+            84.841
+          ],
+          [
+            52300,
+            170039.8,
+            82.281
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 88508986,
+            "points": [
+              [
+                52249.47,
+                169995.68,
+                84.841
+              ],
+              [
+                52251.067,
+                169997.227,
+                84.741
+              ],
+              [
+                52252.663,
+                169998.773,
+                84.641
+              ],
+              [
+                52254.26,
+                170000.32,
+                84.541
+              ],
+              [
+                52255.857,
+                170001.863,
+                84.441
+              ],
+              [
+                52257.453,
+                170003.407,
+                84.341
+              ],
+              [
+                52259.05,
+                170004.95,
+                84.241
+              ],
+              [
+                52260.643,
+                170006.497,
+                84.141
+              ],
+              [
+                52262.237,
+                170008.043,
+                84.041
+              ],
+              [
+                52263.83,
+                170009.59,
+                83.941
+              ],
+              [
+                52265.427,
+                170011.133,
+                83.841
+              ],
+              [
+                52267.023,
+                170012.677,
+                83.741
+              ],
+              [
+                52268.62,
+                170014.22,
+                83.641
+              ],
+              [
+                52270.217,
+                170015.767,
+                83.541
+              ],
+              [
+                52271.813,
+                170017.313,
+                83.441
+              ],
+              [
+                52273.41,
+                170018.86,
+                83.341
+              ],
+              [
+                52275.183,
+                170020.257,
+                83.239
+              ],
+              [
+                52276.957,
+                170021.653,
+                83.138
+              ],
+              [
+                52278.73,
+                170023.05,
+                83.036
+              ],
+              [
+                52280.503,
+                170024.447,
+                82.935
+              ],
+              [
+                52282.277,
+                170025.843,
+                82.833
+              ],
+              [
+                52284.05,
+                170027.24,
+                82.732
+              ],
+              [
+                52285.82,
+                170028.633,
+                82.63
+              ],
+              [
+                52287.59,
+                170030.027,
+                82.529
+              ],
+              [
+                52289.36,
+                170031.42,
+                82.428
+              ],
+              [
+                52291.133,
+                170032.817,
+                82.33
+              ],
+              [
+                52292.907,
+                170034.213,
+                82.263
+              ],
+              [
+                52294.68,
+                170035.61,
+                82.268
+              ],
+              [
+                52296.453,
+                170037.007,
+                82.321
+              ],
+              [
+                52298.227,
+                170038.403,
+                82.333
+              ],
+              [
+                52300,
+                170039.8,
+                82.281
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 88540343,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 9739.08,
+            "north": 159645.05,
+            "currentDeckBaseM": 50.004,
+            "adjacentWay": 1039735151,
+            "currentAdjacentBaseM": 45.004,
+            "currentAdjacentHeadM": 45.179,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": 9852.96,
+            "north": 159714.03,
+            "currentDeckBaseM": 51.184,
+            "adjacentWay": 1039735150,
+            "currentAdjacentBaseM": 46.184,
+            "currentAdjacentHeadM": 46.359,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 77267.081,
+                "offsetM": 0
+              },
+              {
+                "stationM": 77592.188,
+                "offsetM": 0.004
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 93893.032,
+                "offsetM": 0
+              },
+              {
+                "stationM": 93567.924,
+                "offsetM": 0.004
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            9682.48,
+            159567.28,
+            50.25
+          ],
+          [
+            9946.1,
+            159728.59,
+            50.994
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 127631289,
+            "points": [
+              [
+                9682.48,
+                159567.28,
+                50.25
+              ],
+              [
+                9683.513,
+                159569.29,
+                50.148
+              ],
+              [
+                9684.547,
+                159571.3,
+                50.047
+              ],
+              [
+                9685.58,
+                159573.31,
+                49.945
+              ],
+              [
+                9686.613,
+                159575.32,
+                49.843
+              ],
+              [
+                9687.647,
+                159577.33,
+                49.741
+              ],
+              [
+                9688.68,
+                159579.34,
+                49.64
+              ],
+              [
+                9690.07,
+                159581.443,
+                49.526
+              ],
+              [
+                9691.46,
+                159583.547,
+                49.413
+              ],
+              [
+                9692.85,
+                159585.65,
+                49.299
+              ],
+              [
+                9694.24,
+                159587.757,
+                49.186
+              ],
+              [
+                9695.63,
+                159589.863,
+                49.072
+              ],
+              [
+                9697.02,
+                159591.97,
+                48.959
+              ],
+              [
+                9698.413,
+                159594.073,
+                48.845
+              ],
+              [
+                9699.807,
+                159596.177,
+                48.732
+              ],
+              [
+                9701.2,
+                159598.28,
+                48.618
+              ],
+              [
+                9702.59,
+                159600.387,
+                48.505
+              ],
+              [
+                9703.98,
+                159602.493,
+                48.391
+              ],
+              [
+                9705.37,
+                159604.6,
+                48.277
+              ],
+              [
+                9706.76,
+                159606.703,
+                48.164
+              ],
+              [
+                9708.15,
+                159608.807,
+                48.05
+              ],
+              [
+                9709.54,
+                159610.91,
+                47.938
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 1039735151,
+            "points": [
+              [
+                9709.54,
+                159610.91,
+                47.938
+              ],
+              [
+                9711.077,
+                159612.687,
+                47.832
+              ],
+              [
+                9712.613,
+                159614.463,
+                47.727
+              ],
+              [
+                9714.15,
+                159616.24,
+                47.621
+              ],
+              [
+                9715.69,
+                159618.02,
+                47.515
+              ],
+              [
+                9717.23,
+                159619.8,
+                47.409
+              ],
+              [
+                9718.77,
+                159621.58,
+                47.303
+              ],
+              [
+                9720.31,
+                159623.357,
+                47.197
+              ],
+              [
+                9721.85,
+                159625.133,
+                47.092
+              ],
+              [
+                9723.39,
+                159626.91,
+                46.986
+              ],
+              [
+                9724.927,
+                159628.687,
+                46.881
+              ],
+              [
+                9726.463,
+                159630.463,
+                46.805
+              ],
+              [
+                9728,
+                159632.24,
+                46.781
+              ],
+              [
+                9729.845,
+                159634.375,
+                46.781
+              ],
+              [
+                9731.69,
+                159636.51,
+                46.808
+              ],
+              [
+                9733.54,
+                159638.645,
+                46.895
+              ],
+              [
+                9735.39,
+                159640.78,
+                47.018
+              ],
+              [
+                9737.235,
+                159642.915,
+                47.144
+              ],
+              [
+                9739.08,
+                159645.05,
+                47.27
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 88540343,
+            "points": [
+              [
+                9739.08,
+                159645.05,
+                47.27
+              ],
+              [
+                9741,
+                159646.7,
+                47.384
+              ],
+              [
+                9742.92,
+                159648.35,
+                47.485
+              ],
+              [
+                9744.84,
+                159650,
+                47.556
+              ],
+              [
+                9746.76,
+                159651.65,
+                47.613
+              ],
+              [
+                9748.68,
+                159653.3,
+                47.67
+              ],
+              [
+                9750.6,
+                159654.95,
+                47.727
+              ],
+              [
+                9752.52,
+                159656.6,
+                47.784
+              ],
+              [
+                9754.44,
+                159658.25,
+                47.838
+              ],
+              [
+                9756.36,
+                159659.9,
+                47.874
+              ],
+              [
+                9758.347,
+                159661.323,
+                47.884
+              ],
+              [
+                9760.333,
+                159662.747,
+                47.884
+              ],
+              [
+                9762.32,
+                159664.17,
+                47.884
+              ],
+              [
+                9764.307,
+                159665.59,
+                47.884
+              ],
+              [
+                9766.293,
+                159667.01,
+                47.884
+              ],
+              [
+                9768.28,
+                159668.43,
+                47.884
+              ],
+              [
+                9770.27,
+                159669.853,
+                47.884
+              ],
+              [
+                9772.26,
+                159671.277,
+                47.884
+              ],
+              [
+                9774.25,
+                159672.7,
+                47.884
+              ],
+              [
+                9776.237,
+                159674.12,
+                47.884
+              ],
+              [
+                9778.223,
+                159675.54,
+                47.884
+              ],
+              [
+                9780.21,
+                159676.96,
+                47.884
+              ],
+              [
+                9782.197,
+                159678.383,
+                47.884
+              ],
+              [
+                9784.183,
+                159679.807,
+                47.884
+              ],
+              [
+                9786.17,
+                159681.23,
+                47.884
+              ],
+              [
+                9788.31,
+                159682.44,
+                47.884
+              ],
+              [
+                9790.45,
+                159683.65,
+                47.884
+              ],
+              [
+                9792.59,
+                159684.86,
+                47.884
+              ],
+              [
+                9794.727,
+                159686.07,
+                47.884
+              ],
+              [
+                9796.863,
+                159687.28,
+                47.884
+              ],
+              [
+                9799,
+                159688.49,
+                47.884
+              ],
+              [
+                9801.14,
+                159689.7,
+                47.889
+              ],
+              [
+                9803.28,
+                159690.91,
+                47.926
+              ],
+              [
+                9805.42,
+                159692.12,
+                48.014
+              ],
+              [
+                9807.557,
+                159693.33,
+                48.124
+              ],
+              [
+                9809.693,
+                159694.54,
+                48.235
+              ],
+              [
+                9811.83,
+                159695.75,
+                48.345
+              ],
+              [
+                9813.97,
+                159696.96,
+                48.456
+              ],
+              [
+                9816.11,
+                159698.17,
+                48.566
+              ],
+              [
+                9818.25,
+                159699.38,
+                48.677
+              ],
+              [
+                9820.563,
+                159700.357,
+                48.79
+              ],
+              [
+                9822.877,
+                159701.333,
+                48.903
+              ],
+              [
+                9825.19,
+                159702.31,
+                49.016
+              ],
+              [
+                9827.503,
+                159703.287,
+                49.129
+              ],
+              [
+                9829.817,
+                159704.263,
+                49.242
+              ],
+              [
+                9832.13,
+                159705.24,
+                49.355
+              ],
+              [
+                9834.447,
+                159706.217,
+                49.468
+              ],
+              [
+                9836.763,
+                159707.193,
+                49.581
+              ],
+              [
+                9839.08,
+                159708.17,
+                49.694
+              ],
+              [
+                9841.393,
+                159709.147,
+                49.807
+              ],
+              [
+                9843.707,
+                159710.123,
+                49.92
+              ],
+              [
+                9846.02,
+                159711.1,
+                50.033
+              ],
+              [
+                9848.333,
+                159712.077,
+                50.146
+              ],
+              [
+                9850.647,
+                159713.053,
+                50.259
+              ],
+              [
+                9852.96,
+                159714.03,
+                50.147
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 1039735150,
+            "points": [
+              [
+                9852.96,
+                159714.03,
+                50.147
+              ],
+              [
+                9855.247,
+                159714.603,
+                50.041
+              ],
+              [
+                9857.533,
+                159715.177,
+                49.935
+              ],
+              [
+                9859.82,
+                159715.75,
+                49.829
+              ],
+              [
+                9862.11,
+                159716.327,
+                49.722
+              ],
+              [
+                9864.4,
+                159716.903,
+                49.616
+              ],
+              [
+                9866.69,
+                159717.48,
+                49.51
+              ],
+              [
+                9868.977,
+                159718.053,
+                49.404
+              ],
+              [
+                9871.263,
+                159718.627,
+                49.298
+              ],
+              [
+                9873.55,
+                159719.2,
+                49.192
+              ],
+              [
+                9875.837,
+                159719.773,
+                49.105
+              ],
+              [
+                9878.123,
+                159720.347,
+                49.067
+              ],
+              [
+                9880.41,
+                159720.92,
+                49.087
+              ],
+              [
+                9882.7,
+                159721.497,
+                49.166
+              ],
+              [
+                9884.99,
+                159722.073,
+                49.272
+              ],
+              [
+                9887.28,
+                159722.65,
+                49.379
+              ],
+              [
+                9889.567,
+                159723.223,
+                49.485
+              ],
+              [
+                9891.853,
+                159723.797,
+                49.591
+              ],
+              [
+                9894.14,
+                159724.37,
+                49.697
+              ]
+            ],
+            "cutLimitM": 0
+          },
+          {
+            "id": 88540346,
+            "points": [
+              [
+                9894.14,
+                159724.37,
+                49.697
+              ],
+              [
+                9896.613,
+                159724.57,
+                49.807
+              ],
+              [
+                9899.087,
+                159724.77,
+                49.915
+              ],
+              [
+                9901.56,
+                159724.97,
+                50.019
+              ],
+              [
+                9904.033,
+                159725.17,
+                50.116
+              ],
+              [
+                9906.507,
+                159725.37,
+                50.201
+              ],
+              [
+                9908.98,
+                159725.57,
+                50.277
+              ],
+              [
+                9911.457,
+                159725.773,
+                50.349
+              ],
+              [
+                9913.933,
+                159725.977,
+                50.414
+              ],
+              [
+                9916.41,
+                159726.18,
+                50.468
+              ],
+              [
+                9918.883,
+                159726.38,
+                50.52
+              ],
+              [
+                9921.357,
+                159726.58,
+                50.589
+              ],
+              [
+                9923.83,
+                159726.78,
+                50.68
+              ],
+              [
+                9926.303,
+                159726.98,
+                50.783
+              ],
+              [
+                9928.777,
+                159727.18,
+                50.891
+              ],
+              [
+                9931.25,
+                159727.38,
+                51.002
+              ],
+              [
+                9933.723,
+                159727.58,
+                51.113
+              ],
+              [
+                9936.197,
+                159727.78,
+                51.22
+              ],
+              [
+                9938.67,
+                159727.98,
+                51.27
+              ],
+              [
+                9941.147,
+                159728.183,
+                51.215
+              ],
+              [
+                9943.623,
+                159728.387,
+                51.106
+              ],
+              [
+                9946.1,
+                159728.59,
+                50.994
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 97575270,
+        "name": "Linha do Sul",
+        "services": [
+          "Alfa-Sul"
+        ],
+        "terminals": [
+          {
+            "east": -25619.01,
+            "north": -180300.03,
+            "currentDeckBaseM": 67.32,
+            "adjacentWay": 1177965944,
+            "currentAdjacentBaseM": 67.32,
+            "currentAdjacentHeadM": 67.495,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          },
+          {
+            "east": -25668.22,
+            "north": -180163.36,
+            "currentDeckBaseM": 72.74,
+            "adjacentWay": 531102769,
+            "currentAdjacentBaseM": 67.74,
+            "currentAdjacentHeadM": 67.915,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "Alfa-Sul",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 140783.937,
+                "offsetM": 0
+              },
+              {
+                "stationM": 141117.077,
+                "offsetM": 0.003
+              }
+            ]
+          },
+          {
+            "route": "Alfa-Sul",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 162678.989,
+                "offsetM": 0
+              },
+              {
+                "stationM": 162345.848,
+                "offsetM": 0.003
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            -25703.88,
+            -180074.96,
+            76.36
+          ],
+          [
+            -25582.8,
+            -180385.2,
+            71.47
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 531102769,
+            "points": [
+              [
+                -25703.88,
+                -180074.96,
+                76.36
+              ],
+              [
+                -25702.863,
+                -180077.33,
+                76.302
+              ],
+              [
+                -25701.847,
+                -180079.7,
+                76.235
+              ],
+              [
+                -25700.83,
+                -180082.07,
+                76.144
+              ],
+              [
+                -25699.813,
+                -180084.437,
+                76.033
+              ],
+              [
+                -25698.797,
+                -180086.803,
+                75.917
+              ],
+              [
+                -25697.78,
+                -180089.17,
+                75.801
+              ],
+              [
+                -25696.76,
+                -180091.54,
+                75.685
+              ],
+              [
+                -25695.74,
+                -180093.91,
+                75.569
+              ],
+              [
+                -25694.72,
+                -180096.28,
+                75.453
+              ],
+              [
+                -25693.703,
+                -180098.647,
+                75.337
+              ],
+              [
+                -25692.687,
+                -180101.013,
+                75.221
+              ],
+              [
+                -25691.67,
+                -180103.38,
+                75.106
+              ],
+              [
+                -25690.8,
+                -180105.6,
+                74.999
+              ],
+              [
+                -25689.93,
+                -180107.82,
+                74.892
+              ],
+              [
+                -25689.06,
+                -180110.04,
+                74.784
+              ],
+              [
+                -25688.193,
+                -180112.263,
+                74.677
+              ],
+              [
+                -25687.327,
+                -180114.487,
+                74.569
+              ],
+              [
+                -25686.46,
+                -180116.71,
+                74.462
+              ],
+              [
+                -25685.59,
+                -180118.93,
+                74.355
+              ],
+              [
+                -25684.72,
+                -180121.15,
+                74.247
+              ],
+              [
+                -25683.85,
+                -180123.37,
+                74.14
+              ],
+              [
+                -25682.983,
+                -180125.593,
+                74.033
+              ],
+              [
+                -25682.117,
+                -180127.817,
+                73.925
+              ],
+              [
+                -25681.25,
+                -180130.04,
+                73.818
+              ],
+              [
+                -25680.38,
+                -180132.26,
+                73.711
+              ],
+              [
+                -25679.51,
+                -180134.48,
+                73.603
+              ],
+              [
+                -25678.64,
+                -180136.7,
+                73.496
+              ],
+              [
+                -25677.773,
+                -180138.923,
+                73.389
+              ],
+              [
+                -25676.907,
+                -180141.147,
+                73.281
+              ],
+              [
+                -25676.04,
+                -180143.37,
+                73.174
+              ],
+              [
+                -25675.17,
+                -180145.59,
+                73.067
+              ],
+              [
+                -25674.3,
+                -180147.81,
+                72.959
+              ],
+              [
+                -25673.43,
+                -180150.03,
+                72.852
+              ],
+              [
+                -25672.563,
+                -180152.253,
+                72.745
+              ],
+              [
+                -25671.697,
+                -180154.477,
+                72.637
+              ],
+              [
+                -25670.83,
+                -180156.7,
+                72.53
+              ],
+              [
+                -25669.96,
+                -180158.92,
+                72.423
+              ],
+              [
+                -25669.09,
+                -180161.14,
+                72.315
+              ],
+              [
+                -25668.22,
+                -180163.36,
+                72.208
+              ]
+            ],
+            "cutLimitM": 2.5
+          },
+          {
+            "id": 97575270,
+            "points": [
+              [
+                -25668.22,
+                -180163.36,
+                72.208
+              ],
+              [
+                -25667.41,
+                -180165.607,
+                72.101
+              ],
+              [
+                -25666.6,
+                -180167.853,
+                71.993
+              ],
+              [
+                -25665.79,
+                -180170.1,
+                71.886
+              ],
+              [
+                -25664.983,
+                -180172.347,
+                71.778
+              ],
+              [
+                -25664.177,
+                -180174.593,
+                71.671
+              ],
+              [
+                -25663.37,
+                -180176.84,
+                71.563
+              ],
+              [
+                -25662.56,
+                -180179.083,
+                71.456
+              ],
+              [
+                -25661.75,
+                -180181.327,
+                71.349
+              ],
+              [
+                -25660.94,
+                -180183.57,
+                71.241
+              ],
+              [
+                -25660.133,
+                -180185.817,
+                71.134
+              ],
+              [
+                -25659.327,
+                -180188.063,
+                71.027
+              ],
+              [
+                -25658.52,
+                -180190.31,
+                70.919
+              ],
+              [
+                -25657.71,
+                -180192.557,
+                70.812
+              ],
+              [
+                -25656.9,
+                -180194.803,
+                70.704
+              ],
+              [
+                -25656.09,
+                -180197.05,
+                70.597
+              ],
+              [
+                -25655.28,
+                -180199.297,
+                70.489
+              ],
+              [
+                -25654.47,
+                -180201.543,
+                70.382
+              ],
+              [
+                -25653.66,
+                -180203.79,
+                70.274
+              ],
+              [
+                -25652.853,
+                -180206.033,
+                70.167
+              ],
+              [
+                -25652.047,
+                -180208.277,
+                70.06
+              ],
+              [
+                -25651.24,
+                -180210.52,
+                69.953
+              ],
+              [
+                -25650.43,
+                -180212.767,
+                69.845
+              ],
+              [
+                -25649.62,
+                -180215.013,
+                69.738
+              ],
+              [
+                -25648.81,
+                -180217.26,
+                69.63
+              ],
+              [
+                -25648.003,
+                -180219.507,
+                69.523
+              ],
+              [
+                -25647.197,
+                -180221.753,
+                69.415
+              ],
+              [
+                -25646.39,
+                -180224,
+                69.308
+              ],
+              [
+                -25645.56,
+                -180226.303,
+                69.198
+              ],
+              [
+                -25644.73,
+                -180228.607,
+                69.088
+              ],
+              [
+                -25643.9,
+                -180230.91,
+                68.978
+              ],
+              [
+                -25643.07,
+                -180233.213,
+                68.867
+              ],
+              [
+                -25642.24,
+                -180235.517,
+                68.757
+              ],
+              [
+                -25641.41,
+                -180237.82,
+                68.647
+              ],
+              [
+                -25640.58,
+                -180240.127,
+                68.537
+              ],
+              [
+                -25639.75,
+                -180242.433,
+                68.427
+              ],
+              [
+                -25638.92,
+                -180244.74,
+                68.316
+              ],
+              [
+                -25638.09,
+                -180247.043,
+                68.206
+              ],
+              [
+                -25637.26,
+                -180249.347,
+                68.096
+              ],
+              [
+                -25636.43,
+                -180251.65,
+                67.986
+              ],
+              [
+                -25635.6,
+                -180253.953,
+                67.875
+              ],
+              [
+                -25634.77,
+                -180256.257,
+                67.765
+              ],
+              [
+                -25633.94,
+                -180258.56,
+                67.655
+              ],
+              [
+                -25633.11,
+                -180260.863,
+                67.545
+              ],
+              [
+                -25632.28,
+                -180263.167,
+                67.435
+              ],
+              [
+                -25631.45,
+                -180265.47,
+                67.325
+              ],
+              [
+                -25630.62,
+                -180267.773,
+                67.214
+              ],
+              [
+                -25629.79,
+                -180270.077,
+                67.104
+              ],
+              [
+                -25628.96,
+                -180272.38,
+                67.02
+              ],
+              [
+                -25628.133,
+                -180274.683,
+                66.99
+              ],
+              [
+                -25627.307,
+                -180276.987,
+                66.99
+              ],
+              [
+                -25626.48,
+                -180279.29,
+                66.99
+              ],
+              [
+                -25625.65,
+                -180281.597,
+                66.99
+              ],
+              [
+                -25624.82,
+                -180283.903,
+                67.011
+              ],
+              [
+                -25623.99,
+                -180286.21,
+                67.083
+              ],
+              [
+                -25623.16,
+                -180288.513,
+                67.188
+              ],
+              [
+                -25622.33,
+                -180290.817,
+                67.298
+              ],
+              [
+                -25621.5,
+                -180293.12,
+                67.408
+              ],
+              [
+                -25620.67,
+                -180295.423,
+                67.519
+              ],
+              [
+                -25619.84,
+                -180297.727,
+                67.629
+              ],
+              [
+                -25619.01,
+                -180300.03,
+                67.738
+              ]
+            ],
+            "cutLimitM": 2.5
+          },
+          {
+            "id": 1177965944,
+            "points": [
+              [
+                -25619.01,
+                -180300.03,
+                67.738
+              ],
+              [
+                -25618.103,
+                -180302.16,
+                67.842
+              ],
+              [
+                -25617.197,
+                -180304.29,
+                67.947
+              ],
+              [
+                -25616.29,
+                -180306.42,
+                68.051
+              ],
+              [
+                -25615.387,
+                -180308.547,
+                68.155
+              ],
+              [
+                -25614.483,
+                -180310.673,
+                68.259
+              ],
+              [
+                -25613.58,
+                -180312.8,
+                68.363
+              ],
+              [
+                -25612.673,
+                -180314.93,
+                68.467
+              ],
+              [
+                -25611.767,
+                -180317.06,
+                68.571
+              ],
+              [
+                -25610.86,
+                -180319.19,
+                68.675
+              ],
+              [
+                -25609.957,
+                -180321.32,
+                68.779
+              ],
+              [
+                -25609.053,
+                -180323.45,
+                68.883
+              ],
+              [
+                -25608.15,
+                -180325.58,
+                68.987
+              ],
+              [
+                -25607.243,
+                -180327.707,
+                69.091
+              ],
+              [
+                -25606.337,
+                -180329.833,
+                69.196
+              ],
+              [
+                -25605.43,
+                -180331.96,
+                69.3
+              ],
+              [
+                -25604.527,
+                -180334.09,
+                69.404
+              ],
+              [
+                -25603.623,
+                -180336.22,
+                69.508
+              ],
+              [
+                -25602.72,
+                -180338.35,
+                69.612
+              ],
+              [
+                -25601.813,
+                -180340.48,
+                69.716
+              ],
+              [
+                -25600.907,
+                -180342.61,
+                69.82
+              ],
+              [
+                -25600,
+                -180344.74,
+                69.924
+              ],
+              [
+                -25599.043,
+                -180346.987,
+                70.034
+              ],
+              [
+                -25598.087,
+                -180349.233,
+                70.144
+              ],
+              [
+                -25597.13,
+                -180351.48,
+                70.253
+              ],
+              [
+                -25596.177,
+                -180353.727,
+                70.363
+              ],
+              [
+                -25595.223,
+                -180355.973,
+                70.473
+              ],
+              [
+                -25594.27,
+                -180358.22,
+                70.583
+              ],
+              [
+                -25593.313,
+                -180360.47,
+                70.693
+              ],
+              [
+                -25592.357,
+                -180362.72,
+                70.803
+              ],
+              [
+                -25591.4,
+                -180364.97,
+                70.913
+              ],
+              [
+                -25590.443,
+                -180367.217,
+                71.023
+              ],
+              [
+                -25589.487,
+                -180369.463,
+                71.133
+              ],
+              [
+                -25588.53,
+                -180371.71,
+                71.233
+              ],
+              [
+                -25587.573,
+                -180373.957,
+                71.313
+              ],
+              [
+                -25586.617,
+                -180376.203,
+                71.373
+              ],
+              [
+                -25585.66,
+                -180378.45,
+                71.413
+              ],
+              [
+                -25584.707,
+                -180380.7,
+                71.438
+              ],
+              [
+                -25583.753,
+                -180382.95,
+                71.455
+              ],
+              [
+                -25582.8,
+                -180385.2,
+                71.47
+              ]
+            ],
+            "cutLimitM": 2.5
+          }
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 98935720,
+        "name": "Linha do Douro",
+        "services": [
+          "CP-Douro"
+        ],
+        "terminals": [
+          {
+            "east": 15954.05,
+            "north": 161593.82,
+            "currentDeckBaseM": 54.32,
+            "adjacentWay": 98935701,
+            "currentAdjacentBaseM": 49.32,
+            "currentAdjacentHeadM": 49.495,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          },
+          {
+            "east": 16018.58,
+            "north": 161565.39,
+            "currentDeckBaseM": 51.39,
+            "adjacentWay": 98935737,
+            "currentAdjacentBaseM": 51.39,
+            "currentAdjacentHeadM": 51.565,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Douro",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 84614.152,
+                "offsetM": 0
+              },
+              {
+                "stationM": 84684.667,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Douro",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 86545.961,
+                "offsetM": 0
+              },
+              {
+                "stationM": 86475.446,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "joint survey required before selecting a grade",
+        "reason": "No profile fits both anchors, the cut limit and the clearance envelope",
+        "blocker": {
+          "type": "span clearance",
+          "marginM": 0.6332631790238947,
+          "achievableM": 3.4867368209761054
+        },
+        "trialOuterTies": [
+          [
+            15747.42,
+            161661.34,
+            69.48
+          ],
+          [
+            16239.58,
+            161466.41,
+            59.56
+          ]
+        ]
+      },
+      {
+        "zone": 0,
+        "id": 493318801,
+        "name": "Linha do Vouga",
+        "services": [
+          "CP-Vouga"
+        ],
+        "terminals": [
+          {
+            "east": -27171.98,
+            "north": 111505.97,
+            "currentDeckBaseM": 18.52,
+            "adjacentWay": 1176728898,
+            "currentAdjacentBaseM": 18.52,
+            "currentAdjacentHeadM": 18.695,
+            "transitionRunForCurrentMismatchAt4_5PctM": 0
+          },
+          {
+            "east": -27316.32,
+            "north": 111387.72,
+            "currentDeckBaseM": 24.93,
+            "adjacentWay": 378235192,
+            "currentAdjacentBaseM": 19.93,
+            "currentAdjacentHeadM": 20.105,
+            "transitionRunForCurrentMismatchAt4_5PctM": 111.111
+          }
+        ],
+        "unchangedStepM": 5,
+        "paths": [
+          {
+            "route": "CP-Vouga",
+            "pathIndex": 0,
+            "terminalStations": [
+              {
+                "stationM": 34565.923,
+                "offsetM": 0
+              },
+              {
+                "stationM": 34379.329,
+                "offsetM": 0
+              }
+            ]
+          },
+          {
+            "route": "CP-Vouga",
+            "pathIndex": 1,
+            "terminalStations": [
+              {
+                "stationM": 153.33,
+                "offsetM": 0
+              },
+              {
+                "stationM": 339.923,
+                "offsetM": 0
+              }
+            ]
+          }
+        ],
+        "gradeLimitPct": 4.5,
+        "status": "proposed shared profile, not installed",
+        "outerTies": [
+          [
+            -27171.98,
+            111505.97,
+            18.52
+          ],
+          [
+            -27316.32,
+            111387.72,
+            19.93
+          ]
+        ],
+        "profiles": [
+          {
+            "id": 493318801,
+            "points": [
+              [
+                -27171.98,
+                111505.97,
+                18.52
+              ],
+              [
+                -27174.01,
+                111504.307,
+                18.612
+              ],
+              [
+                -27176.04,
+                111502.643,
+                18.543
+              ],
+              [
+                -27178.07,
+                111500.98,
+                18.436
+              ],
+              [
+                -27180.1,
+                111499.317,
+                18.318
+              ],
+              [
+                -27182.13,
+                111497.653,
+                18.2
+              ],
+              [
+                -27184.16,
+                111495.99,
+                18.082
+              ],
+              [
+                -27186.19,
+                111494.327,
+                17.963
+              ],
+              [
+                -27188.22,
+                111492.663,
+                17.845
+              ],
+              [
+                -27190.25,
+                111491,
+                17.727
+              ],
+              [
+                -27192.28,
+                111489.337,
+                17.609
+              ],
+              [
+                -27194.31,
+                111487.673,
+                17.491
+              ],
+              [
+                -27196.34,
+                111486.01,
+                17.373
+              ],
+              [
+                -27198.37,
+                111484.347,
+                17.255
+              ],
+              [
+                -27200.4,
+                111482.683,
+                17.137
+              ],
+              [
+                -27202.43,
+                111481.02,
+                17.019
+              ],
+              [
+                -27204.46,
+                111479.357,
+                16.901
+              ],
+              [
+                -27206.49,
+                111477.693,
+                16.782
+              ],
+              [
+                -27208.52,
+                111476.03,
+                16.664
+              ],
+              [
+                -27210.55,
+                111474.367,
+                16.546
+              ],
+              [
+                -27212.58,
+                111472.703,
+                16.428
+              ],
+              [
+                -27214.61,
+                111471.04,
+                16.31
+              ],
+              [
+                -27216.64,
+                111469.377,
+                16.192
+              ],
+              [
+                -27218.67,
+                111467.713,
+                16.074
+              ],
+              [
+                -27220.7,
+                111466.05,
+                15.956
+              ],
+              [
+                -27222.73,
+                111464.387,
+                15.838
+              ],
+              [
+                -27224.76,
+                111462.723,
+                15.72
+              ],
+              [
+                -27226.79,
+                111461.06,
+                15.602
+              ],
+              [
+                -27228.82,
+                111459.397,
+                15.483
+              ],
+              [
+                -27230.85,
+                111457.733,
+                15.365
+              ],
+              [
+                -27232.88,
+                111456.07,
+                15.264
+              ],
+              [
+                -27234.91,
+                111454.407,
+                15.237
+              ],
+              [
+                -27236.94,
+                111452.743,
+                15.312
+              ],
+              [
+                -27238.97,
+                111451.08,
+                15.431
+              ],
+              [
+                -27241,
+                111449.417,
+                15.549
+              ],
+              [
+                -27243.03,
+                111447.753,
+                15.667
+              ],
+              [
+                -27245.06,
+                111446.09,
+                15.785
+              ],
+              [
+                -27247,
+                111444.5,
+                15.898
+              ],
+              [
+                -27248.94,
+                111442.91,
+                16.011
+              ],
+              [
+                -27250.88,
+                111441.32,
+                16.123
+              ],
+              [
+                -27252.82,
+                111439.733,
+                16.236
+              ],
+              [
+                -27254.76,
+                111438.147,
+                16.349
+              ],
+              [
+                -27256.7,
+                111436.56,
+                16.462
+              ],
+              [
+                -27258.64,
+                111434.97,
+                16.575
+              ],
+              [
+                -27260.58,
+                111433.38,
+                16.688
+              ],
+              [
+                -27262.52,
+                111431.79,
+                16.8
+              ],
+              [
+                -27264.46,
+                111430.2,
+                16.913
+              ],
+              [
+                -27266.4,
+                111428.61,
+                17.026
+              ],
+              [
+                -27268.34,
+                111427.02,
+                17.139
+              ],
+              [
+                -27270.28,
+                111425.433,
+                17.252
+              ],
+              [
+                -27272.22,
+                111423.847,
+                17.365
+              ],
+              [
+                -27274.16,
+                111422.26,
+                17.477
+              ],
+              [
+                -27276.1,
+                111420.67,
+                17.59
+              ],
+              [
+                -27278.04,
+                111419.08,
+                17.703
+              ],
+              [
+                -27279.98,
+                111417.49,
+                17.816
+              ],
+              [
+                -27281.92,
+                111415.9,
+                17.929
+              ],
+              [
+                -27283.86,
+                111414.31,
+                18.042
+              ],
+              [
+                -27285.8,
+                111412.72,
+                18.155
+              ],
+              [
+                -27287.74,
+                111411.133,
+                18.267
+              ],
+              [
+                -27289.68,
+                111409.547,
+                18.38
+              ],
+              [
+                -27291.62,
+                111407.96,
+                18.493
+              ],
+              [
+                -27293.56,
+                111406.37,
+                18.606
+              ],
+              [
+                -27295.5,
+                111404.78,
+                18.719
+              ],
+              [
+                -27297.44,
+                111403.19,
+                18.832
+              ],
+              [
+                -27299.013,
+                111401.9,
+                18.923
+              ],
+              [
+                -27300.587,
+                111400.61,
+                19.015
+              ],
+              [
+                -27302.16,
+                111399.32,
+                19.106
+              ],
+              [
+                -27303.733,
+                111398.03,
+                19.198
+              ],
+              [
+                -27305.307,
+                111396.74,
+                19.289
+              ],
+              [
+                -27306.88,
+                111395.45,
+                19.381
+              ],
+              [
+                -27308.453,
+                111394.163,
+                19.472
+              ],
+              [
+                -27310.027,
+                111392.877,
+                19.564
+              ],
+              [
+                -27311.6,
+                111391.59,
+                19.655
+              ],
+              [
+                -27313.173,
+                111390.3,
+                19.747
+              ],
+              [
+                -27314.747,
+                111389.01,
+                19.838
+              ],
+              [
+                -27316.32,
+                111387.72,
+                19.93
+              ]
+            ],
+            "cutLimitM": 0
+          }
+        ]
+      }
+    ]
+  }
+}

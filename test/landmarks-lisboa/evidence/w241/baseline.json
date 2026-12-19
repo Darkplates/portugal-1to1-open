@@ -1,0 +1,32 @@
+{
+  "palacio-nacional-de-sintra": {
+    "before": {
+      "triangles": 12294,
+      "draws": 18
+    }
+  },
+  "palacio-de-monserrate": {
+    "before": {
+      "triangles": 17118,
+      "draws": 13
+    }
+  },
+  "convento-dos-capuchos": {
+    "before": {
+      "triangles": 2846,
+      "draws": 11
+    }
+  },
+  "palacio-de-mafra": {
+    "before": {
+      "triangles": 48076,
+      "draws": 39
+    }
+  },
+  "ericeira-igreja-e-arriba": {
+    "before": {
+      "triangles": 4112,
+      "draws": 13
+    }
+  }
+}

@@ -1,0 +1,64 @@
+.character-creator {
+  display: grid;
+  gap: .75rem;
+  color: inherit;
+  font: inherit;
+}
+.character-creator label {
+  display: grid;
+  gap: .25rem;
+  min-width: 0;
+  font-size: .85rem;
+}
+.character-creator label > span {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.character-creator output {
+  opacity: .8;
+  font-variant-numeric: tabular-nums;
+}
+.character-creator input,
+.character-creator select,
+.character-creator button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  accent-color: #dbb977;
+  font: inherit;
+}
+.creator-preset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: .5rem;
+}
+.character-creator-dialog {
+  box-sizing: border-box;
+  width: min(94vw, 25rem);
+  inset-inline: auto 1rem;
+  margin: auto 0;
+  max-height: 88vh;
+  border: 1px solid #536a7b;
+  border-radius: .75rem;
+  background: #14232e;
+  color: #f5f0e2;
+  color-scheme: dark;
+  padding: 1rem 1.25rem 1.25rem;
+  font: 1rem/1.35 system-ui, sans-serif;
+}
+.character-creator-dialog::backdrop {
+  background: #06121b45;
+}
+.character-creator-dialog > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.character-creator-dialog h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}

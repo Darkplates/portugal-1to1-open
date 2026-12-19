@@ -1,0 +1,55 @@
+{
+  "setubal-bela-vista-estate-street": {
+    "facadePixels": 389934,
+    "meanDelta": 39.73011332322698,
+    "meanAbsoluteDelta": 52.52695602482694,
+    "p95Delta": 115,
+    "roofPixels": 23433,
+    "roofChanged": 23433,
+    "roofMoreThan20": 20394,
+    "equipmentInFrustum": {
+      "antenna": 94,
+      "render": 50,
+      "bulkhead": 12,
+      "solar": 98,
+      "dish": 13,
+      "ac": 35,
+      "skylight": 11
+    },
+    "changed": 413628,
+    "moreThan20": 322043,
+    "framePercent": 34.94390190972222,
+    "changedSurfaces": {
+      "32": 389938,
+      "64": 23433,
+      "96": 8,
+      "255": 249
+    }
+  },
+  "setubal-bela-vista-estate-150m": {
+    "facadePixels": 160179,
+    "meanDelta": 7.554269463537756,
+    "meanAbsoluteDelta": 9.60847829241039,
+    "p95Delta": 63,
+    "roofPixels": 260044,
+    "roofChanged": 223152,
+    "roofMoreThan20": 177030,
+    "equipmentInFrustum": {
+      "bulkhead": 47,
+      "antenna": 189,
+      "solar": 181,
+      "dish": 20,
+      "ac": 58,
+      "skylight": 17,
+      "render": 68
+    },
+    "changed": 260704,
+    "moreThan20": 202902,
+    "framePercent": 22.016276041666668,
+    "changedSurfaces": {
+      "32": 50370,
+      "64": 210322,
+      "96": 12
+    }
+  }
+}

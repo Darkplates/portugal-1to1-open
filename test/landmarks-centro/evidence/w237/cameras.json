@@ -1,0 +1,80 @@
+[
+  {
+    "name": "almourol-north-bank-eye",
+    "lat": 39.46302801,
+    "lon": -8.38363502,
+    "h": 21.308,
+    "yaw": 2.9442,
+    "pitch": 0.07904,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "almourol-island-68m",
+    "lat": 39.46349349,
+    "lon": -8.38497299,
+    "h": 110.868,
+    "yaw": 3.12997,
+    "pitch": -0.46301,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "bucaco-arcade-eye",
+    "lat": 40.37623204,
+    "lon": -8.36449069,
+    "h": 389.074,
+    "yaw": 2.13145,
+    "pitch": 0.29662,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "bucaco-forest-64m",
+    "lat": 40.37646631,
+    "lon": -8.36401846,
+    "h": 449.474,
+    "yaw": 2.17397,
+    "pitch": -0.48935,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "piodao-church-eye",
+    "lat": 40.22928703,
+    "lon": -7.82476677,
+    "h": 685.614,
+    "yaw": -1.55404,
+    "pitch": 0.40249,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "piodao-amphitheatre-68m",
+    "lat": 40.22898966,
+    "lon": -7.82566642,
+    "h": 741.697,
+    "yaw": -0.92524,
+    "pitch": -0.3175,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "name": "rochedos-da-praia-da-rocha-eye",
+    "lat": 37.11767124,
+    "lon": -8.54735038,
+    "h": 2.28,
+    "yaw": -1.3734,
+    "pitch": 0.2201,
+    "time": 14,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "arribas-da-falesia-acoteias-eye",
+    "lat": 37.08624202,
+    "lon": -8.16845514,
+    "h": 3.68,
+    "yaw": -0.3343,
+    "pitch": 0.2218,
+    "time": 14,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  }
+]

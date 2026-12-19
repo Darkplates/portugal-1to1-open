@@ -1,0 +1,6 @@
+[
+  {"name":"boavista","lat":41.1591,"lon":-8.6388,"h":95,"yaw":-1.48,"pitch":-0.32,"time":12,"wait":40,"mode":"fly","date":"2026-06-21"},
+  {"name":"braga-rain","lat":41.551,"lon":-8.428,"h":245,"yaw":1.48,"pitch":-0.36,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"atlantic_front"},
+  {"name":"nazare","lat":39.6063,"lon":-9.0759,"h":180,"yaw":2.87,"pitch":-0.28,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21"},
+  {"name":"gloria-do-ribatejo-aerial","lat":39.0425,"lon":-8.641074,"h":171.36699,"yaw":0.6,"pitch":-0.75,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

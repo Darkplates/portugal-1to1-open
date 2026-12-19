@@ -1,0 +1,32 @@
+{
+  "lisboa-alfama-sao-miguel": {
+    "owner": 1297779339,
+    "materialWord": 1,
+    "layer": "lime-plaster",
+    "metres": 9.91
+  },
+  "lisboa-rua-augusta": {
+    "owner": 482118313,
+    "materialWord": 7,
+    "layer": "concrete",
+    "metres": 11.24
+  },
+  "porto-santa-catarina": {
+    "owner": 228881904,
+    "materialWord": 1,
+    "layer": "lime-plaster",
+    "metres": 11.87
+  },
+  "amadora-suburb": {
+    "owner": 813667487,
+    "materialWord": 54,
+    "layer": "modern-render",
+    "metres": 9.17
+  },
+  "porto-cais-ribeira": {
+    "owner": 239020089,
+    "materialWord": 3,
+    "layer": "granite-ashlar",
+    "metres": 14.4
+  }
+}

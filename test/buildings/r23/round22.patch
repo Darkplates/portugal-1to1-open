@@ -1,0 +1,186 @@
+diff --git a/build.js b/build.js
+index 367317b..4e0f423 100644
+--- a/build.js
++++ b/build.js
+@@ -3,6 +3,7 @@ import { metroBeltWall, metroWallCode } from './metro-apartments.js';
+ import { islandBatch, gableMetres, MIGUEL, HILLSIDE } from './island-houses.js';
+ import { finishSouthernTown, olhaoMirante, southernTowns } from './southern-towns.js';
+ import { finishInlandTown, inlandTownContext, removeInlandCeramics } from './inland-towns.js';
++import { regionalFacadeRows, regionalRowPaint } from './regional-row-finishes.js';
+ import { domesticGranary, northWallFinish, roofscapeContext } from './regional-roofscapes.js';
+ import { openStairTriangles, openStoneStair, transmontanoStairs } from './exterior-stairs.js';
+ import { largeBatch } from './large-buildings.js';
+@@ -148,19 +149,22 @@ class Mesh {
+     const seed = (finish.rawSeed >>> 8) & 65535;
+     const flags = finish.flags | (groundAccess ? 0 : NO_GROUND_ACCESS);
+     const roofline = Math.round(Math.max(-327.68, Math.min(983.02, finish.roofline)) * 50) + 16384;
+-    const placement = finish.appearance[3] + wallBits + (depthBias ? FACADE_DEPTH_BIAS : 0);
++    const row = finish.rowPaint;
++    const appearance = row?.wall ? (finish.appearance[3] & 255) | row.wall : finish.appearance[3];
++    const placement = appearance + wallBits + (depthBias ? FACADE_DEPTH_BIAS : 0);
++    const red = row?.paint[0] ?? finish.red, green = row?.paint[1] ?? finish.green, blue = row?.paint[2] ?? finish.blue;
+     for (let i = start; i < this.count; i++) {
+       aStyle.array[i] = finish.style; aArch.array[i] = finish.arch;
+       aSeedGrade.array[i * 3] = seed;
+       aSeedGrade.array[i * 3 + 1] = leftGrade;
+       aSeedGrade.array[i * 3 + 2] = rightGrade;
+       aFloorH.array[i] = finish.floor; aGroundFloorH.array[i] = finish.ground; aBayW.array[i] = finish.bay;
+-      aColor.array[i * 3] = finish.red; aColor.array[i * 3 + 1] = finish.green; aColor.array[i * 3 + 2] = finish.blue;
++      aColor.array[i * 3] = red; aColor.array[i * 3 + 1] = green; aColor.array[i * 3 + 2] = blue;
+       aFlags.array[i] = flags; aWallW.array[i] = width; aFinish.array[i] = finish.material;
+       aRoofline.array[i] = roofline;
+       aAppearance.array[i * 4] = finish.appearance[0];
+       aAppearance.array[i * 4 + 1] = finish.appearance[1];
+-      aAppearance.array[i * 4 + 2] = finish.appearance[2];
++      aAppearance.array[i * 4 + 2] = row?.motif ?? finish.appearance[2];
+       aAppearance.array[i * 4 + 3] = placement;
+       aLegacyPaint.array[i * 3] = finish.legacyPaint[0];
+       aLegacyPaint.array[i * 3 + 1] = finish.legacyPaint[1];
+@@ -379,6 +383,7 @@ function visualStyle(building, tile, ring, area, eave, ground, detail, islandDis
+       (centre?.height !== undefined ? BF.HEIGHT_ESTIMATED : 0),
+     appearance: [profileRows.get(profile), appearanceBits, motif, placement],
+     roof, roofProfile, slate, schist, variant, balcony, porto, town: profile.decoration.includes('alentejo-town'), color, explicitColor,
++    coastalTown: northern?.coastal,
+     trim: profile.trimColors[trim][0],
+     roofTrim: northern ? roofProfile.trimColors[weightedIndex(roofProfile.trimColors, trimSeed)][0] : undefined,
+     red: LINEAR_BYTES[(color >> 16) & 255],
+@@ -1707,6 +1712,7 @@ export function buildBuildings(tile, opts = {}) {
+   const utility = environment.utility = utilityBatch(mapped, opts, detail);
+   const north = northFabric(environment, opts, buildings);
+   const inland = inlandTownContext(environment, opts, mapped.length);
++  const rows = regionalFacadeRows(tile, mapped, { ...opts, detail });
+   const exteriorAccess = new WeakSet();
+   // Trás-os-Montes uses the opening-aware pass with its own cell allowance.
+   environment.stairSite = (ring,b,f,g) => exteriorAccess.has(b) || transmontanoStairs(b,g)
+@@ -1782,12 +1788,14 @@ export function buildBuildings(tile, opts = {}) {
+       flightFinish(building,geometry);
+     if (islands && !placement && !synthetic) islands.prepare(building,geometry);
+     if (geometry.southern) finishSouthernTown(building, geometry);
+-    if (detail > 0) removeInlandCeramics(building,finish,LINEAR_BYTES);
++    if (detail > 0) removeInlandCeramics(building,finish,LINEAR_BYTES,opts.historicRowFinishes !== false);
+     const complex=large && !placement && !synthetic && large.prepare(building,geometry);
+     const inlandHome = groundBearing && !placement && !complex && inland?.find(building, geometry);
+     if (inlandHome) finishInlandTown(building, geometry, inlandHome, LINEAR_BYTES);
+     const regionalHome = groundBearing && !placement && !complex && roofscapes?.northern(building,geometry,source);
+     if (regionalHome) northWallFinish(geometry,regionalHome,LINEAR_BYTES,building.levels);
++    if (rows && groundBearing && !placement && !complex && !geometry.penthouse)
++      finish.rowPaint = regionalRowPaint(rows.lookup.get(source.ring),finish,regionalHome,LINEAR_BYTES);
+     const gradeAt = groundBearing ? (placement ? () => placement.z :
+       synthetic ? environment.sampleSynthetic : sampleGround) : null;
+     const priority = preferred ? wallPriority(building) : -1;
+@@ -1840,7 +1848,8 @@ export function buildBuildings(tile, opts = {}) {
+       const stone = front.kind === 'terreiro' ? 0xd5c8ae : front.kind === 'giraldo' ? 0xb7aa93 : finish.trim;
+       openArcade(group('bld.roof.flat'), front, arcadeBottom, stone, (back, ceiling) => {
+         const [a, b] = back;
+-        const shop = { ...finish, flags: finish.flags | BF.HAS_SHOPS, ground: ceiling - ground, roofline: ceiling - ground };
++        const shop = { ...finish, flags: finish.flags | BF.HAS_SHOPS, ground: ceiling - ground, roofline: ceiling - ground,
++          rowPaint: undefined };
+         if (front.kind === 'giraldo' || front.kind === 'alentejo') {
+           shop.red = LINEAR_BYTES[238]; shop.green = LINEAR_BYTES[232]; shop.blue = LINEAR_BYTES[220];
+         }
+diff --git a/inland-towns.js b/inland-towns.js
+index adce70a..eb3c868 100644
+--- a/inland-towns.js
++++ b/inland-towns.js
+@@ -115,9 +115,11 @@ export function inlandTownContext(environment, opts, buildingCount) {
+   };
+ }
+ 
+-export function removeInlandCeramics(b, f, linearBytes) {
++export function removeInlandCeramics(b, f, linearBytes, mappedCeramics = false) {
+   if (!transmontanoStairs(b,{finish:f}) || f.key !== 'bld.facade' || f.porto ||
+       b.landmark || b.flags & protectedFlags ||
++      (mappedCeramics && (b.material === MAT.AZULEJO ||
++        /^(azulejos?|tiles?|ceramic_tiles)$/i.test(b.tags?.['building:material'] ?? ''))) ||
+       !(f.material === MAT.AZULEJO || f.appearance[3] & 7 || f.appearance[1] & 256)) return;
+   f.appearance[3] &= ~7;
+   f.appearance[1] &= ~256;
+diff --git a/materials.js b/materials.js
+index 1c71cf7..fc8f619 100644
+--- a/materials.js
++++ b/materials.js
+@@ -3,6 +3,7 @@ import { metroGLSL, METRO_BITS } from './metro-apartments.js';
+ import { islandGLSL } from './island-houses.js';
+ import { southernTownGLSL } from './southern-towns.js';
+ import { inlandTownGLSL } from './inland-towns.js';
++import { regionalRowGLSL } from './regional-row-finishes.js';
+ import { roofscapeGLSL } from './regional-roofscapes.js';
+ import { coastGLSL } from './coast-housing.js';
+ import { beltGLSL } from './suburban-belts.js';
+@@ -300,6 +301,7 @@ BldSurface bldFacade() {
+   bool portoFront = (wall & ${PORTO_WALL.frontage}) != 0;
+   bool portoBlock = (finish & ${PORTO_BLOCK_FINISH}) != 0;
+   float partyCover = porto ? float(wall >> ${PARTY_WALL_SHIFT}) * roofline / ${PARTY_WALL_STEPS}.0 : 0.0;
++  ${regionalRowGLSL.flags}
+   ${roofscapeGLSL.flags}
+   vec4 windowStyle = texelFetch(uBldProfiles, ivec2(0, profile), 0);
+   vec4 options = texelFetch(uBldProfiles, ivec2(13, profile), 0);
+@@ -413,7 +415,7 @@ BldSurface bldFacade() {
+     paint *= 1.0 - 0.16 * board;
+   }
+   int motif = (motifWord & 15360)==15360 ? -1 : (motifWord & 1023) - 1;
+-  bool wantsAtlas = uBldHasAtlas > 0.5 && (wall & 7) != 0;
++  bool wantsAtlas = !regionalRow && uBldHasAtlas > 0.5 && (wall & 7) != 0;
+   bool motifAvailable = motif >= 0 && motif < ${PATTERN_COUNT} && uBldAtlasDimensions[motif].x > 0.0;
+   if (wantsAtlas && (motif < 0 || motifAvailable)) {
+     paint = bldCeramic(paint, motif, vBldMetres, uvDx, uvDy, footprint, wallWidth, roofline, vBldGrid.y);
+@@ -533,12 +535,16 @@ BldSurface bldFacade() {
+   ${southernTownGLSL.paint}
+   ${roofscapeGLSL.north}
+   ${roofscapeGLSL.belt}
++  ${regionalRowGLSL.paint}
+   ${metroGLSL.weather}
+   if (insetFloor && v >= roofline-storeyH) {
+     float cap = bldLine(v-roofline+storeyH-.853,.069,footprint.y);
+     return BldSurface(mix(trim,vec3(.132,.162,.178),cap),vec3(0.0),0.0);
+   }
+   result.color = paint;
++  // The gable field continues above the roofline without a painted extra
++  // storey. The periodic sash and sill grid ends at the measured eave.
++  if (regionalRow && v > roofline) return BldSurface(paint*bldNightAlbedo(uNight),vec3(0.0),0.0);
+   if (arch == ${ARCH.ROOF_ONLY} || arch == ${ARCH.RUIN} || arch == ${ARCH.FORTIFICATION} ||
+       wallWidth < 1.15 || (porto && !portoFront)) return result;
+   float abovePartyWall = partyCover > 0.0 ? bldLess(partyCover, v, footprint.y) : 1.0;
+@@ -692,6 +698,7 @@ BldSurface bldFacade() {
+     vec2(.123,.148))/baySize;
+   if(islandHome>0 && !shop) surround=(entry ? vec2(.192,.209) : vec2(.143,.158))/baySize;
+   ${inlandTownGLSL.casing}
++  ${regionalRowGLSL.casing}
+   float casing = bldBox(center, halfSize + surround, px);
+   aperture *= clearance;
+   casing *= clearance;
+@@ -806,6 +813,7 @@ BldSurface bldFacade() {
+   ${islandGLSL.openings}
+   ${southernTownGLSL.openings}
+   ${metroGLSL.openings}
++  ${regionalRowGLSL.openings}
+   result.color = mix(mix(paint, surroundStone * (0.95 - 0.23 * ringJoints), casing), slattedColor, shutter);
+   vec3 sillStone = alentejoTown ? mix(vec3(0.31, 0.30, 0.27), vec3(0.63, 0.60, 0.53), step(0.63, seed)) : trim * 1.10;
+   result.color = mix(result.color, sillStone, sill * depth * (shop || entry ? 0.0 : 1.0));
+diff --git a/northern-towns.js b/northern-towns.js
+index 8dc4a54..1a29dd9 100644
+--- a/northern-towns.js
++++ b/northern-towns.js
+@@ -87,6 +87,6 @@ export function northernTownContext(tile) {
+     const profile = minhoTownProfile(material, seed);
+     const tileProbability = profile.azulejo.probability === 0 ? 0 :
+       coastal ? coastal.probability : style === STYLE.MINHO_GRANITE ? profile.azulejo.probability : .05;
+-    return { profile, tileProbability };
++    return { profile, tileProbability, coastal: Boolean(coastal) };
+   };
+ }
+diff --git a/regional-roofscapes.js b/regional-roofscapes.js
+index 88ec0cf..5568ac1 100644
+--- a/regional-roofscapes.js
++++ b/regional-roofscapes.js
+@@ -241,8 +241,8 @@ export function domesticGranary(mesh, {edge,at,low,high}, face, box) {
+ 
+ export const roofscapeGLSL = {
+   flags: `
+-  bool northWall = !porto && (wall & ${NORTH_WALL}) != 0;
+-  bool beltWall = !porto && (wall & ${BELT_WALL}) != 0;
++  bool northWall = !porto && !regionalRow && (wall & ${NORTH_WALL}) != 0;
++  bool beltWall = !porto && !regionalRow && (wall & ${BELT_WALL}) != 0;
+   bool beltRecent = beltWall && (wall & ${BELT_RECENT}) != 0;`,
+   north: `
+   if (northWall) {

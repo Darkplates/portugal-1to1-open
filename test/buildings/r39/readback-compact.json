@@ -1,0 +1,67 @@
+{
+  "lisboa-rua-augusta-200": {
+    "facadePixels": 2173396,
+    "meanDelta": -0.00008483948622340342,
+    "meanAbsoluteDelta": 0.000453696335136349,
+    "p95Delta": 0,
+    "roofPixels": 3,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "ac": 8,
+      "render": 11,
+      "antenna": 12,
+      "dish": 5,
+      "solar": 10,
+      "bulkhead": 4,
+      "skylight": 3
+    },
+    "changed": 106,
+    "moreThan20": 15,
+    "framePercent": 0.0004069010416666667,
+    "changedSurfaces": {
+      "33": 106
+    }
+  },
+  "porto-santa-catarina-200": {
+    "facadePixels": 2251489,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 5744,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 2,
+      "skylight": 3
+    },
+    "changed": 0,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "changedSurfaces": {}
+  },
+  "amadora-suburb-200": {
+    "facadePixels": 1105525,
+    "meanDelta": -0.2272463653016171,
+    "meanAbsoluteDelta": 1.5101051174782827,
+    "p95Delta": 9,
+    "roofPixels": 319333,
+    "roofChanged": 4,
+    "roofMoreThan20": 4,
+    "equipmentInFrustum": {
+      "solar": 3,
+      "antenna": 3,
+      "render": 6,
+      "ac": 2,
+      "bulkhead": 2,
+      "dish": 2
+    },
+    "changed": 140404,
+    "moreThan20": 30563,
+    "framePercent": 0.8290744357638888,
+    "changedSurfaces": {
+      "33": 140400,
+      "64": 4
+    }
+  }
+}

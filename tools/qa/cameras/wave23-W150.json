@@ -1,0 +1,9 @@
+[
+  {"name":"viseu-se-eye","lat":40.66032,"lon":-7.91242,"h":480.206,"yaw":1.729,"pitch":0.08,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"viseu-se-aerial","lat":40.65883,"lon":-7.91453,"h":545.54,"yaw":-0.876,"pitch":-0.35,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lagos-centre-eye","lat":37.10149887,"lon":-8.67407434,"h":13.912,"yaw":2.202,"pitch":0.12,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"leiria-centre-aerial","lat":39.74214,"lon":-8.80866,"h":137.21,"yaw":-0.625,"pitch":-0.5,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guimaraes-oliveira-eye","lat":41.44302,"lon":-8.29279,"h":196.21,"yaw":0.8,"pitch":0.1,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"evora-giraldo-open-gallery","lat":38.57081241,"lon":-7.90916221,"h":298.548,"yaw":-1.0763,"pitch":0.02,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"tavira-control","lat":37.12630138,"lon":-7.65008758,"h":5.701,"yaw":1.454,"pitch":0.08,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

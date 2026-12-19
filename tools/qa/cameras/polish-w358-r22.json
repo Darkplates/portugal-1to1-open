@@ -1,0 +1,145 @@
+[
+  {
+    "name": "rail-88507534-cp-douro-clearance-diagnostic",
+    "lon": -7.305335060998782,
+    "lat": 41.13886976759327,
+    "h": 118.84338005865698,
+    "yaw": 2.473601967470888,
+    "pitch": -0.061763448412057,
+    "time": 9.333055555555555,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -7.305618755886223,
+      "lat": 41.138603184699356,
+      "h": 116.49338005865698
+    },
+    "rail": {
+      "id": 88507534,
+      "service": "CP-Douro",
+      "direction": 0,
+      "clearanceDiagnostic": true
+    }
+  },
+  {
+    "name": "rail-88507572-cp-douro-clearance-diagnostic",
+    "lon": -7.3339611222586,
+    "lat": 41.145075722308654,
+    "h": 117.42142319395712,
+    "yaw": -2.996316583948994,
+    "pitch": -0.17934268868862416,
+    "time": 9.249444444444444,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -7.333870139260426,
+      "lat": 41.14457350119186,
+      "h": 107.215
+    },
+    "rail": {
+      "id": 88507572,
+      "service": "CP-Douro",
+      "direction": 0,
+      "clearanceDiagnostic": true
+    }
+  },
+  {
+    "name": "rail-88508986-cp-douro-clearance-diagnostic",
+    "lon": -7.510253479782735,
+    "lat": 41.198108301349926,
+    "h": 111.4982146660641,
+    "yaw": -2.6049326251354437,
+    "pitch": -0.3924219237331787,
+    "time": 10.849444444444444,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -7.509928330816539,
+      "lat": 41.1976886662809,
+      "h": 89.1482146660641
+    },
+    "rail": {
+      "id": 88508986,
+      "service": "CP-Douro",
+      "direction": 0,
+      "clearanceDiagnostic": true
+    }
+  },
+  {
+    "name": "rail-88540343-cp-douro-clearance-diagnostic",
+    "lon": -8.016694343508439,
+    "lat": 41.10657331028794,
+    "h": 51.834,
+    "yaw": -2.7974832304327464,
+    "pitch": -0.06176344841205718,
+    "time": 10.846111111111112,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.016542298041225,
+      "lat": 41.10625104610282,
+      "h": 49.484
+    },
+    "rail": {
+      "id": 88540343,
+      "service": "CP-Douro",
+      "direction": 1,
+      "clearanceDiagnostic": true
+    }
+  },
+  {
+    "name": "rail-98935720-cp-douro-clearance-diagnostic",
+    "lon": -7.94240154625172,
+    "lat": 41.1236279265683,
+    "h": 75.27282442088625,
+    "yaw": 2.5558262803319973,
+    "pitch": -0.34407934899824644,
+    "time": 9.865555555555556,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -7.942758205037338,
+      "lat": 41.12322333853222,
+      "h": 55.92282442088624
+    },
+    "rail": {
+      "id": 98935720,
+      "service": "CP-Douro",
+      "direction": 0,
+      "clearanceDiagnostic": true
+    }
+  },
+  {
+    "name": "rail-493318801-cp-vouga",
+    "lon": -8.455552417055097,
+    "lat": 40.67178744151672,
+    "h": 26.176554557865,
+    "yaw": -2.6259722659979063,
+    "pitch": -0.1398701548554729,
+    "time": 10.288611111111111,
+    "date": "2026-09-22",
+    "mode": "fly",
+    "wait": 50,
+    "weather": "clear_nortada",
+    "target": {
+      "lon": -8.455329383924738,
+      "lat": 40.671490359056286,
+      "h": 20.826554557865
+    },
+    "rail": {
+      "id": 493318801,
+      "service": "CP-Vouga",
+      "direction": 1
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "aerogare-civil-das-lajes",
+    "lat": 38.75322454754441,
+    "lon": -27.085627140350983,
+    "h": 104.248,
+    "yaw": 0.9087943189215871,
+    "pitch": -0.23858321199744037,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "hospicio-da-princesa-dona-maria-amelia",
+    "lat": 32.64634426400748,
+    "lon": -16.91464148485528,
+    "h": 55.477,
+    "yaw": 0.867782367664715,
+    "pitch": -0.07807454957250766,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-de-sao-martinho-funchal",
+    "lat": 32.6490703562235,
+    "lon": -16.94308630698407,
+    "h": 267.444,
+    "yaw": 1.3882843111102672,
+    "pitch": -0.11977959108625817,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "pacos-do-concelho-de-velas",
+    "lat": 38.68091671585958,
+    "lon": -28.20703484508743,
+    "h": 34.909,
+    "yaw": -1.0239723252846975,
+    "pitch": -0.12576030884533956,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "sociedade-amor-da-patria",
+    "lat": 38.53954765771582,
+    "lon": -28.62554005130352,
+    "h": 30.285,
+    "yaw": 1.5180281087278702,
+    "pitch": -0.11876157397738887,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "octant-ponta-delgada",
+    "lat": 37.740877055825834,
+    "lon": -25.65786050980381,
+    "h": 27.383,
+    "yaw": -0.14151798686580844,
+    "pitch": -0.13440607003367014,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

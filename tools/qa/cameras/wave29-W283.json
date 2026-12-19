@@ -1,0 +1,62 @@
+[
+  {
+    "name": "albufeira-pescadores-eye0",
+    "lat": 37.087,
+    "lon": -8.25,
+    "h": 7.56,
+    "yaw": 0.6,
+    "pitch": -0.05,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "faro-cidade-velha-low",
+    "lat": 37.01413,
+    "lon": -7.93513,
+    "h": 48.51,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "faro-cidade-velha-dusk-low",
+    "lat": 37.01413,
+    "lon": -7.93513,
+    "h": 48.51,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 21,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "corvo-vila-low",
+    "lat": 39.672,
+    "lon": -31.11301,
+    "h": 53.76,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "a1-aveiras-galp-eye",
+    "lat": 39.12445207,
+    "lon": -8.90677713,
+    "h": 78.46,
+    "yaw": 1.94,
+    "pitch": 0.02,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21"
+  }
+]

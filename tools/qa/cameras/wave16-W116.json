@@ -1,0 +1,5 @@
+[
+  {"name":"alqueva","lat":38.25,"lon":-7.45,"h":240,"yaw":3.09,"pitch":-0.51,"time":13,"wait":30},
+  {"name":"rossio-eye","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"time":12,"wait":25},
+  {"name":"rossio-4m","lat":38.7139,"lon":-9.1394,"h":14,"yaw":0,"pitch":-0.7,"time":12,"wait":25}
+]

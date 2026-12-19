@@ -1,0 +1,9 @@
+[
+  {"name":"rossio-eye","date":"2026-06-21","weather":"clear_nortada","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"time":12,"wait":25,"mode":"fly"},
+  {"name":"rossio-4m","date":"2026-06-21","weather":"clear_nortada","lat":38.7139,"lon":-9.1394,"h":14,"yaw":0,"pitch":-0.7,"time":12,"wait":25,"mode":"fly"},
+  {"name":"rossio-grazing","date":"2026-06-21","weather":"clear_nortada","lat":38.7139,"lon":-9.1394,"h":14,"yaw":0,"pitch":-0.2,"time":12,"wait":25,"mode":"fly"},
+  {"name":"lisbon-golden-facades","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":20,"wait":25,"mode":"fly"},
+  {"name":"lisbon-facades-sun-at-eight-degrees","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":20.233333333333334,"wait":25,"mode":"fly"},
+  {"name":"lisbon-facades-atlantic-front","date":"2026-06-21","weather":"atlantic_front","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":20.233333333333334,"wait":25,"mode":"fly"},
+  {"name":"belem-night","date":"2026-06-21","weather":"clear_nortada","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":23.25,"wait":25,"mode":"fly"}
+]

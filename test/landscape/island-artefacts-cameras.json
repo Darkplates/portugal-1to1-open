@@ -1,0 +1,54 @@
+[
+  {
+    "name": "faial-capelinhos-low",
+    "lat": 38.59597,
+    "lon": -28.82707,
+    "h": 66,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "porto-santo-praia-air",
+    "lat": 33.06008,
+    "lon": -16.33976,
+    "h": 291,
+    "yaw": 0.6,
+    "pitch": -0.6,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "madeira-socalcos-camara-lobos-low",
+    "lat": 32.66,
+    "lon": -16.97,
+    "h": 233.9,
+    "yaw": 2.6,
+    "pitch": -0.25,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "madeira-camara-lobos-grass-poios",
+    "lat": 32.64975107,
+    "lon": -16.96304513,
+    "h": 114,
+    "yaw": -2.1966,
+    "pitch": -0.045,
+    "time": 15,
+    "wait": 25,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

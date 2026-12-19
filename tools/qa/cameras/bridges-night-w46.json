@@ -1,0 +1,57 @@
+{
+ "note": "Yaw: 0 north, +pi/2 west.",
+ "cameras": [
+  {
+   "name": "dom-luis-night",
+   "lat": 41.1399,
+   "lon": -8.615364,
+   "yaw": -1.571,
+   "pitch": 0.08,
+   "time": 23,
+   "eye": 15,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "arrabida-night",
+   "lat": 41.142407,
+   "lon": -8.642386,
+   "yaw": -0.464,
+   "pitch": 0.05,
+   "time": 23,
+   "eye": 30,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "vdg-night-west",
+   "lat": 38.76,
+   "lon": -9.0688,
+   "yaw": -1.571,
+   "pitch": 0.0,
+   "time": 23,
+   "eye": 40,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "dom-luis-day",
+   "lat": 41.1399,
+   "lon": -8.615364,
+   "yaw": -1.571,
+   "pitch": 0.08,
+   "time": 15,
+   "eye": 15,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  }
+ ]
+}

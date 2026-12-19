@@ -1,0 +1,7 @@
+[
+  {"name":"nazare","lat":39.6063,"lon":-9.0759,"h":180,"yaw":2.87,"pitch":-0.28,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70},
+  {"name":"rossio-eye","lat":38.7139,"lon":-9.1394,"h":11.6,"yaw":0,"pitch":-0.35,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70},
+  {"name":"se-de-aveiro-eye","lat":40.63998726,"lon":-8.65044065,"h":15.74,"yaw":-2.38028,"pitch":0.32,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70},
+  {"name":"cacela-velha-eye","lat":37.156912,"lon":-7.546003,"h":21.33,"yaw":-1.391,"pitch":-0.04,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70},
+  {"name":"ponta-delgada-portas","lat":37.739618,"lon":-25.668623,"h":11.01,"yaw":-0.932,"pitch":0.02,"mode":"fly","date":"2026-06-21","time":23,"weather":"clear_nortada","wait":70}
+]

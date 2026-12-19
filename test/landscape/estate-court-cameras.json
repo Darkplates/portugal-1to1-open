@@ -1,0 +1,50 @@
+[
+  {
+    "name": "setubal-bela-vista-estate-street",
+    "lat": 38.522615556,
+    "lon": -8.869547376,
+    "h": 53.189962195,
+    "yaw": -0.059997171,
+    "pitch": 0.082219499,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "setubal-bela-vista-estate-150m",
+    "lat": 38.52171196447647,
+    "lon": -8.868871180060571,
+    "h": 136.70719900961376,
+    "yaw": 0.45,
+    "pitch": -0.5735131044230968,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "lisbon-olivais-sul-estate",
+    "lat": 38.76698758525847,
+    "lon": -9.115896141008323,
+    "h": 129.090469,
+    "yaw": -0.6598484262889226,
+    "pitch": -0.7409389418140581,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "porto-aldoar-estate",
+    "lat": 41.17424303227824,
+    "lon": -8.666855175860091,
+    "h": 110.0224,
+    "yaw": -0.6598484262889226,
+    "pitch": -0.5676662565221174,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada"
+  }
+]

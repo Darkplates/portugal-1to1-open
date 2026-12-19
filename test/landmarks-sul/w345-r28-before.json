@@ -1,0 +1,10 @@
+[
+  {"id":"teatro-bernardim-ribeiro","area":567.56,"density":6.833,"budget":[{"triangles":3878,"draws":4,"materials":4,"untextured":812},{"triangles":1723,"draws":4,"materials":4,"untextured":471},{"triangles":70,"draws":3,"materials":3,"untextured":52}]},
+  {"id":"camara-municipal-de-silves","area":859.5,"density":6.868,"budget":[{"triangles":5903,"draws":4,"materials":4,"untextured":1041},{"triangles":2811,"draws":4,"materials":4,"untextured":665},{"triangles":26,"draws":2,"materials":2,"untextured":20}]},
+  {"id":"igreja-matriz-de-albufeira","area":685.69,"density":7.283,"budget":[{"triangles":4994,"draws":4,"materials":4,"untextured":1120},{"triangles":2628,"draws":4,"materials":4,"untextured":728},{"triangles":74,"draws":3,"materials":3,"untextured":54}]},
+  {"id":"matriz-de-reguengos-de-monsaraz","area":664.88,"density":8.014,"budget":[{"triangles":5328,"draws":8,"materials":4,"untextured":1360},{"triangles":3456,"draws":8,"materials":4,"untextured":1044},{"triangles":248,"draws":6,"materials":3,"untextured":84}]},
+  {"id":"palacio-fialho","area":1028.81,"density":8.166,"budget":[{"triangles":8401,"draws":4,"materials":4,"untextured":2693},{"triangles":4189,"draws":4,"materials":4,"untextured":1457},{"triangles":112,"draws":3,"materials":3,"untextured":28}]},
+  {"id":"santuario-do-senhor-jesus-da-piedade","area":532.13,"density":8.834,"budget":[{"triangles":4701,"draws":8,"materials":5,"untextured":987},{"triangles":2773,"draws":8,"materials":5,"untextured":727},{"triangles":268,"draws":6,"materials":3,"untextured":60}]},
+  {"id":"palacio-de-dom-manuel","area":719.44,"density":11.057,"budget":[{"triangles":7955,"draws":4,"materials":4,"untextured":1684},{"triangles":4795,"draws":4,"materials":4,"untextured":1336},{"triangles":129,"draws":2,"materials":2,"untextured":100}]},
+  {"id":"estacao-ferroviaria-de-evora","area":353.81,"density":13.931,"budget":[{"triangles":4929,"draws":4,"materials":4,"untextured":4911},{"triangles":2663,"draws":4,"materials":4,"untextured":2645},{"triangles":74,"draws":2,"materials":2,"untextured":56}]}
+]

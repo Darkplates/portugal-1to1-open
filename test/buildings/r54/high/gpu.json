@@ -1,0 +1,870 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.6818,
+          "p95": 4.0068
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.7009,
+          "p95": 4.1197
+        },
+        "deltaP95": 0.1129
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.4627,
+          "p95": 3.7229
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.4451,
+          "p95": 3.71
+        },
+        "deltaP95": -0.0129
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.4418,
+          "p95": 3.6788
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.4467,
+          "p95": 3.7092
+        },
+        "deltaP95": 0.0304
+      }
+    ],
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 3.4418,
+      "p95": 3.6788
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 3.4467,
+      "p95": 3.7092
+    },
+    "deltaP95": 0.0304
+  },
+  "aveiro-beira-mar-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 3.2707,
+          "p95": 3.4618
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.0615,
+          "p95": 4.1991
+        },
+        "deltaP95": 0.7373
+      },
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 3.2412,
+          "p95": 3.4252
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.0376,
+          "p95": 4.1536
+        },
+        "deltaP95": 0.7284
+      },
+      {
+        "baseline": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 3.2664,
+          "p95": 3.5523
+        },
+        "candidate": {
+          "draws": 41,
+          "frames": 120,
+          "p50": 4.0565,
+          "p95": 4.2287
+        },
+        "deltaP95": 0.6764
+      }
+    ],
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 3.2412,
+      "p95": 3.4252
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 4.0376,
+      "p95": 4.1536
+    },
+    "deltaP95": 0.7284
+  },
+  "benfica-facades-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.8199,
+          "p95": 4.0388
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.9629,
+          "p95": 4.1873
+        },
+        "deltaP95": 0.1485
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.8147,
+          "p95": 3.9623
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.9437,
+          "p95": 4.1061
+        },
+        "deltaP95": 0.1438
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.8221,
+          "p95": 3.9343
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.9471,
+          "p95": 4.1184
+        },
+        "deltaP95": 0.1841
+      }
+    ],
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 3.8199,
+      "p95": 4.0388
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 3.9629,
+      "p95": 4.1873
+    },
+    "deltaP95": 0.1485
+  },
+  "faro-alto-rodes-facades-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.5634,
+          "p95": 2.7784
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.6459,
+          "p95": 2.8664
+        },
+        "deltaP95": 0.088
+      },
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.5473,
+          "p95": 2.7942
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.6556,
+          "p95": 2.8252
+        },
+        "deltaP95": 0.031
+      },
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.5577,
+          "p95": 2.7321
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.6752,
+          "p95": 2.9254
+        },
+        "deltaP95": 0.1933
+      }
+    ],
+    "baseline": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 2.5634,
+      "p95": 2.7784
+    },
+    "candidate": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 2.6459,
+      "p95": 2.8664
+    },
+    "deltaP95": 0.088
+  },
+  "guimaraes-rainha-maria-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 7.0067,
+          "p95": 7.2081
+        },
+        "candidate": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 6.8485,
+          "p95": 7.0439
+        },
+        "deltaP95": -0.1642
+      },
+      {
+        "baseline": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 7.1725,
+          "p95": 7.3764
+        },
+        "candidate": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 7.0021,
+          "p95": 7.2457
+        },
+        "deltaP95": -0.1307
+      },
+      {
+        "baseline": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 7.15,
+          "p95": 7.2596
+        },
+        "candidate": {
+          "draws": 37,
+          "frames": 120,
+          "p50": 6.9844,
+          "p95": 7.1245
+        },
+        "deltaP95": -0.1351
+      }
+    ],
+    "baseline": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 7.15,
+      "p95": 7.2596
+    },
+    "candidate": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 6.9844,
+      "p95": 7.1245
+    },
+    "deltaP95": -0.1351
+  },
+  "lisboa-graca-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.8707,
+          "p95": 4.0298
+        },
+        "candidate": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.9934,
+          "p95": 4.1401
+        },
+        "deltaP95": 0.1103
+      },
+      {
+        "baseline": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.8089,
+          "p95": 4.0155
+        },
+        "candidate": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.8589,
+          "p95": 4.0568
+        },
+        "deltaP95": 0.0413
+      },
+      {
+        "baseline": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.7769,
+          "p95": 3.9437
+        },
+        "candidate": {
+          "draws": 65,
+          "frames": 120,
+          "p50": 3.8584,
+          "p95": 4.0222
+        },
+        "deltaP95": 0.0785
+      }
+    ],
+    "baseline": {
+      "draws": 65,
+      "frames": 120,
+      "p50": 3.7769,
+      "p95": 3.9437
+    },
+    "candidate": {
+      "draws": 65,
+      "frames": 120,
+      "p50": 3.8584,
+      "p95": 4.0222
+    },
+    "deltaP95": 0.0785
+  },
+  "odivelas-bombeiros-pharmacy-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 1.9586,
+          "p95": 2.3553
+        },
+        "candidate": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 2.0295,
+          "p95": 2.418
+        },
+        "deltaP95": 0.0627
+      },
+      {
+        "baseline": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 1.9706,
+          "p95": 2.5386
+        },
+        "candidate": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 2.2538,
+          "p95": 2.6089
+        },
+        "deltaP95": 0.0703
+      },
+      {
+        "baseline": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 1.9613,
+          "p95": 2.3978
+        },
+        "candidate": {
+          "draws": 43,
+          "frames": 120,
+          "p50": 2.1882,
+          "p95": 2.2904
+        },
+        "deltaP95": -0.1074
+      }
+    ],
+    "baseline": {
+      "draws": 43,
+      "frames": 120,
+      "p50": 1.9586,
+      "p95": 2.3553
+    },
+    "candidate": {
+      "draws": 43,
+      "frames": 120,
+      "p50": 2.0295,
+      "p95": 2.418
+    },
+    "deltaP95": 0.0627
+  },
+  "odivelas-facades-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 4.07,
+          "p95": 4.3905
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 4.1484,
+          "p95": 4.4862
+        },
+        "deltaP95": 0.0957
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 4.05,
+          "p95": 4.2199
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 4.1226,
+          "p95": 4.2872
+        },
+        "deltaP95": 0.0673
+      },
+      {
+        "baseline": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.8855,
+          "p95": 4.0438
+        },
+        "candidate": {
+          "draws": 54,
+          "frames": 120,
+          "p50": 3.9712,
+          "p95": 4.2057
+        },
+        "deltaP95": 0.1619
+      }
+    ],
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 4.07,
+      "p95": 4.3905
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 4.1484,
+      "p95": 4.4862
+    },
+    "deltaP95": 0.0957
+  },
+  "ovar-alexandre-herculano-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.2886,
+          "p95": 4.528
+        },
+        "candidate": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.4538,
+          "p95": 4.8371
+        },
+        "deltaP95": 0.3091
+      },
+      {
+        "baseline": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.1754,
+          "p95": 4.4778
+        },
+        "candidate": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.3764,
+          "p95": 4.6631
+        },
+        "deltaP95": 0.1853
+      },
+      {
+        "baseline": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.1761,
+          "p95": 4.2918
+        },
+        "candidate": {
+          "draws": 34,
+          "frames": 120,
+          "p50": 4.3663,
+          "p95": 4.5086
+        },
+        "deltaP95": 0.2168
+      }
+    ],
+    "baseline": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 4.1761,
+      "p95": 4.2918
+    },
+    "candidate": {
+      "draws": 34,
+      "frames": 120,
+      "p50": 4.3663,
+      "p95": 4.5086
+    },
+    "deltaP95": 0.2168
+  },
+  "porto-bonfim-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.0907,
+          "p95": 2.3392
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.0941,
+          "p95": 2.3709
+        },
+        "deltaP95": 0.0317
+      },
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.087,
+          "p95": 2.331
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.1214,
+          "p95": 2.4148
+        },
+        "deltaP95": 0.0838
+      },
+      {
+        "baseline": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.0813,
+          "p95": 2.3279
+        },
+        "candidate": {
+          "draws": 52,
+          "frames": 120,
+          "p50": 2.1208,
+          "p95": 2.396
+        },
+        "deltaP95": 0.0681
+      }
+    ],
+    "baseline": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 2.0813,
+      "p95": 2.3279
+    },
+    "candidate": {
+      "draws": 52,
+      "frames": 120,
+      "p50": 2.1208,
+      "p95": 2.396
+    },
+    "deltaP95": 0.0681
+  },
+  "porto-ramalde-facades-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.264,
+          "p95": 2.5644
+        },
+        "candidate": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.278,
+          "p95": 2.6356
+        },
+        "deltaP95": 0.0712
+      },
+      {
+        "baseline": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.298,
+          "p95": 2.6253
+        },
+        "candidate": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.2928,
+          "p95": 2.6188
+        },
+        "deltaP95": -0.0065
+      },
+      {
+        "baseline": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.2721,
+          "p95": 2.5676
+        },
+        "candidate": {
+          "draws": 57,
+          "frames": 120,
+          "p50": 2.3026,
+          "p95": 2.57
+        },
+        "deltaP95": 0.0024
+      }
+    ],
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 2.2721,
+      "p95": 2.5676
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 2.3026,
+      "p95": 2.57
+    },
+    "deltaP95": 0.0024
+  },
+  "ramalde-exercito-libertador-cafe-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.3581,
+          "p95": 2.6392
+        },
+        "candidate": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.4545,
+          "p95": 2.6959
+        },
+        "deltaP95": 0.0567
+      },
+      {
+        "baseline": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.3572,
+          "p95": 2.6124
+        },
+        "candidate": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.4895,
+          "p95": 2.6877
+        },
+        "deltaP95": 0.0753
+      },
+      {
+        "baseline": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.3707,
+          "p95": 2.647
+        },
+        "candidate": {
+          "draws": 39,
+          "frames": 120,
+          "p50": 2.4534,
+          "p95": 2.6936
+        },
+        "deltaP95": 0.0466
+      }
+    ],
+    "baseline": {
+      "draws": 39,
+      "frames": 120,
+      "p50": 2.3581,
+      "p95": 2.6392
+    },
+    "candidate": {
+      "draws": 39,
+      "frames": 120,
+      "p50": 2.4545,
+      "p95": 2.6959
+    },
+    "deltaP95": 0.0567
+  },
+  "setubal-bela-vista-estate-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4694,
+          "p95": 0.984
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.507,
+          "p95": 1.0516
+        },
+        "deltaP95": 0.0676
+      },
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4696,
+          "p95": 0.7337
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.501,
+          "p95": 0.7652
+        },
+        "deltaP95": 0.0315
+      },
+      {
+        "baseline": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4683,
+          "p95": 0.7094
+        },
+        "candidate": {
+          "draws": 35,
+          "frames": 120,
+          "p50": 0.4998,
+          "p95": 0.7444
+        },
+        "deltaP95": 0.035
+      }
+    ],
+    "baseline": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 0.4683,
+      "p95": 0.7094
+    },
+    "candidate": {
+      "draws": 35,
+      "frames": 120,
+      "p50": 0.4998,
+      "p95": 0.7444
+    },
+    "deltaP95": 0.035
+  },
+  "tavira-candido-dos-reis-street": {
+    "trials": [
+      {
+        "baseline": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.2174,
+          "p95": 1.5842
+        },
+        "candidate": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.2372,
+          "p95": 1.5116
+        },
+        "deltaP95": -0.0726
+      },
+      {
+        "baseline": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.195,
+          "p95": 1.4704
+        },
+        "candidate": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.2328,
+          "p95": 1.5013
+        },
+        "deltaP95": 0.0309
+      },
+      {
+        "baseline": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.1976,
+          "p95": 1.4781
+        },
+        "candidate": {
+          "draws": 55,
+          "frames": 120,
+          "p50": 1.2277,
+          "p95": 1.4979
+        },
+        "deltaP95": 0.0198
+      }
+    ],
+    "baseline": {
+      "draws": 55,
+      "frames": 120,
+      "p50": 1.1976,
+      "p95": 1.4781
+    },
+    "candidate": {
+      "draws": 55,
+      "frames": 120,
+      "p50": 1.2277,
+      "p95": 1.4979
+    },
+    "deltaP95": 0.0198
+  }
+}

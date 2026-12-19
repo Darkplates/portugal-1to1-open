@@ -1,0 +1,80 @@
+[
+  {
+    "name": "estufa-fria-de-lisboa",
+    "lat": 38.72834331091551,
+    "lon": -9.153705877525754,
+    "h": 179.57999999999998,
+    "yaw": 0.9135958467870618,
+    "pitch": -0.4810460557037985,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "biblioteca-nacional-de-portugal",
+    "lat": 38.75190130429417,
+    "lon": -9.150535315084849,
+    "h": 127.98,
+    "yaw": 2.190160637842922,
+    "pitch": -0.19875360655842916,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "forte-de-santo-antonio-da-barra",
+    "lat": 38.697456204721114,
+    "lon": -9.383679250502535,
+    "h": 56.34,
+    "yaw": 0.28431474301622334,
+    "pitch": -0.29611547719766773,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "gare-maritima-de-alcantara",
+    "lat": 38.698363952097004,
+    "lon": -9.173796773509771,
+    "h": 20.79,
+    "yaw": 0.37438260488132724,
+    "pitch": -0.08132568506559246,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-nacional-de-etnologia",
+    "lat": 38.705864261967825,
+    "lon": -9.208666885756319,
+    "h": 91.48,
+    "yaw": -2.9916711536332223,
+    "pitch": -0.1870506372316598,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-do-neo-realismo",
+    "lat": 38.955083269489755,
+    "lon": -8.988499587327999,
+    "h": 18.47,
+    "yaw": 0.8553918829685239,
+    "pitch": -0.030705102576968724,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  }
+]

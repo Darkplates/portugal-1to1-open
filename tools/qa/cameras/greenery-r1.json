@@ -1,0 +1,106 @@
+[
+ {
+  "name": "lisboa-parque-eduardo-vii",
+  "lat": 38.729,
+  "lon": -9.154,
+  "yaw": 0.3,
+  "time": 11
+ },
+ {
+  "name": "lisboa-estrela-garden",
+  "lat": 38.714,
+  "lon": -9.16,
+  "yaw": 1.2,
+  "time": 11
+ },
+ {
+  "name": "porto-serralves",
+  "lat": 41.1595,
+  "lon": -8.6595,
+  "yaw": 2.0,
+  "time": 11
+ },
+ {
+  "name": "coimbra-botanico",
+  "lat": 40.206,
+  "lon": -8.423,
+  "yaw": 0.8,
+  "time": 11
+ },
+ {
+  "name": "sintra-pena-woods",
+  "lat": 38.788,
+  "lon": -9.389,
+  "yaw": 1.0,
+  "time": 11
+ },
+ {
+  "name": "geres-meadow",
+  "lat": 41.76669363,
+  "lon": -8.14716937,
+  "yaw": 1.5,
+  "pitch": -0.12,
+  "eye": 1.65,
+  "time": 11
+ },
+ {
+  "name": "minho-fields",
+  "lat": 41.77,
+  "lon": -8.58,
+  "yaw": 0.5,
+  "time": 11
+ },
+ {
+  "name": "alentejo-montado",
+  "lat": 38.6,
+  "lon": -8.05,
+  "yaw": 2.5,
+  "time": 11
+ },
+ {
+  "name": "alentejo-wheat-air",
+  "lat": 37.95,
+  "lon": -7.88,
+  "h": 260,
+  "yaw": 1.0,
+  "pitch": -0.25,
+  "time": 11
+ },
+ {
+  "name": "algarve-roadside",
+  "lat": 37.13,
+  "lon": -8.54,
+  "yaw": 0.9,
+  "time": 11
+ },
+ {
+  "name": "azores-pasture",
+  "lat": 37.8,
+  "lon": -25.55,
+  "yaw": 1.8,
+  "time": 11
+ },
+ {
+  "name": "madeira-levada",
+  "lat": 32.74,
+  "lon": -16.92,
+  "yaw": 0.4,
+  "time": 11
+ },
+ {
+  "name": "douro-vineyards-air",
+  "lat": 41.16,
+  "lon": -7.55,
+  "h": 320,
+  "yaw": 2.8,
+  "pitch": -0.2,
+  "time": 11
+ },
+ {
+  "name": "janeiro-de-baixo-ground",
+  "lat": 40.0469572,
+  "lon": -7.8017117,
+  "yaw": 1.3,
+  "time": 11
+ }
+]

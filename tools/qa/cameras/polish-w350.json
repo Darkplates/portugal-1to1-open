@@ -1,0 +1,10 @@
+[
+  {"name":"baixa-rua-aurea","lat":38.7103196,"lon":-9.1379642,"yaw":0.749,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":21.996},
+  {"name":"avenida-liberdade","lat":38.7202594,"lon":-9.1451404,"yaw":0.125,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":41.387},
+  {"name":"porto-aliados","lat":41.148004,"lon":-8.61095,"yaw":-0.47,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":70.969},
+  {"name":"funchal-avenida-mar","lat":32.6466711,"lon":-16.9110199,"yaw":1.565,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":10.855},
+  {"name":"suburban-parking","lat":38.7621788,"lon":-9.1755639,"yaw":-2.049,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":106.256},
+  {"name":"a1-traffic","lat":38.7991581,"lon":-9.1093128,"yaw":2.685,"pitch":-0.78,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":51.836},
+  {"name":"rossio-night","lat":38.7137269,"lon":-9.1401958,"yaw":0.769,"pitch":-0.105,"time":22,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":21.567},
+  {"name":"comercio-arsenal","lat":38.7083471,"lon":-9.1376659,"yaw":2.99,"pitch":-0.105,"time":16,"wait":90,"mode":"fly","date":"2026-06-22","weather":"clear_nortada","h":15.449}
+]

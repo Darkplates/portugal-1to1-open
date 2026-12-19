@@ -1,0 +1,204 @@
+{
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2931 ms",
+    "afterScrub OK 2530 ms",
+    "before OK 2792 ms",
+    "beforeScrub OK 2111 ms",
+    "greenery OK 23 ms",
+    "ground OK 6580 ms",
+    "alentejo-montado: GPU ms p50/p95 before 0.695/0.812, after 0.957/1.094, paired delta p50/p95 0.230/0.352",
+    "alentejo-wheat-air: GPU ms p50/p95 before 0.705/0.893, after 0.698/0.798, paired delta p50/p95 -0.002/0.133",
+    "algarve-roadside: GPU ms p50/p95 before 0.811/0.874, after 0.826/0.863, paired delta p50/p95 0.006/0.062",
+    "azores-pasture: GPU ms p50/p95 before 0.303/0.308, after 0.772/0.793, paired delta p50/p95 0.468/0.475",
+    "coimbra-botanico: GPU ms p50/p95 before 1.052/1.109, after 1.362/1.370, paired delta p50/p95 0.307/0.324",
+    "coimbra-sensory-garden: GPU ms p50/p95 before 1.038/1.096, after 1.241/1.317, paired delta p50/p95 0.206/0.296",
+    "douro-vineyards-air: GPU ms p50/p95 before 0.817/0.826, after 0.818/0.828, paired delta p50/p95 -0.004/0.016",
+    "estrela-mapped-flowerbed: GPU ms p50/p95 before 1.199/1.293, after 1.282/1.394, paired delta p50/p95 0.085/0.186",
+    "geres-meadow: GPU ms p50/p95 before 0.521/0.542, after 0.695/0.718, paired delta p50/p95 0.174/0.182",
+    "janeiro-de-baixo-ground: GPU ms p50/p95 before 0.747/0.755, after 0.792/0.801, paired delta p50/p95 0.045/0.056",
+    "lisboa-estrela-garden: GPU ms p50/p95 before 1.318/1.341, after 1.499/1.539, paired delta p50/p95 0.181/0.215",
+    "lisboa-parque-eduardo-vii: GPU ms p50/p95 before 1.213/1.227, after 1.353/1.442, paired delta p50/p95 0.133/0.177",
+    "madeira-levada: GPU ms p50/p95 before 0.459/0.465, after 0.476/0.480, paired delta p50/p95 0.015/0.024",
+    "minho-fields: GPU ms p50/p95 before 0.533/0.596, after 0.648/0.691, paired delta p50/p95 0.115/0.135",
+    "porto-serralves: GPU ms p50/p95 before 1.088/1.198, after 1.287/1.405, paired delta p50/p95 0.197/0.320",
+    "serralves-parterre: GPU ms p50/p95 before 1.213/1.216, after 1.291/1.296, paired delta p50/p95 0.078/0.085",
+    "sintra-pena-woods: GPU ms p50/p95 before 1.117/1.230, after 1.229/1.275, paired delta p50/p95 0.121/0.150"
+  ],
+  "cameras": [
+    {
+      "name": "lisboa-parque-eduardo-vii",
+      "changed": 0.2216796875,
+      "count": 9506,
+      "triangles": 105600,
+      "draws": 2,
+      "nearGrass": 470,
+      "mappedBlooms": 2,
+      "soilTriangles": 0
+    },
+    {
+      "name": "lisboa-estrela-garden",
+      "changed": 0.5246310763888888,
+      "count": 6694,
+      "triangles": 78380,
+      "draws": 3,
+      "nearGrass": 1186,
+      "mappedBlooms": 0,
+      "soilTriangles": 900
+    },
+    {
+      "name": "porto-serralves",
+      "changed": 0.06510416666666667,
+      "count": 9180,
+      "triangles": 106938,
+      "draws": 3,
+      "nearGrass": 192,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "coimbra-botanico",
+      "changed": 1.9568142361111112,
+      "count": 11395,
+      "triangles": 137191,
+      "draws": 3,
+      "nearGrass": 378,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "sintra-pena-woods",
+      "changed": 0.09038628472222222,
+      "count": 4165,
+      "triangles": 56850,
+      "draws": 2,
+      "nearGrass": 236,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "geres-meadow",
+      "changed": 0.9080946180555556,
+      "count": 6118,
+      "triangles": 76380,
+      "draws": 2,
+      "nearGrass": 443,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "minho-fields",
+      "changed": 0.310546875,
+      "count": 4010,
+      "triangles": 40100,
+      "draws": 1,
+      "nearGrass": 392,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "alentejo-montado",
+      "changed": 6.452582465277778,
+      "count": 8327,
+      "triangles": 94996,
+      "draws": 2,
+      "nearGrass": 1083,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "alentejo-wheat-air",
+      "changed": 0,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "algarve-roadside",
+      "changed": 0.060221354166666664,
+      "count": 461,
+      "triangles": 5881,
+      "draws": 2,
+      "nearGrass": 34,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "azores-pasture",
+      "changed": 4.730794270833333,
+      "count": 16589,
+      "triangles": 175903,
+      "draws": 2,
+      "nearGrass": 1784,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "madeira-levada",
+      "changed": 0.16807725694444445,
+      "count": 557,
+      "triangles": 20770,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "douro-vineyards-air",
+      "changed": 0,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "janeiro-de-baixo-ground",
+      "changed": 0.3138020833333333,
+      "count": 1586,
+      "triangles": 15860,
+      "draws": 1,
+      "nearGrass": 68,
+      "mappedBlooms": 0,
+      "soilTriangles": 0
+    },
+    {
+      "name": "estrela-mapped-flowerbed",
+      "changed": 4.841037326388889,
+      "count": 2978,
+      "triangles": 38670,
+      "draws": 3,
+      "nearGrass": 9,
+      "mappedBlooms": 92,
+      "soilTriangles": 900
+    },
+    {
+      "name": "coimbra-sensory-garden",
+      "changed": 0.19173177083333334,
+      "count": 8410,
+      "triangles": 94640,
+      "draws": 2,
+      "nearGrass": 382,
+      "mappedBlooms": 539,
+      "soilTriangles": 0
+    },
+    {
+      "name": "serralves-parterre",
+      "changed": 0.7374131944444444,
+      "count": 3820,
+      "triangles": 63940,
+      "draws": 3,
+      "nearGrass": 96,
+      "mappedBlooms": 620,
+      "soilTriangles": 0
+    }
+  ]
+}

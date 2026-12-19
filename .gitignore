@@ -1,0 +1,9 @@
+/data/
+/logs/
+node_modules/
+*.log
+/pipeline/bake/.wave*/
+/tools/qa/.verification/
+/pipeline/dem/.wave*/
+/pipeline/osm/.wave*/
+/client/render/.shadow-profile-*/

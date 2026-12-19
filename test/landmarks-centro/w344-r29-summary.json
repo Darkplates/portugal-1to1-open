@@ -1,0 +1,508 @@
+{
+  "before": {
+    "ranked": 137,
+    "p10": 2.064,
+    "p25": 3.087,
+    "bottom20": [
+      "estadio-cidade-de-coimbra",
+      "casino-da-figueira-da-foz",
+      "barragem-do-cabril",
+      "barragem-da-aguieira",
+      "basilica-da-santissima-trindade",
+      "barragem-de-castelo-do-bode",
+      "palheiros-da-costa-nova",
+      "castelo-de-torres-novas",
+      "fabrica-da-vista-alegre",
+      "mosteiro-de-alcobaca",
+      "praca-da-republica-tomar",
+      "mosteiro-santa-clara-a-nova",
+      "castelo-de-almourol",
+      "se-nova-de-coimbra",
+      "mosteiro-de-lorvao",
+      "igreja-matriz-de-valega",
+      "capelinha-das-aparicoes",
+      "torre-de-centum-cellas",
+      "fortaleza-de-almeida",
+      "biblioteca-universidade-aveiro"
+    ],
+    "bottom20Selected": [
+      "mosteiro-de-lorvao",
+      "igreja-matriz-de-valega",
+      "capelinha-das-aparicoes",
+      "torre-de-centum-cellas",
+      "fortaleza-de-almeida",
+      "biblioteca-universidade-aveiro"
+    ]
+  },
+  "after": {
+    "ranked": 137,
+    "p10": 2.067,
+    "p25": 3.087,
+    "bottom20": [
+      "estadio-cidade-de-coimbra",
+      "casino-da-figueira-da-foz",
+      "barragem-do-cabril",
+      "barragem-da-aguieira",
+      "basilica-da-santissima-trindade",
+      "barragem-de-castelo-do-bode",
+      "palheiros-da-costa-nova",
+      "castelo-de-torres-novas",
+      "fabrica-da-vista-alegre",
+      "mosteiro-de-alcobaca",
+      "praca-da-republica-tomar",
+      "mosteiro-santa-clara-a-nova",
+      "castelo-de-almourol",
+      "se-nova-de-coimbra",
+      "capelinha-das-aparicoes",
+      "mosteiro-de-lorvao",
+      "igreja-matriz-de-valega",
+      "castelo-de-castelo-novo",
+      "biblioteca-universidade-aveiro",
+      "forte-de-santa-catarina-figueira"
+    ],
+    "bottom20Selected": [
+      "capelinha-das-aparicoes",
+      "mosteiro-de-lorvao",
+      "igreja-matriz-de-valega",
+      "castelo-de-castelo-novo",
+      "biblioteca-universidade-aveiro",
+      "forte-de-santa-catarina-figueira"
+    ]
+  },
+  "changes": [
+    {
+      "id": "mosteiro-de-lorvao",
+      "before": {
+        "rank": 15,
+        "density": 2.314,
+        "score": 2.108,
+        "tier": [
+          {
+            "triangles": 12051,
+            "draws": 12,
+            "untextured": 0.3105136503194756,
+            "materials": 4
+          },
+          {
+            "triangles": 11459,
+            "draws": 9,
+            "untextured": 0.32341391046339124,
+            "materials": 4
+          },
+          {
+            "triangles": 7561,
+            "draws": 6,
+            "untextured": 0.48697262266895913,
+            "materials": 4
+          }
+        ]
+      },
+      "after": {
+        "rank": 16,
+        "density": 2.323,
+        "score": 2.114,
+        "tier": [
+          {
+            "triangles": 12099,
+            "draws": 12,
+            "untextured": 0.3092817588230432,
+            "materials": 4
+          },
+          {
+            "triangles": 11555,
+            "draws": 9,
+            "untextured": 0.3207269580268282,
+            "materials": 4
+          },
+          {
+            "triangles": 7513,
+            "draws": 6,
+            "untextured": 0.49008385465193666,
+            "materials": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "igreja-matriz-de-valega",
+      "before": {
+        "rank": 16,
+        "density": 7.658,
+        "score": 2.139,
+        "tier": [
+          {
+            "triangles": 6771,
+            "draws": 11,
+            "untextured": 0.9877418402008566,
+            "materials": 4
+          },
+          {
+            "triangles": 5327,
+            "draws": 8,
+            "untextured": 0.984418997559602,
+            "materials": 4
+          },
+          {
+            "triangles": 2649,
+            "draws": 6,
+            "untextured": 0.9686674216685541,
+            "materials": 4
+          }
+        ]
+      },
+      "after": {
+        "rank": 17,
+        "density": 7.907,
+        "score": 2.179,
+        "tier": [
+          {
+            "triangles": 6991,
+            "draws": 11,
+            "untextured": 0.9881275926190817,
+            "materials": 4
+          },
+          {
+            "triangles": 5547,
+            "draws": 8,
+            "untextured": 0.985036956913647,
+            "materials": 4
+          },
+          {
+            "triangles": 2797,
+            "draws": 6,
+            "untextured": 0.9703253485877726,
+            "materials": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "capelinha-das-aparicoes",
+      "before": {
+        "rank": 17,
+        "density": 3.111,
+        "score": 2.212,
+        "tier": [
+          {
+            "triangles": 2760,
+            "draws": 15,
+            "untextured": 0.413768115942029,
+            "materials": 4
+          },
+          {
+            "triangles": 2168,
+            "draws": 12,
+            "untextured": 0.46586715867158673,
+            "materials": 4
+          },
+          {
+            "triangles": 1200,
+            "draws": 8,
+            "untextured": 0.7116666666666667,
+            "materials": 4
+          }
+        ]
+      },
+      "after": {
+        "rank": 15,
+        "density": 2.942,
+        "score": 2.112,
+        "tier": [
+          {
+            "triangles": 2610,
+            "draws": 14,
+            "untextured": 0.4337164750957854,
+            "materials": 4
+          },
+          {
+            "triangles": 2142,
+            "draws": 12,
+            "untextured": 0.4668534080298786,
+            "materials": 4
+          },
+          {
+            "triangles": 1214,
+            "draws": 8,
+            "untextured": 0.6754530477759473,
+            "materials": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "torre-de-centum-cellas",
+      "before": {
+        "rank": 18,
+        "density": 2.377,
+        "score": 2.256,
+        "tier": [
+          {
+            "triangles": 2790,
+            "draws": 3,
+            "untextured": 0,
+            "materials": 2
+          },
+          {
+            "triangles": 2742,
+            "draws": 3,
+            "untextured": 0,
+            "materials": 2
+          },
+          {
+            "triangles": 2634,
+            "draws": 2,
+            "untextured": 0,
+            "materials": 2
+          }
+        ]
+      },
+      "after": {
+        "rank": 21,
+        "density": 2.459,
+        "score": 2.29,
+        "tier": [
+          {
+            "triangles": 2886,
+            "draws": 3,
+            "untextured": 0,
+            "materials": 2
+          },
+          {
+            "triangles": 2838,
+            "draws": 3,
+            "untextured": 0,
+            "materials": 2
+          },
+          {
+            "triangles": 2730,
+            "draws": 2,
+            "untextured": 0,
+            "materials": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "fortaleza-de-almeida",
+      "before": {
+        "rank": 19,
+        "density": 2.52,
+        "score": 2.308,
+        "tier": [
+          {
+            "triangles": 6689,
+            "draws": 8,
+            "untextured": 0.2535506054716699,
+            "materials": 4
+          },
+          {
+            "triangles": 6593,
+            "draws": 7,
+            "untextured": 0.24268163203397544,
+            "materials": 4
+          },
+          {
+            "triangles": 6029,
+            "draws": 5,
+            "untextured": 0.25543207828827336,
+            "materials": 3
+          }
+        ]
+      },
+      "after": {
+        "rank": 22,
+        "density": 2.502,
+        "score": 2.312,
+        "tier": [
+          {
+            "triangles": 6641,
+            "draws": 8,
+            "untextured": 0.24815539828339106,
+            "materials": 4
+          },
+          {
+            "triangles": 6593,
+            "draws": 7,
+            "untextured": 0.24268163203397544,
+            "materials": 4
+          },
+          {
+            "triangles": 6029,
+            "draws": 5,
+            "untextured": 0.25543207828827336,
+            "materials": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "biblioteca-universidade-aveiro",
+      "before": {
+        "rank": 20,
+        "density": 2.745,
+        "score": 2.405,
+        "tier": [
+          {
+            "triangles": 6765,
+            "draws": 10,
+            "untextured": 0.2501108647450111,
+            "materials": 4
+          },
+          {
+            "triangles": 5901,
+            "draws": 9,
+            "untextured": 0.2867310625317743,
+            "materials": 4
+          },
+          {
+            "triangles": 3561,
+            "draws": 8,
+            "untextured": 0.4751474304970514,
+            "materials": 4
+          }
+        ]
+      },
+      "after": {
+        "rank": 19,
+        "density": 2.513,
+        "score": 2.266,
+        "tier": [
+          {
+            "triangles": 6193,
+            "draws": 10,
+            "untextured": 0.2732116906184402,
+            "materials": 4
+          },
+          {
+            "triangles": 5329,
+            "draws": 9,
+            "untextured": 0.3175079752298743,
+            "materials": 4
+          },
+          {
+            "triangles": 3745,
+            "draws": 8,
+            "untextured": 0.45180240320427234,
+            "materials": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "castelo-de-castelo-novo",
+      "before": {
+        "rank": 21,
+        "density": 3.415,
+        "score": 2.412,
+        "tier": [
+          {
+            "triangles": 6492,
+            "draws": 10,
+            "untextured": 0.23998767714109673,
+            "materials": 3
+          },
+          {
+            "triangles": 5436,
+            "draws": 8,
+            "untextured": 0.264532744665195,
+            "materials": 3
+          },
+          {
+            "triangles": 3528,
+            "draws": 5,
+            "untextured": 0.3089569160997732,
+            "materials": 3
+          }
+        ]
+      },
+      "after": {
+        "rank": 18,
+        "density": 2.805,
+        "score": 2.207,
+        "tier": [
+          {
+            "triangles": 5332,
+            "draws": 10,
+            "untextured": 0.23518379594898725,
+            "materials": 3
+          },
+          {
+            "triangles": 4828,
+            "draws": 8,
+            "untextured": 0.2547638773819387,
+            "materials": 3
+          },
+          {
+            "triangles": 3464,
+            "draws": 5,
+            "untextured": 0.2684757505773672,
+            "materials": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "forte-de-santa-catarina-figueira",
+      "before": {
+        "rank": 22,
+        "density": 5.441,
+        "score": 2.49,
+        "tier": [
+          {
+            "triangles": 4729,
+            "draws": 18,
+            "untextured": 0.5984351871431592,
+            "materials": 4
+          },
+          {
+            "triangles": 3809,
+            "draws": 14,
+            "untextured": 0.6421632974533998,
+            "materials": 4
+          },
+          {
+            "triangles": 1717,
+            "draws": 9,
+            "untextured": 0.6208503203261503,
+            "materials": 4
+          }
+        ]
+      },
+      "after": {
+        "rank": 20,
+        "density": 4.962,
+        "score": 2.275,
+        "tier": [
+          {
+            "triangles": 4313,
+            "draws": 17,
+            "untextured": 0.650591235798748,
+            "materials": 4
+          },
+          {
+            "triangles": 3689,
+            "draws": 14,
+            "untextured": 0.6500406614258607,
+            "materials": 4
+          },
+          {
+            "triangles": 1869,
+            "draws": 9,
+            "untextured": 0.5446762974852862,
+            "materials": 4
+          }
+        ]
+      }
+    }
+  ],
+  "touched": [
+    "capelinha-das-aparicoes",
+    "mosteiro-de-lorvao",
+    "igreja-matriz-de-valega",
+    "castelo-de-castelo-novo",
+    "biblioteca-universidade-aveiro",
+    "forte-de-santa-catarina-figueira",
+    "torre-de-centum-cellas",
+    "fortaleza-de-almeida"
+  ]
+}

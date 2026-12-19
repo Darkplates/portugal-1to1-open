@@ -1,0 +1,208 @@
+{
+  "shaderSHA256": {
+    "materials.js": "1c2deb7276402490e42050f256a1adaf77458f3a51f8d8db77a64dfb0a93544d",
+    "facade-maps.js": "e68d5eadca23bc5ce90b3bdbdbd865eaef831a9d9a0343da97eac7e04c2aefd3",
+    "island-houses.js": "b541cfe6386af67a82baa4cead71b80b5a2d13816fab41adad105a702fba5985",
+    "regional-row-finishes.js": "d2a175098e6d6c166f32a5f96a98a151459ff095cf00908e5fabe9ec93c8a050"
+  },
+  "textures": {
+    "bytesWithMips": 2446668,
+    "packedSHA256": "aeef08984ae1e0c4c827da2c6042a245c4ca40775b332c6963d6c1d54594820e"
+  },
+  "views": [
+    {
+      "name": "lisboa-alfama-sao-miguel",
+      "owner": 1297779339,
+      "rect": [
+        580,
+        107,
+        91,
+        224
+      ],
+      "pixels": 20384,
+      "nativePanelSHA256": "55b375e89525f94ebff265534a9a0beb3a141554a299904a234af2ec48d743a9",
+      "R29": {
+        "mean": 148.573,
+        "sigma": 15.471,
+        "minimum": 119.653,
+        "maximum": 172.343
+      },
+      "R30": {
+        "mean": 148.441,
+        "sigma": 5.596,
+        "minimum": 132.861,
+        "maximum": 162.347
+      }
+    },
+    {
+      "name": "lisboa-rua-augusta",
+      "owner": 482118313,
+      "rect": [
+        492,
+        426,
+        435,
+        96
+      ],
+      "pixels": 41760,
+      "nativePanelSHA256": "986caa4f2ebb1b32429566534e7a89a45cf2026264b673cc426e47b4cd60236c",
+      "R29": {
+        "mean": 200.452,
+        "sigma": 14.369,
+        "minimum": 161.779,
+        "maximum": 242.491
+      },
+      "R30": {
+        "mean": 200.452,
+        "sigma": 14.369,
+        "minimum": 161.779,
+        "maximum": 242.491
+      }
+    },
+    {
+      "name": "porto-santa-catarina",
+      "owner": 228881904,
+      "rect": [
+        347,
+        14,
+        24,
+        176
+      ],
+      "pixels": 4224,
+      "nativePanelSHA256": "fd8aed2150b403c50ed369410d4d2b5d9bce71835440e1b73928c9fce473de6f",
+      "R29": {
+        "mean": 129.721,
+        "sigma": 13.117,
+        "minimum": 107.792,
+        "maximum": 155.195
+      },
+      "R30": {
+        "mean": 129.497,
+        "sigma": 5.78,
+        "minimum": 114.218,
+        "maximum": 142.702
+      }
+    },
+    {
+      "name": "amadora-suburb",
+      "owner": 813667487,
+      "rect": [
+        226,
+        18,
+        98,
+        165
+      ],
+      "pixels": 16170,
+      "nativePanelSHA256": "5d408af7088e2f6fbc965c4cdd08d882905c0d4f93f7b7453a9276686797692d",
+      "R29": {
+        "mean": 145.867,
+        "sigma": 7.055,
+        "minimum": 125.004,
+        "maximum": 164.864
+      },
+      "R30": {
+        "mean": 145.867,
+        "sigma": 7.055,
+        "minimum": 125.004,
+        "maximum": 164.864
+      }
+    }
+  ],
+  "solar11": [
+    {
+      "name": "lisboa-alfama-sao-miguel",
+      "owner": 1297779339,
+      "rect": [
+        580,
+        107,
+        91,
+        224
+      ],
+      "pixels": 20384,
+      "nativePanelSHA256": "5373ba191be0d40811d16e2f2139b62d5f60c02e2c2c346f6fdb576d5d184f38",
+      "R29": {
+        "mean": 124.974,
+        "sigma": 13.246,
+        "minimum": 102.589,
+        "maximum": 143.07
+      },
+      "R30": {
+        "mean": 125.711,
+        "sigma": 1.512,
+        "minimum": 121.865,
+        "maximum": 129.861
+      }
+    },
+    {
+      "name": "lisboa-rua-augusta",
+      "owner": 482118313,
+      "rect": [
+        492,
+        426,
+        435,
+        96
+      ],
+      "pixels": 41760,
+      "nativePanelSHA256": "986caa4f2ebb1b32429566534e7a89a45cf2026264b673cc426e47b4cd60236c",
+      "R29": {
+        "mean": 200.452,
+        "sigma": 14.369,
+        "minimum": 161.779,
+        "maximum": 242.491
+      },
+      "R30": {
+        "mean": 200.452,
+        "sigma": 14.369,
+        "minimum": 161.779,
+        "maximum": 242.491
+      }
+    },
+    {
+      "name": "porto-santa-catarina",
+      "owner": 228881904,
+      "rect": [
+        347,
+        14,
+        24,
+        176
+      ],
+      "pixels": 4224,
+      "nativePanelSHA256": "aac8b5de97fdb7f87456383101fe99845fde0b0b1248796e389bdb34597182f0",
+      "R29": {
+        "mean": 147.252,
+        "sigma": 14.638,
+        "minimum": 122.783,
+        "maximum": 176.114
+      },
+      "R30": {
+        "mean": 147.624,
+        "sigma": 4.044,
+        "minimum": 135.349,
+        "maximum": 158.123
+      }
+    },
+    {
+      "name": "amadora-suburb",
+      "owner": 813667487,
+      "rect": [
+        226,
+        18,
+        98,
+        165
+      ],
+      "pixels": 16170,
+      "nativePanelSHA256": "5d408af7088e2f6fbc965c4cdd08d882905c0d4f93f7b7453a9276686797692d",
+      "R29": {
+        "mean": 145.867,
+        "sigma": 7.055,
+        "minimum": 125.004,
+        "maximum": 164.864
+      },
+      "R30": {
+        "mean": 145.867,
+        "sigma": 7.055,
+        "minimum": 125.004,
+        "maximum": 164.864
+      }
+    }
+  ]
+}

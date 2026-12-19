@@ -1,0 +1,8 @@
+[
+  {"name":"evora-montado-near","lat":38.564,"lon":-8.006,"h":286,"yaw":-1.65,"pitch":-0.18,"time":12.5,"wait":30,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"evora-montado-far","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"montemor-o-novo-montado-near","lat":38.62,"lon":-8.25,"h":265,"yaw":1.4,"pitch":-0.2,"time":12.5,"wait":30,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"montemor-o-novo-montado-far","lat":38.62,"lon":-8.24,"h":480,"yaw":1.6,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"mertola-montado-near","lat":37.655,"lon":-7.68,"h":122,"yaw":1.65,"pitch":-0.18,"time":12.5,"wait":30,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"mertola-montado-far","lat":37.66,"lon":-7.69,"h":370,"yaw":-1.44,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"}
+]

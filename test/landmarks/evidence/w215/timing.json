@@ -1,0 +1,50 @@
+{
+  "mosteiro-dos-jeronimos": {
+    "batchSize": 48,
+    "pairCount": 12,
+    "baseline": {
+      "wall": 1.2593999999999141,
+      "cpu": 1.3125
+    },
+    "candidate": {
+      "wall": 4.208399999999983,
+      "cpu": 4.541666666666667
+    },
+    "candidateToBaseline": {
+      "wall": 3.3415912339211293,
+      "cpu": 3.4603174603174605
+    }
+  },
+  "cristo-rei": {
+    "batchSize": 960,
+    "pairCount": 12,
+    "baseline": {
+      "wall": 0.028500000000349246,
+      "cpu": 0.03229166666666667
+    },
+    "candidate": {
+      "wall": 0.8016000000006898,
+      "cpu": 0.8947916666666667
+    },
+    "candidateToBaseline": {
+      "wall": 28.12631578915322,
+      "cpu": 27.709677419354836
+    }
+  },
+  "castelo-dos-mouros": {
+    "batchSize": 96,
+    "pairCount": 12,
+    "baseline": {
+      "wall": 0.34609999999884167,
+      "cpu": 0.3229166666666667
+    },
+    "candidate": {
+      "wall": 6.0724000000009255,
+      "cpu": 6.34375
+    },
+    "candidateToBaseline": {
+      "wall": 17.54521814510618,
+      "cpu": 19.64516129032258
+    }
+  }
+}

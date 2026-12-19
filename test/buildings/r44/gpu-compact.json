@@ -1,0 +1,137 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0862,
+      "p95": 0.1035
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0862,
+      "p95": 0.1036
+    },
+    "deltaP95": 0.0001
+  },
+  "beja-25-abril-street": {
+    "baseline": {
+      "draws": 45,
+      "frames": 120,
+      "p50": 0.0473,
+      "p95": 0.113
+    },
+    "candidate": {
+      "draws": 45,
+      "frames": 120,
+      "p50": 0.0473,
+      "p95": 0.1433
+    },
+    "deltaP95": 0.0303
+  },
+  "braganca-rainha-santa-isabel-street": {
+    "baseline": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 0.0633,
+      "p95": 0.0757
+    },
+    "candidate": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 0.0657,
+      "p95": 0.0754
+    },
+    "deltaP95": -0.0003
+  },
+  "evora-malagueira-street": {
+    "baseline": {
+      "draws": 43,
+      "frames": 120,
+      "p50": 0.0549,
+      "p95": 0.0681
+    },
+    "candidate": {
+      "draws": 43,
+      "frames": 120,
+      "p50": 0.0567,
+      "p95": 0.0687
+    },
+    "deltaP95": 0.0006
+  },
+  "funchal-sao-martinho-street": {
+    "baseline": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0411,
+      "p95": 0.0625
+    },
+    "candidate": {
+      "draws": 41,
+      "frames": 120,
+      "p50": 0.0424,
+      "p95": 0.059
+    },
+    "deltaP95": -0.0035
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0888,
+      "p95": 0.1054
+    },
+    "candidate": {
+      "draws": 56,
+      "frames": 120,
+      "p50": 0.0893,
+      "p95": 0.1066
+    },
+    "deltaP95": 0.0012
+  },
+  "portimao-alto-quintao-street": {
+    "baseline": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0407,
+      "p95": 0.0532
+    },
+    "candidate": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.0396,
+      "p95": 0.0529
+    },
+    "deltaP95": -0.0003
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1142,
+      "p95": 0.1338
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.1145,
+      "p95": 0.1287
+    },
+    "deltaP95": -0.0051
+  },
+  "viseu-marzovelos-street": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0464,
+      "p95": 0.07
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.0483,
+      "p95": 0.0727
+    },
+    "deltaP95": 0.0027
+  }
+}

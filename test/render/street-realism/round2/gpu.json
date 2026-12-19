@@ -1,0 +1,47 @@
+{
+  "amorosa-street": {
+    "baseline": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 0.6953,
+      "p95": 1.036
+    },
+    "candidate": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 0.6991,
+      "p95": 0.9337
+    },
+    "deltaP95": -0.1023
+  },
+  "odivelas-facades-street": {
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8476,
+      "p95": 1.1061
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8551,
+      "p95": 1.1005
+    },
+    "deltaP95": -0.0056
+  },
+  "porto-ramalde-facades-street": {
+    "baseline": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.6066,
+      "p95": 0.9425
+    },
+    "candidate": {
+      "draws": 57,
+      "frames": 120,
+      "p50": 0.6098,
+      "p95": 0.662
+    },
+    "deltaP95": -0.2805
+  }
+}

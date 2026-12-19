@@ -1,0 +1,10 @@
+[
+  {"id":"convento-das-bernardas","area":2467.69,"density":2.465,"budget":[{"triangles":6083,"draws":4,"materials":4,"untextured":1373},{"triangles":3137,"draws":4,"materials":4,"untextured":1361},{"triangles":80,"draws":2,"materials":2,"untextured":56}]},
+  {"id":"camara-municipal-de-evora","area":1140.75,"density":2.497,"budget":[{"triangles":2848,"draws":4,"materials":4,"untextured":394},{"triangles":1702,"draws":4,"materials":4,"untextured":382},{"triangles":42,"draws":2,"materials":2,"untextured":36}]},
+  {"id":"se-de-faro","area":1527.75,"density":2.659,"budget":[{"triangles":4063,"draws":9,"materials":4,"untextured":1881},{"triangles":2148,"draws":9,"materials":4,"untextured":731},{"triangles":1300,"draws":6,"materials":4,"untextured":284}]},
+  {"id":"igreja-da-misericordia-evora","area":385.88,"density":3.068,"budget":[{"triangles":1184,"draws":12,"materials":4,"untextured":136},{"triangles":648,"draws":9,"materials":4,"untextured":112},{"triangles":332,"draws":7,"materials":4,"untextured":88}]},
+  {"id":"se-de-portalegre","area":2491.88,"density":3.11,"budget":[{"triangles":7749,"draws":11,"materials":4,"untextured":1303},{"triangles":5297,"draws":11,"materials":4,"untextured":999},{"triangles":2618,"draws":9,"materials":4,"untextured":304}]},
+  {"id":"convento-da-conceicao-beja","area":1369.13,"density":3.155,"budget":[{"triangles":4319,"draws":8,"materials":4,"untextured":913},{"triangles":1971,"draws":8,"materials":4,"untextured":323},{"triangles":1200,"draws":6,"materials":3,"untextured":32}]},
+  {"id":"convento-da-graca-evora","area":1665,"density":3.304,"budget":[{"triangles":5501,"draws":7,"materials":4,"untextured":692},{"triangles":3893,"draws":7,"materials":4,"untextured":582},{"triangles":1977,"draws":5,"materials":3,"untextured":68}]},
+  {"id":"sao-francisco-evora","area":3006,"density":3.471,"budget":[{"triangles":10435,"draws":14,"materials":4,"untextured":1559},{"triangles":6921,"draws":14,"materials":4,"untextured":1059},{"triangles":3920,"draws":12,"materials":4,"untextured":296}]}
+]

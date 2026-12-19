@@ -1,0 +1,282 @@
+[
+  {
+    "id": "torre-de-dornes",
+    "area": 602.653,
+    "density": 1.702,
+    "lat": 39.77144921,
+    "lon": -8.269393556,
+    "rotationDeg": 0,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "cc46fa4ea79eb3462dfc2bb60823d500074ff29421a46a28ddbc4ca963369de8",
+    "score": 2.56,
+    "tier": [
+      {
+        "triangles": 1026,
+        "draws": 9,
+        "materials": 5,
+        "untextured": 0.06237816764132553,
+        "digest": "765d9a1d92195992f7530395ba6b5755bb9a64d3bfb5a9b57e02fd71db8d78ab"
+      },
+      {
+        "triangles": 530,
+        "draws": 7,
+        "materials": 5,
+        "untextured": 0.09056603773584905,
+        "digest": "bd1cfcb0ff487b3ef04b85b3de133d8ee347fb5d81ddd52477d425c47a6446cc"
+      },
+      {
+        "triangles": 506,
+        "draws": 6,
+        "materials": 5,
+        "untextured": 0.04743083003952569,
+        "digest": "4cd1d5468ff4eb9cde2d137be2a50cf44d915b59b25e2099c996e046efad11f5"
+      }
+    ]
+  },
+  {
+    "id": "praca-da-fruta",
+    "area": 3098.452,
+    "density": 4.586,
+    "lat": 39.40391798,
+    "lon": -9.13356639,
+    "rotationDeg": -26.79,
+    "heightM": 6,
+    "heightRef": "ground",
+    "footprint": "19937bf1413321ab7d24dd1ebce2eabb8415da7007ba1ee7fa58ad8e6575c917",
+    "score": 2.671,
+    "tier": [
+      {
+        "triangles": 14208,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.40540540540540543,
+        "digest": "82a1c4636c3841732a921045efda080b1f251c869a3a8eda8947b6cecee27443"
+      },
+      {
+        "triangles": 10752,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.21428571428571427,
+        "digest": "1ef3f8849fcf6368e485636e6a3371e0792c282c364561195bd5a8fb28bf0acf"
+      },
+      {
+        "triangles": 9600,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 0.24,
+        "digest": "5210222ccd472c7a895c783bd334a80bc4ee315bcb5497c28b24b2c9b25134e9"
+      }
+    ]
+  },
+  {
+    "id": "paco-das-escolas",
+    "area": 5196.819,
+    "density": 3.516,
+    "lat": 40.20781751,
+    "lon": -8.4264197,
+    "rotationDeg": -17.48,
+    "heightM": 20,
+    "heightRef": "ground",
+    "footprint": "f08b9c007b94bb5f6a63d3dc5730c50a4556a74f894c8d9aa95eb4747f488438",
+    "score": 2.693,
+    "tier": [
+      {
+        "triangles": 18273,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2410113281891315,
+        "digest": "cd5761b8b26bd79fe0d635b5bb4ea306e710a4088ab3c5f03486a3d063ca53df"
+      },
+      {
+        "triangles": 13261,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.30042983183771965,
+        "digest": "16b1b11efd1a4dac1c008917a263cbb46f7960d180e30bdfecad6f153e790b58"
+      },
+      {
+        "triangles": 7859,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5054078126988166,
+        "digest": "2c8b7bdaa1b5f87bfa300bc2b498d5ff96a531ce0decc3ad764687c97d876937"
+      }
+    ]
+  },
+  {
+    "id": "mercado-municipal-de-santarem",
+    "area": 2434.533,
+    "density": 2.815,
+    "lat": 39.238,
+    "lon": -8.686797,
+    "rotationDeg": 0,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "4da75e703041bad82d136f1614bc394710d8420bbc2969d04ce3e27021ff10ee",
+    "score": 2.71,
+    "tier": [
+      {
+        "triangles": 6852,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.11091652072387624,
+        "digest": "8331ffd0a6666592b6e27171b8e53b8185019c6454568a423269912d3699037a"
+      },
+      {
+        "triangles": 5320,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.14285714285714285,
+        "digest": "dbb93d45e3a696c22aa048a2feda373477cdb35b3db701db5426c8e6ecfa2547"
+      },
+      {
+        "triangles": 2968,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2560646900269542,
+        "digest": "14445ec96d955a120e87e535453b46ccc418bb040d791ce8557df36d511ce9ac"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-santa-maria-de-seica",
+    "area": 2987.893,
+    "density": 3.412,
+    "lat": 40.04575,
+    "lon": -8.781481,
+    "rotationDeg": 0,
+    "heightM": 28,
+    "heightRef": "ground",
+    "footprint": "4ef77977d232af7c11c723f4f6c6f3bb809661bdac2f84edf773c33c241aa5a8",
+    "score": 2.752,
+    "tier": [
+      {
+        "triangles": 10194,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.1948204826368452,
+        "digest": "425ff00824f7fc1d0431b1d8f6f68e4d3cae7c616b04e9b7f18b15166b875410"
+      },
+      {
+        "triangles": 6822,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2541776605101143,
+        "digest": "2638cb22a2ecd5b0a33799aee65e13fa5d02331fafaa8c591ef9d84ecfe127f0"
+      },
+      {
+        "triangles": 3994,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4341512268402604,
+        "digest": "69d4550b900b933c61b5d4d5d39df5be73ad5d8d61e1f051e6ed7bbb1cd52f82"
+      }
+    ]
+  },
+  {
+    "id": "torre-da-serra-da-estrela",
+    "area": 571.167,
+    "density": 4.944,
+    "lat": 40.32181623,
+    "lon": -7.61381034,
+    "rotationDeg": 26.57,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "6b8f30de943bb855e7daa2047cb8aeb85f6ef6384328db0d5cf64f12bb32de36",
+    "score": 2.791,
+    "tier": [
+      {
+        "triangles": 2824,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.3902266288951841,
+        "digest": "465bc04c1d5c805bd1709cbab4e1dde1b41e0ce9bdd50c7232583b7cb0a4d061"
+      },
+      {
+        "triangles": 2368,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.4653716216216216,
+        "digest": "d7d0f8ac726fa65a469fc9f91bc54b8999d1dc05e36c5dc4ee6a422305bac150"
+      },
+      {
+        "triangles": 1912,
+        "draws": 5,
+        "materials": 4,
+        "untextured": 0.5763598326359832,
+        "digest": "031a6d4feb0ec83fe05c76e99e785a727c88d793e0f2c708826190ad6a47d173"
+      }
+    ]
+  },
+  {
+    "id": "pacos-do-concelho-viseu",
+    "area": 1587.099,
+    "density": 4.174,
+    "lat": 40.65757318,
+    "lon": -7.91430163,
+    "rotationDeg": 0,
+    "heightM": 17.6,
+    "heightRef": "ground",
+    "footprint": "e621e6e74a6bc5d5cd7692998db3e93a2751e7295e4b03cda0106de2b599d558",
+    "score": 2.849,
+    "tier": [
+      {
+        "triangles": 6624,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.5108695652173914,
+        "digest": "0b2056c00907d27a995c74752b86b1ac7ca47db6774dbea6f2f35b199d41475c"
+      },
+      {
+        "triangles": 5904,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.4817073170731707,
+        "digest": "7a81ddebf216e06062343d4bcd616b165ce997aa33ad03d29e546a9aa7ba468e"
+      },
+      {
+        "triangles": 3108,
+        "draws": 12,
+        "materials": 6,
+        "untextured": 0.28957528957528955,
+        "digest": "43be3933d229c1b4b5cac75237035cb02020121beab3e9edfe51794bf1de6bd4"
+      }
+    ]
+  },
+  {
+    "id": "se-de-leiria",
+    "area": 3194.974,
+    "density": 5.552,
+    "lat": 39.74618135,
+    "lon": -8.8066252,
+    "rotationDeg": 73.82,
+    "heightM": 24,
+    "heightRef": "ground",
+    "footprint": "b13c9228dcef725ebae3fc74837bd4aafa513847a46a69c01f4a0a649a83b73a",
+    "score": 2.898,
+    "tier": [
+      {
+        "triangles": 17737,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.4068331735919265,
+        "digest": "c713538cd298f16de433990f8051fca259ee5770fbaa0727bc39a64dc9a9f7b0"
+      },
+      {
+        "triangles": 13405,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.39955240581872437,
+        "digest": "ed4badf39b34b792934b84ec1b5fedd81a49fdc5a6318799d5d3ed03964759ea"
+      },
+      {
+        "triangles": 6573,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.8148486231553325,
+        "digest": "6921f2cf15d4b0cd6208bb54b7fcbe02781663b31f27ffbd839e09a0ad5f65c8"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"name":"madeira-calheta-poios-near","lat":32.69492,"lon":-17.12487,"h":238,"yaw":0.09,"pitch":-0.51,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"madeira-calheta-poios-far","lat":32.69492,"lon":-17.12487,"h":930,"yaw":0.23,"pitch":-0.91,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"cabo-girao","lat":32.6422,"lon":-17.005,"h":300,"yaw":0,"pitch":0,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-moniz-foam","lat":32.872,"lon":-17.169,"h":48,"yaw":-2.45,"pitch":-0.22,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-da-roca","lat":38.7827,"lon":-9.503,"h":175,"yaw":-1.75,"pitch":-0.18,"time":20.1,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "lisboa-campo-ourique-air",
+    "R33": {
+      "draws": 4,
+      "triangles": 27758
+    },
+    "R34": {
+      "draws": 4,
+      "triangles": 28236
+    }
+  },
+  {
+    "name": "porto-bonfim-air",
+    "R33": {
+      "draws": 4,
+      "triangles": 11490
+    },
+    "R34": {
+      "draws": 4,
+      "triangles": 12060
+    }
+  },
+  {
+    "name": "alfama-roofs",
+    "R33": {
+      "draws": 4,
+      "triangles": 33277
+    },
+    "R34": {
+      "draws": 4,
+      "triangles": 34425
+    }
+  },
+  {
+    "name": "ribeira-roofs",
+    "R33": {
+      "draws": 4,
+      "triangles": 49446
+    },
+    "R34": {
+      "draws": 4,
+      "triangles": 50596
+    }
+  },
+  {
+    "name": "funchal-roofs",
+    "R33": {
+      "draws": 4,
+      "triangles": 21193
+    },
+    "R34": {
+      "draws": 4,
+      "triangles": 22249
+    }
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "mosteiro-dos-jeronimos": {
+    "levels": [
+      {
+        "triangles": 41064,
+        "draws": 46,
+        "p50BuildMs": 3.7475999999999203
+      },
+      {
+        "triangles": 14880,
+        "draws": 40,
+        "p50BuildMs": 1.9553999999998268
+      },
+      {
+        "triangles": 2844,
+        "draws": 17,
+        "p50BuildMs": 0.776299999999992
+      }
+    ],
+    "p50RootBuildMs": 7.477499999999964,
+    "church": {
+      "iou": 1,
+      "centroidErrorM": 0,
+      "modelCentroid": [
+        90.83189414867391,
+        -5.689682584397439
+      ],
+      "osmCentroid": [
+        90.83189414867391,
+        -5.689682584397439
+      ]
+    },
+    "monastery": {
+      "iou": 0.9996247949988805,
+      "centroidErrorM": 0.025219304389845484,
+      "modelCentroid": [
+        -20.144420249126682,
+        34.631008752453155
+      ],
+      "osmCentroid": [
+        -20.169574606813445,
+        34.63281750983713
+      ]
+    },
+    "garth": 1,
+    "bellTowerTopM": 49.45000019073486,
+    "bellTowerPositionErrorM": 0,
+    "portalCrownM": 34.850000095367434,
+    "churchMassingTopM": 27.399999618530273,
+    "nonCrossTopOutsideTowerM": 43.60000157356262,
+    "terrain": {
+      "facadeSamples": 154,
+      "facadeDeltaM": [
+        0.11403921944080864,
+        0.21369334566908726
+      ],
+      "maxSkirtDepthM": 0.5600001811981201,
+      "outsideTolerance": []
+    }
+  },
+  "cristo-rei": {
+    "levels": [
+      {
+        "triangles": 5968,
+        "draws": 35,
+        "p50BuildMs": 0.678899999999885
+      },
+      {
+        "triangles": 2608,
+        "draws": 23,
+        "p50BuildMs": 0.3585000000002765
+      },
+      {
+        "triangles": 792,
+        "draws": 17,
+        "p50BuildMs": 0.15319999999974243
+      }
+    ],
+    "p50RootBuildMs": 1.14870000000019,
+    "base": {
+      "iou": 0.9713577799801784,
+      "centroidErrorM": 0.2829662467867625,
+      "modelCentroid": [
+        0.012700235694499153,
+        -0.31708576592244764
+      ],
+      "osmCentroid": [
+        0.0349995419383049,
+        -0.0349995419383049
+      ]
+    },
+    "baseDimensionsM": [
+      24.799999237060547,
+      24.799999237060547
+    ],
+    "baseCornerClearanceM": [
+      -0.3000000457763674,
+      -0.29999982070922826,
+      -0.30000005722045886,
+      -0.3000000438690186
+    ],
+    "armSpanM": 28,
+    "overallHeightM": 110,
+    "parapetTopM": 82,
+    "skyFraction": {
+      "south": 0.8292682926829268,
+      "north": 0.8292682926829268,
+      "west": 0.8292682926829268,
+      "east": 0.8292682926829268
+    }
+  },
+  "castelo-dos-mouros": {
+    "levels": [
+      {
+        "triangles": 18704,
+        "draws": 27,
+        "p50BuildMs": 4.905799999999999
+      },
+      {
+        "triangles": 8424,
+        "draws": 25,
+        "p50BuildMs": 2.2815999999997985
+      },
+      {
+        "triangles": 2388,
+        "draws": 23,
+        "p50BuildMs": 0.6337000000003172
+      }
+    ],
+    "p50RootBuildMs": 8.896099999999933,
+    "towers": {
+      "towerA": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          37.3859918699187,
+          54.910172532244424
+        ],
+        "osmCentroid": [
+          37.3859918699187,
+          54.910172532244424
+        ],
+        "topM": -6.604000000000003
+      },
+      "keep": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          84.6670790691765,
+          31.551899454545
+        ],
+        "osmCentroid": [
+          84.6670790691765,
+          31.551899454545
+        ],
+        "topM": -1.1519999504089355
+      },
+      "towerB": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          62.70627683615842,
+          42.746841991015074
+        ],
+        "osmCentroid": [
+          62.70627683615842,
+          42.746841991015074
+        ],
+        "topM": 0.6370000243186951
+      },
+      "towerC": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          -62.6876840764826,
+          44.877454545454526
+        ],
+        "osmCentroid": [
+          -62.6876840764826,
+          44.877454545454526
+        ],
+        "topM": -13.65999984741211
+      },
+      "royal": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          -50.13599999999966,
+          -29.109250000000248
+        ],
+        "osmCentroid": [
+          -50.13599999999966,
+          -29.109250000000248
+        ],
+        "topM": 16.393000000000004
+      },
+      "cubeloA": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          -5.812950413223113,
+          45.95244628099189
+        ],
+        "osmCentroid": [
+          -5.812950413223113,
+          45.95244628099189
+        ],
+        "topM": -12.062999725341797
+      },
+      "cubeloB": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          -36.56126672780546,
+          46.6171883999822
+        ],
+        "osmCentroid": [
+          -36.56126672780546,
+          46.6171883999822
+        ],
+        "topM": -11.395999908447266
+      },
+      "cubeloC": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          69.44622560463908,
+          2.2957664744767636
+        ],
+        "osmCentroid": [
+          69.44622560463908,
+          2.2957664744767636
+        ],
+        "topM": -0.08199999999999973
+      },
+      "cubeloD": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          50.46799850463867,
+          -19.012274509803937
+        ],
+        "osmCentroid": [
+          50.46799850463867,
+          -19.012274509803937
+        ],
+        "topM": -3.5439999103546143
+      },
+      "cubeloE": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          33.18845793354479,
+          -36.98442547425465
+        ],
+        "osmCentroid": [
+          33.18845793354479,
+          -36.98442547425465
+        ],
+        "topM": -1.7259999513626099
+      }
+    },
+    "terrain": {
+      "maxTraceErrorM": 0.0006387166922716936,
+      "terrainClearanceM": [
+        -0.6786034496587945,
+        -0.49545919360531343
+      ],
+      "footSamples": 1221,
+      "misses": 0,
+      "comparison": {
+        "royal": {
+          "rawM": 438.9025596933318,
+          "meshM": 438.9025596933318,
+          "dsmM": 447.9172501309292
+        },
+        "keep": {
+          "rawM": 423.8093413768141,
+          "meshM": 423.8093413768141,
+          "dsmM": 432.6353537125455
+        },
+        "mainGate": {
+          "rawM": 426.6428732692067,
+          "meshM": 426.6428732692067,
+          "dsmM": 432.06046494872487
+        }
+      }
+    }
+  }
+}

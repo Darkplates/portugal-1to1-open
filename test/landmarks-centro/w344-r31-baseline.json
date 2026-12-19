@@ -1,0 +1,282 @@
+[
+  {
+    "id": "museu-nacional-ferroviario",
+    "area": 1446.243,
+    "density": 4.686,
+    "lat": 39.464125,
+    "lon": -8.474183,
+    "rotationDeg": 0,
+    "heightM": 7.6,
+    "heightRef": "ground",
+    "footprint": "49f66d10279d875cc7c9bd60f5bbaa33c73deeee85dcb842d5ea40da6104de70",
+    "score": 2.985,
+    "tier": [
+      {
+        "triangles": 6777,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2613250700900103,
+        "digest": "c3fb8d6ddd7a2287afabcc0bef55b572198aeb3a4f9a107fe5b82d119d016b44"
+      },
+      {
+        "triangles": 4293,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2727696249708828,
+        "digest": "51bdd8ef00d9e8e96b7211a2879c4b33b66e22205f09aa163a039497371ddac7"
+      },
+      {
+        "triangles": 2037,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5748649975454099,
+        "digest": "f35f74b2b2121a3b3bacf8b4c8f39f919e59916ba92dce60eedd7c3fb45c1e35"
+      }
+    ]
+  },
+  {
+    "id": "museu-jose-malhoa",
+    "area": 1882.111,
+    "density": 5.229,
+    "lat": 39.40085971,
+    "lon": -9.13397217,
+    "rotationDeg": -178.54,
+    "heightM": 11,
+    "heightRef": "ground",
+    "footprint": "18c60e7df28428c7acf5291ed9573ed3cb80bdcd213dffe133f90bbcd78c261b",
+    "score": 3.039,
+    "tier": [
+      {
+        "triangles": 9841,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.30017274667208615,
+        "digest": "21531c384c1de75b05b0f535b3ac972eee1b5a9a1d9b2971961ee9fb401535b1"
+      },
+      {
+        "triangles": 6009,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.24995839573972375,
+        "digest": "3e460cd4da7fed34f62929d9fd277b3b4bb0e5cff8d8a68948c80eb397124ef2"
+      },
+      {
+        "triangles": 3041,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.49391647484380136,
+        "digest": "241804d8a7f04b9a0bf61e097bde79a7b30b3ecbd5e2e4ae39a446c9637e257b"
+      }
+    ]
+  },
+  {
+    "id": "casa-dos-patudos",
+    "area": 1463.253,
+    "density": 15.649,
+    "lat": 39.25018922,
+    "lon": -8.5901724,
+    "rotationDeg": -70.98,
+    "heightM": 17,
+    "heightRef": "ground",
+    "footprint": "fb9b55b48466fb187119162329fc650e0047bd6ec34b78958f76eb945f90303a",
+    "score": 3.06,
+    "tier": [
+      {
+        "triangles": 22898,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.9986898419075901,
+        "digest": "83edafe2c04fc55bf30c7a14ad62472135cbfd13dce49f952183903cd7fb252f"
+      },
+      {
+        "triangles": 13034,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9976983274512813,
+        "digest": "cfe2ab03c600f135205466819e3645c7acfb01de457547517bb4f3595bf303cf"
+      },
+      {
+        "triangles": 5758,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.9947898575894408,
+        "digest": "bd248ccf2d0cb3ae51f22b1db1223520c0022472d7fac568b63b9fcb356c42ff"
+      }
+    ]
+  },
+  {
+    "id": "se-da-guarda",
+    "area": 1474.734,
+    "density": 7.312,
+    "lat": 40.538374,
+    "lon": -7.26941238,
+    "rotationDeg": 104.98,
+    "heightM": 31,
+    "heightRef": "ground",
+    "footprint": "08bdb6b40fe087201521f7ddfd65bf5b1333d0b3847810d98792206f716612c9",
+    "score": 3.087,
+    "tier": [
+      {
+        "triangles": 10783,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.48428081238987297,
+        "digest": "0f803926bc7bf306a08be362ccebcc225e0ad191f3747c585574d5a8acef6a24"
+      },
+      {
+        "triangles": 7433,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.25184985873806,
+        "digest": "86233c25b288ca7ea2beaae63bfab534710b84579eaab8755b0f780b10fb2078"
+      },
+      {
+        "triangles": 4763,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.39051018265798865,
+        "digest": "df623b804aefe42cab56ee0d3019840c40ca797c29fdfcc593efeff5c3994e26"
+      }
+    ]
+  },
+  {
+    "id": "aldeia-do-piodao",
+    "area": 1191.214,
+    "density": 6.508,
+    "lat": 40.22928078,
+    "lon": -7.82449639,
+    "rotationDeg": 89.04,
+    "heightM": 54,
+    "heightRef": "ground",
+    "footprint": "4f7843fc4640259ee757ad27208a2b3aee97a3046baa5056fae0af7239468436",
+    "score": 3.138,
+    "tier": [
+      {
+        "triangles": 7752,
+        "draws": 21,
+        "materials": 6,
+        "untextured": 0.6351909184726522,
+        "digest": "67a2d45f584f08d2e460a8f9d666a1d16d99276a35e4ebee1d9c3c064dcda689"
+      },
+      {
+        "triangles": 3108,
+        "draws": 19,
+        "materials": 6,
+        "untextured": 0.6808236808236808,
+        "digest": "4e853509780508c8bd07b44a6980961ce7c118f10a102d12706648fa13616e00"
+      },
+      {
+        "triangles": 2052,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.5750487329434698,
+        "digest": "b6fdaf0c40b936d8035de56c6a2c473c1e4857db3a90dd2e1f0116bc1a18fe3e"
+      }
+    ]
+  },
+  {
+    "id": "aldeia-de-monsanto",
+    "area": 2164.406,
+    "density": 5.754,
+    "lat": 40.03945794,
+    "lon": -7.11583569,
+    "rotationDeg": -0.91,
+    "heightM": 72,
+    "heightRef": "ground",
+    "footprint": "ceae98cd6b86db83cc426b1a40c27d2d17f6d931689a6d2fd15336d4f8c37b22",
+    "score": 3.157,
+    "tier": [
+      {
+        "triangles": 12455,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.29947812123645123,
+        "digest": "a1912d24e9d74eed0f3c33f932fa632c8bfa148a6f113139debc5419b2a8cad2"
+      },
+      {
+        "triangles": 9215,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.2979924036896365,
+        "digest": "9bc4f47d67e51a57578bd28e033f3df48f0963ad31d667ff6f329c24bc426561"
+      },
+      {
+        "triangles": 5243,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.46881556360862103,
+        "digest": "530be0ae46f64c9fedc492306834c3dd15b7c628bbe39e3d8e541f505d99b102"
+      }
+    ]
+  },
+  {
+    "id": "palacio-da-quinta-da-cardiga",
+    "area": 3610.918,
+    "density": 5.013,
+    "lat": 39.444617296,
+    "lon": -8.449678966,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "69302a39bf51160e0b5d1fccb7f84e56fd08c943ce2c009d93ba967e780dce84",
+    "score": 3.182,
+    "tier": [
+      {
+        "triangles": 18103,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.20317074518035685,
+        "digest": "5b93a787f13d2ca75c763f3b35912a781f68d552007f5d878e04a6d71e540e76"
+      },
+      {
+        "triangles": 14899,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.21142358547553528,
+        "digest": "e305df02e8ff9d41e168c21bfaf2e486df8393fdce17227584422fefc3d5fd95"
+      },
+      {
+        "triangles": 7311,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.42921624948707426,
+        "digest": "1b12b5d022a73507ac6d3b908cec8d40ecdd4eb316aed90df5004727cac7ea83"
+      }
+    ]
+  },
+  {
+    "id": "museu-santa-joana",
+    "area": 3604.633,
+    "density": 5.364,
+    "lat": 40.63948737,
+    "lon": -8.65117385,
+    "rotationDeg": -133.66,
+    "heightM": 19,
+    "heightRef": "ground",
+    "footprint": "8541472c318347718fd67d1409d846ecc761b3d42bf7cb38d0bdc31cc3f4d0c5",
+    "score": 3.201,
+    "tier": [
+      {
+        "triangles": 19335,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2343935867597621,
+        "digest": "5a69be2b2d30bab268a9b87e4494e6d5d63e75cbcd59ed252ff1d08178409858"
+      },
+      {
+        "triangles": 13571,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.27647188858595534,
+        "digest": "d51d7441b557d77ac5405d35987a45b373c2d5d133cb3d0d0f60fbff2cb2df62"
+      },
+      {
+        "triangles": 6279,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5975473801560758,
+        "digest": "3294cb2b589dcbddb87c1f2e66e1365eb907ba94402e35cca93dc585bbb10716"
+      }
+    ]
+  }
+]

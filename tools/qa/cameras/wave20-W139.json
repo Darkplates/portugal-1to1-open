@@ -1,0 +1,6 @@
+[
+  {"name":"ribeira-quay","lat":41.1398,"lon":-8.6130,"h":14,"yaw":0,"pitch":-0.10,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"miragaia-from-douro","lat":41.1412,"lon":-8.6221,"h":16,"yaw":-0.25,"pitch":0.025,"time":13.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"rua-das-flores","lat":41.1441558,"lon":-8.6132368,"h":60.45,"yaw":-0.98,"pitch":0.095,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"alfama-control","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

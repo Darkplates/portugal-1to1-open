@@ -1,0 +1,290 @@
+[
+  {
+    "id": "estadio-cidade-de-coimbra",
+    "area": 24032.057,
+    "density": 0.265,
+    "lat": 40.20319243,
+    "lon": -8.40765845,
+    "rotationDeg": 0.79,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "344b92b1dc346e1c96324de05067d786690815d65ad9a045f5815e564a8976e0",
+    "score": -0.557,
+    "tier": [
+      {
+        "triangles": 6375,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.948078431372549,
+        "digest": "7ed35b78ae6b368db650e69392fe16e5f88748f1fb3eed35b26e781bc613b8cd"
+      },
+      {
+        "triangles": 6243,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.9469806182924876,
+        "digest": "561b40f56b8f8479cf6ca00411c8f665dfb4e567d52f44a2f7f7b1eef2bb0763"
+      },
+      {
+        "triangles": 5883,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.9437361890192079,
+        "digest": "48b634210c471a877b6c18eb793efe6f58b988b578e813df8487d45a5a5f0440"
+      }
+    ],
+    "rawRank": 1
+  },
+  {
+    "id": "castelo-de-torres-novas",
+    "area": 12917.267,
+    "density": 0.606,
+    "lat": 39.47994047,
+    "lon": -8.54058958,
+    "rotationDeg": -21.02,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "2f7f366ea04e51494865003140f0282f29d713697b3c1596d6aae00f623ce879",
+    "score": 1.217,
+    "tier": [
+      {
+        "triangles": 7822,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 0.10815648171823063,
+        "digest": "c847250401b001af2a2c7a9aaae83ea9a8bafaccd24fe90e2934798c83e87422"
+      },
+      {
+        "triangles": 7126,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 0.10861633454953691,
+        "digest": "0e50ef37aec3c684a12890fe594f2a2b2e434fbbc4891022e9f08b10da230f52"
+      },
+      {
+        "triangles": 4986,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 0.15282791817087846,
+        "digest": "a88e1345ba8b6d274639faace33a513bd89dd98a478a4eb81ac18d459bc70271"
+      }
+    ],
+    "rawRank": 8
+  },
+  {
+    "id": "fabrica-da-vista-alegre",
+    "area": 19403.436,
+    "density": 0.896,
+    "lat": 40.58940755,
+    "lon": -8.68393496,
+    "rotationDeg": -32.29,
+    "heightM": 30,
+    "heightRef": "ground",
+    "footprint": "492d36979852b031f4b5e83c56ba0661f7fb0d62138e43b1c888bcd6a1cc88bd",
+    "score": 1.401,
+    "tier": [
+      {
+        "triangles": 17376,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2605893186003683,
+        "digest": "a89f6fef1f4c6e75c34582ef92e4dafdfa2b4bde7ba350ed29e0809bbfceda89"
+      },
+      {
+        "triangles": 11512,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.3505906879777623,
+        "digest": "13ca659e487d8092d647e576e0b6c2c90e7a4e096396d1209ad487ef53a66d60"
+      },
+      {
+        "triangles": 6888,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5859465737514518,
+        "digest": "e3ad68190154527f44272680d6a05f84da26138a0fa5fbac91c581023e6d1538"
+      }
+    ],
+    "rawRank": 9
+  },
+  {
+    "id": "museu-nacional-de-machado-de-castro",
+    "area": 4324.302,
+    "density": 3.249,
+    "lat": 40.20905824,
+    "lon": -8.42569118,
+    "rotationDeg": -19.02,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "48b195939780b6978bde009eb6b5f808047103f75cdac0ba2fa43d2eab6b4f56",
+    "score": 2.473,
+    "tier": [
+      {
+        "triangles": 14051,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.3070244110739449,
+        "digest": "32b8fc2c36920e75b5e63052d3a04669a1fb81b56ad0597aae4f141bf8ea8ce0"
+      },
+      {
+        "triangles": 9899,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.4236791595110617,
+        "digest": "e4df293dc48e03667db064d35bf6f871683de4c51b0c86f142d0a0f8c9217bad"
+      },
+      {
+        "triangles": 6501,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.6432856483617905,
+        "digest": "da28691bdb9d15b9f792555aed015a76f9444f27737fa25dba89bcbadb51c8d4"
+      }
+    ],
+    "rawRank": 22
+  },
+  {
+    "id": "mosteiro-santa-clara-a-nova",
+    "area": 12274.299,
+    "density": 1.651,
+    "lat": 40.20290025,
+    "lon": -8.43739467,
+    "rotationDeg": -105.43,
+    "heightM": 31,
+    "heightRef": "ground",
+    "footprint": "824c5970566e833ae285602e35ec4e285cb439c6b588512e9a1486e3ce618f8e",
+    "score": 1.86,
+    "tier": [
+      {
+        "triangles": 20271,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2734941542104484,
+        "digest": "3c80a2512ec6be07dd4ba6769c129a0454703f0b5ec3048db3c6ca22e45058e2"
+      },
+      {
+        "triangles": 14447,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3538450889458019,
+        "digest": "f15b69d3cc50ee33fa690c3d9d754d43fb78b12782b967b845934f8bc48b6440"
+      },
+      {
+        "triangles": 9863,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5170840515056271,
+        "digest": "ee2ac5b29cb054bcde70aefa7737460c208005de34d14322eef92306dad2de60"
+      }
+    ],
+    "rawRank": 11
+  },
+  {
+    "id": "castelo-de-almourol",
+    "area": 16720.374,
+    "density": 0.375,
+    "lat": 39.46194658,
+    "lon": -8.38391002,
+    "rotationDeg": 0,
+    "heightM": 44,
+    "heightRef": "ground",
+    "footprint": "b6190c49739cb3530dbc33b32468805d5f79937944253afb075e5b5bf332c94a",
+    "score": 1.921,
+    "tier": [
+      {
+        "triangles": 6270,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.019138755980861243,
+        "digest": "9c54b1d0bbe03cb4446eab2456f79ec14de6fa2cd215dfea32f7b8a2ee3b2c5e"
+      },
+      {
+        "triangles": 5958,
+        "draws": 15,
+        "materials": 6,
+        "untextured": 0.02014098690835851,
+        "digest": "a54b34ed7e2ba10383cf34a6e23e95f9ebb216ae470b9e0272567c0ace6c5c01"
+      },
+      {
+        "triangles": 4938,
+        "draws": 11,
+        "materials": 5,
+        "untextured": 0,
+        "digest": "7401788005ed30237b9229a87729a1e5b7fa7efa11cb8d6be295f6c49e318de4"
+      }
+    ],
+    "rawRank": 12
+  },
+  {
+    "id": "praca-da-republica-tomar",
+    "area": 3448.143,
+    "density": 1.509,
+    "lat": 39.60360168,
+    "lon": -8.41505546,
+    "rotationDeg": -105.97,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "59c2cb0ae5697d374ebd8542da914c26c217ea66a671a6bbbb6e1f6c07821c92",
+    "score": 1.93,
+    "tier": [
+      {
+        "triangles": 5204,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.19869331283627978,
+        "digest": "87fc71ba5fb7b129b337e9aed387546db79e09c0a16540892564c1e197f0333e"
+      },
+      {
+        "triangles": 5204,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.19869331283627978,
+        "digest": "87fc71ba5fb7b129b337e9aed387546db79e09c0a16540892564c1e197f0333e"
+      },
+      {
+        "triangles": 5204,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.19869331283627978,
+        "digest": "87fc71ba5fb7b129b337e9aed387546db79e09c0a16540892564c1e197f0333e"
+      }
+    ],
+    "rawRank": 13
+  },
+  {
+    "id": "se-nova-de-coimbra",
+    "area": 9014.61,
+    "density": 1.804,
+    "lat": 40.2098837,
+    "lon": -8.42456244,
+    "rotationDeg": -11.89,
+    "heightM": 35,
+    "heightRef": "ground",
+    "footprint": "5eb58b4bd4c57efab31d956f2b29fac95b5e502a4b04e432046eea596fb2f60d",
+    "score": 1.973,
+    "tier": [
+      {
+        "triangles": 16264,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 0.2571323167732415,
+        "digest": "5e6be81f55cbf23a03eb867be6ff2d3e72a133019de148443b9ebf44970aa7a1"
+      },
+      {
+        "triangles": 12016,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.3060918774966711,
+        "digest": "ebb261ba9b6724e25c420a62de1f2a80b547ae55136e6cc7710e2206a2510ddc"
+      },
+      {
+        "triangles": 7026,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.5217762596071733,
+        "digest": "3035876a53f19f858179e8efeeed15b85fccfcc7f322b4dbc994a3754f6d21c7"
+      }
+    ],
+    "rawRank": 14
+  }
+]

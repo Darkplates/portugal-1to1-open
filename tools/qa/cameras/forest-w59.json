@@ -1,0 +1,57 @@
+{
+ "note": "Forest eye-level tour w59 (exact tool).",
+ "cameras": [
+  {
+   "name": "f-montado-eye",
+   "lat": 38.56,
+   "lon": -7.95,
+   "yaw": 0.3,
+   "pitch": 0.03,
+   "time": 11,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "f-pine-leiria-eye",
+   "lat": 39.8,
+   "lon": -8.95,
+   "yaw": 0.3,
+   "pitch": 0.03,
+   "time": 11,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "f-eucalyptus-eye",
+   "lat": 40.05,
+   "lon": -8.2,
+   "yaw": 0.3,
+   "pitch": 0.03,
+   "time": 11,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  },
+  {
+   "name": "f-buçaco-eye",
+   "lat": 40.377,
+   "lon": -8.368,
+   "yaw": 0.3,
+   "pitch": 0.03,
+   "time": 11,
+   "eye": 1.7,
+   "clear": 0,
+   "clearMargin": 1.7,
+   "wait": 30,
+   "mode": "fly"
+  }
+ ]
+}

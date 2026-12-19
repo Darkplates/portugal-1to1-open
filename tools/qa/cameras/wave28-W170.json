@@ -1,0 +1,7 @@
+[
+  {"name":"linhares-da-beira-eye","lat":40.54051,"lon":-7.460631,"h":807.28767,"yaw":-0.383,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"piodao-eye","lat":40.229643,"lon":-7.824373,"h":700.27466,"yaw":0.801,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"monsaraz-eye","lat":38.443014,"lon":-7.380729,"h":322.29,"yaw":-0.546,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"ervedosa-do-douro-eye","lat":41.1658218131103,"lon":-7.473239661341721,"h":577.70549,"yaw":2.66895,"pitch":0.02,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"linhares-da-beira-aerial","lat":40.54051,"lon":-7.460631,"h":907.29,"yaw":-0.383,"pitch":-0.85,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"}
+]

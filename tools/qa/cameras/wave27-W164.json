@@ -1,0 +1,8 @@
+[
+  {"name":"gloria-do-ribatejo-aerial","lat":39.0425,"lon":-8.641074,"h":171.36699,"yaw":0.6,"pitch":-0.75,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"ervedosa-do-douro-aerial","lat":41.165554,"lon":-7.473415,"h":683.30807,"yaw":0.6,"pitch":-0.75,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"murtosa-aerial","lat":40.736776,"lon":-8.638451,"h":115.52524,"yaw":0.6,"pitch":-0.75,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"caria-aerial","lat":40.295049,"lon":-7.36399,"h":586.53811,"yaw":0.6,"pitch":-0.75,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"santarem-aerial","lat":39.23641,"lon":-8.685179,"h":201.72,"yaw":-1.43,"pitch":-0.7,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"gloria-yard-eye","lat":39.04412679624603,"lon":-8.640361722769628,"h":69.0285979690768,"yaw":1.7796998566458355,"pitch":-0.16,"time":11,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

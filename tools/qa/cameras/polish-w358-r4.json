@@ -1,0 +1,14 @@
+[
+  {"name":"alfa-norte","lat":39.90439110121032,"lon":-8.629132860604555,"yaw":-2.2323927090371405,"pitch":-0.15264932839526518,"h":72.81408233647646,"mode":"fly","time":11,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"intercidades-norte","lat":39.060655622944424,"lon":-8.882993997183029,"yaw":2.9780244108918916,"pitch":-0.15264932839526518,"h":10.400454000001996,"mode":"fly","time":12.133333333333333,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"metro-gaia","lat":41.14038444229256,"lon":-8.609488085235725,"yaw":0.9036795437688913,"pitch":-0.18454279719061453,"h":67.2,"mode":"fly","time":11.066666666666666,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"metro-matosinhos","lat":41.187631260579145,"lon":-8.693311059971096,"yaw":3.0116523811493177,"pitch":-0.25085231070431846,"h":12.989859143368447,"mode":"fly","time":11,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"douro-rabelo","lat":41.13985080917244,"lon":-8.614989158778956,"yaw":2.859771846036074,"pitch":-0.052333124100525055,"h":4.12,"mode":"fly","time":11.016666666666667,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"douro-cruise","lat":41.13985080917244,"lon":-8.614989158778956,"yaw":2.85977,"pitch":-0.11,"h":5.1,"mode":"fly","time":11.516666666666667,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"regional-douro","lat":41.17197798396817,"lon":-7.372261019289917,"yaw":-1.964239145057586,"pitch":-0.14656057842397258,"h":107.38646192540389,"mode":"fly","time":11.233333333333333,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"cascais-yacht","lat":38.69192652283973,"lon":-9.418264467390603,"yaw":-1.1896674426370346,"pitch":-0.17,"h":8,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"cascais-cruiser","lat":38.69213760463552,"lon":-9.418010218519079,"yaw":-3.0796972449594224,"pitch":-0.306933039032528,"h":5,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"cascais-tender","lat":38.692064734219365,"lon":-9.41806313135392,"yaw":-1.7905795725160327,"pitch":-0.36717383381821916,"h":4.7,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"motorway-coach","lat":38.71302026010895,"lon":-9.30338283017127,"yaw":-0.025617,"pitch":-0.13152,"h":71.789,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90},
+  {"name":"regional-bus","lat":38.71336104525784,"lon":-9.301732811787767,"yaw":-0.74786,"pitch":-0.504,"h":79.254,"mode":"fly","time":17,"date":"2026-06-22","weather":"clear_nortada","wait":90}
+]

@@ -1,0 +1,7 @@
+[
+  {"name":"cabo-girao-volcanic-beds","lat":32.6425,"lon":-17.0050,"h":300,"yaw":-0.05,"pitch":-0.01,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-moniz-basalt-shelves","lat":32.872,"lon":-17.169,"h":48,"yaw":-2.45,"pitch":-0.22,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades-outer-cliffs","lat":37.8535,"lon":-25.8665,"h":125,"yaw":-1.6,"pitch":-0.05,"time":16,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela-granite","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-espichel-limestone","lat":38.415,"lon":-9.2222,"h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

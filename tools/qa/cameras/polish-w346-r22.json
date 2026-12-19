@@ -1,0 +1,80 @@
+[
+  {
+    "name": "museu-carlos-machado-santo-andre",
+    "lat": 37.74371779305986,
+    "lon": -25.666856299323076,
+    "h": 56.615,
+    "yaw": 2.3482789734459257,
+    "pitch": -0.3459709139588878,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-das-angustias-horta",
+    "lat": 38.52818654129768,
+    "lon": -28.627591400207137,
+    "h": 24.867,
+    "yaw": -1.5758102736480006,
+    "pitch": -0.26949014168480045,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "palacio-da-fonte-bela",
+    "lat": 37.74083188569571,
+    "lon": -25.67236023496105,
+    "h": 45.937,
+    "yaw": -1.406177995936929,
+    "pitch": -0.34713246163700334,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-do-porto-da-cruz",
+    "lat": 32.77163158328294,
+    "lon": -16.82830495855077,
+    "h": 32.584,
+    "yaw": -0.40423582927902685,
+    "pitch": -0.2534088373605427,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "capela-de-santa-catarina-funchal",
+    "lat": 32.64608047519129,
+    "lon": -16.91336644074843,
+    "h": 34.105,
+    "yaw": -2.9381711379098734,
+    "pitch": -0.2574666315045743,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "termas-do-carapacho",
+    "lat": 39.01234070233153,
+    "lon": -27.95906295552966,
+    "h": 35.789,
+    "yaw": 0.546729603619623,
+    "pitch": -0.2483518381915681,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

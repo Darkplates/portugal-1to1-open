@@ -1,0 +1,437 @@
+diff --git a/facade-maps.js b/facade-maps.js
+new file mode 100644
+index 0000000..da1c736
+--- /dev/null
++++ b/facade-maps.js
+@@ -0,0 +1,239 @@
++import { ARCH, MAT, STYLE } from '../../shared/enums.js';
++import { hash32 } from '../../shared/hash.js';
++
++export const FACADE_MAP_SIZE = 256;
++export const FACADE_MAP_SEED = 0x6c696d65;
++export const FACADE_MAP_ANISOTROPY = 4;
++export const facadeMapLayers = Object.freeze([
++  {name:'lime-plaster', metres:[2.8,2.8]},
++  {name:'modern-render', metres:[3.6,3.0]},
++  {name:'granite-ashlar', metres:[4.6,3.0]},
++  {name:'limestone', metres:[2.8,2.4]},
++  {name:'exposed-brick', metres:[2.16,.96]},
++  {name:'concrete', metres:[3.4,2.8]},
++  {name:'schist-courses', metres:[2.64,1.30]},
++]);
++
++const fract = x => x-Math.floor(x);
++const clamp = (x,lo=0,hi=1) => Math.min(hi,Math.max(lo,x));
++const lerp = (a,b,t) => a+(b-a)*t;
++const ease = t => t*t*(3-2*t);
++const smooth = (lo,hi,x) => ease(clamp((x-lo)/(hi-lo)));
++const linearToSRGB = x => x<=.0031308 ? 12.92*x : 1.055*x**(1/2.4)-.055;
++const byte = x => Math.round(clamp(x)*255);
++const random = (seed,x,y) => hash32(seed,x,y)/4294967296;
++
++function noise(seed,nx,ny) {
++  const lattice = Float32Array.from({length:nx*ny},(_,i)=>random(seed,i%nx,Math.floor(i/nx)));
++  return (u,v) => {
++    const x=fract(u)*nx, y=fract(v)*ny, i=Math.floor(x), j=Math.floor(y);
++    const a=nx*j, b=nx*((j+1)%ny), n=(i+1)%nx;
++    const sx=ease(x-i), sy=ease(y-j);
++    return lerp(lerp(lattice[a+i],lattice[a+n],sx),lerp(lattice[b+i],lattice[b+n],sx),sy);
++  };
++}
++
++function lime(seed) {
++  const sand=noise(seed,94,83), grain=noise(seed+1,36,37), trowel=noise(seed+2,11,45);
++  const repairs=noise(seed+3,4,5), hair=noise(seed+4,11,13);
++  return (u,v) => {
++    const pores=sand(u,v)-.5, grains=grain(u,v)-.5, strokes=trowel(u+v,v)-.5;
++    const patch=smooth(.41,.70,repairs(u,v)+strokes*.085)-.42;
++    const crack=(1-smooth(.002,.021,Math.abs(hair(u,v)-.49)))*smooth(.54,.79,repairs(u-v,v));
++    const tone=.15*pores+.30*grains+.235*strokes+.24*patch-.115*crack;
++    const height=.0016*pores+.0026*grains+.0025*strokes+.0008*patch-.0017*crack;
++    return [tone,height,.78+.19*pores+.15*grains-.08*patch];
++  };
++}
++
++function render(seed, concrete) {
++  const sand=noise(seed,104,97), porous=noise(seed+1,47,51), wash=noise(seed+2,14,12);
++  const joins=noise(seed+3,11,13), flaw=noise(seed+4,17,14);
++  return (u,v) => {
++    const grain=sand(u,v)-.5, stipple=porous(u,v)-.5, batch=wash(u,v)-.5;
++    const panelU=fract(u*(concrete ? 3 : 2)), panelV=fract(v*(concrete ? 2 : 1));
++    const edge=Math.min(panelU,1-panelU,panelV,1-panelV);
++    const seam=(1-smooth(.002,.010,edge))*(.67+.33*joins(u,v));
++    const holes=smooth(.75,.95,porous(u,v))*smooth(.43,.64,flaw(u,v));
++    const tone = concrete ? .24*grain+.38*stipple+.25*batch : .14*grain+.27*stipple+.21*batch;
++    return [tone-(concrete ? .19 : .095)*seam-.15*holes,
++      .0015*grain+.0025*stipple+.0016*batch-.003*seam-.0021*holes,
++      (concrete ? .79 : .73)+.16*stipple+.14*grain+.11*seam];
++  };
++}
++
++function limestone(seed) {
++  const grains=noise(seed,84,79), pores=noise(seed+1,37,35), clouds=noise(seed+2,9,7), seams=noise(seed+3,8,11);
++  return (u,v) => {
++    const dust=grains(u,v)-.5, body=clouds(u,v)-.5;
++    const veinField=seams(u+v,v)+.14*clouds(u,v);
++    const vein=(1-smooth(.012,.065,Math.abs(veinField-.54)))*smooth(.20,.64,clouds(u,v));
++    return [.22*dust+.27*body+.11*vein-.07*pores(u,v),.0014*dust+.0019*body-.0007*vein,
++      .72+.11*dust+.13*body-.065*vein];
++  };
++}
++
++function masonry(seed,columns,rows,type) {
++  const fine=noise(seed,100,95), mineral=noise(seed+1,67,61), pits=noise(seed+2,41,38);
++  const warp=noise(seed+3,13,16), weather=noise(seed+4,9,21), chips=noise(seed+5,37,40);
++  const granite=type==='granite', schist=type==='schist';
++  const bonds=Array.from({length:rows},(_,j)=>Array.from({length:columns},(_,i)=>random(seed+6,i,j)));
++  const column = i => (i%columns+columns)%columns;
++  return (u,v) => {
++    const rock=fine(u,v)-.5, mica=mineral(u,v)-.5;
++    const cleft=schist ? .37 : granite ? .13 : .09;
++    const yy=v*rows+cleft*(warp(u,v)-.5);
++    const course=Math.floor(yy), row=(course%rows+rows)%rows;
++    const skew=(granite ? .22 : schist ? .30 : .12)*(weather(u,v)-.5);
++    const xx=u*columns+(row%2)*.5+(bonds[row][0]-.5)*.37+skew;
++    const x=Math.floor(xx), f=fract(xx), bond=bonds[row];
++    const naturalWidth=granite ? .36 : schist ? .28 : .09;
++    const left=naturalWidth*(bond[column(x)]-.5), right=1+naturalWidth*(bond[column(x+1)]-.5);
++    const col=column(x+(f<left ? -1 : f>right ? 1 : 0));
++    const edgeX=Math.min(Math.abs(f-left),Math.abs(right-f)), edgeY=Math.min(fract(yy),1-fract(yy));
++    const chip=smooth(.53,.86,chips(u,v))*smooth(.35,.73,pits(u,v));
++    const jointWidth=granite ? .033 : .055;
++    const bevel=(granite ? .036 : .031)+.075*chip;
++    const face=smooth(jointWidth,jointWidth+bevel,Math.min(edgeX*1.6,edgeY));
++    const bed=bonds[row][col]-.5;
++    const crust=(weather(u,v)-.5)*.32;
++    const joints=(granite ? -.24 : -.27)+.11*rock;
++    const stone=(granite ? .54 : .45)*bed+.27*rock+.17*mica+crust-.11*chip;
++    const depth=granite ? .018 : schist ? .013 : .009;
++    return [lerp(joints,stone,face),depth*face+.0041*rock+.0018*mica-.003*chip,
++      lerp(.95,.76+.19*bed+.13*rock,face)];
++  };
++}
++
++const generators = [
++  lime, seed=>render(seed,false), seed=>masonry(seed,5,8,'granite'), limestone,
++  seed=>masonry(seed,8,10,'brick'), seed=>render(seed,true), seed=>masonry(seed,6,12,'schist'),
++];
++
++export function generateFacadeMaps(seed=FACADE_MAP_SEED) {
++  const size=FACADE_MAP_SIZE, texels=size*size, layers=facadeMapLayers.length, offsetMask=size-1;
++  const albedo=new Uint8Array(texels*4*layers), normalRoughness=new Uint8Array(albedo.length);
++  const tones=new Float32Array(texels), heights=new Float32Array(texels), roughness=new Float32Array(texels);
++  for (const [layer,{metres}] of facadeMapLayers.entries()) {
++    const sample=generators[layer](hash32(seed,layer));
++    let mean=0;
++    for (let j=0; j<size; j++) for (let i=0; i<size; i++) {
++      const k=j*size+i;
++      const [tone,height,rough]=sample((i+.5)/size,(j+.5)/size);
++      tones[k]=tone;
++      heights[k]=height;
++      roughness[k]=rough;
++      mean+=tone;
++    }
++    mean/=texels;
++    const dx=size/(2*metres[0]), dy=size/(2*metres[1]);
++    for (let j=0; j<size; j++) for (let i=0; i<size; i++) {
++      const k=j*size+i, p=(layer*texels+k)*4;
++      const x=-dx*(heights[j*size+((i+1)&offsetMask)]-heights[j*size+((i-1)&offsetMask)]);
++      const y=-dy*(heights[((j+1)&offsetMask)*size+i]-heights[((j-1)&offsetMask)*size+i]);
++      const z=1/Math.hypot(x,y,1);
++      const tone=byte(linearToSRGB(clamp(.43+tones[k]-mean)));
++      albedo[p]=albedo[p+1]=albedo[p+2]=tone;
++      albedo[p+3]=255;
++      normalRoughness[p]=byte(.5+.5*x*z);
++      normalRoughness[p+1]=byte(.5+.5*y*z);
++      normalRoughness[p+2]=byte(.5+.5*z);
++      normalRoughness[p+3]=byte(roughness[k]);
++    }
++  }
++  return {size,layers,albedo,normalRoughness};
++}
++
++export function facadeMapBytes(size=FACADE_MAP_SIZE, layers=facadeMapLayers.length) {
++  let bytes=0;
++  for (let side=size; side; side=Math.floor(side/2)) bytes+=side*side*layers*4*2;
++  return bytes;
++}
++
++let pixels;
++export function createFacadeMaps(three, renderer) {
++  if (!three.DataArrayTexture) return;
++  pixels ??= generateFacadeMaps();
++  const {size,layers,albedo,normalRoughness}=pixels;
++  const anisotropy=Math.min(FACADE_MAP_ANISOTROPY,renderer?.capabilities?.getMaxAnisotropy?.() || 1);
++  function texture(bytes,colorSpace) {
++    const map=new three.DataArrayTexture(bytes,size,size,layers);
++    map.colorSpace=colorSpace;
++    map.wrapS=map.wrapT=three.RepeatWrapping;
++    map.magFilter=three.LinearFilter;
++    map.minFilter=three.LinearMipmapLinearFilter;
++    map.anisotropy=anisotropy;
++    map.generateMipmaps=true;
++    map.needsUpdate=true;
++    return map;
++  }
++  const color=texture(albedo,three.SRGBColorSpace);
++  const response=texture(normalRoughness,three.NoColorSpace);
++  return {uniforms:{uBldMaterialAlbedo:{value:color},uBldMaterialResponse:{value:response}},
++    dispose(){color.dispose();response.dispose();}};
++}
++
++const metreGLSL=facadeMapLayers.map(({metres})=>`vec2(${metres.map(x=>x.toFixed(3)).join(',')})`).join(', ');
++export const facadeMapsGLSL = `
++#ifdef BLD_MATERIAL_MAPS
++uniform highp sampler2DArray uBldMaterialAlbedo;
++uniform highp sampler2DArray uBldMaterialResponse;
++const vec2 bldMaterialMetres[7] = vec2[7](${metreGLSL});
++vec3 bldWallResponse = vec3(0.0);
++
++int bldMaterialLayer(int material, int style, int arch) {
++  if (material == ${MAT.PLASTER}) {
++    bool modern = style == ${STYLE.LISBOA_MODERN} || style == ${STYLE.LISBOA_AVENIDAS} ||
++      style == ${STYLE.PORTO_MODERN} || style == ${STYLE.SUBURBAN_GENERIC} ||
++      arch == ${ARCH.MODERN_APARTMENT} || arch == ${ARCH.CONTEMPORARY};
++    return modern ? 1 : 0;
++  }
++  if (material == ${MAT.GRANITE} || material == ${MAT.STONE} || material == ${MAT.BASALT}) return 2;
++  if (material == ${MAT.LIMESTONE}) return 3;
++  if (material == ${MAT.BRICK}) return 4;
++  if (material == ${MAT.CONCRETE}) return 5;
++  if (material == ${MAT.SCHIST}) return 6;
++  return -1;
++}
++
++float bldMapWeight(vec2 footprint) {
++  float distance = 1.0/max(.00001,gl_FragCoord.w);
++  return (1.0-smoothstep(36.0,108.0,distance)) *
++    (1.0-smoothstep(.038,.24,max(footprint.x,footprint.y)));
++}
++
++vec3 bldMapPaint(vec3 paint, int layer, float weight, float seed, vec2 uvDx, vec2 uvDy, int style) {
++  vec2 period = bldMaterialMetres[layer];
++  vec2 p = vBldMetres/period + fract(vec2(13.71,31.05)*seed);
++  // Keep the gradients unwrapped across every repeat. The positive mip
++  // bias is applied to both axes so oblique walls still use anisotropy.
++  vec2 dx = uvDx/period*1.19, dy = uvDy/period*1.19;
++  vec3 albedo = textureGrad(uBldMaterialAlbedo,vec3(p,float(layer)),dx,dy).rgb;
++  float clean = style == ${STYLE.LISBOA_AVENIDAS} ? .67 : 1.0;
++  float gain = layer == 0 ? 2.42 : layer == 1 ? 1.37 : layer == 2 ? 2.58 : layer == 5 ? 1.51 : 2.13;
++  float response = weight*(1.0-smoothstep(.019,.084,max(length(uvDx),length(uvDy))));
++  if (response > .008) {
++    vec4 surface = textureGrad(uBldMaterialResponse,vec3(p,float(layer)),dx,dy);
++    float textureDepth = layer == 0 ? .50 : layer == 1 ? .35 : layer == 3 ? .70 : layer == 5 ? .62 : 1.0;
++    bldWallResponse = response*vec3((surface.xy-vec2(128.0/255.0))*2.0*textureDepth*clean,(surface.a-.84)*.55);
++  }
++  vec2 range = layer == 0 ? vec2(.55,1.52) : layer == 1 ? vec2(.71,1.30) :
++    layer == 5 ? vec2(.66,1.43) : vec2(.24,1.75);
++  vec3 tone=clamp(vec3(1.0)+(albedo-.43)*gain*clean,vec3(range.x),vec3(range.y));
++  return paint*mix(vec3(1.0),tone,weight);
++}
++
++vec3 bldMapNormal(vec3 normal, vec3 point, vec2 uv) {
++  vec3 dx = dFdx(point), dy = dFdy(point);
++  vec2 du = dFdx(uv), dv = dFdy(uv);
++  float det = du.x*dv.y-du.y*dv.x;
++  if (abs(det)<1e-8 || dot(bldWallResponse.xy,bldWallResponse.xy)<1e-7) return normal;
++  vec3 tangent = dx*dv.y-dy*du.y;
++  vec3 bitangent = dy*du.x-dx*dv.x;
++  tangent -= normal*dot(normal,tangent);
++  bitangent -= normal*dot(normal,bitangent);
++  vec3 perturb = normalize(tangent)*bldWallResponse.x + normalize(bitangent)*bldWallResponse.y;
++  return normalize(normal+sign(det)*perturb);
++}
++#endif
++`;
+diff --git a/materials.js b/materials.js
+index 8197654..3b141e0 100644
+--- a/materials.js
++++ b/materials.js
+@@ -4,6 +4,7 @@ import { islandGLSL } from './island-houses.js';
+ import { southernTownGLSL } from './southern-towns.js';
+ import { inlandTownGLSL } from './inland-towns.js';
+ import { regionalRowGLSL } from './regional-row-finishes.js';
++import { createFacadeMaps, facadeMapsGLSL } from './facade-maps.js';
+ import { roofscapeGLSL } from './regional-roofscapes.js';
+ import { coastGLSL } from './coast-housing.js';
+ import { beltGLSL } from './suburban-belts.js';
+@@ -280,6 +281,7 @@ vec3 bldShopMean(bool hotel, bool food) {
+ 
+ ${houseGLSL}
+ ${modernFacadeGLSL}
++${facadeMapsGLSL}
+ BldSurface bldFacade() {
+   int style = int(vBldIdentity.x + 0.5);
+   int arch = int(vBldIdentity.y + 0.5);
+@@ -401,19 +403,34 @@ BldSurface bldFacade() {
+   int motifWord = metro ? metroWord & ~${METRO_BITS} : metroWord;
+   ${inlandTownGLSL.kind}
+   ${facadeSurfacesGLSL.settings}
++  int motif = (motifWord & 15360)==15360 ? -1 : (motifWord & 1023) - 1;
++  bool wantsAtlas = !regionalRow && uBldHasAtlas > 0.5 && (wall & 7) != 0;
++  float wallMapWeight = 0.0;
++  float wallField = 1.0;
++  #ifdef BLD_MATERIAL_MAPS
++    int wallMaterial = regionalRow && !porto ? (rowStone ? ${MAT.GRANITE} : ${MAT.PLASTER}) : material;
++    int wallMap = bldMaterialLayer(wallMaterial,style,arch);
++    bool ceramicField = rowCeramic || wantsAtlas || material == ${MAT.AZULEJO} ||
++      (porto && (wall & 7) != 0) || (!regionalRow && (finish & 256) != 0);
++    if (wallMap >= 0 && !ceramicField && (flags & ${BF.LANDMARK}) == 0) {
++      wallMapWeight = bldMapWeight(footprint);
++      if (metro && material == ${MAT.PLASTER}) wallMapWeight *= smoothstep(groundH-.12,groundH+.08,v);
++    }
++  #endif
+   bool masonry = material == ${MAT.GRANITE} || material == ${MAT.SCHIST} || material == ${MAT.LIMESTONE} ||
+     material == ${MAT.BASALT} || material == ${MAT.STONE} || material == ${MAT.BRICK};
+-  if (material == ${MAT.SCHIST} && inland != 2) {
+-    paint *= dryStoneSchist
++  if (wallMapWeight < .999 && material == ${MAT.SCHIST} && inland != 2) {
++    float stoneFace = dryStoneSchist
+       ? bldVillageStone(vBldMetres, footprint, vec2(0.43, 0.108), seed * 31.0, false)
+       : bldSchist(vBldMetres, footprint, seed);
+-  } else if (masonry) {
++    paint *= mix(stoneFace,1.0,wallMapWeight);
++  } else if (wallMapWeight < .999 && masonry) {
+     vec2 stoneSize = material == ${MAT.BRICK} ? vec2(0.27, 0.095) :
+       inland == 2 ? vec2(0.48, 0.16) : vec2(0.82, 0.36);
+     float stoneFace = bldBrick(vBldMetres, stoneSize, footprint);
+     if (surfaceWeather > .001 && material != ${MAT.BRICK})
+       stoneFace = mix(stoneFace, bldDressedStone(vBldMetres,stoneSize,footprint,seed), surfaceWeather);
+-    paint *= stoneFace;
++    paint *= mix(stoneFace,1.0,wallMapWeight);
+   } else if (material == ${MAT.METAL}) {
+     paint *= 1.09 - 0.29 * bldFineRepeat(u / 0.29 - 0.5, 0.185, footprint.x / 0.29, 0.32);
+   } else if (material == ${MAT.WOOD}) {
+@@ -423,8 +440,6 @@ BldSurface bldFacade() {
+     }
+     paint *= 1.0 - 0.16 * board;
+   }
+-  int motif = (motifWord & 15360)==15360 ? -1 : (motifWord & 1023) - 1;
+-  bool wantsAtlas = !regionalRow && uBldHasAtlas > 0.5 && (wall & 7) != 0;
+   bool motifAvailable = motif >= 0 && motif < ${PATTERN_COUNT} && uBldAtlasDimensions[motif].x > 0.0;
+   if (wantsAtlas && (motif < 0 || motifAvailable)) {
+     paint = bldCeramic(paint, motif, vBldMetres, uvDx, uvDy, footprint, wallWidth, roofline, vBldGrid.y);
+@@ -474,6 +489,7 @@ BldSurface bldFacade() {
+         * step(basaltTrim ? 1.7 : 2.5, wallWidth);
+       float joints = bldFineRepeat(v / course - 0.5, 0.019, footprint.y / course, 0.20);
+       paint = mix(paint, trim * (0.97 - 0.20 * joints), quoins * (basaltTrim ? 1.0 : 0.81));
++      wallField *= 1.0-.65*quoins;
+     }
+     float cornice = bldLine(v - roofline + 0.21, islandTown || minhoTown ? 0.18 : 0.13, footprint.y)
+       + 0.55 * bldLine(v - vBldGrid.y, 0.065, footprint.y);
+@@ -555,6 +571,17 @@ BldSurface bldFacade() {
+     float cap = bldLine(v-roofline+storeyH-.853,.069,footprint.y);
+     return BldSurface(mix(trim,vec3(.132,.162,.178),cap),vec3(0.0),0.0);
+   }
++  #ifdef BLD_MATERIAL_MAPS
++    float fieldWeight = wallMapWeight*wallField;
++    if (fieldWeight > .008) {
++      paint = bldMapPaint(paint,wallMap,fieldWeight,seed,uvDx,uvDy,style);
++      // Meter-scale wetting remains aligned to the sloping pavement. The
++      // stone pores and the interleaved joints retain their different tone.
++      float waterline = .40+.70*bldSurfaceNoise(vec2(u*.83+seed*19.0,seed*43.0));
++      float wet = 1.0-smoothstep(.03,waterline,max(0.0,abovePavement));
++      paint *= 1.0-surfaceWeather*wallMapWeight*wet*climate.y*vec3(.59,.55,.49);
++    }
++  #endif
+   result.color = paint;
+   if ((profileWord & ${RELIEF_SOLID}) != 0)
+     return BldSurface(mix(paint,trim,.44) * bldNightAlbedo(uNight),vec3(0.0),0.0);
+@@ -882,6 +909,9 @@ BldSurface bldFacade() {
+     woodenSacada ? vec3(0.11, 0.056, 0.034) :
+     islandTown || alentejoTown || minhoTown ? vec3(0.022, 0.022, 0.023) : frame * 0.18, rail);
+   ${facadeSurfacesGLSL.opening}
++  #ifdef BLD_MATERIAL_MAPS
++    bldWallResponse *= 1.0-clamp(max(max(casing,aperture),max(max(shutter,sill),max(slab,rail))),0.0,1.0);
++  #endif
+   result.glazing = mix(aperture, min(aperture, inset), depth) * (1.0 - muntin) * (1.0 - grille) *
+     (1.0 - rail) * (1.0 - roller) * (entry ? 0.0 : 1.0);
+   ${villageGLSL.details}
+@@ -947,21 +977,28 @@ function standard(three, key, options) {
+   return material;
+ }
+ 
+-function facadeMaterial(three, key, uniforms, curtain) {
++function facadeMaterial(three, key, uniforms, curtain, facadeMaps) {
+   const material = standard(three, key, { color: 0xffffff, roughness: curtain ? 0.27 : 0.89, metalness: curtain ? 0.23 : 0 });
++  if (facadeMaps) material.customProgramCacheKey = () => `${key}:material-maps`;
+   material.onBeforeCompile = shader => {
+     Object.assign(shader.uniforms, uniforms);
++    if (facadeMaps) Object.assign(shader.uniforms, facadeMaps.uniforms);
+     shader.vertexShader = (facadeVertex + shader.vertexShader)
+       .replace('#include <begin_vertex>', `#include <begin_vertex>\n${facadeTransfer}`)
+       .replace('#include <project_vertex>', `#include <project_vertex>
+         // Resolve coincident facades using the frontage priority from the builder.
+         gl_Position.z += step(${FACADE_DEPTH_BIAS}.0, mod(aAppearance.w, ${2 * FACADE_DEPTH_BIAS}.0)) * 0.000002 * gl_Position.w;
+       `);
+-    const curtainDefine = curtain ? '#define BLD_CURTAIN\n' : '';
+-    shader.fragmentShader = (curtainDefine + facadeFunctions + shader.fragmentShader)
++    const surfaceDefine = curtain ? '#define BLD_CURTAIN\n' : facadeMaps ? '#define BLD_MATERIAL_MAPS\n' : '';
++    shader.fragmentShader = (surfaceDefine + facadeFunctions + shader.fragmentShader)
+       .replace('#include <color_fragment>', '#include <color_fragment>\nBldSurface bld = bldModern(bldFacade()); diffuseColor.rgb *= bld.color;')
+       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor = mix(roughnessFactor, 0.25, bld.glazing);')
+       .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance += bld.emission;');
++    if (facadeMaps) {
++      shader.fragmentShader = shader.fragmentShader
++        .replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nnormal = bldMapNormal(normal,-vViewPosition,vBldMetres);')
++        .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor = clamp(roughnessFactor+bldWallResponse.z,.35,1.0);');
++    }
+     if (curtain) {
+       shader.fragmentShader = shader.fragmentShader
+         .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
+@@ -1211,6 +1248,7 @@ export function createBuildingMaterials(ctx) {
+   const uBldRoofPatina = { value: roofPatinaTexture(three) };
+   const profiles = profileTexture(three);
+   const atlas = createCeramicAtlas(ctx, three);
++  const facadeMaps = ctx.settings?.buildingMaterialMaps === false ? undefined : createFacadeMaps(three,ctx.renderer);
+   let minute, zone, hour = 17;
+   const uniforms = { ...atlas.uniforms, uBldProfiles: { value: profiles }, uBldAA,
+     uBldWeather: { value: ctx.settings?.buildingWeathering === false ? 0 : 1 },
+@@ -1229,11 +1267,12 @@ export function createBuildingMaterials(ctx) {
+       return hour;
+     } },
+   };
+-  const facade = facadeMaterial(three, 'bld.facade', uniforms, false);
++  const facade = facadeMaterial(three, 'bld.facade', uniforms, false, facadeMaps);
+   const curtain = facadeMaterial(three, 'bld.glass', uniforms, true);
+   const profileUsers = new Set([facade, curtain]);
+   function releaseTextures(event) {
+     profileUsers.delete(event.target);
++    if (event.target === facade) facadeMaps?.dispose();
+     if (!profileUsers.size) {
+       profiles.dispose();
+       atlas.dispose();
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index cfcd6db..bb60846 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -369,7 +369,8 @@ export const regionalRowGLSL = {
+   bool rowGraniteCasing = !porto && (wall & ${ROW_GRANITE_CASING}) != 0;
+   bool rowMarbleCasing = regionalRow && !porto && (wall & ${ROW_MARBLE_CASING}) != 0;
+   int rowWord = porto ? metroWord << ${TRIM_SHIFT} : wall;
+-  bool rowCeramic = regionalRow && ((rowWord >> ${KIND_SHIFT}) & 3) == ${azulejo};`,
++  bool rowCeramic = regionalRow && ((rowWord >> ${KIND_SHIFT}) & 3) == ${azulejo};
++  bool rowStone = regionalRow && ((rowWord >> ${KIND_SHIFT}) & 3) == ${stone};`,
+   paint: `
+   bool rowPaintedTrim = false;
+   float rowDressingBaseHeight = rowMarbleCasing ? .49 + seed * .12 : .46;
+@@ -404,7 +405,7 @@ export const regionalRowGLSL = {
+       float stoneFace = bldBrick(vBldMetres,size,footprint);
+       if (surfaceWeather > .001)
+         stoneFace = mix(stoneFace,bldDressedStone(vBldMetres,size,footprint,seed),surfaceWeather);
+-      paint *= stoneFace;
++      paint *= mix(stoneFace,1.0,wallMapWeight);
+     }
+     if (rowKind == ${azulejo}) paint = bldAzulejo(field, vBldMetres, style, seed, footprint);
+     bool ashlar = (rowWord & ${ASHLAR_BASE}) != 0;
+@@ -418,7 +419,9 @@ export const regionalRowGLSL = {
+     float frieze = bldLine(roofline - v - .17, .081, footprint.y) * float(!limeBarra);
+     vec3 band = trim;
+     if (!limeBarra) band *= bldBrick(vBldMetres, vec2(.74,.355), footprint);
+-    paint = mix(paint, band, rowMarbleCasing ? plinth : max(plinth, max(pier, frieze)));
++    float rowBand = rowMarbleCasing ? plinth : max(plinth, max(pier, frieze));
++    paint = mix(paint,band,rowBand);
++    wallField *= 1.0-.72*rowBand;
+     if (rowPaintedTrim) {
+       float cap = bldLine(abovePavement-baseHeight-.081,.024,pavementPx);
+       float crest = roofline-v;

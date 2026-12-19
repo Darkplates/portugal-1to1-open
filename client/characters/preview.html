@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character Creator · Portugal 1:1</title>
+  <link rel="stylesheet" href="./creator.css">
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main>
+    <section id="stage" aria-label="Interactive character preview">
+      <header class="stage-title"><span>Portugal 1:1</span><h1>Character creator</h1></header>
+      <p class="stage-help">Drag to orbit · Scroll to zoom</p>
+      <p id="status" role="status">Loading preview…</p>
+    </section>
+    <aside aria-label="Character and animation controls">
+      <section>
+        <h2>Appearance</h2>
+        <label>Street scene
+          <select id="encounter">
+            <option value="">Avatar creator</option>
+            <option value="chestnuts">Roasted chestnut cart</option>
+            <option value="newspaper">Newspaper vendor</option>
+            <option value="varina">Varina</option>
+            <option value="cards">Sueca</option>
+            <option value="nets">Mending nets</option>
+            <option value="shoeshine">Rossio shoeshine</option>
+            <option value="guitar">Santa Luzia guitarist</option>
+            <option value="cafe">Café terrace</option>
+            <option value="academic">Academic cape</option>
+            <option value="nazare">Nazaré layered skirts</option>
+          </select>
+        </label>
+        <div id="creator"></div>
+      </section>
+      <section class="motion">
+        <h2>Animation</h2>
+        <label>Movement
+          <select id="movement">
+            <option value="idle">Idle</option><option value="walk">Walk</option>
+            <option value="run">Run</option><option value="sprint">Sprint</option>
+            <option value="turn">Turn in place</option><option value="sit">Sit</option>
+          </select>
+        </label>
+        <label>Surface
+          <select id="surface">
+            <option value="flat">Paving</option><option value="slope">Ramp</option><option value="stairs">Stairs</option>
+          </select>
+        </label>
+        <label>Detail
+          <select id="detail">
+            <option value="near">Near · Full mesh</option><option value="mid">Mid · Reduced mesh</option>
+            <option value="far">Far · Impostor</option>
+          </select>
+        </label>
+        <div class="motion-buttons">
+          <button type="button" id="jump">Jump</button>
+          <button type="button" id="wave">Wave</button>
+          <button type="button" id="point">Point</button>
+        </div>
+        <label class="checkbox"><input type="checkbox" id="ik" checked> Ground contact IK</label>
+        <label class="checkbox"><input type="checkbox" id="look" checked> Look at camera</label>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

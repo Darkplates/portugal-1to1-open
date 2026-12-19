@@ -1,0 +1,14 @@
+[
+  {"name":"amadora-rua-macau-facades-street","lat":38.757145085911105,"lon":-9.229459986354861,"h":122.79480793,"yaw":-2.602574084,"pitch":0.31170319,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"amadora-rua-macau-facades-60m","lat":38.75752879,"lon":-9.229761109,"h":180.541061,"yaw":-2.60257408,"pitch":-0.61615434,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-facades-street","lat":38.793542085,"lon":-9.177909135,"h":55.196322,"yaw":1.6060661,"pitch":0.49467394,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-facades-60m","lat":38.793563105,"lon":-9.177334298,"h":114.825702,"yaw":1.6060661,"pitch":-0.61796446,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"benfica-facades-street","lat":38.7514736544,"lon":-9.2026987933,"h":83.678611,"yaw":2.107039176,"pitch":0.351346033,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"benfica-facades-60m","lat":38.7517082545,"lon":-9.2022078633,"h":143.61502,"yaw":2.107039176,"pitch":-0.642474076,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"porto-ramalde-facades-street","lat":41.166522286,"lon":-8.632124454,"h":94.750003,"yaw":2.21931021,"pitch":0.2183332,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"porto-ramalde-facades-60m","lat":41.166796265,"lon":-8.631651704,"h":152.756645,"yaw":2.21931021,"pitch":-0.52023201,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"faro-alto-rodes-facades-street","lat":37.024694627,"lon":-7.924691848,"h":17.394725,"yaw":1.68164668,"pitch":0.45611278,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"faro-alto-rodes-facades-60m","lat":37.024743484,"lon":-7.924133258,"h":75.473517,"yaw":1.68164668,"pitch":-0.52846302,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"odivelas-bombeiros-pharmacy-street","lat":38.7883841508,"lon":-9.1766352363,"h":27.766821433,"yaw":1.559482183,"pitch":0.110762275,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"ramalde-exercito-libertador-cafe-street","lat":41.1669564101,"lon":-8.6253868674,"h":101.04383104,"yaw":-2.14,"pitch":0.08524779,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

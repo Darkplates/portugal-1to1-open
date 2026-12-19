@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Island landmarks</title>
+  <link rel="stylesheet" href="./preview.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Island landmarks</h1>
+      <div class="controls">
+        <label for="landmark">Landmark</label>
+        <select id="landmark"></select>
+        <label for="quality">Quality</label>
+        <select id="quality">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high" selected>High</option>
+          <option value="ultra">Ultra</option>
+        </select>
+        <label class="light"><input id="night" type="checkbox"> Night</label>
+        <button id="scale" type="button" aria-pressed="false">View scale figure</button>
+      </div>
+    </header>
+    <section id="viewport" aria-label="Interactive three-dimensional model"></section>
+    <footer>
+      <p id="measurement" aria-live="polite"></p>
+      <p id="status" role="status">Drag to orbit · Scroll to zoom · Scale figure 1.8 m</p>
+      <p class="credits">© OpenStreetMap contributors, ODbL.<br>
+        Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH
+        2014–2018 provided under COPERNICUS by the European Union and ESA.</p>
+    </footer>
+  </main>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

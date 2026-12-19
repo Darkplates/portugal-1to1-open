@@ -1,0 +1,16 @@
+[
+  {"name":"flores-fields-near","lat":39.39086,"lon":-31.24806,"h":230,"yaw":-0.8,"pitch":-0.53,"time":12.5,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"flores-fields-far","lat":39.39086,"lon":-31.24806,"h":920,"yaw":-0.8,"pitch":-0.99,"time":12.5,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sete-cidades-fields-near","lat":37.85611,"lon":-25.79271,"h":328,"yaw":-1.10,"pitch":-0.52,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sete-cidades-fields-far","lat":37.855,"lon":-25.794,"h":970,"yaw":-1.44,"pitch":-0.94,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"pico-criacao-fields-near","lat":38.5129,"lon":-28.538,"h":65,"yaw":-1.42,"pitch":-0.49,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"pico-criacao-fields-far","lat":38.5129,"lon":-28.538,"h":720,"yaw":-1.66,"pitch":-0.94,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"horta-fields-near","lat":38.53065,"lon":-28.63709,"h":118,"yaw":-0.6,"pitch":-0.52,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"horta-fields-far","lat":38.53065,"lon":-28.63709,"h":760,"yaw":0.45,"pitch":-0.95,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"madeira-calheta-poios-near","lat":32.69492,"lon":-17.12487,"h":238,"yaw":0.09,"pitch":-0.51,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"madeira-calheta-poios-far","lat":32.69492,"lon":-17.12487,"h":930,"yaw":0.23,"pitch":-0.91,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"pico-lajido-fields","lat":38.55478,"lon":-28.39648,"h":176,"yaw":-1.25,"pitch":-0.75,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"corvo-pasture-fields","lat":39.7087,"lon":-31.1060,"h":620,"yaw":0.75,"pitch":-0.56,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"lagoa-do-fogo-fields-control","lat":37.764,"lon":-25.473,"h":758,"yaw":2.91,"pitch":-0.39,"time":13,"wait":35,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sete-cidades-fields-winter","lat":37.85611,"lon":-25.79271,"h":328,"yaw":-1.10,"pitch":-0.52,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"}
+]

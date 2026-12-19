@@ -1,0 +1,26 @@
+{
+  "odivelas-facades-street": {
+    "facadePixels": 542975,
+    "meanDelta": -1.1737462516690138,
+    "meanAbsoluteDelta": 3.8365472086201176,
+    "p95Delta": 27,
+    "roofPixels": 62,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 25,
+      "antenna": 397,
+      "solar": 201,
+      "dish": 42,
+      "ac": 125,
+      "render": 37,
+      "skylight": 5
+    },
+    "changed": 101286,
+    "moreThan20": 50266,
+    "framePercent": 5.454210069444445,
+    "changedSurfaces": {
+      "32": 101286
+    }
+  }
+}

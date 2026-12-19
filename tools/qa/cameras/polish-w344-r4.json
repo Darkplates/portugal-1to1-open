@@ -1,0 +1,80 @@
+[
+  {
+    "name": "capela-de-sao-goncalinho",
+    "lat": 40.64312110392357,
+    "lon": -8.655135880555148,
+    "h": 14.316586205829427,
+    "yaw": 0.13969809058844693,
+    "pitch": -0.15922689301964854,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "se-de-aveiro",
+    "lat": 40.64008866116009,
+    "lon": -8.650404782720289,
+    "h": 30.988579871696054,
+    "yaw": -2.5989489797438083,
+    "pitch": -0.08655538055986584,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "antiga-estacao-de-aveiro",
+    "lat": 40.6441729978955,
+    "lon": -8.640985799983874,
+    "h": 27.81025933493024,
+    "yaw": -1.6144533324634052,
+    "pitch": -0.20754752940963683,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "casa-dos-patudos",
+    "lat": 39.250175295393284,
+    "lon": -8.589542388994968,
+    "h": 37.45,
+    "yaw": 1.5373336346517543,
+    "pitch": -0.21708857256442288,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "biblioteca-joanina",
+    "lat": 40.20714098717096,
+    "lon": -8.42605821667342,
+    "h": 103.56587999713426,
+    "yaw": 1.6056067294791188,
+    "pitch": -0.07556899050134308,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "igreja-da-misericordia-de-viseu",
+    "lat": 40.6599010395289,
+    "lon": -7.911457501782704,
+    "h": 498.76,
+    "yaw": 0.9265917642317558,
+    "pitch": -0.08513222857799425,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  }
+]

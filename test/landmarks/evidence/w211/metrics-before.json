@@ -1,0 +1,41 @@
+{
+  "mosteiro-da-batalha": {
+    "buildMs": 10.84480000000002,
+    "levels": [
+      {
+        "triangles": 7376,
+        "draws": 32
+      }
+    ],
+    "elevation": [
+      0,
+      36.00000110268593
+    ]
+  },
+  "convento-de-cristo": {
+    "buildMs": 17.088000000000022,
+    "levels": [
+      {
+        "triangles": 1300,
+        "draws": 7
+      }
+    ],
+    "elevation": [
+      -5.559999885559073,
+      25.490000754594803
+    ]
+  },
+  "basilica-do-bom-jesus": {
+    "buildMs": 1.8159999999999172,
+    "levels": [
+      {
+        "triangles": 184,
+        "draws": 2
+      }
+    ],
+    "elevation": [
+      -4.652000381469749,
+      13.347999999999981
+    ]
+  }
+}

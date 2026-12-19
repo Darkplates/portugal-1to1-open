@@ -1,0 +1,114 @@
+import { writeFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { l2CellOf, project, tileOf, unproject } from '../../../shared/geo.js';
+import { pointInPolygon } from '../../../pipeline/bake/geometry.js';
+import { sampleTerrain } from '../../engine/collision.js';
+import { triangulatePolygon } from '../../buildings/polygon.js';
+import { centerOf, pointsOf } from '../ilhas/survey.mjs';
+import { sites as islandSites } from '../ilhas/wave8-sites.mjs';
+import { resolveParts, tileReader } from './wave7-survey.mjs';
+import { measure } from './survey.mjs';
+import { coastSites, sites as southSites } from './wave8-sites.mjs';
+
+export const featuresRoot = new URL('../../../data/features-v4/', import.meta.url);
+export const tilesRoot = new URL('../../../data/tiles-v6/', import.meta.url);
+const rad = Math.PI / 180;
+const cm = value => Math.round(value * 100) / 100;
+const wrap = angle => ((angle + 540) % 360) - 180;
+
+function insideAnchor(feature) {
+  const center = centerOf(feature);
+  if (!feature.rings || pointInPolygon(feature.rings, ...center)) return center;
+  const [outer, ...holes] = feature.rings.map(ring => ring.flat());
+  const mesh = triangulatePolygon(outer, holes);
+  if (!mesh) throw new Error('Cannot triangulate OSM footprint ' + feature.id);
+  // For a courtyard or concave plan, choose the interior triangle nearest
+  // the area centroid. This keeps the root inside an actual built wing.
+  let closest, distance = Infinity;
+  for (let i = 0; i < mesh.indices.length; i += 3) {
+    const [a, b, c] = mesh.indices.slice(i, i + 3).map(index => mesh.points[index]);
+    const p = [(a[0] + b[0] + c[0]) / 3, (a[1] + b[1] + c[1]) / 3];
+    const d = Math.hypot(p[0] - center[0], p[1] - center[1]);
+    if (d < distance && pointInPolygon(feature.rings, ...p)) {
+      closest = p;
+      distance = d;
+    }
+  }
+  if (!closest) throw new Error('No interior anchor for OSM footprint ' + feature.id);
+  return closest;
+}
+
+function buildingCell(zone, feature) {
+  const points = feature.rings[0];
+  const xs = points.map(p => p[0]), ys = points.map(p => p[1]);
+  return [zone, ...l2CellOf((Math.min(...xs) + Math.max(...xs)) / 2,
+    (Math.min(...ys) + Math.max(...ys)) / 2)].join('/');
+}
+
+export async function generate(catalogue) {
+  const readTile = tileReader(tilesRoot);
+  function elevation(zone, e, n) {
+    const tile = readTile(zone, ...tileOf(0, e, n));
+    if (!tile) throw new Error(`Missing v6 L0 tile at ${zone}/${e}/${n}`);
+    return sampleTerrain(tile.terrain, tile.size, e - tile.originX, n - tile.originY);
+  }
+
+  const entries = [], layouts = {};
+  for (const site of catalogue) {
+    const { id, name, zone, heading, heightM, sea, fixedAnchor } = site;
+    const selected = await resolveParts(site, featuresRoot);
+    const primary = selected[0][1];
+    const [e, n] = fixedAnchor ? project(zone, fixedAnchor[1], fixedAnchor[0]) : insideAnchor(primary);
+    const groundM = sea ? 0 : elevation(zone, e, n);
+    const rotationDeg = wrap(heading - 180);
+    const c = Math.cos(rotationDeg * rad), s = Math.sin(rotationDeg * rad);
+    const local = ([x, y]) => [cm((x - e) * c - (y - n) * s),
+      cm(-(x - e) * s - (y - n) * c), sea ? 0 : cm(elevation(zone, x, y) - groundM)];
+    const parts = {};
+    for (const [role, feature] of selected) {
+      const rings = feature.rings ?? [pointsOf(feature)];
+      const center = centerOf(feature);
+      const frame = measure(rings[0], { anchor: center });
+      const mx = (frame.minX + frame.maxX) / 2, mz = (frame.minZ + frame.maxZ) / 2;
+      const cf = Math.cos(frame.yaw * rad), sf = Math.sin(frame.yaw * rad);
+      parts[role] = {
+        osm: [feature.t, feature.id], center: local(center),
+        box: local([center[0] + cf * mx - sf * mz, center[1] - sf * mx - cf * mz]),
+        yaw: cm(wrap(rotationDeg - frame.yaw)), width: cm(frame.width), depth: cm(frame.depth),
+        rings: rings.map(ring => ring.map(local)),
+      };
+    }
+    layouts[id] = { parts };
+    if (fixedAnchor) continue;
+
+    const buildings = selected.map(([, feature]) => feature).filter(feature => feature.t === 'b');
+    const osmIds = buildings.map(feature => feature.id);
+    const rebakeCells = [...new Set(buildings.map(feature => buildingCell(zone, feature)))].sort();
+    const [lon, lat] = unproject(zone, e, n).map(value => +value.toFixed(8));
+    const radius = Math.max(...Object.values(parts).flatMap(part => part.rings.flat()
+      .map(([x, z]) => Math.hypot(x, z))));
+    entries.push({ id, name, zone, lat, lon, rotationDeg, heightM, groundM: cm(groundM),
+      heightRef: sea ? 'sea' : 'ground', radius: Math.ceil(radius + 14),
+      mode: osmIds.length ? 'replace' : 'structure', osmIds, match: { names: [name] },
+      sourceRefs: Object.values(parts).map(part => part.osm), rebakeCells,
+      notes: 'See RESEARCH.md, Wave 8, for survey and height references.' });
+  }
+  return { entries, layouts };
+}
+
+export function surveySource({ entries, layouts }) {
+  return '// Generated by sul/wave8-survey.mjs from OSM features-v4 and tiles-v6.\n' +
+    '// Geometry coordinates are [local X, local Z, height relative to the entry datum], in metres.\n' +
+    'export const entries = [\n' + entries.map(row => '  ' + JSON.stringify(row) + ',\n').join('') + '];\n' +
+    'export const layouts = {\n' + Object.entries(layouts)
+      .map(([id, row]) => '  ' + JSON.stringify(id) + ': ' + JSON.stringify(row) + ',\n').join('') + '};\n';
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  for (const [region, catalogue] of [['sul', [...southSites, ...coastSites]], ['ilhas', islandSites]]) {
+    const source = surveySource(await generate(catalogue));
+    if (process.argv.includes('--write')) {
+      await writeFile(new URL(`../${region}/wave8-survey.js`, import.meta.url), source);
+    } else process.stdout.write(source);
+  }
+}

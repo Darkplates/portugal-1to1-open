@@ -1,0 +1,111 @@
+[
+  {
+    "name": "pico-do-arieiro",
+    "lat": 32.735121563957435,
+    "lon": -16.928020477698613,
+    "h": 1837.761,
+    "yaw": 0.47064050200613944,
+    "pitch": -0.23038248279646006,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada",
+    "target": {
+      "lat": 32.735635224,
+      "lon": -16.928330608,
+      "h": 1822.761
+    }
+  },
+  {
+    "name": "camara-de-angra",
+    "lat": 38.65585270599073,
+    "lon": -27.218822685333922,
+    "h": 30.05,
+    "yaw": -1.296598522408698,
+    "pitch": -0.06416473743577975,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ermida-da-senhora-da-paz",
+    "lat": 37.72785326995592,
+    "lon": -25.431483090442814,
+    "h": 242.99,
+    "yaw": -0.020986186258106516,
+    "pitch": -0.09586844634928846,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "faja-da-caldeira-de-santo-cristo",
+    "lat": 38.62563659904576,
+    "lon": -27.926790934371823,
+    "h": 12.58,
+    "yaw": 2.5788553725704064,
+    "pitch": -0.13100690571007687,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "faja-dos-cubres",
+    "lat": 38.64052596023007,
+    "lon": -27.967695837836132,
+    "h": 11.92,
+    "yaw": -0.1896136171342134,
+    "pitch": -0.11265804047541177,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "fortaleza-de-sao-tiago",
+    "lat": 32.645755772259335,
+    "lon": -16.89852201319653,
+    "h": 31.26,
+    "yaw": 0.11291966075260258,
+    "pitch": -0.17241262946916988,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "misericordia-de-angra",
+    "lat": 38.6537655726132,
+    "lon": -27.218236416841044,
+    "h": 25.99,
+    "yaw": 0.22297817719150176,
+    "pitch": -0.019773248777234617,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "se-do-funchal",
+    "lat": 32.64774242111991,
+    "lon": -16.909058682815303,
+    "h": 44.34,
+    "yaw": -0.9817982485654373,
+    "pitch": -0.05833443613905885,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

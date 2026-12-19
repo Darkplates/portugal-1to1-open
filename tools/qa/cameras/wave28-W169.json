@@ -1,0 +1,54 @@
+[
+  {
+    "name": "gloria-yard-eye",
+    "lat": 39.04412679624603,
+    "lon": -8.640361722769628,
+    "h": 69.0285979690768,
+    "yaw": 1.7796998566458355,
+    "pitch": -0.16,
+    "time": 11,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ervedosa-do-douro-eye",
+    "lat": 41.1658218131103,
+    "lon": -7.473239661341721,
+    "h": 577.70549,
+    "yaw": 2.66895,
+    "pitch": 0.02,
+    "time": 11,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "soajo-horta-eye",
+    "lat": 41.874431678473506,
+    "lon": -8.26142543908432,
+    "h": 288.9235972345802,
+    "yaw": 0.5523193406895601,
+    "pitch": -0.09841044160587244,
+    "time": 11,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "salir-horta-eye",
+    "lat": 37.240317270843484,
+    "lon": -8.044196468290338,
+    "h": 242.7453757382372,
+    "yaw": 0.9621417305799416,
+    "pitch": -0.1087364874871216,
+    "time": 11,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

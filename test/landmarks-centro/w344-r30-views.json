@@ -1,0 +1,102 @@
+{
+  "width": 320,
+  "height": 180,
+  "views": [
+    {
+      "name": "torre-de-dornes-approach",
+      "h": 138.59,
+      "distanceM": 25.56,
+      "centre": "repair zone landmarks-centro.schist",
+      "visibleNearTargetBefore": 9367,
+      "visibleNearTargetAfter": 9372,
+      "labelCountDifference": 235,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "praca-da-fruta-approach",
+      "h": 60.16,
+      "distanceM": 22.02,
+      "centre": "repair zone landmarks-centro.canopy",
+      "visibleNearTargetBefore": 1449,
+      "visibleNearTargetAfter": 1494,
+      "labelCountDifference": 293,
+      "skyBelowBefore": 25,
+      "skyBelowAfter": 14
+    },
+    {
+      "name": "paco-das-escolas-approach",
+      "h": 100.89,
+      "distanceM": 22.96,
+      "centre": "repair zone landmark.dark",
+      "visibleNearTargetBefore": 11050,
+      "visibleNearTargetAfter": 11051,
+      "labelCountDifference": 45,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "mercado-municipal-de-santarem-approach",
+      "h": 105.99,
+      "distanceM": 22.3,
+      "centre": "repair zone landmark.azulejo",
+      "visibleNearTargetBefore": 20150,
+      "visibleNearTargetAfter": 18787,
+      "labelCountDifference": 1365,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "mosteiro-de-santa-maria-de-seica-approach",
+      "h": 29.42,
+      "distanceM": 22.27,
+      "centre": "repair zone landmark.lioz",
+      "visibleNearTargetBefore": 10847,
+      "visibleNearTargetAfter": 10955,
+      "labelCountDifference": 1166,
+      "skyBelowBefore": 1,
+      "skyBelowAfter": 1
+    },
+    {
+      "name": "se-de-leiria-approach",
+      "h": 34.34,
+      "distanceM": 20.7,
+      "centre": "repair zone landmark.lioz",
+      "visibleNearTargetBefore": 22738,
+      "visibleNearTargetAfter": 22423,
+      "labelCountDifference": 839,
+      "skyBelowBefore": 0,
+      "skyBelowAfter": 0
+    },
+    {
+      "name": "pacos-do-concelho-viseu-approach",
+      "h": 474.47,
+      "distanceM": 18.55,
+      "centre": "repair zone landmark.granite",
+      "visibleNearTargetBefore": 14129,
+      "visibleNearTargetAfter": 14306,
+      "labelCountDifference": 2687,
+      "skyBelowBefore": 2,
+      "skyBelowAfter": 76
+    },
+    {
+      "name": "torre-da-serra-da-estrela-approach",
+      "h": 1991.82,
+      "distanceM": 17.54,
+      "centre": "repair zone landmark.granite",
+      "visibleNearTargetBefore": 3331,
+      "visibleNearTargetAfter": 3474,
+      "labelCountDifference": 143,
+      "skyBelowBefore": 4,
+      "skyBelowAfter": 4
+    }
+  ],
+  "road": {
+    "name": "barragem-de-castelo-do-bode-road-approach",
+    "h": 39.43,
+    "distanceM": 21.86652560820008,
+    "visibleRoadPixels": 14252,
+    "renderedTerrain": true,
+    "visibleProps": []
+  }
+}

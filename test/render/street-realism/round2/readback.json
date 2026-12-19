@@ -1,0 +1,74 @@
+{
+  "amorosa-street": {
+    "facadePixels": 362202,
+    "meanDelta": -0.9078794059668471,
+    "meanAbsoluteDelta": 1.728813231842984,
+    "p95Delta": 14,
+    "roofPixels": 2452,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 35,
+      "antenna": 484,
+      "solar": 222,
+      "dish": 42,
+      "ac": 118,
+      "render": 50,
+      "skylight": 6
+    },
+    "changed": 33365,
+    "moreThan20": 11121,
+    "framePercent": 1.2067057291666667,
+    "changedSurfaces": {
+      "32": 33365
+    }
+  },
+  "odivelas-facades-street": {
+    "facadePixels": 542975,
+    "meanDelta": -0.8599434574335629,
+    "meanAbsoluteDelta": 2.283274968460702,
+    "p95Delta": 17,
+    "roofPixels": 62,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 25,
+      "antenna": 397,
+      "solar": 201,
+      "dish": 42,
+      "ac": 125,
+      "render": 37,
+      "skylight": 5
+    },
+    "changed": 64188,
+    "moreThan20": 20897,
+    "framePercent": 2.2674696180555554,
+    "changedSurfaces": {
+      "32": 64188
+    }
+  },
+  "porto-ramalde-facades-street": {
+    "facadePixels": 157370,
+    "meanDelta": -2.29784951007187,
+    "meanAbsoluteDelta": 4.372960903602632,
+    "p95Delta": 24,
+    "roofPixels": 70,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 9,
+      "antenna": 293,
+      "solar": 143,
+      "ac": 50,
+      "dish": 15,
+      "render": 46,
+      "skylight": 9
+    },
+    "changed": 37050,
+    "moreThan20": 11156,
+    "framePercent": 1.2105034722222223,
+    "changedSurfaces": {
+      "32": 37050
+    }
+  }
+}

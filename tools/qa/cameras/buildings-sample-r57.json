@@ -1,0 +1,6 @@
+[
+  {"name":"setubal-bela-vista-estate-150m","lat":38.52171196447647,"lon":-8.868871180060571,"h":136.70719900961376,"yaw":0.45,"pitch":-0.5735131044230968,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"},
+  {"name":"roof-alfama-110","lon":-9.12969844681432,"lat":38.71172892478123,"h":147.984,"yaw":1.2,"pitch":-0.78,"mode":"fly","time":11,"wait":50,"date":"2026-06-14","weather":"clear"},
+  {"name":"roof-ribeira-105","lon":-8.613,"lat":41.1406,"h":109,"yaw":0.3,"pitch":-0.78,"mode":"fly","time":11,"wait":50,"date":"2026-06-14","weather":"clear"},
+  {"name":"olhao-resident-roofs","lat":37.02612,"lon":-7.84196,"h":88.39,"yaw":0.28,"pitch":-0.78,"time":11,"mode":"fly","date":"2026-06-14","weather":"clear_nortada"}
+]

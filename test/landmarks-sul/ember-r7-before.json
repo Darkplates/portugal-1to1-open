@@ -1,0 +1,202 @@
+[
+  {
+    "id": "sao-francisco-evora",
+    "area": 3006,
+    "density": 3.241,
+    "budget": [
+      {
+        "triangles": 9743,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 1549
+      },
+      {
+        "triangles": 6496,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 1044
+      },
+      {
+        "triangles": 3866,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 384
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-santa-maria-beja",
+    "area": 1015.88,
+    "density": 3.496,
+    "budget": [
+      {
+        "triangles": 3551,
+        "draws": 21,
+        "materials": 4,
+        "untextured": 1472
+      },
+      {
+        "triangles": 2203,
+        "draws": 18,
+        "materials": 4,
+        "untextured": 1260
+      },
+      {
+        "triangles": 1207,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 336
+      }
+    ]
+  },
+  {
+    "id": "convento-da-graca-evora",
+    "area": 1665,
+    "density": 3.563,
+    "budget": [
+      {
+        "triangles": 5933,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 692
+      },
+      {
+        "triangles": 4325,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 582
+      },
+      {
+        "triangles": 2409,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 68
+      }
+    ]
+  },
+  {
+    "id": "forte-da-ponta-da-bandeira",
+    "area": 1143.56,
+    "density": 3.566,
+    "budget": [
+      {
+        "triangles": 4078,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 191
+      },
+      {
+        "triangles": 2289,
+        "draws": 10,
+        "materials": 3,
+        "untextured": 153
+      },
+      {
+        "triangles": 588,
+        "draws": 9,
+        "materials": 3,
+        "untextured": 12
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-sao-clemente-loule",
+    "area": 820.13,
+    "density": 3.866,
+    "budget": [
+      {
+        "triangles": 3171,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 828
+      },
+      {
+        "triangles": 1883,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 676
+      },
+      {
+        "triangles": 1199,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 304
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-da-devesa",
+    "area": 1424.81,
+    "density": 3.956,
+    "budget": [
+      {
+        "triangles": 5637,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1755
+      },
+      {
+        "triangles": 3474,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1340
+      },
+      {
+        "triangles": 142,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 132
+      }
+    ]
+  },
+  {
+    "id": "se-catedral-de-beja",
+    "area": 1207.13,
+    "density": 3.968,
+    "budget": [
+      {
+        "triangles": 4790,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1070
+      },
+      {
+        "triangles": 2820,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 802
+      },
+      {
+        "triangles": 62,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 33
+      }
+    ]
+  },
+  {
+    "id": "mesquita-igreja-de-mertola",
+    "area": 375.19,
+    "density": 4.126,
+    "budget": [
+      {
+        "triangles": 1548,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 454
+      },
+      {
+        "triangles": 1462,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 442
+      },
+      {
+        "triangles": 834,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 230
+      }
+    ]
+  }
+]

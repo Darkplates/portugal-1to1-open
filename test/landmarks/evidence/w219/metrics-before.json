@@ -1,0 +1,197 @@
+{
+  "sao-francisco-porto": {
+    "rotationDeg": -86.92,
+    "levels": [
+      {
+        "triangles": 1550,
+        "draws": 8,
+        "p50BuildMs": 0.5030000000000427
+      }
+    ],
+    "p50RootBuildMs": 0.5030000000000427,
+    "sourceOwners": {
+      "210681249": "0/-5/19",
+      "1038770627": "0/-5/19",
+      "1499793856": "0/-5/19"
+    },
+    "outline": {
+      "iou": 0.999659323188735,
+      "centroidErrorM": 0.004246102326941264,
+      "modelCentroid": [
+        -0.03735194748684603,
+        -0.014285842156905277
+      ],
+      "osmCentroid": [
+        -0.039307076343489636,
+        -0.010516643817102038
+      ]
+    },
+    "chevet": {
+      "iou": 0,
+      "centroidErrorM": null
+    },
+    "annex": {
+      "iou": 0,
+      "centroidErrorM": null
+    },
+    "bellTower": {
+      "iou": 0,
+      "centroidErrorM": null
+    },
+    "front": {
+      "modelX": -2.5399999618530273,
+      "referenceX": -1.7131936834335981,
+      "axisOffsetM": 0.8268062784194292,
+      "modelZ": 26.637499999105927,
+      "setbackM": 51.68833284984005,
+      "gableAndCrossTopM": 25,
+      "components": {}
+    },
+    "towerShaft": null
+  },
+  "palacio-da-bolsa": {
+    "rotationDeg": -86.92,
+    "levels": [
+      {
+        "triangles": 2800,
+        "draws": 21,
+        "p50BuildMs": 0.49329999999997654
+      }
+    ],
+    "p50RootBuildMs": 0.49329999999997654,
+    "sourceOwners": {
+      "226919392": "0/-5/19",
+      "364841377": "0/-5/19",
+      "-5424595": "0/-5/19"
+    },
+    "outline": {
+      "iou": 0.9994997389942579,
+      "centroidErrorM": 0.006766868309016237,
+      "modelCentroid": [
+        -0.1527679997741573,
+        1.3726002424125787
+      ],
+      "osmCentroid": [
+        -0.1562991930292933,
+        1.3783726925774957
+      ]
+    },
+    "upperRange": {
+      "iou": 0,
+      "centroidErrorM": null
+    },
+    "openCourtBelowDome": {
+      "iou": 0.9997144760635767,
+      "openFraction": 0.9998096325909004,
+      "centroidErrorM": 0.0036577749434146003,
+      "modelCentroid": [
+        0.43135128253536936,
+        -6.071087936590342
+      ],
+      "osmCentroid": [
+        0.43183627091897064,
+        -6.067462456786999
+      ]
+    },
+    "dome": {
+      "iou": 0.9531802921694946,
+      "centroidErrorM": 0.1266618195880284,
+      "modelCentroid": [
+        0.5249996185302734,
+        -5.981797122692137
+      ],
+      "osmCentroid": [
+        0.4314251301913872,
+        -6.067161235019659
+      ],
+      "sides": 4,
+      "rim": [
+        [
+          -12.850000381469727,
+          -6.889999866485596
+        ],
+        [
+          13.979999542236328,
+          -6.889999866485596
+        ],
+        [
+          13.979999542236328,
+          18.950000762939453
+        ],
+        [
+          -12.850000381469727,
+          18.950000762939453
+        ]
+      ],
+      "crownM": 27,
+      "roofRidgeM": 25.649999618530273,
+      "edgeInsetM": 1.1505838601250653,
+      "verticesWithinCourt": 0
+    },
+    "portico": {
+      "columns": [],
+      "axisOffsetM": null
+    },
+    "clock": null
+  },
+  "se-de-braga": {
+    "rotationDeg": 77.77,
+    "levels": [
+      {
+        "triangles": 3234,
+        "draws": 13,
+        "p50BuildMs": 0.7042000000000144
+      }
+    ],
+    "p50RootBuildMs": 0.7042000000000144,
+    "sourceOwners": {
+      "22746378": "0/-3/25",
+      "953084306": "0/-3/25"
+    },
+    "body": {
+      "iou": 0.9997366594048502,
+      "centroidErrorM": 0.0026303587768751625,
+      "modelCentroid": [
+        -0.006842096862343852,
+        0.017217358097996297
+      ],
+      "osmCentroid": [
+        -0.008418472154340571,
+        0.015111692351998975
+      ]
+    },
+    "chapel": {
+      "iou": 0,
+      "centroidErrorM": null
+    },
+    "porch": null,
+    "facadeAxisOffsetM": 9.380000364780425,
+    "towerZOffsetM": 0,
+    "towerAsymmetryM": 18.76000072956085,
+    "towers": [
+      {
+        "minX": -19.350000858306885,
+        "minY": 24.78000020980835,
+        "maxX": -13.050000667572021,
+        "maxY": 31.080000400543213,
+        "bottom": 0,
+        "top": 24.18000030517578,
+        "x": -16.200000762939453,
+        "z": 27.93000030517578,
+        "insideFootprint": false
+      },
+      {
+        "minX": -1.3100000619888306,
+        "minY": 24.78000020980835,
+        "maxX": 4.990000128746033,
+        "maxY": 31.080000400543213,
+        "bottom": 0,
+        "top": 24.18000030517578,
+        "x": 1.840000033378601,
+        "z": 27.93000030517578,
+        "insideFootprint": true
+      }
+    ],
+    "crownM": 30.999999821186066
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "lisboa-rua-augusta",
+    "R31": {
+      "triangles": 34926,
+      "vertices": 68870,
+      "draws": 4
+    },
+    "R32": {
+      "triangles": 34946,
+      "vertices": 68910,
+      "draws": 4
+    },
+    "shops": 40,
+    "detail1": {
+      "triangles": 33308,
+      "vertices": 65386,
+      "draws": 4
+    },
+    "depths": [
+      0.25,
+      0.35
+    ],
+    "transoms": 3,
+    "canopies": 2,
+    "fascias": 2,
+    "signatures": []
+  },
+  {
+    "name": "porto-santa-catarina",
+    "R31": {
+      "triangles": 84516,
+      "vertices": 171434,
+      "draws": 4
+    },
+    "R32": {
+      "triangles": 84550,
+      "vertices": 171502,
+      "draws": 4
+    },
+    "shops": 23,
+    "detail1": {
+      "triangles": 82678,
+      "vertices": 167510,
+      "draws": 4
+    },
+    "depths": [
+      0.35
+    ],
+    "transoms": 1,
+    "canopies": 0,
+    "fascias": 1,
+    "signatures": [
+      {
+        "id": 3891282094,
+        "name": "Bazar Mabril",
+        "labels": [
+          {
+            "offset": 0.212,
+            "deltaY": 0.004,
+            "width": 2.703
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coimbra-ferreira-borges",
+    "R31": {
+      "triangles": 54389,
+      "vertices": 111183,
+      "draws": 4
+    },
+    "R32": {
+      "triangles": 54399,
+      "vertices": 111203,
+      "draws": 4
+    },
+    "shops": 28,
+    "detail1": {
+      "triangles": 52565,
+      "vertices": 107287,
+      "draws": 4
+    },
+    "depths": [
+      0.25
+    ],
+    "transoms": 5,
+    "canopies": 0,
+    "fascias": 3,
+    "signatures": []
+  },
+  {
+    "name": "setubal-bocage",
+    "R31": {
+      "triangles": 31244,
+      "vertices": 63484,
+      "draws": 4
+    },
+    "R32": {
+      "triangles": 31278,
+      "vertices": 63552,
+      "draws": 4
+    },
+    "shops": 14,
+    "detail1": {
+      "triangles": 29334,
+      "vertices": 59416,
+      "draws": 4
+    },
+    "depths": [
+      0.12,
+      0.19
+    ],
+    "transoms": 4,
+    "canopies": 0,
+    "fascias": 4,
+    "signatures": [
+      {
+        "id": 13078373244,
+        "name": "Anicha",
+        "labels": []
+      }
+    ]
+  },
+  {
+    "name": "braga-rua-souto",
+    "R31": {
+      "triangles": 30653,
+      "vertices": 61621,
+      "draws": 4
+    },
+    "R32": {
+      "triangles": 30673,
+      "vertices": 61661,
+      "draws": 4
+    },
+    "shops": 20,
+    "detail1": {
+      "triangles": 29055,
+      "vertices": 58225,
+      "draws": 4
+    },
+    "depths": [
+      0.35
+    ],
+    "transoms": 7,
+    "canopies": 0,
+    "fascias": 3,
+    "signatures": []
+  }
+]

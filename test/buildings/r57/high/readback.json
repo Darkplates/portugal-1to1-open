@@ -1,0 +1,279 @@
+{
+  "setubal-bela-vista-estate-150m": {
+    "facadePixels": 823934,
+    "meanDelta": -0.00007593156733427673,
+    "meanAbsoluteDelta": 0.00011462641425162691,
+    "p95Delta": 0,
+    "roofPixels": 1093096,
+    "roofChanged": 819678,
+    "roofMoreThan20": 77139,
+    "equipmentInFrustum": {
+      "solar": 1113,
+      "antenna": 1109,
+      "render": 525,
+      "skylight": 101,
+      "stair": 419,
+      "drain": 135,
+      "ac": 284,
+      "dish": 111,
+      "bulkhead": 268,
+      "lift": 149,
+      "tank": 197
+    },
+    "changed": 819688,
+    "moreThan20": 77141,
+    "framePercent": 2.0925835503472223,
+    "changedSurfaces": {
+      "32": 274,
+      "33": 38,
+      "64": 743466,
+      "96": 8,
+      "128": 72013,
+      "129": 3882,
+      "255": 7
+    },
+    "submittedRoofBatches": {
+      "baseline": {
+        "draws": 104,
+        "batches": {
+          "bld.roof.tile.far": {
+            "draws": 2,
+            "triangles": 14290,
+            "vertices": 31386
+          },
+          "bld.roof.flat": {
+            "draws": 19,
+            "triangles": 125285,
+            "vertices": 239843
+          },
+          "bld.detail": {
+            "draws": 8,
+            "triangles": 282,
+            "vertices": 564
+          },
+          "bld.roof.tile": {
+            "draws": 15,
+            "triangles": 86175,
+            "vertices": 176979
+          }
+        }
+      },
+      "candidate": {
+        "draws": 104,
+        "batches": {
+          "bld.roof.tile.far": {
+            "draws": 2,
+            "triangles": 31310,
+            "vertices": 65420
+          },
+          "bld.roof.flat": {
+            "draws": 19,
+            "triangles": 184960,
+            "vertices": 358820
+          },
+          "bld.detail": {
+            "draws": 8,
+            "triangles": 282,
+            "vertices": 564
+          },
+          "bld.roof.tile": {
+            "draws": 15,
+            "triangles": 304527,
+            "vertices": 613611
+          }
+        }
+      }
+    }
+  },
+  "roof-alfama-110": {
+    "facadePixels": 988925,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 1259976,
+    "roofChanged": 621173,
+    "roofMoreThan20": 50806,
+    "equipmentInFrustum": {
+      "render": 22,
+      "skylight": 5,
+      "tank": 1
+    },
+    "changed": 621173,
+    "moreThan20": 50806,
+    "framePercent": 1.3782009548611112,
+    "changedSurfaces": {
+      "64": 2,
+      "96": 1,
+      "128": 621170
+    },
+    "submittedRoofBatches": {
+      "baseline": {
+        "draws": 73,
+        "batches": {
+          "bld.roof.flat": {
+            "draws": 8,
+            "triangles": 109675,
+            "vertices": 194742
+          },
+          "bld.roof.tile.far": {
+            "draws": 2,
+            "triangles": 7998,
+            "vertices": 17972
+          },
+          "bld.roof.tile": {
+            "draws": 5,
+            "triangles": 37456,
+            "vertices": 80182
+          },
+          "bld.detail": {
+            "draws": 2,
+            "triangles": 3546,
+            "vertices": 7020
+          }
+        }
+      },
+      "candidate": {
+        "draws": 73,
+        "batches": {
+          "bld.roof.flat": {
+            "draws": 8,
+            "triangles": 243171,
+            "vertices": 461772
+          },
+          "bld.roof.tile.far": {
+            "draws": 2,
+            "triangles": 24678,
+            "vertices": 51320
+          },
+          "bld.roof.tile": {
+            "draws": 5,
+            "triangles": 112470,
+            "vertices": 230206
+          },
+          "bld.detail": {
+            "draws": 2,
+            "triangles": 3762,
+            "vertices": 7450
+          }
+        }
+      }
+    }
+  },
+  "roof-ribeira-105": {
+    "facadePixels": 1102361,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 1393608,
+    "roofChanged": 1258799,
+    "roofMoreThan20": 102756,
+    "equipmentInFrustum": {},
+    "changed": 1258799,
+    "moreThan20": 102756,
+    "framePercent": 2.7874348958333335,
+    "changedSurfaces": {
+      "128": 1258799
+    },
+    "submittedRoofBatches": {
+      "baseline": {
+        "draws": 59,
+        "batches": {
+          "bld.roof.tile": {
+            "draws": 4,
+            "triangles": 182491,
+            "vertices": 374227
+          },
+          "bld.roof.flat": {
+            "draws": 5,
+            "triangles": 20854,
+            "vertices": 35676
+          }
+        }
+      },
+      "candidate": {
+        "draws": 59,
+        "batches": {
+          "bld.roof.tile": {
+            "draws": 4,
+            "triangles": 247259,
+            "vertices": 503767
+          },
+          "bld.roof.flat": {
+            "draws": 5,
+            "triangles": 47521,
+            "vertices": 89023
+          }
+        }
+      }
+    }
+  },
+  "olhao-resident-roofs": {
+    "facadePixels": 1102425,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 2117625,
+    "roofChanged": 1235780,
+    "roofMoreThan20": 150015,
+    "equipmentInFrustum": {
+      "antenna": 33,
+      "solar": 143,
+      "ac": 2,
+      "tank": 673,
+      "algarve": 11,
+      "drain": 67,
+      "stair": 3,
+      "bulkhead": 4,
+      "skylight": 2
+    },
+    "changed": 1235781,
+    "moreThan20": 150015,
+    "framePercent": 4.069417317708333,
+    "changedSurfaces": {
+      "64": 1225645,
+      "128": 10136
+    },
+    "submittedRoofBatches": {
+      "baseline": {
+        "draws": 50,
+        "batches": {
+          "bld.roof.flat": {
+            "draws": 5,
+            "triangles": 128125,
+            "vertices": 252697
+          },
+          "bld.roof.tile": {
+            "draws": 4,
+            "triangles": 19347,
+            "vertices": 42535
+          },
+          "bld.detail": {
+            "draws": 3,
+            "triangles": 10836,
+            "vertices": 21468
+          }
+        }
+      },
+      "candidate": {
+        "draws": 50,
+        "batches": {
+          "bld.roof.flat": {
+            "draws": 5,
+            "triangles": 192402,
+            "vertices": 381254
+          },
+          "bld.roof.tile": {
+            "draws": 4,
+            "triangles": 58135,
+            "vertices": 120163
+          },
+          "bld.detail": {
+            "draws": 3,
+            "triangles": 11750,
+            "vertices": 23284
+          }
+        }
+      }
+    }
+  }
+}

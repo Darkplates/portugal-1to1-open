@@ -1,0 +1,9 @@
+[
+  {"name":"lisbon-facades-sun-at-eight-degrees","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":20.233333333333334,"wait":25,"mode":"fly"},
+  {"name":"porto-ribeira-golden","date":"2026-06-21","weather":"clear_nortada","lat":41.1379,"lon":-8.6132,"h":42,"yaw":-0.55,"pitch":-0.03,"time":20.5,"wait":25,"mode":"fly"},
+  {"name":"evora-golden","date":"2026-06-21","weather":"clear_nortada","lat":38.5714,"lon":-7.9070,"h":330,"yaw":0.5,"pitch":-0.3,"time":19.75,"wait":25,"mode":"fly"},
+  {"name":"lisbon-facades-noon","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":12.5,"wait":25,"mode":"fly"},
+  {"name":"lisbon-facades-08h","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":8,"wait":25,"mode":"fly"},
+  {"name":"lisbon-facades-18h","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.2,"pitch":-0.18,"time":18,"wait":25,"mode":"fly"},
+  {"name":"belem-night","date":"2026-06-21","weather":"clear_nortada","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":23.25,"wait":25,"mode":"fly"}
+]

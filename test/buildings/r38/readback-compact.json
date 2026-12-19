@@ -1,0 +1,47 @@
+{
+  "lisboa-rua-augusta-200-compact": {
+    "facadePixels": 2172629,
+    "meanDelta": -0.033822869988387905,
+    "meanAbsoluteDelta": 0.05090812402853824,
+    "p95Delta": 0,
+    "changed": 13886,
+    "moreThan20": 1497,
+    "framePercent": 0.040608723958333336
+  },
+  "porto-santa-catarina-200-compact": {
+    "facadePixels": 2249853,
+    "meanDelta": -0.23360000906728468,
+    "meanAbsoluteDelta": 0.2585147038494644,
+    "p95Delta": 0,
+    "changed": 71727,
+    "moreThan20": 9625,
+    "framePercent": 0.2610948350694444
+  },
+  "amadora-suburb-200-compact": {
+    "facadePixels": 1105542,
+    "meanDelta": -14.715630220504751,
+    "meanAbsoluteDelta": 15.536112905733539,
+    "p95Delta": 85,
+    "changed": 770458,
+    "moreThan20": 238789,
+    "framePercent": 6.477566189236111
+  },
+  "amadora-suburb-150-compact": {
+    "facadePixels": 1117252,
+    "meanDelta": -13.65541075085946,
+    "meanAbsoluteDelta": 14.402502778088689,
+    "p95Delta": 73,
+    "changed": 763232,
+    "moreThan20": 255195,
+    "framePercent": 6.922607421875
+  },
+  "amadora-suburb-300-compact": {
+    "facadePixels": 987636,
+    "meanDelta": -20.278800827999305,
+    "meanAbsoluteDelta": 21.400004159964766,
+    "p95Delta": 85,
+    "changed": 727058,
+    "moreThan20": 312663,
+    "framePercent": 8.481526692708334
+  }
+}

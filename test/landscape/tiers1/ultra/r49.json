@@ -1,0 +1,65 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier placements and scene bounds. The control uses the previous mesh geometry. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "ultra",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2311 ms",
+    "afterScrub OK 1949 ms",
+    "before OK 2174 ms",
+    "beforeScrub OK 1849 ms",
+    "greenery OK 31 ms",
+    "ground OK 4797 ms",
+    "setubal-bela-vista-estate-street: GPU ms p50/p95 before 2.774/3.062, after 2.901/3.335, paired delta p50/p95 0.037/0.830"
+  ],
+  "cameras": [
+    {
+      "name": "setubal-bela-vista-estate-street",
+      "changed": 0,
+      "count": 16,
+      "triangles": 160,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "3": 16
+      },
+      "before": {
+        "count": 16,
+        "triangles": 160,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "3": 16
+        }
+      },
+      "staticDraws": [
+        189,
+        189
+      ],
+      "staticTriangles": [
+        962041,
+        973521
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 6,
+          "triangles": 28327,
+          "walls": 0
+        },
+        {
+          "draws": 6,
+          "triangles": 28327,
+          "walls": 0
+        }
+      ]
+    }
+  ]
+}

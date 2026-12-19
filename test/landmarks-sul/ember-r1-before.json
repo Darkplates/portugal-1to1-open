@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ponte-antiga-de-tavira",
+    "area": 640.13,
+    "density": 3.356,
+    "budget": [
+      {
+        "triangles": 2148,
+        "draws": 4,
+        "materials": 3,
+        "untextured": 0
+      },
+      {
+        "triangles": 1028,
+        "draws": 4,
+        "materials": 3,
+        "untextured": 0
+      },
+      {
+        "triangles": 664,
+        "draws": 4,
+        "materials": 3,
+        "untextured": 0
+      }
+    ]
+  },
+  {
+    "id": "forte-de-almadena",
+    "area": 220.5,
+    "density": 3.773,
+    "budget": [
+      {
+        "triangles": 832,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 32
+      },
+      {
+        "triangles": 388,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 20
+      },
+      {
+        "triangles": 142,
+        "draws": 1,
+        "materials": 1,
+        "untextured": 0
+      }
+    ]
+  },
+  {
+    "id": "forte-de-santo-antonio-da-pedra-da-gale",
+    "area": 425.81,
+    "density": 5.411,
+    "budget": [
+      {
+        "triangles": 2304,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 476
+      },
+      {
+        "triangles": 1258,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 384
+      },
+      {
+        "triangles": 110,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 40
+      }
+    ]
+  },
+  {
+    "id": "forte-de-santo-antonio-de-belixe",
+    "area": 775.69,
+    "density": 5.522,
+    "budget": [
+      {
+        "triangles": 4283,
+        "draws": 10,
+        "materials": 5,
+        "untextured": 907
+      },
+      {
+        "triangles": 2483,
+        "draws": 10,
+        "materials": 5,
+        "untextured": 757
+      },
+      {
+        "triangles": 349,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 164
+      }
+    ]
+  },
+  {
+    "id": "jardim-do-coreto-tavira",
+    "area": 641.25,
+    "density": 10.536,
+    "budget": [
+      {
+        "triangles": 6756,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 5098
+      },
+      {
+        "triangles": 3206,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 1878
+      },
+      {
+        "triangles": 1204,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 532
+      }
+    ]
+  },
+  {
+    "id": "farol-do-cabo-de-sines",
+    "area": 307.13,
+    "density": 11.246,
+    "budget": [
+      {
+        "triangles": 3454,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 3454
+      },
+      {
+        "triangles": 2302,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 2302
+      },
+      {
+        "triangles": 388,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 388
+      }
+    ]
+  },
+  {
+    "id": "castelo-de-alvito",
+    "area": 1128.38,
+    "density": 12.39,
+    "budget": [
+      {
+        "triangles": 13981,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 2367
+      },
+      {
+        "triangles": 8184,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1552
+      },
+      {
+        "triangles": 1208,
+        "draws": 2,
+        "materials": 2,
+        "untextured": 192
+      }
+    ]
+  },
+  {
+    "id": "torre-das-aguias",
+    "area": 357.19,
+    "density": 13.911,
+    "budget": [
+      {
+        "triangles": 4969,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 3061
+      },
+      {
+        "triangles": 3177,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 1699
+      },
+      {
+        "triangles": 872,
+        "draws": 6,
+        "materials": 3,
+        "untextured": 212
+      }
+    ]
+  }
+]

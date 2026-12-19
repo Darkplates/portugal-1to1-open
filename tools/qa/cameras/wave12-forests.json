@@ -1,0 +1,8 @@
+[
+{"name":"sintra-540","lat":38.786,"lon":-9.388,"h":540,"yaw":2.3562,"pitch":-0.25,"time":13,"wait":35},
+{"name":"pena-triton","lat":38.787452,"lon":-9.3903502,"h":501,"yaw":0.7729,"pitch":-0.1374,"time":13,"wait":10},
+{"name":"bucaco","lat":40.377,"lon":-8.368,"h":560,"yaw":3.1416,"pitch":-0.42,"time":13,"wait":30},
+{"name":"fanal","lat":32.815,"lon":-17.144,"h":1250,"yaw":0,"pitch":-0.43,"time":13,"wait":30},
+{"name":"serpa","lat":38.31,"lon":-7.53,"h":395,"yaw":1.5708,"pitch":-0.45,"time":13,"wait":30},
+{"name":"rossio","lat":38.7139,"lon":-9.1394,"h":40,"yaw":0,"pitch":-0.9,"time":12,"wait":30}
+]

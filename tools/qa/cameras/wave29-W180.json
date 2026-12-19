@@ -1,0 +1,53 @@
+[
+  {
+    "name": "a1-pombal",
+    "lat": 39.911318,
+    "lon": -8.684467,
+    "h": 127.91,
+    "yaw": -0.084,
+    "pitch": 0.02,
+    "time": 16,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "coimbra-ponte-rainha-santa",
+    "lat": 40.19268953,
+    "lon": -8.42270625,
+    "h": 29.18,
+    "yaw": -1.521,
+    "pitch": 0.02,
+    "time": 16,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "a1-vila-franca-de-xira",
+    "lat": 38.95629,
+    "lon": -8.991955,
+    "yaw": 2.538,
+    "pitch": 0.02,
+    "time": 16,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "marvao-village-control",
+    "lat": 39.393967,
+    "lon": -7.376857,
+    "h": 825.05,
+    "yaw": 0.647,
+    "pitch": -0.04,
+    "time": 16,
+    "wait": 60,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"name":"espichel-foam","lat":38.415,"lon":-9.2222,"h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"peniche-foam","lat":39.3602,"lon":-9.4135,"h":42,"yaw":-1.38,"pitch":-0.34,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"nazare-beach-foam","lat":39.6063,"lon":-9.0759,"h":180,"yaw":2.87,"pitch":-0.28,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"piedade-foam","lat":37.07645423,"lon":-8.66896449,"h":60,"yaw":0,"pitch":-0.15,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-moniz-foam","lat":32.872,"lon":-17.169,"h":48,"yaw":-2.45,"pitch":-0.22,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"arrabida-shallows","lat":38.475,"lon":-8.981,"h":230,"yaw":0.72,"pitch":-0.16,"time":19.95,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

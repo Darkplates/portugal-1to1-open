@@ -1,0 +1,30 @@
+// Coordinates locate the source bucket. The generated registry uses an interior
+// point of the first footprint. Heading is the outward bearing of the entrance.
+// The first ID owns the primary model. Later IDs are adjoining modelled parts.
+export const WAVE8_SURVEY = [
+  ['forte-de-sao-joao-da-foz', 'Forte de São João Baptista da Foz', 14, 41.14893, -8.67454, 95, [-20304825, 447032344, 447032345, -20305057]],
+  ['terminal-de-cruzeiros-de-leixoes', 'Terminal de Cruzeiros de Leixões', 40, 41.17726, -8.70208, 115, [972835112, 972835113]],
+  ['museu-de-serralves', 'Museu de Arte Contemporânea de Serralves', 13, 41.15905, -8.65933, 263, [167487344, 1217051184, 167487543]],
+  ['igreja-de-santa-clara-porto', 'Igreja de Santa Clara do Porto', 16, 41.14251, -8.60920, 292, [238893532]],
+  ['casa-do-infante', 'Casa do Infante', 19, 41.14074, -8.61428, 228, [-2880925]],
+  ['igreja-da-trindade-porto', 'Igreja da Santíssima Trindade', 37, 41.15108, -8.61028, 197, [286005374, 1064101827, 1064101829, 286005561]],
+  ['igreja-de-sao-nicolau-porto', 'Igreja de São Nicolau do Porto', 18, 41.14052, -8.61521, 342, [210565199]],
+  ['paco-episcopal-do-porto', 'Paço Episcopal do Porto', 24, 41.14200, -8.61163, 23, [-2880744]],
+  ['capela-do-senhor-da-pedra', 'Capela do Senhor da Pedra', 8, 41.06877, -8.65874, 65, [339864969, 339864971]],
+  ['convento-de-corpus-christi', 'Convento de Corpus Christi', 17, 41.13621, -8.61757, 354, [338314235, 338314232, 338314236, 701396869, 701396872]],
+  ['mosteiro-de-grijo', 'Mosteiro de São Salvador de Grijó', 25, 41.02876, -8.57947, 272, [238198229, 538798328, 538798346]],
+  ['igreja-de-santa-marinha-gaia', 'Igreja de Santa Marinha de Gaia', 24, 41.13620, -8.61470, 5, [241192408]],
+  ['capela-de-sao-frutuoso', 'Capela de São Frutuoso de Montélios', 10, 41.56029, -8.43881, 194, [159104082]],
+  ['mosteiro-de-rendufe', 'Mosteiro de Santo André de Rendufe', 26, 41.63583, -8.40578, 267, [294397476]],
+  ['torre-de-lapela', 'Torre de Lapela', 35, 42.05644, -8.53815, 155, [187312468]],
+  ['palacio-da-brejoeira', 'Palácio da Brejoeira', 19, 42.04170, -8.49461, 190, [330935678]],
+  ['igreja-dos-santos-passos', 'Igreja de Nossa Senhora da Consolação e Santos Passos', 35, 41.44086, -8.28970, 312, [166138931]],
+  ['convento-de-sao-francisco-guimaraes', 'Convento e Igreja de São Francisco de Guimarães', 27, 41.44060, -8.29236, 271, [-2836771]],
+  ['misericordia-de-viana', 'Igreja e Casa da Misericórdia de Viana do Castelo', 21, 41.69395, -8.82814, 182, [240020227]],
+  ['castelo-de-lamego', 'Castelo de Lamego', 20, 41.09919, -7.80894, 85, [1395744357, 1395744358, 1395746883]],
+  ['se-de-lamego', 'Sé de Lamego', 28, 41.09663, -7.80655, 331, [-12186187]],
+  ['igreja-de-castro-de-avelas', 'Igreja de Castro de Avelãs', 6, 41.79896, -6.80455, 250, [492846956]],
+  ['basilica-de-torre-de-moncorvo', 'Basílica de Nossa Senhora da Assunção de Torre de Moncorvo', 30, 41.17382, -7.05307, 274, [108279912]],
+  ['castelo-de-mogadouro', 'Castelo de Mogadouro', 10, 41.33826, -6.72032, 192, [1353295173], [1136467446, 1293392698]],
+  ['mosteiro-de-salzedas', 'Mosteiro de Santa Maria de Salzedas', 19, 41.05447, -7.72478, 269, [1124879681, -15048064, 1124879682, 1124879683, 1124879687, 1124879686, 1124879703]],
+];

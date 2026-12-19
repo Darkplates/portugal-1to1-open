@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Soundscape</title>
+  <style>
+    :root { color-scheme: dark; font: 15px/1.5 system-ui, sans-serif; background: #10191b; color: #f3f1e7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1240px; margin: auto; padding: 1.6rem; }
+    h1 { font-size: clamp(2rem,4vw,3rem); margin: 0 0 .45rem; line-height: 1.05; }
+    h2 { font-size: 1rem; margin: 0 0 .7rem; }
+    p { margin: 0 0 .8rem; }
+    .deck { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 360px); gap: 1rem; }
+    .panel, #viewport { background: #19272a; border: 1px solid #35494a; border-radius: .65rem; }
+    .panel { padding: .85rem; margin-bottom: .8rem; }
+    #viewport { height: min(60vh, 550px); min-height: 320px; overflow: hidden; position: relative; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #map-key { position: absolute; z-index: 1; bottom: .8rem; left: .8rem; padding: .36rem .55rem;
+      border-radius: .3rem; background: #10191be6; pointer-events: none; }
+    #map-key span { display: inline-block; margin-right: .55rem; }
+    #map-key span::before { content: '●'; margin-right: .28rem; color: var(--color); }
+    button, select, input { font: inherit; }
+    button, select { color: inherit; background: #263638; border: 1px solid #466160; border-radius: .3rem; padding: .31rem .57rem; }
+    button.primary { color: #132425; background: #b7e5cd; border-color: #b7e5cd; font-weight: 650; }
+    button:hover, button:focus-visible { box-shadow: inset 0 0 0 1px #b7e5cd; }
+    button { cursor: pointer; }
+    .list { display: flex; flex-wrap: wrap; gap: .34rem; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; }
+    .controls { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .35rem .65rem; }
+    input[type=range] { width: 100%; accent-color: #a9ddc9; }
+    .instructions, footer { color: #bdccca; font-size: .88rem; }
+    #status { font-size: .87rem; margin: .55rem 0 0; }
+    footer { margin-top: .6rem; }
+    @media (max-width: 800px) { .deck { grid-template-columns: 1fr; } main { padding: 1rem; } }
+  </style>
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+<main>
+  <h1>Portugal 1:1 · Soundscape</h1>
+  <div class="deck">
+    <div>
+      <div id="viewport" aria-label="Map of the spatial audio scene">
+        <div id="map-key">
+          <span style="--color:#fff3b7">Listener</span><span style="--color:#ffcb83">Bells</span>
+          <span style="--color:#e698bc">Guitar</span><span style="--color:#eab8a0">Tram</span><span style="--color:#78cedf">Harbour</span>
+        </div>
+      </div>
+      <p class="instructions">Walk with WASD or the arrow keys. Hold Shift to run. Click the map to move the listener.</p>
+      <p id="status" role="status">Audio locked. Start the demo or audition a sound.</p>
+    </div>
+    <div>
+      <div class="panel">
+        <h2>Spatial demo</h2>
+        <p class="row"><button id="scene" class="primary">Start soundscape</button><button id="reset">Reset listener</button></p>
+        <div class="controls">
+          <label for="heading">Heading</label><input id="heading" type="range" min="0" max="359" value="0">
+          <label for="day">Date</label><input id="day" type="date" value="2026-06-12">
+          <label for="hour">Local hour <output id="hour-label">11:59</output></label><input id="hour" type="range" min="0" max="1439" value="719">
+          <label for="rain">Weather</label><select id="rain"><option value="0">Clear</option><option value=".55">Rain</option><option value="1">Storm</option></select>
+          <label for="swell">Swell</label><input id="swell" type="range" min="0" max="5" step=".1" value="2">
+          <label for="quality">Quality</label><select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high" selected>High</option><option value="ultra">Ultra</option></select>
+        </div>
+      </div>
+      <div class="panel"><h2>Audition sounds</h2><div id="sounds" class="list"></div></div>
+      <div class="panel"><h2>Audition footsteps</h2><div id="surfaces" class="list"></div></div>
+      <div class="panel controls">
+        <label for="volume">Master volume</label><input id="volume" type="range" min="0" max="1" step=".01" value=".7">
+        <label for="mute">Mute</label><input id="mute" type="checkbox">
+      </div>
+    </div>
+  </div>
+  <footer id="credits">Synthetic tile. All sound is generated locally.</footer>
+</main>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>

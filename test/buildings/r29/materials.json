@@ -1,0 +1,138 @@
+{
+  "shaderSHA256": {
+    "materials.js": "2e10b02035e2f6da287e58616302aa547367065d1d7006a96c1ec96e22a2f1a0",
+    "facade-maps.js": "f6ca1b1b84287e1d1efea30f237c117dd85b4a4b53bb282627e46331b7e76d8b",
+    "facade-surfaces.js": "2e9d5477cf54c22a80092f44298354113e761c76d2000d233dd90114fd3a2dbc",
+    "regional-row-finishes.js": "4c3e5289f21c0df5a37380c537357866efa4ab64fc137f0b5cd6733a5789626f",
+    "period-fronts.js": "f163eb0f2eca7205c71a5004865134e46702be48bc423c70bbe98d8fe8c1981e"
+  },
+  "textures": {
+    "size": 256,
+    "layers": 7,
+    "bytesWithMips": 2446668,
+    "packedSHA256": "6a053210ac115dc881dfbb692e82c5c81784e16fbce29470b23ae8e702516ac3"
+  },
+  "lime": {
+    "atlasAmplitude": 0.026,
+    "weatherAmplitude": 0.035,
+    "cellMetres": 0.73,
+    "macroHalfMetreAlbedo": [
+      0.40591,
+      0.46306
+    ]
+  },
+  "views": [
+    {
+      "name": "lisboa-alfama-sao-miguel",
+      "owner": 1297779339,
+      "rect": [
+        580,
+        107,
+        91,
+        224
+      ],
+      "pixels": 20384,
+      "nativePanelSHA256": "b183fc70c34712be30abba66c3fc6fb39cec0e60f1e88f5f1ac5a02b79583b28",
+      "R28": {
+        "mean": 138.163,
+        "sigma": 15.687,
+        "minimum": 89.38,
+        "maximum": 164.275
+      },
+      "R29": {
+        "mean": 124.974,
+        "sigma": 13.246,
+        "minimum": 102.589,
+        "maximum": 143.07
+      },
+      "chromaticity": {
+        "p95MaxChannelShift": 0.00416,
+        "samples": 20384
+      }
+    },
+    {
+      "name": "lisboa-rua-augusta",
+      "owner": 482118313,
+      "rect": [
+        492,
+        426,
+        435,
+        96
+      ],
+      "pixels": 41760,
+      "nativePanelSHA256": "fe85c8083f7b4ac927845642f73b8728cce98c66e362163124a846034218dfa5",
+      "R28": {
+        "mean": 200.479,
+        "sigma": 14.338,
+        "minimum": 161.779,
+        "maximum": 242.563
+      },
+      "R29": {
+        "mean": 200.452,
+        "sigma": 14.369,
+        "minimum": 161.779,
+        "maximum": 242.491
+      },
+      "chromaticity": {
+        "p95MaxChannelShift": 0.00268,
+        "samples": 41760
+      }
+    },
+    {
+      "name": "porto-santa-catarina",
+      "owner": 228881904,
+      "rect": [
+        347,
+        14,
+        24,
+        176
+      ],
+      "pixels": 4224,
+      "nativePanelSHA256": "0e353455acf5112b664b1297725f267ec5beb0afcef0b8261349cd1f4f7be72b",
+      "R28": {
+        "mean": 136.492,
+        "sigma": 15.107,
+        "minimum": 113.005,
+        "maximum": 176.326
+      },
+      "R29": {
+        "mean": 147.252,
+        "sigma": 14.638,
+        "minimum": 122.783,
+        "maximum": 176.114
+      },
+      "chromaticity": {
+        "p95MaxChannelShift": 0.00382,
+        "samples": 4224
+      }
+    },
+    {
+      "name": "amadora-suburb",
+      "owner": 813667487,
+      "rect": [
+        226,
+        18,
+        98,
+        165
+      ],
+      "pixels": 16170,
+      "nativePanelSHA256": "ef906cb26d47fd10caa8b78c4de8ac4f0e807717787f74f860fad5f306c937dd",
+      "R28": {
+        "mean": 145.876,
+        "sigma": 7.056,
+        "minimum": 125.791,
+        "maximum": 164.864
+      },
+      "R29": {
+        "mean": 145.867,
+        "sigma": 7.055,
+        "minimum": 125.004,
+        "maximum": 164.864
+      },
+      "chromaticity": {
+        "p95MaxChannelShift": 0.00335,
+        "samples": 16170
+      }
+    }
+  ]
+}

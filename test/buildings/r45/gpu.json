@@ -1,0 +1,137 @@
+{
+  "amadora-suburb-200": {
+    "baseline": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 2.0797,
+      "p95": 2.5093
+    },
+    "candidate": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 2.0085,
+      "p95": 2.4812
+    },
+    "deltaP95": -0.0281
+  },
+  "beja-25-abril-street": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 1.428,
+      "p95": 2.0273
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 1.4649,
+      "p95": 2.054
+    },
+    "deltaP95": 0.0267
+  },
+  "braga-picoto-street": {
+    "baseline": {
+      "draws": 67,
+      "frames": 120,
+      "p50": 1.7633,
+      "p95": 2.1853
+    },
+    "candidate": {
+      "draws": 67,
+      "frames": 120,
+      "p50": 1.9991,
+      "p95": 2.3146
+    },
+    "deltaP95": 0.1293
+  },
+  "castelo-branco-o-raposinho-street": {
+    "baseline": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 1.5547,
+      "p95": 2.1101
+    },
+    "candidate": {
+      "draws": 51,
+      "frames": 120,
+      "p50": 1.5709,
+      "p95": 2.0198
+    },
+    "deltaP95": -0.0903
+  },
+  "lisboa-rua-augusta-200": {
+    "baseline": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 4.6129,
+      "p95": 4.9962
+    },
+    "candidate": {
+      "draws": 58,
+      "frames": 120,
+      "p50": 4.7723,
+      "p95": 5.0998
+    },
+    "deltaP95": 0.1036
+  },
+  "portimao-alto-quintao-street": {
+    "baseline": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 2.0596,
+      "p95": 2.5188
+    },
+    "candidate": {
+      "draws": 37,
+      "frames": 120,
+      "p50": 1.904,
+      "p95": 2.3689
+    },
+    "deltaP95": -0.1499
+  },
+  "porto-santa-catarina-200": {
+    "baseline": {
+      "draws": 61,
+      "frames": 120,
+      "p50": 5.5645,
+      "p95": 5.8707
+    },
+    "candidate": {
+      "draws": 61,
+      "frames": 120,
+      "p50": 5.724,
+      "p95": 6.0419
+    },
+    "deltaP95": 0.1712
+  },
+  "setubal-bela-vista-street": {
+    "baseline": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 1.1975,
+      "p95": 1.6416
+    },
+    "candidate": {
+      "draws": 38,
+      "frames": 120,
+      "p50": 1.2316,
+      "p95": 1.6663
+    },
+    "deltaP95": 0.0247
+  },
+  "viseu-marzovelos-street": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 2.5963,
+      "p95": 3.0015
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 2.721,
+      "p95": 3.0569
+    },
+    "deltaP95": 0.0554
+  }
+}

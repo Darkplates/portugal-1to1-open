@@ -1,0 +1,53 @@
+[
+  {
+    "name": "lisboa-graca-street",
+    "lat": 38.715296051,
+    "lon": -9.131174443,
+    "h": 74.14302283,
+    "yaw": 2.916462029,
+    "pitch": 0.012902011,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada",
+    "vehicle": {
+      "model": "van",
+      "e": -86802.59060669,
+      "n": -105327.45812988
+    }
+  },
+  {
+    "name": "amadora-rua-macau-parked",
+    "lat": 38.757161093976336,
+    "lon": -9.229116249615874,
+    "h": 122.89355944774286,
+    "yaw": 2.7510172568637376,
+    "pitch": -0.16334186712427548,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada",
+    "vehicle": {
+      "model": "saloon",
+      "e": -95269.48590088,
+      "n": -100583.44589233
+    }
+  },
+  {
+    "name": "guimaraes-rainha-maria-parked",
+    "lat": 41.44276871480187,
+    "lon": -8.292910370887881,
+    "h": 197.3520763859378,
+    "yaw": 2.782781206389017,
+    "pitch": -0.09114648403185818,
+    "time": 11,
+    "mode": "fly",
+    "date": "2026-06-14",
+    "weather": "clear_nortada",
+    "vehicle": {
+      "model": "saloon",
+      "e": -13356.18066406,
+      "n": 197059.22338867
+    }
+  }
+]

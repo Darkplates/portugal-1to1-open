@@ -1,0 +1,10 @@
+[
+  {"id":"cine-teatro-curvo-semedo","area":1356.19,"density":2.226,"budget":[{"triangles":3019,"draws":4,"materials":4,"untextured":835},{"triangles":1574,"draws":4,"materials":4,"untextured":464},{"triangles":84,"draws":2,"materials":2,"untextured":74}]},
+  {"id":"praca-de-touros-de-beja","area":1697.63,"density":4.047,"budget":[{"triangles":6870,"draws":4,"materials":4,"untextured":2396},{"triangles":4564,"draws":4,"materials":4,"untextured":1830},{"triangles":684,"draws":3,"materials":3,"untextured":530}]},
+  {"id":"santa-maria-da-devesa","area":1424.81,"density":4.201,"budget":[{"triangles":5985,"draws":4,"materials":4,"untextured":1319},{"triangles":3409,"draws":4,"materials":4,"untextured":975},{"triangles":122,"draws":3,"materials":3,"untextured":102}]},
+  {"id":"museu-da-tapecaria-de-portalegre","area":511.88,"density":4.218,"budget":[{"triangles":2159,"draws":4,"materials":4,"untextured":370},{"triangles":908,"draws":4,"materials":4,"untextured":235},{"triangles":38,"draws":2,"materials":2,"untextured":28}]},
+  {"id":"se-catedral-de-beja","area":1207.13,"density":4.45,"budget":[{"triangles":5372,"draws":4,"materials":4,"untextured":1061},{"triangles":2887,"draws":4,"materials":4,"untextured":760},{"triangles":54,"draws":3,"materials":3,"untextured":33}]},
+  {"id":"matriz-de-santa-barbara-de-nexe","area":642.94,"density":5.677,"budget":[{"triangles":3650,"draws":9,"materials":4,"untextured":1368},{"triangles":2304,"draws":9,"materials":4,"untextured":888},{"triangles":468,"draws":8,"materials":3,"untextured":184}]},
+  {"id":"sao-sebastiao-de-lagos","area":729,"density":5.925,"budget":[{"triangles":4319,"draws":7,"materials":4,"untextured":1043},{"triangles":2225,"draws":7,"materials":4,"untextured":695},{"triangles":346,"draws":6,"materials":3,"untextured":184}]},
+  {"id":"matriz-de-olhao","area":834.75,"density":6.031,"budget":[{"triangles":5034,"draws":8,"materials":4,"untextured":1134},{"triangles":2674,"draws":8,"materials":4,"untextured":800},{"triangles":402,"draws":6,"materials":3,"untextured":172}]}
+]

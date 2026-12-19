@@ -1,0 +1,6 @@
+{
+  "results": [],
+  "startupError": "Headless browser startup failed while checking Windows process discovery: Cannot read Win32_Process: Access denied",
+  "cleanupError": null,
+  "measurements": []
+}

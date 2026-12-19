@@ -1,0 +1,8 @@
+[
+  {"name":"alfama-golden","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20,"wait":40,"mode":"fly"},
+  {"name":"lisbon-facades-sun-at-eight-degrees","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20.233333333333334,"wait":40,"mode":"fly"},
+  {"name":"baixa-noon","date":"2026-06-21","weather":"clear_nortada","lat":38.7098,"lon":-9.1446,"h":155,"yaw":-1.35,"pitch":-0.29,"time":12.5,"wait":40,"mode":"fly"},
+  {"name":"belem-blue","date":"2026-06-21","weather":"clear_nortada","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":21.5,"wait":40,"mode":"fly"},
+  {"name":"alfama-night","date":"2026-06-21","weather":"clear_nortada","lat":38.7118,"lon":-9.1300,"h":120,"yaw":1.571,"pitch":-0.35,"time":23.25,"wait":40,"mode":"fly"},
+  {"name":"lisbon-facades-atlantic-front","date":"2026-06-21","weather":"atlantic_front","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20.233333333333334,"wait":40,"mode":"fly"}
+]

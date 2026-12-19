@@ -1,0 +1,17 @@
+{
+  "odivelas-facades-street": {
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.894,
+      "p95": 2.0057
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8934,
+      "p95": 1.582
+    },
+    "deltaP95": -0.4237
+  }
+}

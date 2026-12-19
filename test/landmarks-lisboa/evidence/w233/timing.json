@@ -1,0 +1,137 @@
+{
+  "quinta-da-regaleira": {
+    "tile": "0/0/-215/-188",
+    "triangleBudget": "See geometry.json",
+    "baselineClaims": 6,
+    "candidateClaims": 6,
+    "threadCpuMs": [
+      {
+        "p50": 24.708,
+        "p95": 25.417
+      },
+      {
+        "p50": 28,
+        "p95": 28.667
+      }
+    ],
+    "wallMs": [
+      {
+        "p50": 25.043,
+        "p95": 25.466
+      },
+      {
+        "p50": 28.306,
+        "p95": 28.99
+      }
+    ],
+    "cpuP50Ratio": 1.133
+  },
+  "farol-do-cabo-da-roca": {
+    "tile": "0/0/-232/-191",
+    "triangleBudget": "See geometry.json",
+    "baselineClaims": 5,
+    "candidateClaims": 5,
+    "threadCpuMs": [
+      {
+        "p50": 28.042,
+        "p95": 29.958
+      },
+      {
+        "p50": 29.917,
+        "p95": 31.25
+      }
+    ],
+    "wallMs": [
+      {
+        "p50": 28.984,
+        "p95": 29.868
+      },
+      {
+        "p50": 30.355,
+        "p95": 31.285
+      }
+    ],
+    "cpuP50Ratio": 1.067
+  },
+  "convento-da-arrabida": {
+    "tile": "0/0/-147/-259",
+    "triangleBudget": "See geometry.json",
+    "baselineClaims": 0,
+    "candidateClaims": 22,
+    "threadCpuMs": [
+      {
+        "p50": 9.75,
+        "p95": 10.417
+      },
+      {
+        "p50": 9.75,
+        "p95": 10.417
+      }
+    ],
+    "wallMs": [
+      {
+        "p50": 9.924,
+        "p95": 10.376
+      },
+      {
+        "p50": 9.745,
+        "p95": 10.214
+      }
+    ],
+    "cpuP50Ratio": 1
+  },
+  "convento-velho-da-arrabida": {
+    "tile": "0/0/-148/-259",
+    "triangleBudget": "See geometry.json",
+    "baselineClaims": 0,
+    "candidateClaims": 8,
+    "threadCpuMs": [
+      {
+        "p50": 4.583,
+        "p95": 5.208
+      },
+      {
+        "p50": 5.208,
+        "p95": 5.875
+      }
+    ],
+    "wallMs": [
+      {
+        "p50": 4.987,
+        "p95": 5.481
+      },
+      {
+        "p50": 5.411,
+        "p95": 5.65
+      }
+    ],
+    "cpuP50Ratio": 1.136
+  },
+  "portinho-da-arrabida": {
+    "tile": "0/0/-146/-258",
+    "triangleBudget": "See geometry.json",
+    "baselineClaims": 0,
+    "candidateClaims": 9,
+    "threadCpuMs": [
+      {
+        "p50": 11.083,
+        "p95": 13.667
+      },
+      {
+        "p50": 11.083,
+        "p95": 14.333
+      }
+    ],
+    "wallMs": [
+      {
+        "p50": 12.506,
+        "p95": 72.044
+      },
+      {
+        "p50": 11.648,
+        "p95": 31.693
+      }
+    ],
+    "cpuP50Ratio": 1
+  }
+}

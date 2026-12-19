@@ -1,0 +1,92 @@
+[
+  {
+    "name": "praca-da-fruta-ember-s0-r57",
+    "lon": -9.13391168,
+    "lat": 39.40370785,
+    "h": 63,
+    "yaw": -0.916714,
+    "pitch": -0.03966,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -9.13356639,
+      "lat": 39.40391798,
+      "h": 61.5
+    }
+  },
+  {
+    "name": "mercado-municipal-de-santarem-ember-s0-r57",
+    "lon": -8.68634909,
+    "lat": 39.2376004,
+    "h": 106.6,
+    "yaw": 0.691337,
+    "pitch": 0.080584,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.68662911,
+      "lat": 39.23786028,
+      "h": 109.64
+    }
+  },
+  {
+    "name": "mosteiro-de-santa-maria-de-seica-ember-s0-r57",
+    "lon": -8.78211229,
+    "lat": 40.04559336,
+    "h": 29.5,
+    "yaw": -1.19029,
+    "pitch": 0.283434,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.78170338,
+      "lat": 40.04572174,
+      "h": 40.48
+    }
+  },
+  {
+    "name": "museu-jose-malhoa-ember-s0-r57",
+    "lon": -9.13360539,
+    "lat": 39.40080719,
+    "h": 77.71,
+    "yaw": 1.146602,
+    "pitch": -0.531535,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -9.13396703,
+      "lat": 39.40093018,
+      "h": 57.71
+    }
+  },
+  {
+    "name": "se-de-leiria-ember-s0-r57",
+    "lon": -8.80735421,
+    "lat": 39.74592223,
+    "h": 35.8,
+    "yaw": -0.906301,
+    "pitch": 0.155908,
+    "time": 15,
+    "wait": 50,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21",
+    "target": {
+      "lon": -8.80700628,
+      "lat": 39.74613591,
+      "h": 41.79
+    }
+  }
+]

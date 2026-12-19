@@ -1,0 +1,12 @@
+[
+  {"name":"braganca-cidadela-winter","lat":41.802797,"lon":-6.755524,"yaw":1.5,"pitch":-0.04,"time":11,"date":"2026-12-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"braganca-cidadela-april","lat":41.802797,"lon":-6.755524,"yaw":1.5,"pitch":-0.04,"time":11,"date":"2026-04-15","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"braganca-cidadela-july","lat":41.802797,"lon":-6.755524,"yaw":1.5,"pitch":-0.04,"time":11,"date":"2026-07-15","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"braganca-cidadela-november","lat":41.802797,"lon":-6.755524,"yaw":1.5,"pitch":-0.04,"time":11,"date":"2026-11-01","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"evora-montado-winter","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"montemor-montado-near-winter","lat":38.62,"lon":-8.25,"h":265,"yaw":1.4,"pitch":-0.2,"time":12.5,"wait":30,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"evora","lat":38.5714,"lon":-7.907,"h":330,"yaw":0.5,"pitch":-0.3,"time":20,"wait":35,"mode":"fly","date":"2026-06-21"},
+  {"name":"braga-rain","lat":41.551,"lon":-8.428,"h":245,"yaw":1.48,"pitch":-0.36,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"atlantic_front"},
+  {"name":"boavista","lat":41.1591,"lon":-8.6388,"h":95,"yaw":-1.48,"pitch":-0.32,"time":12,"wait":40,"mode":"fly","date":"2026-06-21"},
+  {"name":"sintra-overcast","lat":38.786,"lon":-9.388,"h":540,"yaw":2.3562,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"fog_sintra"}
+]

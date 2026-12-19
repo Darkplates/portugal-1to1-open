@@ -1,0 +1,70 @@
+[
+  {
+    "name": "lisboa-campo-ourique-air",
+    "agl": 29.57,
+    "chimneys": {},
+    "skylights": 0,
+    "tanks": 15,
+    "aerials": 15
+  },
+  {
+    "name": "porto-bonfim-air",
+    "agl": 64.05,
+    "chimneys": {},
+    "skylights": 29,
+    "tanks": 18,
+    "aerials": 20
+  },
+  {
+    "name": "alfama-roofs",
+    "agl": 50.09,
+    "chimneys": {},
+    "skylights": 92,
+    "tanks": 14,
+    "aerials": 18
+  },
+  {
+    "name": "ribeira-roofs",
+    "agl": 64.05,
+    "chimneys": {},
+    "skylights": 598,
+    "tanks": 20,
+    "aerials": 8
+  },
+  {
+    "name": "funchal-roofs",
+    "agl": 56.26,
+    "chimneys": {},
+    "skylights": 0,
+    "tanks": 9,
+    "aerials": 12
+  },
+  {
+    "name": "tavira-roofs",
+    "agl": 49.66,
+    "chimneys": {
+      "pierced": 659
+    },
+    "skylights": 0,
+    "tanks": 23,
+    "aerials": 30
+  },
+  {
+    "name": "serpa-hearth-roofs",
+    "agl": 10.4,
+    "chimneys": {
+      "hearth": 22
+    },
+    "skylights": 0,
+    "tanks": 0,
+    "aerials": 0
+  },
+  {
+    "name": "amadora-suburb",
+    "agl": 1.77,
+    "chimneys": {},
+    "skylights": 0,
+    "tanks": 18,
+    "aerials": 1
+  }
+]

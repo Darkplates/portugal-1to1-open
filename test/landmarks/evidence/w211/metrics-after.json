@@ -1,0 +1,192 @@
+{
+  "mosteiro-da-batalha": {
+    "buildMs": 26.093099999999993,
+    "levels": [
+      {
+        "triangles": 56840,
+        "draws": 37,
+        "p50BuildMs": 11.630200000000002,
+        "p95BuildMs": 24.72289999999998
+      },
+      {
+        "triangles": 13424,
+        "draws": 34,
+        "p50BuildMs": 2.2706000000000017,
+        "p95BuildMs": 11.10590000000002
+      },
+      {
+        "triangles": 2936,
+        "draws": 29,
+        "p50BuildMs": 1.0149999999999864,
+        "p95BuildMs": 17.74739999999997
+      }
+    ],
+    "elevation": [
+      -1.6500008392334031,
+      37.90000009536743
+    ],
+    "scores": {
+      "church": {
+        "iou": 0.9997340849864383,
+        "centroidErrorM": 0.0024420914375411747,
+        "modelCentroid": [
+          8.495873640599617,
+          0.29967884482706847
+        ],
+        "osmCentroid": [
+          8.49821385856498,
+          0.2989808545234806
+        ]
+      },
+      "founder": {
+        "iou": 0.9996410624551328,
+        "centroidErrorM": 0.003945510138380403,
+        "modelCentroid": [
+          -24.741918542341914,
+          -21.977914101203837
+        ],
+        "osmCentroid": [
+          -24.74214055305376,
+          -21.973974842200434
+        ]
+      },
+      "chapter": {
+        "iou": 1,
+        "centroidErrorM": 0,
+        "modelCentroid": [
+          35.143044194182764,
+          41.98940704658519
+        ],
+        "osmCentroid": [
+          35.143044194182764,
+          41.98940704658519
+        ]
+      },
+      "unfinished": {
+        "iou": 0.9913689281413087,
+        "centroidErrorM": 0.018660251327921634,
+        "modelCentroid": [
+          68.19476119808024,
+          -2.0463923739668806
+        ],
+        "osmCentroid": [
+          68.2134194171258,
+          -2.0466677676287772
+        ]
+      },
+      "royal": {
+        "iou": 0.9998054033016573,
+        "centroidErrorM": 0.0011197208833069587,
+        "modelCentroid": [
+          -5.155067237127793,
+          42.70285535163525
+        ],
+        "osmCentroid": [
+          -5.1553841656056685,
+          42.703929284219925
+        ]
+      }
+    },
+    "flights": {
+      "bays": 9,
+      "openGaps": 9,
+      "minGapM": 2.075587774923523
+    },
+    "westWindowAspect": 2.8817204301075265,
+    "southPinnaclePeaks": {
+      "projected": 50,
+      "unobscured": 37
+    }
+  },
+  "convento-de-cristo": {
+    "buildMs": 33.21589999999992,
+    "levels": [
+      {
+        "triangles": 20196,
+        "draws": 67,
+        "p50BuildMs": 18.400300000000016,
+        "p95BuildMs": 94.8003000000001
+      },
+      {
+        "triangles": 9456,
+        "draws": 65,
+        "p50BuildMs": 11.077499999999873,
+        "p95BuildMs": 46.83140000000003
+      },
+      {
+        "triangles": 2320,
+        "draws": 58,
+        "p50BuildMs": 4.880600000000186,
+        "p95BuildMs": 18.84050000000002
+      }
+    ],
+    "elevation": [
+      -11.599999809265135,
+      25.490000754594803
+    ],
+    "scores": {
+      "iou": 0.9206445533172491,
+      "centroidErrorM": 0.8392051072845703,
+      "modelCentroid": [
+        -33.513724404337694,
+        5.40644042780524
+      ],
+      "osmCentroid": [
+        -34.216821034364784,
+        5.8646110738936335
+      ]
+    },
+    "mappedCourtsOpen": 7,
+    "mappedCourts": 7,
+    "greatCloisterOpen": true,
+    "naveRotundaPlaneGapM": 0.0000057220458984375
+  },
+  "basilica-do-bom-jesus": {
+    "buildMs": 10.438700000000154,
+    "levels": [
+      {
+        "triangles": 5692,
+        "draws": 33,
+        "p50BuildMs": 0.8334999999997308,
+        "p95BuildMs": 0.99579999999969
+      },
+      {
+        "triangles": 3032,
+        "draws": 29,
+        "p50BuildMs": 0.6515999999996893,
+        "p95BuildMs": 3.7339999999999236
+      },
+      {
+        "triangles": 1216,
+        "draws": 26,
+        "p50BuildMs": 0.32169999999996435,
+        "p95BuildMs": 0.8944000000001324
+      }
+    ],
+    "elevation": [
+      -3.8700000047683716,
+      37.04999911785126
+    ],
+    "footprint": {
+      "iou": 0.9997936442426744,
+      "centroidErrorM": 0.0008100463557995863,
+      "modelCentroid": [
+        -0.0023242655560940023,
+        0.0017585159498222972
+      ],
+      "osmCentroid": [
+        -0.001524554483965223,
+        0.0018875016066172616
+      ]
+    },
+    "facingDegrees": 261,
+    "towerHeightDifferenceM": 0,
+    "towerSymmetryErrorM": 0,
+    "thresholdAslM": 408.1420659539698,
+    "terrainAtFacadeAslM": 408.1339708911598,
+    "foundationAtFacadeAslM": 407.3920659539698,
+    "stairLandingAslM": 408.1073604906627,
+    "adroAslM": 408.09206595396984,
+    "adroLandingDeltaM": 0.015294536692863403
+  }
+}

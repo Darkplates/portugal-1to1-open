@@ -1,0 +1,18 @@
+{
+  "setubal-bela-vista-estate-150m": {
+    "visibleTiles": 24,
+    "mineralVertices": 435
+  },
+  "roof-alfama-110": {
+    "visibleTiles": 20,
+    "mineralVertices": 0
+  },
+  "roof-ribeira-105": {
+    "visibleTiles": 37,
+    "mineralVertices": 0
+  },
+  "olhao-resident-roofs": {
+    "visibleTiles": 30,
+    "mineralVertices": 16822
+  }
+}

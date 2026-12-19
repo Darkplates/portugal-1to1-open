@@ -1,0 +1,47 @@
+{
+  "pose": "viana-do-castelo-street",
+  "masterSha": "4add0f9ceb54baeaa1cd8ec89bcc0f16c36226ff",
+  "denominator": 1,
+  "byVariant": [
+    {
+      "tag": "master",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R23",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    },
+    {
+      "tag": "R24",
+      "base": 0,
+      "frame": 0,
+      "both": 0
+    }
+  ],
+  "visible": [
+    {
+      "panel": "1097840585/4",
+      "variants": [
+        {
+          "pixels": 2567329,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 2531961,
+          "base": "none",
+          "frame": "none"
+        },
+        {
+          "pixels": 2531961,
+          "base": "none",
+          "frame": "none"
+        }
+      ]
+    }
+  ]
+}

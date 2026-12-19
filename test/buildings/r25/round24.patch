@@ -1,0 +1,325 @@
+diff --git a/build.js b/build.js
+index 4e0f423..b6f4276 100644
+--- a/build.js
++++ b/build.js
+@@ -151,8 +151,8 @@ class Mesh {
+     const roofline = Math.round(Math.max(-327.68, Math.min(983.02, finish.roofline)) * 50) + 16384;
+     const row = finish.rowPaint;
+     const appearance = row?.wall ? (finish.appearance[3] & 255) | row.wall : finish.appearance[3];
+-    const placement = appearance + wallBits + (depthBias ? FACADE_DEPTH_BIAS : 0);
+-    const red = row?.paint[0] ?? finish.red, green = row?.paint[1] ?? finish.green, blue = row?.paint[2] ?? finish.blue;
++    const placement = (appearance | (row?.dressing ?? 0)) + wallBits + (depthBias ? FACADE_DEPTH_BIAS : 0);
++    const red = row?.paint?.[0] ?? finish.red, green = row?.paint?.[1] ?? finish.green, blue = row?.paint?.[2] ?? finish.blue;
+     for (let i = start; i < this.count; i++) {
+       aStyle.array[i] = finish.style; aArch.array[i] = finish.arch;
+       aSeedGrade.array[i * 3] = seed;
+@@ -1334,9 +1334,14 @@ function vernacularDetails(mesh, geometry, building, environment, deck, near) {
+   const { profile, trim, rawSeed } = finish;
+   const start = mesh.count;
+   if (finish.variant === 'terceira-imperio') imperioFront(mesh, ring, pitch, ground, eave, trim);
++  const miranteRoll = hash32(rawSeed, 0x6d697261) % 100;
++  const legacyMirante = profile.decoration.includes('mirante') && miranteRoll < 13;
++  const localMirante = finish.olhaoRoofscape && finish.olhaoMirante && (finish.variant !== 'olhao-terrace' ||
++    geometry.area >= 48 && miranteRoll < 26);
+   if (roofShape === ROOF.FLAT && !holes.length && deck < geometry.top &&
+-      profile.decoration.includes('mirante') && hash32(rawSeed, 0x6d697261) % 100 < 13) {
+-    if (!finish.olhaoMirante || !olhaoMirante(mesh, ring, deck, trim, box, face))
++      (legacyMirante || localMirante)) {
++    const upperDeck = finish.olhaoRoofscape && geometry.area >= 70 && hash32(rawSeed, 0x636f6e74) % 100 < 31;
++    if ((!finish.olhaoMirante || !olhaoMirante(mesh, ring, deck, trim, box, face, upperDeck)) && legacyMirante)
+       mirante(mesh, ring, deck, trim);
+   }
+   const porch = profile.decoration.includes('balcao-porch');
+@@ -1519,6 +1524,7 @@ function buildingGeometry(building, { tile, detail, islandDistrict, centres, cen
+     ? ISLAND_MIN_HEIGHT_TOLERANCE : minHeightTolerance;
+   const min = !placement && building.minHeight > tolerance && Number.isFinite(building.minHeight) ? building.minHeight : 0;
+   const southern = !placement && !roofOnly && southernTowns?.find(building, ring, area, ground, base, min, era);
++  if (southern && !holes.length) roofShape = southernTowns.shape(southern, building, roofShape, area);
+   const bottom = roofOnly || min > 0 || placement ? ground + min : Math.min(ground, base) - .5;
+   if (bottom >= top || !Number.isFinite(Math.fround(bottom))) return;
+   const roofHeight = thatchedFrame ? Math.max(building.roofHeight ?? 0, top - ground - .32) :
+@@ -1952,7 +1958,7 @@ export function buildBuildings(tile, opts = {}) {
+           regionalStack(roof, geometry, building, stack, deck, environment)) regionalStacks++;
+       const beforeVernacular = roof.count;
+       if (detail > 0 && opts.quality !== 'low' && groundBearing &&
+-          (finish.variant === 'terceira-imperio' || finish.variant === 'olhao-terrace' ||
++          (finish.variant === 'terceira-imperio' || finish.variant === 'olhao-terrace' || finish.olhaoMirante ||
+             finish.profile.decoration.includes('external-stair'))) {
+         vernacularDetails(roof, geometry, building, environment, deck, near);
+       }
+diff --git a/materials.js b/materials.js
+index 05f2d28..b60f0a7 100644
+--- a/materials.js
++++ b/materials.js
+@@ -816,7 +816,7 @@ BldSurface bldFacade() {
+   ${metroGLSL.openings}
+   ${regionalRowGLSL.openings}
+   result.color = mix(mix(paint, surroundStone * (0.95 - 0.23 * ringJoints), casing), slattedColor, shutter);
+-  vec3 sillStone = alentejoTown ? mix(vec3(0.31, 0.30, 0.27), vec3(0.63, 0.60, 0.53), step(0.63, seed)) : trim * 1.10;
++  vec3 sillStone = alentejoTown && !rowMarbleCasing ? mix(vec3(0.31, 0.30, 0.27), vec3(0.63, 0.60, 0.53), step(0.63, seed)) : trim * 1.10;
+   result.color = mix(result.color, sillStone, sill * depth * (shop || entry ? 0.0 : 1.0));
+   vec3 opening = mix(mix(glazing, frame, muntin), frame * 0.32, grille);
+   // An opaque roller sits in front of the glazing and its sash.
+diff --git a/regional-row-finishes.js b/regional-row-finishes.js
+index a5e3ac5..66cb78c 100644
+--- a/regional-row-finishes.js
++++ b/regional-row-finishes.js
+@@ -1,6 +1,7 @@
+ import { ARCH, BF, LC, MAT, STYLE, ZONE } from '../../shared/enums.js';
+ import { decodeAppearanceCode } from '../../shared/appearance-code.js';
+ import { hash32 } from '../../shared/hash.js';
++import { project } from '../../shared/geo.js';
+ import { historicCentresNearTile, modernVernacularEra, yearFromStartDate } from '../../shared/style-data.js';
+ import { inlandSettlements } from './inland-towns.js';
+ import { cleanRing, signedArea } from './polygon.js';
+@@ -13,8 +14,10 @@ export const ROW_FINISH = 32768;
+ export const ROW_KIND = Object.freeze({ stone: 0, white: 1, plaster: 2, azulejo: 3 });
+ const { stone, white, plaster, azulejo } = ROW_KIND;
+ // Non-Porto walls use the high bits for the finish class, trim and ashlar base.
+-// The low eight bits and the depth-bias flag keep their existing meanings.
++// The two dressing flags share Porto-only balcony bits on non-Porto walls.
+ const KIND_SHIFT = 12, TRIM_SHIFT = 9, ASHLAR_BASE = 16384;
++export const ROW_GRANITE_CASING = PORTO_WALL.running;
++export const ROW_MARBLE_CASING = PORTO_WALL.balcony;
+ // Porto's wall word already stores party-wall coverage. Family 3 of the
+ // motif word can carry the same choice without moving the historic wall bits.
+ const PORTO_ROW = 3 << 10;
+@@ -67,6 +70,29 @@ const styleRegions = new Map([
+ const metropolitanStyles = new Set([STYLE.LISBOA_BAIXA_CHIADO, STYLE.LISBOA_ALFAMA_MOURARIA,
+   STYLE.LISBOA_BAIRRO_ALTO, STYLE.PORTO_HISTORIC, STYLE.EVORA_HISTORIC]);
+ const northernFallback = new Set([STYLE.PORTO_MODERN, STYLE.CENTRO_LITORAL, STYLE.SUBURBAN_GENERIC, STYLE.DEFAULT]);
++// Historic cores with a documented material or treatment shared across the
++// ordinary plots. Anchors use metres, with CAOP guarding municipal borders.
++const localFinishes = [
++  ['marble', 'alentejo', '0714', -7.4188, 38.7794, 560],
++  ['graniteCasing', 'minho', '1301', -8.0770, 41.2691, 415],
++  ['paintedLime', 'alentejo', '0209', -7.6639, 37.6385, 385],
++  ['paintedLime', 'alentejo', '0213', -7.5985, 37.9447, 500],
++  ['paintedLime', 'alentejo', '0210', -7.4498, 38.1416, 480],
++  ['dressedStone', 'alentejo', '0704', -7.5892, 38.8438, 520],
++  ['dressedStone', 'alentejo', '1207', -7.1630, 38.8812, 590],
++  ['dressedStone', 'alentejo', '1214', -7.4310, 39.2907, 525],
++].map(([dressing, region, code, lon, lat, reach]) => {
++  const [e, n] = project(ZONE.MAINLAND, lon, lat);
++  return { dressing, region, code, e, n, reach };
++});
++
++const localChoices = {
++  marble: { mix: [0, 96, 4, 0], trim: [[LIME, 71], [OCHRE, 18], [BLUE, 11]] },
++  paintedLime: { mix: [0, 93, 7, 0], trim: [[LIME, 32], [OCHRE, 37], [BLUE, 28], [OXIDE, 3]],
++    paintedShopfronts: true },
++  dressedStone: { trim: [[LIMESTONE, 32], [LIME, 14], [OCHRE, 37], [BLUE, 15], [OXIDE, 2]],
++    paintedHistoricFronts: true },
++};
+ const homes = new Set([ARCH.GENERIC, ARCH.HISTORIC_TOWNHOUSE, ARCH.TERRACED_HOUSE,
+   ARCH.DETACHED_HOUSE, ARCH.POMBALINE_BLOCK, ARCH.RURAL_HOUSE]);
+ const residential = /^(yes|house|residential|detached|semidetached_house|terrace|apartments|mixed_use|villa)$/i;
+@@ -103,7 +129,8 @@ function rowAt(b, source, location) {
+   if (box.east - box.west > 75 || box.north - box.south > 75) return;
+   const x = (box.west + box.east) * .5, y = (box.south + box.north) * .5;
+   const e = source.originX + x, n = source.originY + y;
+-  const region = location(b, e, n);
++  const context = location(b, e, n);
++  const region = context?.region ?? context;
+   if (!region) return;
+   const { landcover, size } = source;
+   const i = Math.floor(x * landcover?.n / size), j = Math.floor(y * landcover?.n / size);
+@@ -114,7 +141,8 @@ function rowAt(b, source, location) {
+   const seed = hash32(b.seed ?? b.id ?? 0, Math.round(e * 100), Math.round(n * 100));
+   const rect = { west: box.west + source.originX, east: box.east + source.originX,
+     south: box.south + source.originY, north: box.north + source.originY };
+-  return { b, seed, region, rect, e, n, ring: ring.map(([x, y]) => [x + source.originX, y + source.originY]), links: [] };
++  return { b, seed, region, dressing: context?.dressing, rect, e, n,
++    ring: ring.map(([x, y]) => [x + source.originX, y + source.originY]), links: [] };
+ }
+ 
+ function regionLookup(tile) {
+@@ -125,10 +153,13 @@ function regionLookup(tile) {
+     .map(c => ({ ...c, reach: c.radius }));
+   const northern = zone === ZONE.MAINLAND ? surveyPlaces.filter(p => !p.metro && intersects(p)) : [];
+   const inland = zone === ZONE.MAINLAND ? inlandSettlements.filter(intersects) : [];
++  const dressing = zone === ZONE.MAINLAND ? localFinishes.filter(intersects) : [];
+   const generic = (settlementAnchors[zone] ?? []).filter(([, , rank]) => rank >= 1)
+     .map(([e, n, rank]) => ({ e, n, reach: rank === 2 ? 500 : 385 })).filter(intersects);
+   return (b, e, n) => {
+     const region = styleRegions.get(b.style), code = b.caop?.municipalityCode;
++    const local = dressing.find(p => p.code === code && p.region === region && closeTo(p, e, n));
++    if (local) return local;
+     if (northernFallback.has(b.style) && northern.some(p => (!code || p.code === code) && closeTo(p, e, n))) return 'minho';
+     if (!region) return;
+     if (metropolitanStyles.has(b.style) || named.some(c => c.style === b.style && closeTo(c, e, n)) ||
+@@ -169,7 +200,8 @@ function fixedFinish(b) {
+ 
+ function assignments(row) {
+   const { b, region } = row;
+-  const palette = regionalRowPalettes[region];
++  const regional = regionalRowPalettes[region], local = localChoices[row.dressing];
++  const palette = local ? { ...regional, ...local } : regional;
+   const fixed = explicitKind(b);
+   const previous = fixedFinish(b);
+   // High granite uplands have little tradition of domestic industrial tiles.
+@@ -184,7 +216,16 @@ function proposal(row, choices, attempt = 0) {
+   const kind = choices.fixed ?? weighted(choices.mix, seed);
+   const hues = choices.colours[kind];
+   const color = row.b.facadeColor >= 0 ? row.b.facadeColor : hues[hash32(seed, 0x68756573) % hues.length];
+-  const trim = weighted(choices.palette.trim, hash32(seed, 0x6672616d));
++  let trim = weighted(choices.palette.trim, hash32(seed, 0x6672616d));
++  if (trim === LIME) {
++    // The local lime palette leaves quiet residential fronts in the row.
++    // Keep an ochre option on inhabited commercial frontages and retain
++    // the earlier blue/ochre distinction on identified historic fronts.
++    if (choices.palette.paintedShopfronts && row.b.flags & BF.HAS_SHOPS) trim = OCHRE;
++    if (choices.palette.paintedHistoricFronts && row.b.flags & BF.HISTORIC) {
++      trim = (((row.b.seed ?? row.seed) >>> 8) & 65535) < .46 * 65536 ? BLUE : OCHRE;
++    }
++  }
+   return { kind, color, trim, ashlar: choices.palette.ashlar && row.b.levels > 1 && kind !== stone };
+ }
+ 
+@@ -274,6 +315,9 @@ export function regionalRowPaint(row, f, home, linearBytes) {
+       f.modern || f.metro || f.metroBelt || f.estate || f.schist || f.farm || f.village || f.coastalTown || home?.rural ||
+       f.fabric && f.fabric !== VILLA) return;
+   const { kind, trim, color, ashlar } = row.choice;
++  const width = Math.min(row.rect.east - row.rect.west, row.rect.north - row.rect.south);
++  const graniteCasing = row.dressing === 'graniteCasing' && !f.porto && row.b.levels > 1 &&
++    (width < 10 || row.links.length > 0) && !(f.appearance[3] & 7) && f.material === MAT.PLASTER;
+   if (row.options.palette.retainPaint) {
+     // Retain the approved coloured render and its existing granite base, as
+     // well as the existing VILLA shader's differently painted frontage bays.
+@@ -284,12 +328,15 @@ export function regionalRowPaint(row, f, home, linearBytes) {
+     // established render and tiles across the span of those multi-bay rows.
+     const longRow = row.b.levels > 1 && Math.max(east - west, north - south) >= 24;
+     if (!row.links.length || f.fabric === VILLA || longRow && (tile || render) ||
+-        render && (coloured(f.color) || kind === white) || tile && kind === azulejo) return;
++        render && (coloured(f.color) || kind === white) || tile && kind === azulejo)
++      return graniteCasing ? { dressing: ROW_GRANITE_CASING } : undefined;
+   }
++  const dressing = row.dressing === 'marble' && trim === LIME ? ROW_MARBLE_CASING : 0;
+   const word = (kind << KIND_SHIFT) | (trim << TRIM_SHIFT) | (ashlar ? ASHLAR_BASE : 0);
+   const rgb = f.porto ? mutedPortoColor(color) : color;
+   return {
+-    wall: f.porto ? undefined : ROW_FINISH | word,
++    wall: f.porto ? undefined : ROW_FINISH | word | dressing,
++    dressing: graniteCasing ? ROW_GRANITE_CASING : undefined,
+     motif: f.porto ? PORTO_ROW | (word >> TRIM_SHIFT) : undefined,
+     paint: [linearBytes[rgb >> 16 & 255], linearBytes[rgb >> 8 & 255], linearBytes[rgb & 255]],
+   };
+@@ -310,9 +357,12 @@ const glslTrim = trimColours.map((rgb, i) => `rowTrim == ${i} ? ${glslColour(rgb
+ export const regionalRowGLSL = {
+   flags: `
+   bool regionalRow = porto ? (metroWord & ${FAMILY_MASK}) == ${PORTO_ROW} : (wall & ${ROW_FINISH}) != 0;
++  bool rowGraniteCasing = !porto && (wall & ${ROW_GRANITE_CASING}) != 0;
++  bool rowMarbleCasing = regionalRow && !porto && (wall & ${ROW_MARBLE_CASING}) != 0;
+   int rowWord = porto ? metroWord << ${TRIM_SHIFT} : wall;`,
+   paint: `
+   bool rowPaintedTrim = false;
++  float rowDressingBaseHeight = rowMarbleCasing ? .49 + seed * .12 : .46;
+   if (regionalRow) {
+     int rowKind = (rowWord >> ${KIND_SHIFT}) & 3;
+     int rowTrim = (rowWord >> ${TRIM_SHIFT}) & 7;
+@@ -326,6 +376,13 @@ export const regionalRowGLSL = {
+     else if (algarveRow && southern) trim = localStone;
+     else if (algarveRow && rowTrim == ${LIME} && (southernTown >= 2 || paintedBarra))
+       trim = bldSouthernPigment(seed);
++    if (rowMarbleCasing) {
++      // Narrow diffuse veins in a matte, pale stone. The lime field remains
++      // separate from the cut stone on each jamb and in the plinth.
++      float curve = .21 * sin(v * 2.8 + seed * 9.0) + .11 * sin(u * 3.6 - v * 1.4);
++      float vein = bldPeriodicLine((u + v * .58 + curve) / 1.1,.035,max(footprint.x,footprint.y) / 1.1);
++      trim = mix(vec3(.79,.775,.731),vec3(.62,.605,.568),vein * .67);
++    }
+     rowPaintedTrim = southernRow && (evoraDistrict || rowTrim > ${LIME} ||
+       (algarveRow && (southern || southernTown >= 2 || paintedBarra)));
+     if (evoraDistrict) localTrim = trim;
+@@ -340,11 +397,12 @@ export const regionalRowGLSL = {
+     float pier = bldLess(buildingEdge, min(buildingWidth * .12, limeBarra ? .075 : .22 + .16 * course), footprint.x);
+     float baseHeight = ashlar ? groundH - .10 : limeBarra ? .34 + .15 * seed : .36;
+     if (rowPaintedTrim) baseHeight = evoraDistrict ? .94 : max(street.x,.55) + .28 * seed;
++    if (rowMarbleCasing) baseHeight = rowDressingBaseHeight;
+     float plinth = bldLess(abovePavement, baseHeight, pavementPx);
+     float frieze = bldLine(roofline - v - .17, .081, footprint.y) * float(!limeBarra);
+     vec3 band = trim;
+     if (!limeBarra) band *= bldBrick(vBldMetres, vec2(.74,.355), footprint);
+-    paint = mix(paint, band, max(plinth, max(pier, frieze)));
++    paint = mix(paint, band, rowMarbleCasing ? plinth : max(plinth, max(pier, frieze)));
+     if (rowPaintedTrim) {
+       float cap = bldLine(abovePavement-baseHeight-.081,.024,pavementPx);
+       float crest = roofline-v;
+@@ -352,11 +410,17 @@ export const regionalRowGLSL = {
+       paint = mix(paint,trim,max(cap,ornament));
+     }
+     paint *= mix(.80, 1.0, smoothstep(-.15,.42,abovePavement));
++  }
++  if (rowGraniteCasing) {
++    trim = vec3(.32,.288,.238) * bldBrick(vBldMetres,vec2(.55,.29),footprint);
++    paint = mix(paint,trim,bldLess(abovePavement,rowDressingBaseHeight,pavementPx));
+   }`,
+   casing: `
+-  if (regionalRow && !porto && !shop && !arcade) {
+-    if (rowPaintedTrim) surround = (entry ? vec2(.195,.215) : vec2(.175,.191)) / baySize;
++  if ((regionalRow || rowGraniteCasing) && !porto && !shop && !arcade) {
++    if (rowMarbleCasing) surround = vec2(.143,.153) / baySize;
++    else if (rowGraniteCasing) surround = (entry ? vec2(.212,.208) : vec2(.188,.191)) / baySize;
++    else if (rowPaintedTrim) surround = (entry ? vec2(.195,.215) : vec2(.175,.191)) / baySize;
+     else surround = (((rowWord >> ${TRIM_SHIFT}) & 7) >= ${LIME} ? vec2(.094,.112) : vec2(.153,.174)) / baySize;
+   }`,
+-  openings: `if (regionalRow && !shop) surroundStone = trim;`,
++  openings: `if ((regionalRow || rowGraniteCasing) && !shop) surroundStone = trim;`,
+ };
+diff --git a/southern-towns.js b/southern-towns.js
+index 300e3c6..cb69313 100644
+--- a/southern-towns.js
++++ b/southern-towns.js
+@@ -45,7 +45,8 @@ export function southernTowns(tile, opts, buildingCount) {
+   const { originX, originY, size } = tile;
+   const nearby = districts.filter(({zone,e,n,radius}) => zone === tile.zone &&
+     e + radius >= originX && e - radius <= originX + size &&
+-    n + radius >= originY && n - radius <= originY + size);
++    n + radius >= originY && n - radius <= originY + size)
++    .map(district => ({ ...district, roofscape:district.kind === OLHAO && opts.olhaoRoofscape !== false }));
+   if (!nearby.length) return;
+   let roofBudget = Math.min(360, Math.floor(buildingCount * (opts.quality === 'high' ? .48 : .24)));
+   return {
+@@ -72,6 +73,12 @@ export function southernTowns(tile, opts, buildingCount) {
+       if (b.archetype === ARCH.MODERN_APARTMENT && !terrace) return;
+       return district;
+     },
++    shape(district, building, shape, area) {
++      if (district?.roofscape && shape === ROOF.HIPPED && area <= 220 &&
++          building.levels <= 2 && building.roofDirection < 0 && building.flags & BF.HEIGHT_ESTIMATED &&
++          !authoredRoof(building)) return ROOF.FLAT;
++      return shape;
++    },
+     pitch(district, building, ring, pitch, shape, eave, rise) {
+       if (district?.kind !== TAVIRA || !pitch || pitch.rooms || shape !== ROOF.HIPPED || rise < 1.05 ||
+           roofBudget < 8 || !(building.flags & BF.HEIGHT_ESTIMATED) || authoredRoof(building)) return pitch;
+@@ -111,11 +118,13 @@ export function finishSouthernTown(b, g) {
+     f.clay = taviraClay[seed % taviraClay.length];
+   } else if (southern.kind === OLHAO && roofShape === ROOF.FLAT && !authoredRoof(b)) {
+     f.terracePaving = [0xf3e7d0, 0xe9d2b2, 0xd8956e, 0xece1cb][seed & 3];
+-    f.olhaoMirante = f.variant === 'olhao-terrace';
++    f.olhaoRoofscape = southern.roofscape;
++    f.olhaoMirante = f.variant === 'olhao-terrace' ||
++      f.olhaoRoofscape && g.area >= 55 && g.area <= 220 && b.levels <= 3 && seed % 100 < 6;
+   }
+ }
+ 
+-export function olhaoMirante(mesh, ring, deck, trim, box, face) {
++export function olhaoMirante(mesh, ring, deck, trim, box, face, upperDeck = false) {
+   const site = terraceFixture(ring, 1.68, 2.22);
+   if (!site) return false;
+   const { x, y, ux, uy } = site;
+@@ -129,6 +138,13 @@ export function olhaoMirante(mesh, ring, deck, trim, box, face) {
+     box(mesh,x-uy*sign*.745,y+ux*sign*.745,deck+1.81,ux,uy,2.14,.11,.44,wall);
+     box(mesh,x+ux*sign*1.015,y+uy*sign*1.015,deck+1.81,ux,uy,.11,1.38,.44,wall);
+   }
++  if (upperDeck) {
++    // A compact contramirante leaves the door and the lower parapet visible.
++    // Seat it behind the stair opening, inside the headhouse footprint.
++    const tx = x + uy * -.24, ty = y - ux * -.24;
++    box(mesh,tx,ty,deck+1.83,ux,uy,1.27,.83,.72,wall);
++    box(mesh,tx,ty,deck+2.55,ux,uy,1.40,.95,.12,trim);
++  }
+   return true;
+ }
+ 

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "museu-da-baleia",
+    "lat": 32.735327951697464,
+    "lon": -16.739342410056306,
+    "h": 34.989,
+    "yaw": 1.1029610078417664,
+    "pitch": -0.1124941490916612,
+    "time": 10,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "teatro-micaelense",
+    "lat": 37.74123467881844,
+    "lon": -25.666293817769542,
+    "h": 30.18,
+    "yaw": -0.10748358193441193,
+    "pitch": -0.038634434869605674,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "museu-de-angra-do-heroismo",
+    "lat": 38.65656525787758,
+    "lon": -27.216748258521392,
+    "h": 64.005,
+    "yaw": 0.3371376341836618,
+    "pitch": -0.22456020446242106,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "torre-da-urzelina",
+    "lat": 38.6460255035311,
+    "lon": -28.127376856838474,
+    "h": 34.944,
+    "yaw": -0.009933911422346934,
+    "pitch": -0.11540622281863408,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ermida-da-mae-de-deus",
+    "lat": 37.743909662319524,
+    "lon": -25.66114763799089,
+    "h": 53.473,
+    "yaw": -1.653598052563146,
+    "pitch": -0.06594718395071875,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-do-colegio-dos-jesuitas-ponta-delgada",
+    "lat": 37.74331580683827,
+    "lon": -25.669736835041395,
+    "h": 35.025,
+    "yaw": 0.386614309027642,
+    "pitch": -0.0017238016100996462,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

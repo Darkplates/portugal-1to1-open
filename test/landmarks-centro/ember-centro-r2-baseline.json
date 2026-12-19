@@ -1,0 +1,282 @@
+[
+  {
+    "id": "jardim-botanico-de-coimbra",
+    "area": 738.477,
+    "density": 7.082,
+    "lat": 40.20640665,
+    "lon": -8.42164114,
+    "rotationDeg": -13.41,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "78dfa57f555204612923f38ecf5261beaf5255ffca75623de6a5bfaa9b3470dc",
+    "score": 3.466,
+    "tier": [
+      {
+        "triangles": 5230,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2741873804971319,
+        "digest": "d3a466f909a87de4c48aff14df844f4133d119657b1009befccce24bd11524f7"
+      },
+      {
+        "triangles": 4342,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.33026255181943803,
+        "digest": "1918bd68841a6cb283aaa62f498c61d69f4b1d03f527bd08be4bd6e700b43a6e"
+      },
+      {
+        "triangles": 3454,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.1580775911986103,
+        "digest": "b24823e86bd79ba5f4e79fbbef21aecd51e1a135f9dc70be340fd22fa20422c0"
+      }
+    ]
+  },
+  {
+    "id": "aveiro-arte-nova",
+    "area": 1258.648,
+    "density": 7.909,
+    "lat": 40.64184254,
+    "lon": -8.65560384,
+    "rotationDeg": 1.61,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "dc2dc3d009d99cca8e6eac2eb9fc75f536cd4ef2b72a5b19c0fe180a7759fe7e",
+    "score": 3.488,
+    "tier": [
+      {
+        "triangles": 9955,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3339025615268709,
+        "digest": "78bc629015633e479a331901d7cac89673e50df0a4e2070b2f32c75ed5a8484a"
+      },
+      {
+        "triangles": 9955,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3339025615268709,
+        "digest": "78bc629015633e479a331901d7cac89673e50df0a4e2070b2f32c75ed5a8484a"
+      },
+      {
+        "triangles": 9955,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3339025615268709,
+        "digest": "78bc629015633e479a331901d7cac89673e50df0a4e2070b2f32c75ed5a8484a"
+      }
+    ]
+  },
+  {
+    "id": "pousada-serra-da-estrela",
+    "area": 2286.065,
+    "density": 6.942,
+    "lat": 40.291531994,
+    "lon": -7.533887506,
+    "rotationDeg": 0,
+    "heightM": 20.5,
+    "heightRef": "ground",
+    "footprint": "76d3e5e280a9d8359a5c78a85948a9aa03793e481b349dfd60d6263749d6549e",
+    "score": 3.528,
+    "tier": [
+      {
+        "triangles": 15869,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.23063835150293024,
+        "digest": "4e9e7e4cf91c6818a24cc44cc57ce50d0af557c56e4e4b2ba5d32cff9cad66bb"
+      },
+      {
+        "triangles": 12113,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.26252786262692973,
+        "digest": "363726a32990c99252a051a1e10b08af4c450cc05311768c0c41e225cc4549d2"
+      },
+      {
+        "triangles": 6581,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.48320923871752014,
+        "digest": "6681305ac0f98a739300c99b8a6db8fa9afdf0f7807f5594e4bc6cc7322d2d35"
+      }
+    ]
+  },
+  {
+    "id": "teatro-aveirense",
+    "area": 1160.019,
+    "density": 8.141,
+    "lat": 40.640130336,
+    "lon": -8.654124955,
+    "rotationDeg": 0,
+    "heightM": 17.8,
+    "heightRef": "ground",
+    "footprint": "fc65078e5b7e7d9c55fbcc29822e88a681cb90110d9fe2281cbcbe2ddd36ba31",
+    "score": 3.684,
+    "tier": [
+      {
+        "triangles": 9444,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.25412960609911056,
+        "digest": "29656e3c1b7df159a396ba57697a1f5d1a455657f3f2e41d8285c3441c4b453c"
+      },
+      {
+        "triangles": 4344,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.30939226519337015,
+        "digest": "410b998715e3cfca5c73a291ba1409c60a2f74e54624aec405a3946f78c71a69"
+      },
+      {
+        "triangles": 1434,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5815899581589958,
+        "digest": "157f6b6783b515bfe123491c5379352363a42bf4ef3106f9f4c96cf8d6975fd4"
+      }
+    ]
+  },
+  {
+    "id": "se-velha-de-coimbra",
+    "area": 1663.166,
+    "density": 8.124,
+    "lat": 40.20877671,
+    "lon": -8.42698792,
+    "rotationDeg": 92.01,
+    "heightM": 23,
+    "heightRef": "ground",
+    "footprint": "e3c465511a9af7c18e3d63a29714339e32bd89c0fcb62d6b94586aa4eb5cb20b",
+    "score": 3.697,
+    "tier": [
+      {
+        "triangles": 13512,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.2461515689757253,
+        "digest": "30aa988484d1d6ffc07593bad144c98ce6396e3ea53f34860bf191eba214da51"
+      },
+      {
+        "triangles": 11280,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.28634751773049644,
+        "digest": "2076ab1233aa33f90938d177aa48fd247b22787b031d12c29a0a416c203693db"
+      },
+      {
+        "triangles": 6110,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5227495908346972,
+        "digest": "3676e68b9ebbf1c74f299ba6f5349d3bc43feb19d5b94937f062ca8d0d1d5908"
+      }
+    ]
+  },
+  {
+    "id": "forte-de-sao-miguel-arcanjo",
+    "area": 829.836,
+    "density": 9.277,
+    "lat": 39.60445844,
+    "lon": -9.08516221,
+    "rotationDeg": -111.29,
+    "heightM": 13,
+    "heightRef": "ground",
+    "footprint": "39ea8869bcdb4720a94b9981eb1ebf7d56df06acddc758b9bc37844e4aa5dc54",
+    "score": 3.701,
+    "tier": [
+      {
+        "triangles": 7698,
+        "draws": 21,
+        "materials": 4,
+        "untextured": 0.32995583268381395,
+        "digest": "fb136720a7dcdba0625be8ad044dfb9a3c6734902ab59df55355d2fda583e140"
+      },
+      {
+        "triangles": 6398,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 0.2975929978118162,
+        "digest": "c11630765c9a4368b3bde5a823c511607d52755d3d55063361933201f42fa4c8"
+      },
+      {
+        "triangles": 3222,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.4717566728739913,
+        "digest": "08034d0e5677b89a4da5eb55ba8eb2a574e6bc40578c2150f7b8ff5c1c54c89a"
+      }
+    ]
+  },
+  {
+    "id": "mosteiro-de-celas",
+    "area": 1558.163,
+    "density": 8.468,
+    "lat": 40.2153625,
+    "lon": -8.41209341,
+    "rotationDeg": 65.31,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "98d998807aa4c5931d5ccac64e081497e73e17595d2da18b9fb1a966a8d2d89b",
+    "score": 3.719,
+    "tier": [
+      {
+        "triangles": 13194,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.26193724420190995,
+        "digest": "a3814489bae371984608f0e1a4ef2d0b6dad89f3890da9b3c010dd07322d891f"
+      },
+      {
+        "triangles": 9442,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.28722728235543316,
+        "digest": "b7566bfc316d42d62d5373c4d05301ddf9ead9c4804853b3855c5bb842f042dc"
+      },
+      {
+        "triangles": 4678,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.5797349294570329,
+        "digest": "63cd431a6f30f80e4a16cf701915369190bdd998587b5f30d4ac1c0194d2fb6e"
+      }
+    ]
+  },
+  {
+    "id": "catedral-de-idanha-a-velha",
+    "area": 441.582,
+    "density": 8.547,
+    "lat": 39.99630345,
+    "lon": -7.14457515,
+    "rotationDeg": 96.64,
+    "heightM": 9.5,
+    "heightRef": "ground",
+    "footprint": "9be19f31a9d969b0c01e528627a4b6904f2456bad38864700dfa404ca09d0c5b",
+    "score": 3.73,
+    "tier": [
+      {
+        "triangles": 3774,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.26232114467408585,
+        "digest": "f31d79305bdf0405bfc8e8bc6d819f665ee2af6e66fe2d8693fe4451dcb812f2"
+      },
+      {
+        "triangles": 2806,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.25445473984319317,
+        "digest": "27d54949212636b0b74f2722332d00321ee9138c659332fc441d4dbd54bc3843"
+      },
+      {
+        "triangles": 1650,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.43272727272727274,
+        "digest": "7457125db1b055189a19f1fa2b5fa7b2e769ab8ef21da72cf488c83cbf31814c"
+      }
+    ]
+  }
+]

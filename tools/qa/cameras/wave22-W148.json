@@ -1,0 +1,7 @@
+[
+  {"name":"faial-verge-eye-july","lat":38.59563717,"lon":-28.67970999,"h":496.38,"yaw":-0.11142,"pitch":-0.05115,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"faial-verge-30m-july","lat":38.59545462,"lon":-28.67951532,"h":522.26,"yaw":0.47500,"pitch":-0.65591,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"flores-lajedo-hedges-july","lat":39.39086,"lon":-31.24806,"h":210.18,"yaw":-0.8,"pitch":-0.62,"time":12.5,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"sao-miguel-incenso-windbreak","lat":37.85686434,"lon":-25.79099015,"h":263.81,"yaw":-1.04720,"pitch":-0.02680,"time":13,"wait":65,"mode":"fly","date":"2026-07-12","weather":"clear_nortada"},
+  {"name":"faial-verge-eye-december","lat":38.59563717,"lon":-28.67970999,"h":496.38,"yaw":-0.11142,"pitch":-0.05115,"time":13,"wait":65,"mode":"fly","date":"2026-12-04","weather":"clear_nortada"}
+]

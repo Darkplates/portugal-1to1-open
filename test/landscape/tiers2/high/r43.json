@@ -1,0 +1,719 @@
+{
+  "method": "ANGLE GPU timestamps for the static terrain, buildings, Props and Landscape scene. Both arms use the selected tier and scene bounds. The control uses accepted tiers1 foliage and omits the new Faro placements. The replay omits dynamic Life, Decor, production shadows and post-processing.",
+  "quality": "high",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 2233 ms",
+    "afterScrub OK 1840 ms",
+    "before OK 2217 ms",
+    "beforeScrub OK 2421 ms",
+    "greenery OK 34 ms",
+    "ground OK 5506 ms",
+    "leaf-greenery OK 33 ms",
+    "amadora-rua-macau-facades-street: GPU ms p50/p95 before 1.253/1.311, after 1.271/1.295, paired delta p50/p95 -0.004/0.056",
+    "benfica-facades-street: GPU ms p50/p95 before 1.398/1.409, after 1.404/1.418, paired delta p50/p95 0.004/0.031",
+    "faro-alto-rodes-facades-street: GPU ms p50/p95 before 1.166/1.327, after 1.205/1.250, paired delta p50/p95 0.041/0.113",
+    "odivelas-bombeiros-pharmacy-street: GPU ms p50/p95 before 1.354/1.362, after 1.351/1.361, paired delta p50/p95 -0.003/0.009",
+    "odivelas-facades-street: GPU ms p50/p95 before 1.258/1.265, after 1.257/1.264, paired delta p50/p95 0.000/0.008",
+    "porto-ramalde-facades-street: GPU ms p50/p95 before 1.540/1.585, after 1.537/1.576, paired delta p50/p95 0.006/0.050",
+    "ramalde-exercito-libertador-cafe-street: GPU ms p50/p95 before 0.996/1.012, after 0.991/1.012, paired delta p50/p95 -0.001/0.014"
+  ],
+  "cameras": [
+    {
+      "name": "amadora-rua-macau-facades-street",
+      "changed": 0,
+      "count": 138,
+      "triangles": 1601,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 125,
+        "6": 3,
+        "8": 10
+      },
+      "before": {
+        "count": 138,
+        "triangles": 1601,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 125,
+          "6": 3,
+          "8": 10
+        }
+      },
+      "staticDraws": [
+        172,
+        172
+      ],
+      "staticTriangles": [
+        960519,
+        960519
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 2,
+          "triangles": 1612,
+          "walls": 0
+        },
+        {
+          "draws": 2,
+          "triangles": 1612,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "bus-shelter": 35,
+          "lamp-modern": 468,
+          "ecoponto": 1,
+          "hydrant": 4,
+          "estate": 76,
+          "hatchback": 196,
+          "saloon": 32,
+          "crossover": 97,
+          "van": 63,
+          "traffic-signals": 7,
+          "crossing-signals": 1,
+          "lisbon-kiosk": 1,
+          "plane": 64,
+          "waste-basket": 6
+        },
+        {
+          "bus-shelter": 35,
+          "lamp-modern": 468,
+          "ecoponto": 1,
+          "hydrant": 4,
+          "estate": 76,
+          "hatchback": 196,
+          "saloon": 32,
+          "crossover": 97,
+          "van": 63,
+          "traffic-signals": 7,
+          "crossing-signals": 1,
+          "lisbon-kiosk": 1,
+          "plane": 64,
+          "waste-basket": 6
+        }
+      ]
+    },
+    {
+      "name": "odivelas-facades-street",
+      "changed": 0,
+      "count": 168,
+      "triangles": 1731,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 164,
+        "1": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "before": {
+        "count": 168,
+        "triangles": 1731,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 164,
+          "1": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        }
+      },
+      "staticDraws": [
+        179,
+        179
+      ],
+      "staticTriangles": [
+        944954,
+        944954
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 5,
+          "triangles": 8818,
+          "walls": 0
+        },
+        {
+          "draws": 5,
+          "triangles": 8818,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 334,
+          "plane": 855,
+          "bus-regional": 21,
+          "lamp-modern": 524,
+          "tree-grate": 22,
+          "charge-post": 1,
+          "ecoponto": 2,
+          "hatchback": 159,
+          "saloon": 34,
+          "van": 44,
+          "crossover": 67,
+          "estate": 57,
+          "drinking-fountain": 1,
+          "play-slide": 1,
+          "bench": 21,
+          "statue": 2,
+          "pharmacy-cross": 1,
+          "waste-basket": 4
+        },
+        {
+          "broadleaf": 334,
+          "plane": 855,
+          "bus-regional": 21,
+          "lamp-modern": 524,
+          "tree-grate": 22,
+          "charge-post": 1,
+          "ecoponto": 2,
+          "hatchback": 159,
+          "saloon": 34,
+          "van": 44,
+          "crossover": 67,
+          "estate": 57,
+          "drinking-fountain": 1,
+          "play-slide": 1,
+          "bench": 21,
+          "statue": 2,
+          "pharmacy-cross": 1,
+          "waste-basket": 4
+        }
+      ]
+    },
+    {
+      "name": "benfica-facades-street",
+      "changed": 0,
+      "count": 172,
+      "triangles": 3420,
+      "draws": 2,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 72,
+        "6": 76,
+        "7": 24
+      },
+      "before": {
+        "count": 172,
+        "triangles": 3420,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 72,
+          "6": 76,
+          "7": 24
+        }
+      },
+      "staticDraws": [
+        171,
+        171
+      ],
+      "staticTriangles": [
+        1002968,
+        1002968
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 2,
+          "triangles": 496,
+          "walls": 0
+        },
+        {
+          "draws": 2,
+          "triangles": 496,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 574,
+          "poplar": 59,
+          "eucalyptus": 6,
+          "conifer": 2,
+          "plane": 388,
+          "bus-shelter": 21,
+          "fuel": 1,
+          "lamp-modern": 445,
+          "no-entry": 1,
+          "tree-grate": 16,
+          "charge-post": 3,
+          "ecoponto": 2,
+          "hatchback": 188,
+          "crossover": 106,
+          "saloon": 41,
+          "estate": 60,
+          "van": 54,
+          "palm": 1,
+          "orange": 1,
+          "traffic-signals": 10,
+          "pharmacy-cross": 2,
+          "drinking-fountain": 2,
+          "crossing-signals": 2,
+          "waste-basket": 7,
+          "cypress": 4,
+          "statue": 1,
+          "bench": 1
+        },
+        {
+          "broadleaf": 574,
+          "poplar": 59,
+          "eucalyptus": 6,
+          "conifer": 2,
+          "plane": 388,
+          "bus-shelter": 21,
+          "fuel": 1,
+          "lamp-modern": 445,
+          "no-entry": 1,
+          "tree-grate": 16,
+          "charge-post": 3,
+          "ecoponto": 2,
+          "hatchback": 188,
+          "crossover": 106,
+          "saloon": 41,
+          "estate": 60,
+          "van": 54,
+          "palm": 1,
+          "orange": 1,
+          "traffic-signals": 10,
+          "pharmacy-cross": 2,
+          "drinking-fountain": 2,
+          "crossing-signals": 2,
+          "waste-basket": 7,
+          "cypress": 4,
+          "statue": 1,
+          "bench": 1
+        }
+      ]
+    },
+    {
+      "name": "porto-ramalde-facades-street",
+      "changed": 4.837782118055555,
+      "count": 6067,
+      "triangles": 115918,
+      "draws": 4,
+      "nearGrass": 338,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "0": 4663,
+        "1": 2,
+        "6": 934,
+        "7": 306,
+        "27": 136,
+        "30": 26
+      },
+      "before": {
+        "count": 6067,
+        "triangles": 110814,
+        "draws": 4,
+        "nearGrass": 338,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "0": 4663,
+          "1": 2,
+          "6": 934,
+          "7": 306,
+          "27": 136,
+          "30": 26
+        }
+      },
+      "staticDraws": [
+        176,
+        176
+      ],
+      "staticTriangles": [
+        911802,
+        916906
+      ],
+      "terrainDraws": 16,
+      "scatter": [
+        {
+          "draws": 3,
+          "triangles": 948,
+          "walls": 0
+        },
+        {
+          "draws": 3,
+          "triangles": 948,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 182,
+          "cypress": 77,
+          "plane": 65,
+          "laurel": 4,
+          "poplar": 6,
+          "stone-pine": 1,
+          "conifer": 4,
+          "palm": 1,
+          "bus-stcp": 4,
+          "pharmacy-cross": 1,
+          "bench": 3,
+          "bollard": 1,
+          "statue": 1,
+          "traffic-signals": 3,
+          "lamp-modern": 296,
+          "ecoponto": 1,
+          "tree-grate": 16,
+          "hydrant": 4,
+          "crossing-signals": 12,
+          "charge-post": 2,
+          "waste-basket": 14,
+          "hatchback": 61,
+          "crossover": 43,
+          "estate": 31,
+          "saloon": 19,
+          "van": 17,
+          "oak": 23
+        },
+        {
+          "broadleaf": 182,
+          "cypress": 77,
+          "plane": 65,
+          "laurel": 4,
+          "poplar": 6,
+          "stone-pine": 1,
+          "conifer": 4,
+          "palm": 1,
+          "bus-stcp": 4,
+          "pharmacy-cross": 1,
+          "bench": 3,
+          "bollard": 1,
+          "statue": 1,
+          "traffic-signals": 3,
+          "lamp-modern": 296,
+          "ecoponto": 1,
+          "tree-grate": 16,
+          "hydrant": 4,
+          "crossing-signals": 12,
+          "charge-post": 2,
+          "waste-basket": 14,
+          "hatchback": 61,
+          "crossover": 43,
+          "estate": 31,
+          "saloon": 19,
+          "van": 17,
+          "oak": 23
+        }
+      ]
+    },
+    {
+      "name": "faro-alto-rodes-facades-street",
+      "changed": 0.8984375,
+      "count": 1,
+      "triangles": 10,
+      "draws": 1,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "4": 1
+      },
+      "before": {
+        "count": 1,
+        "triangles": 10,
+        "draws": 1,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "4": 1
+        }
+      },
+      "staticDraws": [
+        174,
+        177
+      ],
+      "staticTriangles": [
+        775561,
+        776957
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 5,
+          "triangles": 64138,
+          "walls": 0
+        },
+        {
+          "draws": 5,
+          "triangles": 64138,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "palm": 351,
+          "lamp-modern": 440,
+          "post-box": 1,
+          "bus-regional": 8,
+          "kiosk": 1,
+          "pharmacy-cross": 2,
+          "bench": 22,
+          "waste-basket": 17,
+          "fountain": 1,
+          "no-entry": 1,
+          "tree-grate": 7,
+          "charge-post": 2,
+          "public-phone": 3,
+          "ecoponto": 1,
+          "hatchback": 140,
+          "van": 37,
+          "saloon": 27,
+          "crossover": 57,
+          "estate": 30,
+          "traffic-signals": 2,
+          "play-slide": 1,
+          "play-swings": 1
+        },
+        {
+          "palm": 354,
+          "lamp-modern": 440,
+          "post-box": 1,
+          "bus-regional": 8,
+          "kiosk": 1,
+          "pharmacy-cross": 2,
+          "bench": 22,
+          "waste-basket": 18,
+          "fountain": 1,
+          "no-entry": 1,
+          "tree-grate": 7,
+          "charge-post": 2,
+          "public-phone": 3,
+          "ecoponto": 1,
+          "hatchback": 140,
+          "van": 37,
+          "saloon": 27,
+          "crossover": 57,
+          "estate": 30,
+          "traffic-signals": 2,
+          "play-slide": 1,
+          "play-swings": 1,
+          "tree-planter": 2
+        }
+      ]
+    },
+    {
+      "name": "odivelas-bombeiros-pharmacy-street",
+      "changed": 0,
+      "count": 14,
+      "triangles": 174,
+      "draws": 2,
+      "nearGrass": 10,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 12,
+        "6": 2
+      },
+      "before": {
+        "count": 14,
+        "triangles": 174,
+        "draws": 2,
+        "nearGrass": 10,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 12,
+          "6": 2
+        }
+      },
+      "staticDraws": [
+        195,
+        195
+      ],
+      "staticTriangles": [
+        963321,
+        963321
+      ],
+      "terrainDraws": 12,
+      "scatter": [
+        {
+          "draws": 7,
+          "triangles": 21409,
+          "walls": 0
+        },
+        {
+          "draws": 7,
+          "triangles": 21409,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "conifer": 5,
+          "broadleaf": 412,
+          "plane": 559,
+          "lamp-modern": 677,
+          "fountain": 1,
+          "bollard": 1,
+          "bench": 31,
+          "bus-regional": 8,
+          "ecoponto": 3,
+          "tree-grate": 14,
+          "waste-basket": 11,
+          "hatchback": 101,
+          "estate": 38,
+          "saloon": 25,
+          "van": 29,
+          "crossover": 57,
+          "pharmacy-cross": 1,
+          "statue": 3,
+          "kiosk": 1,
+          "lamp-wall": 1,
+          "drinking-fountain": 1
+        },
+        {
+          "conifer": 5,
+          "broadleaf": 412,
+          "plane": 559,
+          "lamp-modern": 677,
+          "fountain": 1,
+          "bollard": 1,
+          "bench": 31,
+          "bus-regional": 8,
+          "ecoponto": 3,
+          "tree-grate": 14,
+          "waste-basket": 11,
+          "hatchback": 101,
+          "estate": 38,
+          "saloon": 25,
+          "van": 29,
+          "crossover": 57,
+          "pharmacy-cross": 1,
+          "statue": 3,
+          "kiosk": 1,
+          "lamp-wall": 1,
+          "drinking-fountain": 1
+        }
+      ]
+    },
+    {
+      "name": "ramalde-exercito-libertador-cafe-street",
+      "changed": 0,
+      "count": 0,
+      "triangles": 0,
+      "draws": 0,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {},
+      "before": {
+        "count": 0,
+        "triangles": 0,
+        "draws": 0,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {}
+      },
+      "staticDraws": [
+        173,
+        173
+      ],
+      "staticTriangles": [
+        633999,
+        633999
+      ],
+      "terrainDraws": 9,
+      "scatter": [
+        {
+          "draws": 3,
+          "triangles": 962,
+          "walls": 0
+        },
+        {
+          "draws": 3,
+          "triangles": 962,
+          "walls": 0
+        }
+      ],
+      "propCounts": [
+        {
+          "broadleaf": 307,
+          "cypress": 50,
+          "poplar": 53,
+          "conifer": 7,
+          "palm": 3,
+          "laurel": 2,
+          "bus-stcp": 16,
+          "traffic-signals": 13,
+          "bollard": 4,
+          "lamp-modern": 397,
+          "tree-grate": 13,
+          "hydrant": 1,
+          "crossing-signals": 9,
+          "charge-post": 1,
+          "waste-basket": 4,
+          "hatchback": 164,
+          "saloon": 34,
+          "estate": 52,
+          "van": 47,
+          "crossover": 73,
+          "plane": 29,
+          "pharmacy-cross": 2,
+          "ecoponto": 1,
+          "eucalyptus": 3,
+          "oak": 1,
+          "fuel": 1
+        },
+        {
+          "broadleaf": 307,
+          "cypress": 50,
+          "poplar": 53,
+          "conifer": 7,
+          "palm": 3,
+          "laurel": 2,
+          "bus-stcp": 16,
+          "traffic-signals": 13,
+          "bollard": 4,
+          "lamp-modern": 397,
+          "tree-grate": 13,
+          "hydrant": 1,
+          "crossing-signals": 9,
+          "charge-post": 1,
+          "waste-basket": 4,
+          "hatchback": 164,
+          "saloon": 34,
+          "estate": 52,
+          "van": 47,
+          "crossover": 73,
+          "plane": 29,
+          "pharmacy-cross": 2,
+          "ecoponto": 1,
+          "eucalyptus": 3,
+          "oak": 1,
+          "fuel": 1
+        }
+      ]
+    }
+  ]
+}

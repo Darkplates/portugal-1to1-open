@@ -1,0 +1,30 @@
+[
+  {
+    "name": "c-vila-real",
+    "lat": 41.29515306745881,
+    "lon": -7.746999097380763,
+    "yaw": 0,
+    "pitch": 0.04,
+    "time": 16,
+    "eye": 1.7,
+    "clear": 6,
+    "clearMargin": 1.7,
+    "wait": 30,
+    "mode": "fly",
+    "h": 427.39581066305783
+  },
+  {
+    "name": "c-santarem-centro",
+    "lat": 39.236270208991776,
+    "lon": -8.686002120825831,
+    "yaw": 0,
+    "pitch": 0.04,
+    "time": 16,
+    "eye": 1.7,
+    "clear": 6,
+    "clearMargin": 1.7,
+    "wait": 30,
+    "mode": "fly",
+    "h": 105.93499016531038
+  }
+]

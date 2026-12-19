@@ -1,0 +1,202 @@
+[
+ {
+  "name": "lisboa-rua-augusta-sunset",
+  "lat": 38.709703,
+  "lon": -9.136801,
+  "yaw": 1.859,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "lisboa-rua-augusta-blue",
+  "lat": 38.709703,
+  "lon": -9.136801,
+  "yaw": 1.859,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "porto-ribeira-sunset",
+  "lat": 41.1395,
+  "lon": -8.611,
+  "yaw": 0.3,
+  "pitch": -0.15,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "porto-ribeira-blue",
+  "lat": 41.1395,
+  "lon": -8.611,
+  "yaw": 0.3,
+  "pitch": -0.15,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "coimbra-ferreira-borges-sunset",
+  "lat": 40.209291,
+  "lon": -8.429601,
+  "yaw": -1.411,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "coimbra-ferreira-borges-blue",
+  "lat": 40.209291,
+  "lon": -8.429601,
+  "yaw": -1.411,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "guimaraes-oliveira-sunset",
+  "lat": 41.442894,
+  "lon": -8.295285,
+  "yaw": -0.507,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "guimaraes-oliveira-blue",
+  "lat": 41.442894,
+  "lon": -8.295285,
+  "yaw": -0.507,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "tomar-eye-sunset",
+  "lat": 39.603759,
+  "lon": -8.415143,
+  "yaw": -1.368,
+  "pitch": -0.04,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "tomar-eye-blue",
+  "lat": 39.603759,
+  "lon": -8.415143,
+  "yaw": -1.368,
+  "pitch": -0.04,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "serpa-eye-sunset",
+  "lat": 37.943606,
+  "lon": -7.597709,
+  "yaw": -1.955,
+  "pitch": -0.04,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "serpa-eye-blue",
+  "lat": 37.943606,
+  "lon": -7.597709,
+  "yaw": -1.955,
+  "pitch": -0.04,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "lagos-gil-eanes-sunset",
+  "lat": 37.102083,
+  "lon": -8.673549,
+  "yaw": 0.4,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "lagos-gil-eanes-blue",
+  "lat": 37.102083,
+  "lon": -8.673549,
+  "yaw": 0.4,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "nazare-beach-sunset",
+  "lat": 39.601,
+  "lon": -9.0705,
+  "yaw": 4.4,
+  "pitch": -0.04,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "nazare-beach-blue",
+  "lat": 39.601,
+  "lon": -9.0705,
+  "yaw": 4.4,
+  "pitch": -0.04,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "funchal-santa-maria-sunset",
+  "lat": 32.647793,
+  "lon": -16.903589,
+  "yaw": -1.62,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "funchal-santa-maria-blue",
+  "lat": 32.647793,
+  "lon": -16.903589,
+  "yaw": -1.62,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "ponta-delgada-portas-sunset",
+  "lat": 37.739618,
+  "lon": -25.668623,
+  "yaw": -0.932,
+  "pitch": 0.02,
+  "time": 20.9,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ },
+ {
+  "name": "ponta-delgada-portas-blue",
+  "lat": 37.739618,
+  "lon": -25.668623,
+  "yaw": -0.932,
+  "pitch": 0.02,
+  "time": 21.6,
+  "date": "2026-06-21",
+  "weather": "clear_nortada"
+ }
+]

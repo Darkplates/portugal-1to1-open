@@ -1,0 +1,7 @@
+[
+  {"name":"santa-cruz-flores-eye","lat":39.453278,"lon":-31.127108,"h":20.26911,"yaw":-1.043,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"madalena-pico-eye","lat":38.536167,"lon":-28.527073,"h":8.2357,"yaw":-0.31,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"vila-franca-do-campo-eye","lat":37.716318,"lon":-25.432995,"h":22.35902,"yaw":1.366,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"santa-cruz-graciosa-eye","lat":39.085735,"lon":-28.006297,"h":6.92,"yaw":1.493,"pitch":-0.04,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"},
+  {"name":"canhas-eye","lat":32.697048418,"lon":-17.117270004,"h":423.84874,"yaw":2.61761,"pitch":-0.02861,"time":11,"date":"2026-06-21","wait":70,"weather":"clear_nortada","mode":"fly"}
+]

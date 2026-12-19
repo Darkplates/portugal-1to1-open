@@ -1,0 +1,374 @@
+diff --git a/build.js b/build.js
+index fb7988c..eae7543 100644
+--- a/build.js
++++ b/build.js
+@@ -42,6 +42,7 @@ import { partyWallIndex } from './party-walls.js';
+ import { facadePaint, facadePaintSource, hasWhitePaintComponent, roofPaint } from './paint.js';
+ import { mutedPortoColor, PARTY_WALL_SHIFT, PARTY_WALL_STEPS, PORTO_BALCONY, PORTO_BLOCK_FINISH, PORTO_WALL, portoBayCount, portoFrontages, portoHouse, portoRoofFixture } from './porto.js';
+ import { offsetContour, pitchedRoof, portoPitchedRoof, tesouraRoof } from './roofs.js';
++import { emitNearRoof, nearRoofPlan } from './near-roofs.js';
+ import { roofSlopeCode, roofWeatherCode } from './roofscape.js';
+ import { flightShape, flightFinish, slopeUV } from './roof-flight.js';
+ import { schistVillageFinish, schistVillagesNearTile, VILLAGE_SLATE_COLORS } from './schist-villages.js';
+@@ -1755,6 +1756,7 @@ export function buildBuildings(tile, opts = {}) {
+   let stepSlots=stepLimit;
+   const inlandStairs = [];
+   const northernDetails = [];
++  const nearRoofs = [];
+   let regionalStacks = 0, infillId = 0, canopySupports;
+   const { street } = context;
+   for (const source of buildings) {
+@@ -1973,9 +1975,22 @@ export function buildBuildings(tile, opts = {}) {
+           key: roof.key, firstVertex, endVertex: roof.count, firstIndex, endIndex: roof.indexCount,
+         });
+       }
++      if (opts.detail === 2 && opts.streamedFacadeRelief && opts.detailCenter && opts.quality !== 'low' &&
++          opts.nearRoofTrim !== false) {
++        const [x,y]=opts.detailCenter;
++        const distance=Math.min(...ring.map(p=>Math.hypot(p[0]-x,p[1]-y)));
++        if (distance <= (opts.detailRadius ?? 150)) {
++          const plan=nearRoofPlan(building,geometry);
++          if (plan && (plan.edges.length || plan.seams.length || plan.tank))
++            nearRoofs.push({building,roof,plan,deck,eave,color,distance});
++        }
++      }
+       const beforeFixtures = roof.count;
+       if (stack && regionalStacks < MAX_REGIONAL_STACKS &&
+-          regionalStack(roof, geometry, building, stack, deck, environment)) regionalStacks++;
++          regionalStack(roof, geometry, building, stack, deck, environment)) {
++        regionalStacks++;
++        opts.onRegionalChimney?.(building, stack);
++      }
+       const beforeVernacular = roof.count;
+       if (detail > 0 && opts.quality !== 'low' && groundBearing &&
+           (finish.variant === 'terceira-imperio' || finish.variant === 'olhao-terrace' || finish.olhaoMirante ||
+@@ -2091,5 +2106,15 @@ export function buildBuildings(tile, opts = {}) {
+       opts.onGeometry?.(building,roof.key,first,roof.indexCount);
+     }
+   }
++  let roofAllowance=nearRoofs.length ? Math.min(1152,Math.floor(
++    [...meshes.values()].reduce((sum,m)=>sum+m.indexCount/3,0)*.05)) : 0;
++  nearRoofs.sort((a,b)=>a.distance-b.distance || a.building.id-b.building.id);
++  for(const {building,roof,plan,deck,eave,color} of nearRoofs){
++    if(roofAllowance<6) break;
++    const first=roof.indexCount, start=roof.count;
++    roofAllowance-=emitNearRoof(roof,plan,eave,deck,color,roofAllowance,face,box);
++    roof.roofDetail?.fill(ROOF_SURFACE.stack,start,roof.count);
++    if(roof.indexCount>first) opts.onGeometry?.(building,roof.key,first,roof.indexCount);
++  }
+   return [...meshes.values()].filter(mesh => mesh.indexCount > 0).map(mesh => mesh.buffers());
+ }
+diff --git a/materials.js b/materials.js
+index d8e9b1b..e27d3b6 100644
+--- a/materials.js
++++ b/materials.js
+@@ -31,6 +31,7 @@ import { schistSurfaceGLSL } from './schist-surface.js';
+ import { MAX_TOWN_FRONT, MIN_TWO_TOWN_BAYS } from './town-roofs.js';
+ import { townSashGLSL } from './town-windows.js';
+ import { modernDetailShader } from './modern-blocks.js';
++import { roofTileTexture } from './roof-maps.js';
+ import { slopeVertex, slopePaint } from './roof-flight.js';
+ import { periodGLSL } from './period-fronts.js';
+ import { northGLSL } from './north-fabric.js';
+@@ -860,12 +861,18 @@ BldSurface bldFacade() {
+     float product = step(slot,silhouetteWidth)*step(abs(pane.y+.33),height);
+     float stock = product*clamp(1.15-4.0*max(px.x,px.y),0.0,1.0);
+     float sky = clamp((footprint.x-footprint.y)*3.2,0.0,.38);
++    vec3 room = vec3(.135,.119,.10);
++    if (style == ${STYLE.LISBOA_BAIXA_CHIADO}) {
++      float exposure = smoothstep(.8*footprint.y,1.8*footprint.y,footprint.x)*step(.29,abs(pane.x));
++      room += exposure*vec3(.078,.062,.047);
++      lit = max(lit,.73*exposure);
++    }
+     vec3 rack = vec3(.18,.13,.09)+stock*(display==4 ? vec3(.22,.31,.23) : display==2 ? vec3(.34,.20,.09) : vec3(.27,.19,.15));
+-    glazing = mix(glazing,vec3(.135,.119,.10)+lit*rack+sky*vec3(.12,.22,.33),1.0-uNight);
++    glazing = mix(glazing,room+lit*rack+sky*vec3(.12,.22,.33),1.0-uNight);
+   }
+   if (arcade) {
+     float recess = bldLess(center.y, halfSize.y * 0.24, px.y);
+-    glazing *= mix(0.25, 0.95, recess);
++    glazing *= mix(mix(0.25,0.60,shop ? 1.0-uNight : 0.0), 0.95, recess);
+   }
+   vec2 openingSpan = 2.0 * halfSize;
+   float muntin = 0.0;
+@@ -1146,8 +1153,11 @@ float bldSlatePattern(vec2 uv, vec2 footprint) {
+ `;
+ 
+ function tileMaterial(three, uBldAA, uBldRoofPatina) {
++  const tileMap = roofTileTexture(three);
+   const material = standard(three, 'bld.roof.tile', { color: 0xffffff, vertexColors: true, roughness: 0.86 });
++  if (tileMap) material.addEventListener?.("dispose", () => tileMap.dispose());
+   material.onBeforeCompile = shader => {
++    if (tileMap) shader.uniforms.uBldRoofTileMap = { value: tileMap };
+     shader.uniforms.uBldAA = uBldAA;
+     shader.uniforms.uBldRoofPatina = uBldRoofPatina;
+     shader.vertexShader = (roofFinishVertex + roofWeatherVertex +
+@@ -1161,7 +1171,8 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+         ${utilityVertexGLSL('uv')}
+       `);
+     modernDetailShader(shader, true);
+-    shader.fragmentShader = (roofShader + shader.fragmentShader)
++    const maps = tileMap ? "#define BLD_ROOF_MAPS\nuniform highp sampler2DArray uBldRoofTileMap;\n" : "";
++    shader.fragmentShader = (maps + roofShader + shader.fragmentShader)
+       .replace('#include <color_fragment>', `
+         #include <color_fragment>
+         vec2 bldRoofFootprint = fwidth(vBldRoofUV);
+@@ -1176,6 +1187,28 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+         bool bldNormalRelief = vBldRoofFinish < 34000.0 && (bldRoofSurface & ${ROOF_SURFACE.relief}) != 0 &&
+           (bldRoofSurface & ${ROOF_SURFACE.slate | ROOF_SURFACE.thatch}) == 0;
+         bool bldClay = vBldRoofFinish < 34000.0 && (bldRoofSurface & ${ROOF_SURFACE.stack | ROOF_SURFACE.slate | ROOF_SURFACE.thatch}) == 0;
++
++        vec2 roofTilt = vec2(0.0);
++        float roofRoughness = .86;
++        #ifdef BLD_ROOF_MAPS
++        vec2 roofDx = dFdx(vBldRoofUV), roofDy = dFdy(vBldRoofUV);
++        bool bldStone = (bldRoofSurface & ${ROOF_SURFACE.slate}) != 0;
++        if ((bldClay || bldStone) && vBldRoofFinish < 34000.0) {
++          bool bldSchist = (bldRoofSurface & ${ROOF_SURFACE.schist}) != 0;
++          float kind = bldStone ? (bldSchist ? 3.0 : 2.0) : (bldMarselha ? 0.0 : 1.0);
++          vec2 spacing = bldStone ? (bldSchist ? vec2(.49,.23) : vec2(.39,.21)) : bldPeriod;
++          vec2 repeatMetres = spacing * 4.0;
++          vec4 tiles = textureGrad(uBldRoofTileMap, vec3(vBldRoofUV / repeatMetres,kind),
++            roofDx / repeatMetres, roofDy / repeatMetres);
++          diffuseColor.rgb *= .48 + tiles.r * .66;
++          if (vSlopeSpan < 0.0) {
++            float dampEdge = 1.0-smoothstep(.09,.72,-vBldRoofUV.y);
++            diffuseColor.rgb = mix(diffuseColor.rgb,vec3(.113,.127,.056),dampEdge*.39*tiles.r);
++          }
++          roofTilt = (tiles.gb-.5)*(.82*bldTileVisibility);
++          roofRoughness = tiles.a;
++        }
++        #else
+         float bldRelief = 0.0;
+         if (bldNormalRelief || (bldClay && bldTileVisibility > 0.0)) {
+           if (bldMarselha) {
+@@ -1192,7 +1225,15 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+           diffuseColor.rgb *= bldVillageStone(vBldRoofUV, bldRoofFootprint, vec2(0.49, 0.23), 17.0, true);
+         } else if ((bldRoofSurface & ${ROOF_SURFACE.slate}) != 0) {
+           diffuseColor.rgb *= bldSlatePattern(vBldRoofUV, bldRoofFootprint);
+-        } else if (bldThatch) {
++        } else if (bldClay) {
++          float tone = 0.98;
++          if (bldTileVisibility > 0.0) {
++            tone = mix(tone, 0.77 + bldRelief * 0.30 + bldHash(floor(bldCell)) * 0.11, bldTileVisibility);
++          }
++          diffuseColor.rgb *= tone;
++        }
++        #endif
++        if (bldThatch) {
+           float fibre = bldFineRepeat(vBldRoofUV.x / 0.075, 0.18, bldRoofFootprint.x / 0.075);
+           float bundle = bldFineRepeat(vBldRoofUV.y / 0.54, 0.07, bldRoofFootprint.y / 0.54);
+           diffuseColor.rgb *= 1.06 - 0.17 * fibre - 0.13 * bundle;
+@@ -1203,12 +1244,6 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+             diffuseColor.rgb = mix(diffuseColor.rgb,vec3(.497,.289,.115),.38)
+               *(1.0-.45*tie-.24*reed-.38*crown);
+           }
+-        } else if (bldClay) {
+-          float tone = 0.98;
+-          if (bldTileVisibility > 0.0) {
+-            tone = mix(tone, 0.77 + bldRelief * 0.30 + bldHash(floor(bldCell)) * 0.11, bldTileVisibility);
+-          }
+-          diffuseColor.rgb *= tone;
+         }
+         diffuseColor.rgb = bldTrimTone(diffuseColor.rgb, vViewPosition);
+         if (vBldRoofFinish >= 34000.0) diffuseColor.rgb = bldUtilityRoof(diffuseColor.rgb, vViewPosition);
+@@ -1218,8 +1253,19 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+         }
+         ${slopePaint}
+       `)
++      .replace('#include <roughnessmap_fragment>', `
++        #include <roughnessmap_fragment>
++        roughnessFactor = roofRoughness;
++      `)
+       .replace('#include <normal_fragment_maps>', `
+         #include <normal_fragment_maps>
++        #ifdef BLD_ROOF_MAPS
++        if (dot(roofTilt,roofTilt) > 0.000001) {
++          vec3 across = cross(viewMatrix[1].xyz, normal);
++          across *= inversesqrt(max(dot(across,across), 0.00001));
++          normal = normalize(normal + across*roofTilt.x - cross(normal,across)*roofTilt.y);
++        }
++        #else
+         vec3 bldDpdx = dFdx(-vViewPosition);
+         vec3 bldDpdy = dFdy(-vViewPosition);
+         vec3 bldRx = cross(bldDpdy, normal);
+@@ -1229,6 +1275,7 @@ function tileMaterial(three, uBldAA, uBldRoofPatina) {
+         if (bldNormalRelief && abs(bldDenom) > 0.00000001) {
+           normal = normalize(abs(bldDenom) * normal - bldGradient * (0.013 * bldTileVisibility));
+         }
++        #endif
+       `);
+   };
+   return material;
+diff --git a/near-roofs.js b/near-roofs.js
+new file mode 100644
+index 0000000..b3f850a
+--- /dev/null
++++ b/near-roofs.js
+@@ -0,0 +1,90 @@
++import { ARCH, BF, STYLE } from '../../shared/enums.js';
++import { containsPoint } from './polygon.js';
++
++const southern = new Set([STYLE.LISBOA_BAIXA_CHIADO,STYLE.LISBOA_ALFAMA_MOURARIA,
++  STYLE.LISBOA_BAIRRO_ALTO,STYLE.LISBOA_MODERN,STYLE.LISBOA_AVENIDAS,STYLE.BELEM,
++  STYLE.ALENTEJO_WHITE,STYLE.EVORA_HISTORIC,STYLE.ALGARVE]);
++const service = new Set([STYLE.ALENTEJO_WHITE,STYLE.EVORA_HISTORIC,STYLE.ALGARVE]);
++const protectedBuildings = BF.PART | BF.LANDMARK | BF.OUTLINE_HAS_PARTS | BF.UNDERGROUND;
++const roofHouses = new Set([ARCH.GENERIC,ARCH.POMBALINE_BLOCK,ARCH.HISTORIC_TOWNHOUSE,
++  ARCH.TERRACED_HOUSE,ARCH.DETACHED_HOUSE,ARCH.RURAL_HOUSE,ARCH.ART_DECO_APARTMENT]);
++
++export function nearRoofPlan(building, geometry) {
++  const { pitch, ring, holes, finish, eave }=geometry;
++  if (building.landmark || building.flags & protectedBuildings || !roofHouses.has(finish.arch) ||
++      finish.utility || finish.modern || geometry.roofOnly || geometry.min>0 ||
++      finish.roof?.covering==='thatch') return;
++  const courses=southern.has(finish.style) && !finish.slate ? finish.rawSeed%5===0 ? 3 : 2 : 1;
++  const edges=[], seams=[];
++  if (pitch?.heightAt) {
++    for(let i=0;i<ring.length;i++){
++      const a=ring[i], b=ring[(i+1)%ring.length], dx=b[0]-a[0], dy=b[1]-a[1];
++      const length=Math.hypot(dx,dy), x=(a[0]+b[0])/2, y=(a[1]+b[1])/2;
++      if(length<2.1 || pitch.heightAt([x,y])>eave+.10) continue;
++      edges.push({x,y,ux:dx/length,uy:dy/length,length});
++    }
++    const shared=new Map();
++    const pointKey=p=>p.map(c=>Math.round(c*100)).join(',');
++    for(const face of pitch.faces) for(let i=0;i<face.length;i++){
++      const a=face[i], b=face[(i+1)%face.length];
++      if(Math.min(a[2],b[2])<eave-.07 || Math.max(a[2],b[2])<eave+.24 ||
++          Math.hypot(b[0]-a[0],b[1]-a[1])<.9) continue;
++      const key=[pointKey(a),pointKey(b)].sort().join(';');
++      if(!shared.has(key)) { shared.set(key,{a,b,face}); continue; }
++      const dx=b[0]-a[0],dy=b[1]-a[1], length=Math.hypot(dx,dy);
++      const mid=[(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2];
++      // Reject planar subdivisions and valleys. Both adjoining planes
++      // must fall away from the seam relative to its interpolated height.
++      const falls=patch=>patch.some(p=>{
++        const along=((p[0]-mid[0])*dx+(p[1]-mid[1])*dy)/(length*length);
++        const offset=((p[0]-mid[0])*dy-(p[1]-mid[1])*dx)/length;
++        return Math.abs(offset)>.15 && p[2]<mid[2]+along*(b[2]-a[2])-.035;
++      });
++      if(falls(face) && falls(shared.get(key).face)) seams.push({a,b,ux:dx/length,uy:dy/length});
++    }
++  }
++  const x=ring.reduce((sum,p)=>sum+p[0],0)/ring.length;
++  const y=ring.reduce((sum,p)=>sum+p[1],0)/ring.length;
++  const seats=[
++    [x-.7,y-.7],[x-.7,y+.7],[x+.7,y-.7],[x+.7,y+.7],
++  ];
++  const tank=!pitch && service.has(finish.style) && building.levels>=2 &&
++    finish.rawSeed%9===0 && !finish.olhaoMirante && !holes.length &&
++    seats.every(([u,v])=>containsPoint(ring,u,v)) ? [x,y] : undefined;
++  return {courses,edges,seams,tank,heightAt:pitch?.heightAt};
++}
++
++export function emitNearRoof(mesh, plan, eave, deck, color, spare, face, box) {
++  const start=mesh.indexCount;
++  const keep=cost=>spare-(mesh.indexCount-start)/3>=cost;
++  for(const {a,b,ux,uy} of plan.seams){
++    if(!keep(6)) break;
++    const edge=(p,offset,height)=>[p[0]+uy*offset,p[1]-ux*offset,p[2]+height];
++    const peakA=edge(a,0,.103), peakB=edge(b,0,.103);
++    const skirt=(p,offset)=>{
++      const result=edge(p,offset,-.01);
++      const seat=plan.heightAt?.(result.slice(0,2));
++      if(Number.isFinite(seat)) result[2]=Math.min(p[2],seat)-.01;
++      return result;
++    };
++    const leftA=skirt(a,.095), leftB=skirt(b,.095);
++    const rightA=skirt(a,-.095), rightB=skirt(b,-.095);
++    face(mesh,[leftA,leftB,peakB,peakA],color);
++    face(mesh,[peakA,peakB,rightB,rightA],color);
++    face(mesh,[leftA,peakA,rightA],color);
++    face(mesh,[rightB,peakB,leftB],color);
++  }
++  for(const {x,y,ux,uy,length} of plan.edges){
++    if(!keep(12*plan.courses)) break;
++    for(let j=0;j<plan.courses;j++){
++      const width=.24-.045*j;
++      box(mesh,x+uy*width*.36,y-ux*width*.36,eave-.07-.067*j,ux,uy,length,width,.066,color);
++    }
++  }
++  if(plan.tank && keep(24)){
++    const [x,y]=plan.tank;
++    box(mesh,x,y,deck,1,0,1.14,1.12,.52,0xd3cabb);
++    box(mesh,x,y,deck+.52,1,0,1.20,1.18,.09,0xb7af9e);
++  }
++  return (mesh.indexCount-start)/3;
++}
+diff --git a/roof-flight.js b/roof-flight.js
+index e56cbc1..2041471 100644
+--- a/roof-flight.js
++++ b/roof-flight.js
+@@ -50,8 +50,11 @@ export function flightFinish(b,g) {
+     !!(b.flags & BF.HISTORIC || g.centre || f.town || b.appearanceEra==='1880-1930' ||
+       b.appearanceEra==='1930-1960' || (seed>>>10)%100<37);
+   f.clay=(old ? oldClay : newClay)[seed%6];
++  const historicRoof=f.style===STYLE.LISBOA_BAIXA_CHIADO || f.style===STYLE.LISBOA_ALFAMA_MOURARIA ||
++    f.style===STYLE.LISBOA_BAIRRO_ALTO || f.style===STYLE.PORTO_HISTORIC || g.centre;
++  const lisbonSuburb=f.style===STYLE.LISBOA_AVENIDAS || f.style===STYLE.LISBOA_MODERN;
+   f.marseille=/^(marseille|marselha)$/i.test(material) ||
+-    (!/^lusa$/i.test(material) && (seed>>>17)%100 < (old ? 65 : 28));
++    (!historicRoof && !/^lusa$/i.test(material) && (lisbonSuburb || (seed>>>17)%100 < 36));
+   f.wet=north.has(f.style);
+   f.flight=true;
+ }
+diff --git a/roof-maps.js b/roof-maps.js
+new file mode 100644
+index 0000000..2d63148
+--- /dev/null
++++ b/roof-maps.js
+@@ -0,0 +1,53 @@
++import { hash32 } from '../../shared/hash.js';
++
++export const ROOF_MAP_SIZE = 128;
++export const ROOF_MAP_LAYERS = 4;
++const clamp = x => Math.max(0, Math.min(1, x));
++const byte = x => Math.round(clamp(x) * 255);
++const srgb = x => x <= .0031308 ? 12.92*x : 1.055*x**(1/2.4)-.055;
++const fract = x => x-Math.floor(x);
++const smooth = (a,b,x) => {
++  const t=clamp((x-a)/(b-a));
++  return t*t*(3-2*t);
++};
++
++export function roofTileMaps(seed=0x74656c68) {
++  const side=ROOF_MAP_SIZE;
++  const data=new Uint8Array(side*side*ROOF_MAP_LAYERS*4);
++  const surface=(layer,x,y) => {
++    const u=((x+.5)/side)*4, v=((y+.5)/side)*4;
++    const row=(Math.floor(v)+4)%4;
++    const stagger=layer>=2 ? .5*(row%2) : 0;
++    const column=(Math.floor(u+stagger)+4)%4;
++    const s=fract(u+stagger), t=fract(v);
++    const joint=smooth(.03,.15,Math.min(s,1-s));
++    const course=smooth(.015,.14,t);
++    const rib=layer===1 ? .5-.5*Math.cos(s*Math.PI*2) :
++      layer===3 ? joint*(.85+.15*Math.sin((s+t)*Math.PI*2)) : joint;
++    const height=layer===1 ? .066*rib+.019*course : layer===0 ? .032*rib+.018*course : .018*joint+.016*course;
++    const variation=hash32(seed,layer,row,column)/4294967296-.5;
++    const grit=.012*Math.sin(u*19*Math.PI)*Math.sin(v*17*Math.PI);
++    const tone=.45+.17*rib+.24*course+.075*variation+grit;
++    return [height,tone,.71+.14*(1-rib)+.10*variation];
++  };
++  for(let layer=0;layer<ROOF_MAP_LAYERS;layer++) for(let y=0;y<side;y++) for(let x=0;x<side;x++){
++    const [h,tone,roughness]=surface(layer,x,y);
++    const dx=(h-surface(layer,(x+side-1)%side,y)[0])*13;
++    const dy=(h-surface(layer,x,(y+side-1)%side)[0])*13;
++    data.set([byte(srgb(tone)),byte(srgb(clamp(.5-dx))),byte(srgb(clamp(.5-dy))),byte(roughness)],
++      ((layer*side+y)*side+x)*4);
++  }
++  return data;
++}
++
++export function roofTileTexture(three) {
++  if (!three.DataArrayTexture) return;
++  const texture=new three.DataArrayTexture(roofTileMaps(),ROOF_MAP_SIZE,ROOF_MAP_SIZE,ROOF_MAP_LAYERS);
++  texture.wrapS=texture.wrapT=three.RepeatWrapping;
++  texture.magFilter=three.LinearFilter;
++  texture.minFilter=three.LinearMipmapLinearFilter;
++  texture.colorSpace=three.SRGBColorSpace;
++  texture.generateMipmaps=true;
++  texture.needsUpdate=true;
++  return texture;
++}

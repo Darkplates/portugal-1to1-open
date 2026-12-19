@@ -1,0 +1,14 @@
+[
+  {"name":"serra-da-estrela-winter","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela-winter-storm","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"storm"},
+  {"name":"serra-da-estrela","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"torre-eye-january","lat":40.32312,"lon":-7.61120,"h":1990.55,"yaw":2.47,"pitch":-0.09,"time":12.5,"wait":35,"mode":"fly","date":"2027-01-15","weather":"clear_nortada"},
+  {"name":"torre-eye-march","lat":40.32312,"lon":-7.61120,"h":1990.55,"yaw":2.47,"pitch":-0.09,"time":12.5,"wait":35,"mode":"fly","date":"2027-03-15","weather":"clear_nortada"},
+  {"name":"torre-eye-april","lat":40.32312,"lon":-7.61120,"h":1990.55,"yaw":2.47,"pitch":-0.09,"time":12.5,"wait":35,"mode":"fly","date":"2027-04-15","weather":"clear_nortada"},
+  {"name":"torre-eye-storm","lat":40.32312,"lon":-7.61120,"h":1990.55,"yaw":2.47,"pitch":-0.09,"time":12.5,"wait":35,"mode":"fly","date":"2027-01-15","weather":"storm"},
+  {"name":"pico-january","lat":38.499,"lon":-28.406,"h":1450,"yaw":-2.973,"pitch":0.22,"time":20.3,"wait":35,"mode":"fly","date":"2027-01-15","weather":"clear_nortada"},
+  {"name":"pico-january-noon","lat":38.499,"lon":-28.406,"h":1450,"yaw":-2.973,"pitch":0.22,"time":12.5,"wait":35,"mode":"fly","date":"2027-01-15","weather":"clear_nortada"},
+  {"name":"braganca-cidadela-winter","lat":41.802797,"lon":-6.755524,"h":701.2555,"yaw":1.5,"pitch":-0.04,"time":11,"wait":70,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"evora-montado-winter","lat":38.564,"lon":-8.006,"h":390,"yaw":-1.65,"pitch":-0.42,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"clear_nortada"},
+  {"name":"lisboa-rua-augusta-rain","lat":38.709703,"lon":-9.136801,"h":19.285,"yaw":1.859,"pitch":0.02,"time":15,"wait":40,"mode":"fly","date":"2026-12-21","weather":"atlantic_front"}
+]

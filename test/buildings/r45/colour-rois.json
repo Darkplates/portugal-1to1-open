@@ -1,0 +1,92 @@
+{
+    "portimaoBase":  {
+                         "image":  "portimao-alto-quintao-street.png",
+                         "rect":  [
+                                      400,
+                                      527,
+                                      424,
+                                      551
+                                  ],
+                         "pixels":  576,
+                         "luma":  [
+                                      90.581,
+                                      176.633
+                                  ],
+                         "red":  [
+                                     0,
+                                     0
+                                 ]
+                     },
+    "portimaoBlind":  {
+                          "image":  "portimao-alto-quintao-street.png",
+                          "rect":  [
+                                       702,
+                                       373,
+                                       738,
+                                       402
+                                   ],
+                          "pixels":  1044,
+                          "luma":  [
+                                       107.348,
+                                       137.469
+                                   ],
+                          "red":  [
+                                      0,
+                                      0
+                                  ]
+                      },
+    "bejaAllOpenings":  {
+                            "image":  "beja-25-abril-street.png",
+                            "rect":  [
+                                         232,
+                                         268,
+                                         994,
+                                         444
+                                     ],
+                            "pixels":  134112,
+                            "luma":  [
+                                         120.893,
+                                         129.159
+                                     ],
+                            "red":  [
+                                        16561,
+                                        1790
+                                    ]
+                        },
+    "bejaGroundWindow":  {
+                             "image":  "beja-25-abril-street.png",
+                             "rect":  [
+                                          317,
+                                          407,
+                                          400,
+                                          465
+                                      ],
+                             "pixels":  4814,
+                             "luma":  [
+                                          103.237,
+                                          116.619
+                                      ],
+                             "red":  [
+                                         977,
+                                         0
+                                     ]
+                         },
+    "viseuWindow":  {
+                        "image":  "viseu-marzovelos-street.png",
+                        "rect":  [
+                                     476,
+                                     465,
+                                     557,
+                                     519
+                                 ],
+                        "pixels":  4374,
+                        "luma":  [
+                                     72.656,
+                                     79.55
+                                 ],
+                        "red":  [
+                                    0,
+                                    0
+                                ]
+                    }
+}

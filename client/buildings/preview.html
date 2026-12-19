@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Building catalogue</title>
+  <style>
+    :root { color-scheme: dark; font: 14px/1.45 system-ui, sans-serif; color: #eee8dd; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; overflow: hidden; background: #232e35; }
+    canvas, #labels { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #labels { pointer-events: none; overflow: hidden; }
+    .label { position: absolute; translate: -50% -100%; width: max-content; max-width: 13rem;
+      text-align: center; padding: 3px 7px; background: #172229eb; border: 1px solid #637276;
+      border-radius: 4px; font-size: 11px; line-height: 1.24; }
+    .label span { color: #c5b8a4; display: block; font-size: 10px; }
+    header { position: absolute; z-index: 1; inset: 18px 18px auto; display: flex; gap: 14px; align-items: flex-start;
+      justify-content: space-between; pointer-events: none; }
+    .panel { padding: 13px 15px; background: #172229f0; border: 1px solid #647175; border-radius: 8px; pointer-events: auto; }
+    h1 { font-size: 17px; font-weight: 650; margin: 0 0 4px; }
+    #stats { color: #d7cab6; font-variant-numeric: tabular-nums; }
+    .controls { display: flex; align-items: end; flex-wrap: wrap; gap: 8px; }
+    label { display: grid; gap: 4px; color: #d7cab6; font-size: 11px; }
+    button, select { font: inherit; color: #eee8dd; background: #26353e; border: 1px solid #6f7a7b;
+      border-radius: 4px; padding: 6px 9px; }
+    button { cursor: pointer; }
+    button:focus-visible, select:focus-visible { outline: 2px solid #facc83; outline-offset: 2px; }
+    #hint { position: absolute; bottom: 18px; left: 18px; max-width: calc(100vw - 36px); }
+    @media (max-width: 700px) {
+      header { flex-direction: column; inset: 9px 9px auto; gap: 6px; }
+      .panel { padding: 8px; }
+      select { max-width: 35vw; }
+      #hint { bottom: 9px; left: 9px; }
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="labels" aria-hidden="true"></div>
+  <header>
+    <div class="panel">
+      <h1>Portugal 1:1 · Building catalogue</h1>
+      <output id="stats" aria-live="polite">Building catalogue…</output>
+    </div>
+    <div class="controls panel">
+      <label>Regional style<select id="style"></select></label>
+      <label>Archetype<select id="arch"></select></label>
+      <label>Detail<select id="detail">
+        <option value="0">0 · Massing</option>
+        <option value="1">1 · Facades</option>
+        <option value="2" selected>2 · Architectural details</option>
+      </select></label>
+      <button id="night" type="button" aria-pressed="false">Night</button>
+    </div>
+  </header>
+  <div class="panel" id="hint">Drag to orbit · Right drag to pan · Scroll to zoom</div>
+  <script type="module">
+    import('./preview.js').catch(error => {
+      document.querySelector('#stats').textContent = 'Could not load the catalogue. Check the browser console.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

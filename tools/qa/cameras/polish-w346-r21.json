@@ -1,0 +1,93 @@
+[
+  {
+    "name": "vila-do-corvo-matriz",
+    "lat": 39.672069359000496,
+    "lon": -31.111067630977647,
+    "h": 32.52,
+    "yaw": 1.6656497266942225,
+    "pitch": -0.2551823906208183,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-do-santissimo-salvador-horta",
+    "lat": 38.53697848275242,
+    "lon": -28.626127639933124,
+    "h": 51.94,
+    "yaw": 0.9865793179656649,
+    "pitch": -0.32175055439664213,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "portas-da-cidade",
+    "lat": 37.73933334221985,
+    "lon": -25.668191244301575,
+    "h": 13.88,
+    "yaw": 0.8879355669978444,
+    "pitch": -0.15991312315821926,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ermida-da-senhora-da-paz",
+    "lat": 37.72787349361499,
+    "lon": -25.431454776428115,
+    "h": 246.99,
+    "yaw": -0.012379191293542147,
+    "pitch": -0.28379410920832787,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-matriz-de-sao-sebastiao",
+    "lat": 37.74003663682294,
+    "lon": -25.6688435821222,
+    "h": 22.08,
+    "yaw": -1.4769955314602585,
+    "pitch": -0.2023216283783037,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "se-de-angra",
+    "lat": 38.65582423462985,
+    "lon": -27.22120072888104,
+    "h": 46.03,
+    "yaw": -2.836716440004701,
+    "pitch": -0.2914567944778671,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "igreja-do-monte",
+    "lat": 32.67557138844156,
+    "lon": -16.902634093622133,
+    "h": 598.08,
+    "yaw": -0.2944721904672736,
+    "pitch": -0.35299038782691045,
+    "time": 15,
+    "date": "2026-06-21",
+    "wait": 60,
+    "mode": "fly",
+    "weather": "clear_nortada"
+  }
+]

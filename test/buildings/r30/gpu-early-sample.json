@@ -1,0 +1,49 @@
+{
+  "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+  "width": 2560,
+  "height": 1440,
+  "views": {
+    "lisboa-rua-augusta": {
+      "meshSHA256": "5caa2326096ea7f3236897b97dced7cdd44ae3d43e50a55c53fcad90582ba137",
+      "R27": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 2.6835,
+        "p95": 2.7195
+      },
+      "R30WithEarlySample": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 4.3548,
+        "p95": 4.4041
+      },
+      "R30": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 4.3394,
+        "p95": 4.394
+      }
+    },
+    "porto-santa-catarina": {
+      "meshSHA256": "a6f1747b17158cc7007490725fac15031ecde480da6002489d12fbd0fa3c3e92",
+      "R27": {
+        "draws": 69,
+        "frames": 120,
+        "p50": 3.6163,
+        "p95": 3.6572
+      },
+      "R30WithEarlySample": {
+        "draws": 69,
+        "frames": 120,
+        "p50": 5.646,
+        "p95": 5.6908
+      },
+      "R30": {
+        "draws": 69,
+        "frames": 120,
+        "p50": 5.5734,
+        "p95": 5.6294
+      }
+    }
+  }
+}

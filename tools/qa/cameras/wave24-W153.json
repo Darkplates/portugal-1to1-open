@@ -1,0 +1,6 @@
+[
+  {"name":"monsanto","lat":40.039,"lon":-7.115,"h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":35,"mode":"fly","date":"2026-06-21"},
+  {"name":"monsanto-tors-eye","lat":40.0376994955,"lon":-7.1140615519,"h":708.599635,"yaw":2.3543951,"pitch":0.03324474,"time":12,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"serra-da-estrela","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21"},
+  {"name":"estrela-tors-eye","lat":40.3232524758,"lon":-7.6081817944,"h":1956.417374,"yaw":0.60906585,"pitch":0.30093704,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

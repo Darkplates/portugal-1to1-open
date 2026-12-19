@@ -1,0 +1,7 @@
+[
+  {"name":"lisboa-rua-augusta-blue","lat":38.709703,"lon":-9.136801,"h":19.27,"yaw":1.859,"pitch":0.02,"time":21.6,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-rua-augusta-night","lat":38.709703,"lon":-9.136801,"h":19.27,"yaw":1.859,"pitch":0.02,"time":23,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-santa-catarina-night","lat":41.148923,"lon":-8.606105,"h":96.45,"yaw":2.859,"pitch":0.02,"time":23,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"braga-rua-souto-night","lat":41.550685,"lon":-8.425078,"h":196.84,"yaw":-1.431,"pitch":0.02,"time":23,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"lisboa-rua-augusta-day","lat":38.709703,"lon":-9.136801,"h":19.27,"yaw":1.859,"pitch":0.02,"time":16,"wait":60,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

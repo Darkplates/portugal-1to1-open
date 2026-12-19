@@ -1,0 +1,49 @@
+{
+  "baseline": "9bd21f8",
+  "batchSize": 32,
+  "pairCount": 12,
+  "results": {
+    "evora-all-tiers": {
+      "baseline": {
+        "wall": 0.5455000000001746,
+        "cpu": 0.96875
+      },
+      "candidate": {
+        "wall": 6.929399999999987,
+        "cpu": 8.3125
+      },
+      "ratio": {
+        "wall": 12.702841429876752,
+        "cpu": 8.580645161290322
+      }
+    },
+    "evora-near": {
+      "baseline": {
+        "wall": 0.48649999999997817,
+        "cpu": 0.5
+      },
+      "candidate": {
+        "wall": 3.90979999999945,
+        "cpu": 4.40625
+      },
+      "ratio": {
+        "wall": 8.036587872558325,
+        "cpu": 8.8125
+      }
+    },
+    "monte-all-tiers": {
+      "baseline": {
+        "wall": 1.0621000000001004,
+        "cpu": 1.46875
+      },
+      "candidate": {
+        "wall": 1.0497999999997774,
+        "cpu": 1
+      },
+      "ratio": {
+        "wall": 0.9884191695694173,
+        "cpu": 0.6808510638297872
+      }
+    }
+  }
+}

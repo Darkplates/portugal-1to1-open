@@ -1,0 +1,202 @@
+[
+  {
+    "id": "palacio-fialho",
+    "area": 1028.81,
+    "density": 8.195,
+    "budget": [
+      {
+        "triangles": 8431,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 1325
+      },
+      {
+        "triangles": 4171,
+        "draws": 4,
+        "materials": 4,
+        "untextured": 799
+      },
+      {
+        "triangles": 112,
+        "draws": 3,
+        "materials": 3,
+        "untextured": 28
+      }
+    ]
+  },
+  {
+    "id": "santuario-do-senhor-jesus-da-piedade",
+    "area": 532.13,
+    "density": 8.199,
+    "budget": [
+      {
+        "triangles": 4363,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 906
+      },
+      {
+        "triangles": 2701,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 690
+      },
+      {
+        "triangles": 332,
+        "draws": 5,
+        "materials": 3,
+        "untextured": 60
+      }
+    ]
+  },
+  {
+    "id": "farol-de-alfanzina",
+    "area": 595.69,
+    "density": 8.261,
+    "budget": [
+      {
+        "triangles": 4921,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 1553
+      },
+      {
+        "triangles": 2393,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 1159
+      },
+      {
+        "triangles": 798,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 786
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-sao-lourenco-almancil",
+    "area": 296.44,
+    "density": 8.525,
+    "budget": [
+      {
+        "triangles": 2527,
+        "draws": 17,
+        "materials": 4,
+        "untextured": 848
+      },
+      {
+        "triangles": 1319,
+        "draws": 14,
+        "materials": 4,
+        "untextured": 672
+      },
+      {
+        "triangles": 1155,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 356
+      }
+    ]
+  },
+  {
+    "id": "igreja-de-santo-antonio-lagos",
+    "area": 217.69,
+    "density": 9.045,
+    "budget": [
+      {
+        "triangles": 1969,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 495
+      },
+      {
+        "triangles": 1557,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 331
+      },
+      {
+        "triangles": 1174,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 208
+      }
+    ]
+  },
+  {
+    "id": "igreja-da-misericordia-de-tavira",
+    "area": 428.06,
+    "density": 9.419,
+    "budget": [
+      {
+        "triangles": 4032,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 766
+      },
+      {
+        "triangles": 2711,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 440
+      },
+      {
+        "triangles": 1328,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 152
+      }
+    ]
+  },
+  {
+    "id": "igreja-do-carmo-faro",
+    "area": 630.56,
+    "density": 9.675,
+    "budget": [
+      {
+        "triangles": 6101,
+        "draws": 16,
+        "materials": 4,
+        "untextured": 1174
+      },
+      {
+        "triangles": 4277,
+        "draws": 16,
+        "materials": 4,
+        "untextured": 846
+      },
+      {
+        "triangles": 2491,
+        "draws": 15,
+        "materials": 4,
+        "untextured": 344
+      }
+    ]
+  },
+  {
+    "id": "torre-do-relogio-albufeira",
+    "area": 353.25,
+    "density": 9.905,
+    "budget": [
+      {
+        "triangles": 3499,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 3456
+      },
+      {
+        "triangles": 2011,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 1968
+      },
+      {
+        "triangles": 1131,
+        "draws": 8,
+        "materials": 3,
+        "untextured": 1088
+      }
+    ]
+  }
+]

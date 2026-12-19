@@ -1,0 +1,233 @@
+{
+  "resolution": [
+    2560,
+    1440
+  ],
+  "report": [
+    "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "after OK 4357 ms",
+    "afterScrub OK 3120 ms",
+    "before OK 8782 ms",
+    "beforeScrub OK 5663 ms",
+    "greenery OK 29 ms",
+    "ground OK 14408 ms",
+    "alentejo-road-edge-may: GPU ms p50/p95 before 0.845/0.889, after 0.907/1.237, paired delta p50/p95 0.104/0.412",
+    "algarve-barrocal-wall: GPU ms p50/p95 before 0.959/1.037, after 0.952/1.066, paired delta p50/p95 0.002/0.096",
+    "beira-schist-village-edge: GPU ms p50/p95 before 1.069/1.144, after 1.103/1.219, paired delta p50/p95 0.018/0.166",
+    "geres-meadow-leonte: GPU ms p50/p95 before 1.112/1.263, after 1.357/1.436, paired delta p50/p95 0.199/0.330",
+    "geres-meadow: GPU ms p50/p95 before 0.698/0.752, after 0.890/0.963, paired delta p50/p95 0.195/0.268",
+    "minho-country-lane: GPU ms p50/p95 before 0.982/1.049, after 0.985/1.097, paired delta p50/p95 0.014/0.068"
+  ],
+  "cameras": [
+    {
+      "name": "geres-meadow-leonte",
+      "changed": 18.417317708333332,
+      "count": 19116,
+      "triangles": 259541,
+      "draws": 7,
+      "nearGrass": 3456,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "2": 8794,
+        "5": 3098,
+        "6": 5,
+        "8": 36,
+        "11": 93,
+        "12": 41,
+        "14": 400,
+        "17": 6198,
+        "19": 124,
+        "20": 135,
+        "21": 181,
+        "22": 2,
+        "23": 3,
+        "24": 6
+      },
+      "before": {
+        "count": 12467,
+        "triangles": 146061,
+        "draws": 4,
+        "nearGrass": 1568,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "2": 8794,
+          "5": 3098,
+          "6": 5,
+          "8": 36,
+          "11": 93,
+          "12": 41,
+          "14": 400
+        }
+      }
+    },
+    {
+      "name": "minho-country-lane",
+      "changed": 1.1602647569444444,
+      "count": 7513,
+      "triangles": 86736,
+      "draws": 6,
+      "nearGrass": 1095,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "2": 7230,
+        "6": 6,
+        "8": 53,
+        "11": 106,
+        "12": 75,
+        "18": 4,
+        "19": 22,
+        "21": 14,
+        "22": 1,
+        "24": 2
+      },
+      "before": {
+        "count": 7470,
+        "triangles": 83124,
+        "draws": 3,
+        "nearGrass": 1095,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "2": 7230,
+          "6": 6,
+          "8": 53,
+          "11": 106,
+          "12": 75
+        }
+      }
+    },
+    {
+      "name": "alentejo-road-edge-may",
+      "changed": 0.5041232638888888,
+      "count": 5312,
+      "triangles": 64759,
+      "draws": 4,
+      "nearGrass": 252,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "3": 5081,
+        "9": 72,
+        "10": 103,
+        "18": 7,
+        "19": 10,
+        "20": 17,
+        "21": 14,
+        "25": 1,
+        "26": 7
+      },
+      "before": {
+        "count": 5256,
+        "triangles": 59735,
+        "draws": 2,
+        "nearGrass": 252,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "3": 5081,
+          "9": 72,
+          "10": 103
+        }
+      }
+    },
+    {
+      "name": "algarve-barrocal-wall",
+      "changed": 0.5708550347222222,
+      "count": 255,
+      "triangles": 4254,
+      "draws": 3,
+      "nearGrass": 0,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "4": 223,
+        "9": 20,
+        "10": 4,
+        "25": 5,
+        "26": 3
+      },
+      "before": {
+        "count": 247,
+        "triangles": 3454,
+        "draws": 2,
+        "nearGrass": 0,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "4": 223,
+          "9": 20,
+          "10": 4
+        }
+      }
+    },
+    {
+      "name": "beira-schist-village-edge",
+      "changed": 2.2549913194444446,
+      "count": 3571,
+      "triangles": 70859,
+      "draws": 6,
+      "nearGrass": 356,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "1": 12,
+        "5": 3080,
+        "8": 1,
+        "14": 8,
+        "18": 110,
+        "19": 152,
+        "20": 79,
+        "21": 99,
+        "22": 14,
+        "23": 6,
+        "24": 10
+      },
+      "before": {
+        "count": 3093,
+        "triangles": 30947,
+        "draws": 2,
+        "nearGrass": 349,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "1": 12,
+          "5": 3080,
+          "8": 1
+        }
+      }
+    },
+    {
+      "name": "geres-meadow",
+      "changed": 16.696180555555557,
+      "count": 12758,
+      "triangles": 189500,
+      "draws": 4,
+      "nearGrass": 2029,
+      "mappedBlooms": 0,
+      "soilTriangles": 0,
+      "species": {
+        "5": 5718,
+        "14": 400,
+        "17": 6200,
+        "19": 143,
+        "20": 188,
+        "21": 109
+      },
+      "before": {
+        "count": 6118,
+        "triangles": 76380,
+        "draws": 2,
+        "nearGrass": 443,
+        "mappedBlooms": 0,
+        "soilTriangles": 0,
+        "species": {
+          "5": 5718,
+          "14": 400
+        }
+      }
+    }
+  ]
+}

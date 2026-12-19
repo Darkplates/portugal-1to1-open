@@ -1,0 +1,22 @@
+diff --git a/tile-worker.js b/tile-worker.js
+index d641520..2395a8d 100644
+--- a/tile-worker.js
++++ b/tile-worker.js
+@@ -217,11 +217,16 @@ export async function buildTilePayload(request, tile, modules, signal, timings,
+     buildingOpts.onArcades = (building, plan) => (arcadePlans ??= new Map()).set(building.ring, plan);
+   }
+   const terrainTile = measure('build.terrainResolution', () => terrainAtRenderResolution(tile, quality));
++  // The request carries distance to the tile bounds, not a local eye.
++  // A level-zero tile less than one cell away is in the occupied 3×3.
++  const buildingDrawOpts = level === 0 && quality !== 'low' && Number.isFinite(request.distance) &&
++      request.distance >= 0 && request.distance < TILE_SIZE[0]
++    ? { ...buildingOpts, detail: 2, streamedFacadeRelief: true } : buildingOpts;
+   // These passes depend on the decoded tile. Finish them while the regional
+   // data needed by Ground and the plugin builds is being read.
+   const buildStructures = () => [
+     ...meshList(measure('build.buildings', () => buildings?.buildBuildings
+-      ? buildings.buildBuildings(ruralTile, buildingOpts) : fallbackBuildings(ruralTile))),
++      ? buildings.buildBuildings(ruralTile, buildingDrawOpts) : fallbackBuildings(ruralTile))),
+     ...measure('build.blocks', () => fallbackBlocks(tile)),
+   ];
+   let structures;

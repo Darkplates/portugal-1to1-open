@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portugal 1:1 · Prop gallery</title>
+  <style>
+    :root { color-scheme: dark; font: 15px/1.45 system-ui, sans-serif; color: #f0eee3; background: #182322; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; display: grid; grid-template-rows: auto minmax(320px, 1fr) auto; }
+    header, footer { padding: .8rem clamp(.8rem, 3vw, 2rem); }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem 1rem; }
+    h1 { margin: 0; font-size: clamp(1.05rem, 3vw, 1.4rem); letter-spacing: -.025em; }
+    .project { color: #c3ccaf; font-weight: 400; }
+    nav { display: flex; gap: .4rem; flex-wrap: wrap; }
+    button { font: inherit; color: #f0eee3; background: #253332; border: 1px solid #53615a; border-radius: .35rem; padding: .37rem .67rem; cursor: pointer; }
+    button[aria-pressed="true"] { background: #d6e0bf; border-color: #d6e0bf; color: #212a24; }
+    button:focus-visible { outline: 2px solid #ffe4a8; outline-offset: 3px; }
+    button:disabled { opacity: .48; cursor: default; }
+    main { position: relative; overflow: hidden; min-height: 320px; background: #d6ddcf; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #status { position: absolute; bottom: .8rem; left: .8rem; margin: 0; padding: .46rem .7rem; border-radius: .35rem; background: #182322e8; pointer-events: none; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; color: #c7d0bc; font-size: .85rem; }
+    p { margin: 0; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1><span class="project">Portugal 1:1</span> · Prop gallery</h1>
+    <nav aria-label="Gallery controls">
+      <button type="button" id="street" aria-pressed="true" disabled>Demo street</button>
+      <button type="button" id="models" aria-pressed="false" disabled>All models</button>
+      <button type="button" id="far" aria-pressed="false" disabled>Far LOD</button>
+      <button type="button" id="reset" disabled>Reset view</button>
+    </nav>
+  </header>
+  <main id="stage" aria-label="Interactive 3D prop preview">
+    <p id="status" role="status">Loading 3D gallery…</p>
+  </main>
+  <footer>
+    <p>Drag to orbit · Right-drag to pan · Scroll or pinch to zoom</p>
+    <p>Synthetic scene · Portugal 1:1</p>
+  </footer>
+  <script type="module">
+    import('./preview.js').catch(error => {
+      document.getElementById('status').textContent = 'Could not load the 3D gallery. Serve the project over HTTP and check WebGL and the three.js import.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

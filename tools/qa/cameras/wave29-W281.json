@@ -1,0 +1,54 @@
+[
+  {
+    "name": "ponta-delgada-portas-night-eye",
+    "lat": 37.7387,
+    "lon": -25.66823,
+    "h": 6,
+    "yaw": 4,
+    "pitch": -0.03,
+    "time": 22.5,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "horta-marina-night-eye",
+    "lat": 38.53208,
+    "lon": -28.62569,
+    "h": 5,
+    "yaw": -1.6,
+    "pitch": -0.04,
+    "time": 23,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "horta-marina-night",
+    "lat": 38.529,
+    "lon": -28.628,
+    "h": 150,
+    "yaw": -1.45,
+    "pitch": -0.1,
+    "time": 23,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  },
+  {
+    "name": "ponta-delgada-harbour-night",
+    "lat": 37.7356,
+    "lon": -25.6635,
+    "h": 145,
+    "yaw": -0.56,
+    "pitch": -0.24,
+    "time": 23,
+    "wait": 35,
+    "mode": "fly",
+    "date": "2026-06-21",
+    "weather": "clear_nortada"
+  }
+]

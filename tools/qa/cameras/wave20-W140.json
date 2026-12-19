@@ -1,0 +1,16 @@
+[
+  {"name":"alfama-golden","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20,"wait":40,"mode":"fly"},
+  {"name":"lisbon-facades-sun-at-eight-degrees","date":"2026-06-21","weather":"clear_nortada","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20.233333333333334,"wait":40,"mode":"fly"},
+  {"name":"baixa-noon","date":"2026-06-21","weather":"clear_nortada","lat":38.7098,"lon":-9.1446,"h":155,"yaw":-1.35,"pitch":-0.29,"time":12.5,"wait":40,"mode":"fly"},
+  {"name":"belem-blue","date":"2026-06-21","weather":"clear_nortada","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":21.5,"wait":40,"mode":"fly"},
+  {"name":"alfama-night","date":"2026-06-21","weather":"clear_nortada","lat":38.7118,"lon":-9.1300,"h":120,"yaw":1.571,"pitch":-0.35,"time":23.25,"wait":40,"mode":"fly"},
+  {"name":"lisbon-facades-atlantic-front","date":"2026-06-21","weather":"atlantic_front","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20.233333333333334,"wait":40,"mode":"fly"},
+  {"name":"ribeira-bridge","date":"2026-06-21","weather":"clear_nortada","lat":41.1385,"lon":-8.6094,"h":90,"yaw":0.66,"pitch":-0.22,"time":20.2,"wait":40,"mode":"fly"},
+  {"name":"evora","date":"2026-06-21","weather":"clear_nortada","lat":38.5714,"lon":-7.9070,"h":330,"yaw":0.5,"pitch":-0.3,"time":20,"wait":35,"mode":"fly"},
+  {"name":"cabo-da-roca","date":"2026-06-21","weather":"clear_nortada","lat":38.7827,"lon":-9.5030,"h":175,"yaw":-1.75,"pitch":-0.18,"time":20.1,"wait":35,"mode":"fly"},
+  {"name":"arrabida","date":"2026-06-21","weather":"clear_nortada","lat":38.4750,"lon":-8.9810,"h":230,"yaw":0.72,"pitch":-0.16,"time":19.95,"wait":35,"mode":"fly"},
+  {"name":"sagres","date":"2026-06-21","weather":"clear_nortada","lat":37.0078,"lon":-8.9480,"h":110,"yaw":3.06,"pitch":-0.14,"time":20.05,"wait":35,"mode":"fly"},
+  {"name":"pinhao","date":"2026-06-21","weather":"clear_nortada","lat":41.1900,"lon":-7.5460,"h":350,"yaw":0,"pitch":-0.25,"time":20.05,"wait":35,"mode":"fly"},
+  {"name":"pico","date":"2026-06-21","weather":"clear_nortada","lat":38.4990,"lon":-28.4060,"h":1450,"yaw":-2.973,"pitch":0.22,"time":20.3,"wait":35,"mode":"fly"},
+  {"name":"corvo","date":"2026-06-21","weather":"clear_nortada","lat":39.7087,"lon":-31.1060,"h":620,"yaw":0.75,"pitch":-0.42,"time":20.5,"wait":35,"mode":"fly"}
+]

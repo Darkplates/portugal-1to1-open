@@ -1,0 +1,8 @@
+[
+  {"name":"cabo-girao","lat":32.6422,"lon":-17.005,"h":300,"yaw":0,"pitch":0,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"arrabida-shallows","lat":38.475,"lon":-8.981,"h":230,"yaw":0.72,"pitch":-0.16,"time":19.95,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-moniz-foam","lat":32.872,"lon":-17.169,"h":48,"yaw":-2.45,"pitch":-0.22,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"espichel-foam","lat":38.415,"lon":-9.2222,"h":79,"yaw":-1.05,"pitch":-0.06,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"flores-open-sea-noon","lat":39.445,"lon":-31.338,"h":330,"yaw":-1.57,"pitch":-0.02,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sete-cidades-open-sea-golden","lat":37.855,"lon":-25.933,"h":330,"yaw":-1.57,"pitch":-0.04,"time":20.3,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

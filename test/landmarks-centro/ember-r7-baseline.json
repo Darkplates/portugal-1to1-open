@@ -1,0 +1,282 @@
+[
+  {
+    "id": "portugal-dos-pequenitos",
+    "area": 650.661,
+    "density": 14.333,
+    "lat": 40.20237212,
+    "lon": -8.43415361,
+    "rotationDeg": -21.88,
+    "heightM": 10,
+    "heightRef": "ground",
+    "footprint": "33076912b61411b87f70d1c035c27f4ac3a0cf792f2fa21268b3ea792ae34c50",
+    "score": 4.51,
+    "tier": [
+      {
+        "triangles": 9326,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.2144542140253056,
+        "digest": "59ad951f6f8f97dade932ef808c109c30337e041bf45d3a7f73d5dff248b9bc4"
+      },
+      {
+        "triangles": 6978,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.2298652909143021,
+        "digest": "8e90d3aa952c8860e164b2f389c0317677d60ef4a2804c82c7a42d908c2ebb1e"
+      },
+      {
+        "triangles": 5122,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.31315892229597814,
+        "digest": "7cbf55cdafea24b54357e8fd2e8eca4b280ad32cd0eb0218fafa2714f874dfa0"
+      }
+    ]
+  },
+  {
+    "id": "museu-da-ceramica-caldas",
+    "area": 423.276,
+    "density": 19.526,
+    "lat": 39.39958653,
+    "lon": -9.13040758,
+    "rotationDeg": 23.15,
+    "heightM": 15,
+    "heightRef": "ground",
+    "footprint": "7b9dd12722680715a26851a460e2dd12323e9aef2a3be61c1c6c915a31481490",
+    "score": 4.602,
+    "tier": [
+      {
+        "triangles": 8265,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.37846339987900784,
+        "digest": "a444dc75edbe6d458f2040ee74d10f6211cad26626c059746c43b161f4e71cf4"
+      },
+      {
+        "triangles": 5557,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3383120388698938,
+        "digest": "72ccedcb255bfd90830dc43ffb0a7e4aea0df9b45a0555fcb326a24ac78b871f"
+      },
+      {
+        "triangles": 2477,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.7589826402906742,
+        "digest": "12b8c11f6090bf68d745f198f8332deeed819ad017526607a5d43f4603986c1e"
+      }
+    ]
+  },
+  {
+    "id": "museu-do-vidro",
+    "area": 625.492,
+    "density": 15.415,
+    "lat": 39.74940765,
+    "lon": -8.93351484,
+    "rotationDeg": -145,
+    "heightM": 12,
+    "heightRef": "ground",
+    "footprint": "1cdaf60b03aaa1a01d66ccc9f1297396dc3abe1f9fce3e430a66dfe1f5fb21da",
+    "score": 4.658,
+    "tier": [
+      {
+        "triangles": 9642,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.18958722256793195,
+        "digest": "fabdb2285bf1832b17cbe3dd8aef97d6549acf282cc3d40ce09ee84c9727bcb2"
+      },
+      {
+        "triangles": 6734,
+        "draws": 8,
+        "materials": 4,
+        "untextured": 0.11286011286011285,
+        "digest": "d985b2c15cc83623aee27811624c62eb653e20b821aa2cdfb6deb3e2952c191a"
+      },
+      {
+        "triangles": 4494,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.16911437472185137,
+        "digest": "58131f37e496e69be66047ee7cef81e4490f66091fc1d89d3ad92f98c74a7127"
+      }
+    ]
+  },
+  {
+    "id": "farol-da-berlenga",
+    "area": 335.703,
+    "density": 20.673,
+    "lat": 39.4153045,
+    "lon": -9.50925438,
+    "rotationDeg": -75,
+    "heightM": 29,
+    "heightRef": "ground",
+    "footprint": "fe1b4cf6634dcbcd041bd8ab7afa1e74311051c6fe4f8d16444090f78d002a06",
+    "score": 4.667,
+    "tier": [
+      {
+        "triangles": 6940,
+        "draws": 11,
+        "materials": 4,
+        "untextured": 0.3855907780979827,
+        "digest": "9e2120731e0178668ff5732a5c75912bb7274852cb8921ff66d765e30b7c3333"
+      },
+      {
+        "triangles": 4828,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.3951946975973488,
+        "digest": "7ceea78a71fb4e97ad7fa9ec3df1756c24b4f6932ae53444ed6b8bf21e4bb451"
+      },
+      {
+        "triangles": 2572,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.5178849144634525,
+        "digest": "93f280e3f08a0781f11ee05000c05733d2e883e54dcf29a49d2351af89f20751"
+      }
+    ]
+  },
+  {
+    "id": "balcoes-da-praca-rodrigues-lobo",
+    "area": 957.697,
+    "density": 10.393,
+    "lat": 39.74455371,
+    "lon": -8.80799898,
+    "rotationDeg": 0,
+    "heightM": 16,
+    "heightRef": "ground",
+    "footprint": "f69e81653f6c5127068a2d3e4ae52b0062f8c0d0a5a395593027c04b0b4a4a68",
+    "score": 4.7,
+    "tier": [
+      {
+        "triangles": 9953,
+        "draws": 11,
+        "materials": 8,
+        "untextured": 0.4051039887471114,
+        "digest": "8a17fc91bc1c180d429a90ac7abca495e6edc3b737f6d21f688826b344430f27"
+      },
+      {
+        "triangles": 8225,
+        "draws": 11,
+        "materials": 8,
+        "untextured": 0.3151367781155015,
+        "digest": "d0ca078442c104fb939de99dced22024eb55944c8760a12d3e476c7dbc8d5f82"
+      },
+      {
+        "triangles": 6641,
+        "draws": 8,
+        "materials": 7,
+        "untextured": 0.19515133263062792,
+        "digest": "5e6aa7dbbcdbad2048a51b8d7428c9bbf1469cfe46622a243523966542f629a0"
+      }
+    ]
+  },
+  {
+    "id": "forte-sao-joao-baptista-berlenga",
+    "area": 1124.867,
+    "density": 14.563,
+    "lat": 39.41135304,
+    "lon": -9.51006434,
+    "rotationDeg": 95.39,
+    "heightM": 45,
+    "heightRef": "sea",
+    "footprint": "800eb2f9d1201c575e2d27b60908df8d445fd6b31bc562d63be8cbab93b21f7d",
+    "score": 4.761,
+    "tier": [
+      {
+        "triangles": 16382,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.09937736540104994,
+        "digest": "b706be62b2bf06a8c16e4d530601fa47fe4382186db5554bcd3d64e8be7e4942"
+      },
+      {
+        "triangles": 13950,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.05304659498207885,
+        "digest": "8a61ab1a91cb7155a8d36884fa67e3efb1ae9b2220185fba330d8cb3c8306d4f"
+      },
+      {
+        "triangles": 12046,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.06143118047484642,
+        "digest": "5e0eef44daa8e79114a9535131a7aaae71d6207a266e89eb803565081d290781"
+      }
+    ]
+  },
+  {
+    "id": "moinho-do-papel",
+    "area": 439.221,
+    "density": 13.601,
+    "lat": 39.74035369,
+    "lon": -8.80069563,
+    "rotationDeg": 38.78,
+    "heightM": 8,
+    "heightRef": "ground",
+    "footprint": "d987e5755d5e734478083c5f3ba1e87195b27e85b435356be555f349da192f38",
+    "score": 4.812,
+    "tier": [
+      {
+        "triangles": 5974,
+        "draws": 12,
+        "materials": 4,
+        "untextured": 0.028121861399397388,
+        "digest": "c51a96f78e49aa30665c4b0e0c11d26e1e61b10e6ce58ec31c80eff9f63c36bc"
+      },
+      {
+        "triangles": 2646,
+        "draws": 9,
+        "materials": 4,
+        "untextured": 0.06349206349206349,
+        "digest": "4840f83b83a5375f9542b4a7b2ddde6b32ef238ad1e22b171da9cf76e22dff9d"
+      },
+      {
+        "triangles": 926,
+        "draws": 6,
+        "materials": 4,
+        "untextured": 0.18142548596112312,
+        "digest": "9f232dddaba4be7ee4ba9597b4d8bf87feb5aa4ad0f0fea81669ceea1384e8e9"
+      }
+    ]
+  },
+  {
+    "id": "sinagoga-bet-eliahu",
+    "area": 152.965,
+    "density": 21.155,
+    "lat": 40.35856,
+    "lon": -7.347308,
+    "rotationDeg": 0,
+    "heightM": 10.5,
+    "heightRef": "ground",
+    "footprint": "88710879f19c1155d1f79cd54f2687e9309cf4b743e5bcb625e07bfdb5acf9a8",
+    "score": 4.853,
+    "tier": [
+      {
+        "triangles": 3236,
+        "draws": 13,
+        "materials": 4,
+        "untextured": 0.3084054388133498,
+        "digest": "c662e84242f7c885ea72f31543648650d2c85d5abbaa6d694f2375ec7181d4c3"
+      },
+      {
+        "triangles": 2238,
+        "draws": 10,
+        "materials": 4,
+        "untextured": 0.32797140303842715,
+        "digest": "3185099db3d030181ed4a905f3eebfa15d8766f7fc667f9c649671dd25da583c"
+      },
+      {
+        "triangles": 1066,
+        "draws": 7,
+        "materials": 4,
+        "untextured": 0.6660412757973734,
+        "digest": "0ed83d9bf9ce1ebf0b4e82ca1b33b93165c7d6b6ce88ee1fe446ed69d100c2f4"
+      }
+    ]
+  }
+]

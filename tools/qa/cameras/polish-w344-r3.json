@@ -1,0 +1,93 @@
+[
+  {
+    "name": "antiga-capitania-de-aveiro",
+    "lat": 40.64134546798639,
+    "lon": -8.653106898997397,
+    "h": 13.14,
+    "yaw": -1.115625914014841,
+    "pitch": -0.06241880999595735,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "mosteiro-santa-clara-a-velha",
+    "lat": 40.20245665254147,
+    "lon": -8.434013220207477,
+    "h": 40.27052324746513,
+    "yaw": -0.9036091467261507,
+    "pitch": -0.45066132608063364,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "museu-do-caramulo",
+    "lat": 40.56932741860667,
+    "lon": -8.171455344960542,
+    "h": 787.34,
+    "yaw": 0.32512319024596514,
+    "pitch": -0.14888994760949725,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "igreja-matriz-de-valega",
+    "lat": 40.833456595601554,
+    "lon": -8.58079931320251,
+    "h": 52.35,
+    "yaw": -1.1323811778261463,
+    "pitch": -0.06442683942555355,
+    "time": 17,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "museu-da-ceramica-caldas",
+    "lat": 39.3992809604291,
+    "lon": -9.130359354950832,
+    "h": 79.93,
+    "yaw": 0.18057297668936803,
+    "pitch": -0.18311081726248413,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "igreja-de-sao-joao-de-alporao",
+    "lat": 39.23545812490991,
+    "lon": -8.680179257031819,
+    "h": 116.1,
+    "yaw": -1.2794942026260356,
+    "pitch": -0.4636476090008061,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  },
+  {
+    "name": "torre-de-menagem-da-guarda",
+    "lat": 40.53742753183013,
+    "lon": -7.271238808879464,
+    "h": 1065.66,
+    "yaw": 1.6002313667944412,
+    "pitch": -0.25732371497108864,
+    "time": 15,
+    "wait": 40,
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "date": "2026-06-21"
+  }
+]

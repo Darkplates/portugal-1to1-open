@@ -1,0 +1,93 @@
+[
+  {
+    "name": "sao-vicente-de-fora",
+    "lat": 38.71479289189664,
+    "lon": -9.12879060971903,
+    "h": 86.5723212028469,
+    "yaw": -1.557865422437534,
+    "pitch": -0.08716234279402,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "sao-vicente-de-fora-claustros",
+    "lat": 38.713905783343044,
+    "lon": -9.128467411406696,
+    "h": 154.5723212028469,
+    "yaw": -0.7756318054384395,
+    "pitch": -0.5694439971635505,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "igreja-de-benfica",
+    "lat": 38.75076855625607,
+    "lon": -9.202285212775537,
+    "h": 105.57,
+    "yaw": -0.3279448988421957,
+    "pitch": -0.5167468452876192,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "mercado-de-campo-de-ourique",
+    "lat": 38.71563212408944,
+    "lon": -9.166589861781649,
+    "h": 107.98,
+    "yaw": 0.40022336510749823,
+    "pitch": -0.18794638414309472,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-nacional-do-azulejo",
+    "lat": 38.72444040144662,
+    "lon": -9.113307780140957,
+    "h": 33.69185062533995,
+    "yaw": 0.830306025728422,
+    "pitch": -0.32485207432560026,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "museu-militar-de-lisboa",
+    "lat": 38.7126277294627,
+    "lon": -9.123682657884835,
+    "h": 20.07,
+    "yaw": 0.8472888034852997,
+    "pitch": -0.11845670105345256,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  },
+  {
+    "name": "estacao-de-santa-apolonia",
+    "lat": 38.71317439618923,
+    "lon": -9.123575829062265,
+    "h": 24.861998988699384,
+    "yaw": -0.6302893354716131,
+    "pitch": -0.05526260102921334,
+    "time": 15,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 70
+  }
+]

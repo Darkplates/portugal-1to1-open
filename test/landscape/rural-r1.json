@@ -1,0 +1,77 @@
+[
+  [
+    36,
+    1,
+    "  .filter(([name]) => !['DEFAULT', 'RIBATEJO'].includes(name))"
+  ],
+  [
+    209,
+    1,
+    "// Intern frequently repeated scalar literals once when composing the terrain\n// chunks. Keep directives and line numbers intact for native shader diagnostics.\nfunction terrainSource(source) {\n  // Keep shared vine and detail chunks verbatim for cross-pass comparisons.\n  // Ground's switchCover also parses the top-level indentation and fallback condition.\n  const granite = source.slice(source.indexOf('float lsShadeGranite('), source.indexOf('vec3 lsQuarryPigment('));\n  const shared = [VINE_SEASON, CROP_PIGMENTS, TERRAIN_DETAIL_GLSL, granite, 'else if (spacing > 0.0)'];\n  for (const [i, chunk] of shared.entries()) source = source.replace(chunk, '@shared' + i);\n  const scalars = { '0.0': 'lsZero', '1.0': 'lsOne', '0.5': 'lsHalf', '255.0': 'lsByte' };\n  const counts = new Map();\n  for (const literal of source.match(/\\b0\\.\\d\\d\\b/g) ?? []) {\n    counts.set(literal, (counts.get(literal) ?? 0) + 1);\n  }\n  for (const [literal, count] of counts) {\n    if (count >= 8) scalars[literal] = 'lsF' + literal.slice(2);\n  }\n  const constants = Object.entries(scalars).map(([v, name]) => name + '=' + v);\n  return 'const float ' + constants.join(',') + ';\\n' + source\n    .replace(/^ {4,}|\\/\\/[^\\n]*/gm, '')\n    .replace(/\\b\\d+\\.\\d+\\b/g, literal => scalars[literal] ?? literal)\n    .replace(/@shared(\\d+)/g, (_, i) => shared[i]);\n}\nconst TERRAIN_FRAGMENT = terrainSource(/* glsl */`"
+  ],
+  [
+    296,
+    1,
+    "// Match the planting lattice (q along, r across). Blend to mean projected\n// crown area before the trees become smaller than the pixel footprint.\nfloat lsTreeDisc(vec2 grid, float width, float radius, float broad) {\n  vec2 local = fract(grid + 0.5) - 0.5;\n  float edge = clamp(width * 0.52, 0.016, 0.22);\n  float r = radius * (0.89 + 0.22 * broad);\n  float disk = 1.0 - smoothstep(r - edge, r + edge, length(local));\n  return mix(disk, 3.14159 * r * r, smoothstep(0.17, 0.72, width));\n}\nvec3 lsOrchardGround(vec3 soil, float kind, vec2 p, float h, float phase, float width, float cover,\n                     float along, float broad) {"
+  ],
+  [
+    317,
+    3,
+    "  float stride = kind == C_CHESTNUT ? 12.0 : (kind == C_PEAR ? 5.0 : (kind == C_FIG ? 8.0 : 6.0));\n  float crown = lsTreeDisc(vec2(along / stride, phase), width, cover * sqrt(leaves), broad);\n  return mix(soil, leaf * (0.74 + 0.35 * broad), crown * min(0.86, leaves * 5.0));"
+  ],
+  [
+    416,
+    0,
+    "    if (kind == C_GRASS && (biome == B_MINHO || biome == B_AZORES || biome == B_BEIRAS)) {\n      // Grazing patches follow the sward, with cooler tussocks in humid meadows.\n      float tuft = smoothstep(0.32, 0.71, lsNoise(p * 0.139) + 0.24 * (fine - 0.5));\n      ground *= mix(vec3(1.13, 1.06, 0.97), vec3(0.65, 0.84, 0.76),\n                    mix(tuft, 0.5, smoothstep(1.6, 6.0, footprint)));\n    }"
+  ],
+  [
+    469,
+    1,
+    "    // Narrow damp toe on the uphill side of each basalt riser.\n    float toe = lsBand(terracePhase - 0.215, terraceWidth, 0.042);\n    ground = mix(ground * (1.0 - toe * (0.44 - 0.15 * fine)), basalt, 0.86 * terrace);"
+  ],
+  [
+    498,
+    1,
+    "    // Wet drainage furrow inside the side bank, aligned with the planting exclusion.\n    float channel = lsBand((place - ${PADDY.sideBank + 0.76}) / ${PADDY.width}.0 - data.a,\n                           footprint / ${PADDY.width}.0, ${0.54 / PADDY.width});\n    vec3 bed = mix(paddy, rice, planted) * (0.88 + 0.23 * data.a);\n    ground = mix(mix(bed, vec3(0.048, 0.071, 0.043), channel), dyke, bank);"
+  ],
+  [
+    537,
+    1,
+    "    // Paired tractor wheelings, 1.8 m gauge. Keep the 17 cm drill separate.\n    float pass = abs(fract(place / 18.0 - data.a + 0.5) - 0.5);\n    float rut = lsBand(pass - 0.05, footprint / 18.0, 0.011);\n    ground *= 1.0 - margin * rut * (0.42 - 0.12 * broad);\n    bump += (fine - 0.5) * 0.034 + drill * strength.y - rut * margin * 0.045;"
+  ],
+  [
+    548,
+    1,
+    "    float along = dot(p, vec2(across.y, -across.x));\n    if (kind == C_CORN) {\n      float lane = lsBand((rowPhase - 0.5) / 8.0, rowWidth / 8.0, 0.037);\n      ground *= (0.85 + 0.29 * data.a) * (1.0 - 0.35 * lane);\n    } else if (kind == C_ORANGE || kind == C_OLIVE || kind == C_CAROB) {\n      bool citrus = kind == C_ORANGE;\n      float stride = citrus ? 6.0 : (kind == C_CAROB ? 11.0 : 8.0);\n      float crown = lsTreeDisc(vec2(along / stride, rowPhase), rowWidth, citrus ? 0.34 : 0.31, broad);\n      vec3 canopy = citrus ? vec3(0.076, 0.157, 0.037) :\n        (kind == C_CAROB ? vec3(0.09, 0.143, 0.049) : vec3(0.134, 0.192, 0.104));\n      ground = mix(soil * (1.0 - 0.19 * rows), canopy * (0.77 + 0.46 * fine), crown);\n    } else if (kind == C_VINE || kind == C_TRELLIS) {\n      if (biome != B_DOURO) {\n        float alley = lsBand(rowPhase + 0.5, rowWidth, 0.17);\n        soil = mix(soil, vec3(0.114, 0.169, 0.053), alley * (0.81 - 0.54 * dry));\n      }"
+  ],
+  [
+    553,
+    1,
+    "      ground = lsOrchardGround(soil, kind, p, lsGround.z, rowPhase, rowWidth, cover, along, broad);"
+  ],
+  [
+    602,
+    1,
+    "`);"
+  ],
+  [
+    1309,
+    0,
+    "          if (m == M_WALL || m == M_WALL_NEAR) {\n            // Weathered schist, pale granite and dark island masonry share a damp footing.\n            if (k == 3.0) pigment *= vec3(0.74, 0.71, 0.78);\n            float foot = 1.0 - smoothstep(0.03, 0.32, lsStone.y + 0.12 * variation);\n            pigment *= mix(vec3(1.0), vec3(0.53, 0.63, 0.48), foot);\n          }"
+  ],
+  [
+    1314,
+    1,
+    "            float courses = k == 1.0 || (m == M_WALL && k == 3.0) ? 9.0 : 4.1;\n            vec2 block = vec2(lsStone.x + lsStone.z * 0.69, lsStone.y) * vec2(3.0, courses);\n            if (m == M_WALL) block.y += 0.23 * (lsNoise(block * 0.64 + variation) - 0.5);"
+  ],
+  [
+    1319,
+    1,
+    "            vec2 width = vec2((lsStoneWidth.x + lsStoneWidth.z * 0.69) * 3.0, lsStoneWidth.y * courses);"
+  ],
+  [
+    1449,
+    0,
+    "        if (m == M_SCRUB && k == 3.0 && lsPart < 1.5) {\n          float tips = smoothstep(0.18, 1.16, lsStone.y + 0.27 * variation);\n          pigment *= mix(vec3(0.48, 0.64, 0.54), vec3(1.21, 1.17, 0.93), tips);\n        }"
+  ]
+]

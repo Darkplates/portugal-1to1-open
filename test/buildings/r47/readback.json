@@ -1,0 +1,367 @@
+{
+  "feitosa-street": {
+    "facadePixels": 97751,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 27356,
+    "roofChanged": 19394,
+    "roofMoreThan20": 3652,
+    "equipmentInFrustum": {
+      "granite": 14,
+      "skylight": 2
+    },
+    "changed": 19394,
+    "moreThan20": 3652,
+    "framePercent": 0.3962673611111111,
+    "changedSurfaces": {
+      "128": 19394
+    }
+  },
+  "feitosa-150m": {
+    "facadePixels": 80544,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 133725,
+    "roofChanged": 51564,
+    "roofMoreThan20": 23388,
+    "equipmentInFrustum": {
+      "granite": 39,
+      "skylight": 8
+    },
+    "changed": 51564,
+    "moreThan20": 23388,
+    "framePercent": 2.5377604166666665,
+    "changedSurfaces": {
+      "128": 51564
+    }
+  },
+  "montesinho-street": {
+    "facadePixels": 39168,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 3949,
+    "roofChanged": 2114,
+    "roofMoreThan20": 1480,
+    "equipmentInFrustum": {},
+    "changed": 2114,
+    "moreThan20": 1480,
+    "framePercent": 0.1605902777777778,
+    "changedSurfaces": {
+      "128": 2114
+    }
+  },
+  "montesinho-150m": {
+    "facadePixels": 10975,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 28398,
+    "roofChanged": 26316,
+    "roofMoreThan20": 5857,
+    "equipmentInFrustum": {
+      "granite": 3,
+      "skylight": 1
+    },
+    "changed": 26316,
+    "moreThan20": 5857,
+    "framePercent": 0.6355251736111112,
+    "changedSurfaces": {
+      "128": 26316
+    }
+  },
+  "evora-monte-street": {
+    "facadePixels": 239358,
+    "meanDelta": 0.000005290819609121974,
+    "meanAbsoluteDelta": 0.00014697816659564348,
+    "p95Delta": 0,
+    "roofPixels": 11313,
+    "roofChanged": 10280,
+    "roofMoreThan20": 6139,
+    "equipmentInFrustum": {
+      "render": 5,
+      "skylight": 1
+    },
+    "changed": 10395,
+    "moreThan20": 6139,
+    "framePercent": 0.6661241319444444,
+    "changedSurfaces": {
+      "32": 117,
+      "128": 10278
+    }
+  },
+  "evora-monte-150m": {
+    "facadePixels": 12133,
+    "meanDelta": -0.00014103684167147257,
+    "meanAbsoluteDelta": 0.000424429242561607,
+    "p95Delta": 0,
+    "roofPixels": 10594,
+    "roofChanged": 6484,
+    "roofMoreThan20": 2891,
+    "equipmentInFrustum": {
+      "render": 6,
+      "skylight": 1
+    },
+    "changed": 6498,
+    "moreThan20": 2891,
+    "framePercent": 0.3136935763888889,
+    "changedSurfaces": {
+      "32": 15,
+      "128": 6483
+    }
+  },
+  "moncarapacho-street": {
+    "facadePixels": 198143,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 30279,
+    "roofChanged": 3206,
+    "roofMoreThan20": 3206,
+    "equipmentInFrustum": {
+      "tank": 39,
+      "solar": 8,
+      "algarve": 57,
+      "skylight": 9
+    },
+    "changed": 3206,
+    "moreThan20": 3206,
+    "framePercent": 0.3478732638888889,
+    "changedSurfaces": {
+      "128": 3206
+    }
+  },
+  "moncarapacho-150m": {
+    "facadePixels": 81229,
+    "meanDelta": -0.00014201332036587938,
+    "meanAbsoluteDelta": 0.0066124659912100365,
+    "p95Delta": 0,
+    "roofPixels": 78611,
+    "roofChanged": 38231,
+    "roofMoreThan20": 17361,
+    "equipmentInFrustum": {
+      "tank": 55,
+      "solar": 15,
+      "algarve": 82,
+      "skylight": 11
+    },
+    "changed": 38299,
+    "moreThan20": 17371,
+    "framePercent": 1.8848741319444444,
+    "changedSurfaces": {
+      "32": 145,
+      "64": 16622,
+      "128": 21532
+    }
+  },
+  "brejos-azeitao-street": {
+    "facadePixels": 70166,
+    "meanDelta": -0.004349827551805718,
+    "meanAbsoluteDelta": 0.005739754296952941,
+    "p95Delta": 0,
+    "roofPixels": 18390,
+    "roofChanged": 15233,
+    "roofMoreThan20": 3100,
+    "equipmentInFrustum": {
+      "bulkhead": 11,
+      "antenna": 36,
+      "solar": 41,
+      "ac": 18,
+      "skylight": 21,
+      "render": 75,
+      "dish": 8
+    },
+    "changed": 15383,
+    "moreThan20": 3208,
+    "framePercent": 0.3480902777777778,
+    "changedSurfaces": {
+      "32": 389,
+      "128": 14994
+    }
+  },
+  "brejos-azeitao-150m": {
+    "facadePixels": 38433,
+    "meanDelta": -0.013868519241277024,
+    "meanAbsoluteDelta": 0.016893024223974193,
+    "p95Delta": 0,
+    "roofPixels": 27508,
+    "roofChanged": 18523,
+    "roofMoreThan20": 7758,
+    "equipmentInFrustum": {
+      "render": 105,
+      "skylight": 26,
+      "bulkhead": 13,
+      "antenna": 48,
+      "solar": 48,
+      "ac": 21,
+      "dish": 8
+    },
+    "changed": 18598,
+    "moreThan20": 7772,
+    "framePercent": 0.8433159722222222,
+    "changedSurfaces": {
+      "32": 166,
+      "96": 27,
+      "128": 18401,
+      "255": 4
+    }
+  },
+  "sete-cidades-street": {
+    "facadePixels": 61827,
+    "meanDelta": -4.180939217493908,
+    "meanAbsoluteDelta": 4.571745816552549,
+    "p95Delta": 25,
+    "roofPixels": 12212,
+    "roofChanged": 10667,
+    "roofMoreThan20": 10043,
+    "equipmentInFrustum": {
+      "render": 37,
+      "skylight": 9
+    },
+    "changed": 26582,
+    "moreThan20": 15605,
+    "framePercent": 1.6932508680555556,
+    "changedSurfaces": {
+      "32": 16239,
+      "96": 7,
+      "128": 10114,
+      "255": 222
+    }
+  },
+  "sete-cidades-150m": {
+    "facadePixels": 56581,
+    "meanDelta": -2.662195949170272,
+    "meanAbsoluteDelta": 3.971213598204359,
+    "p95Delta": 23,
+    "roofPixels": 81658,
+    "roofChanged": 35625,
+    "roofMoreThan20": 13357,
+    "equipmentInFrustum": {
+      "render": 51,
+      "skylight": 13
+    },
+    "changed": 58432,
+    "moreThan20": 17353,
+    "framePercent": 1.8829210069444444,
+    "changedSurfaces": {
+      "32": 23060,
+      "96": 594,
+      "128": 34778
+    }
+  },
+  "curral-freiras-street": {
+    "facadePixels": 167849,
+    "meanDelta": -6.366633469372662,
+    "meanAbsoluteDelta": 7.2688260495973465,
+    "p95Delta": 49,
+    "roofPixels": 10308,
+    "roofChanged": 6488,
+    "roofMoreThan20": 833,
+    "equipmentInFrustum": {
+      "render": 14,
+      "skylight": 1
+    },
+    "changed": 69468,
+    "moreThan20": 24279,
+    "framePercent": 2.6344401041666665,
+    "changedSurfaces": {
+      "32": 62980,
+      "128": 6488
+    }
+  },
+  "curral-freiras-150m": {
+    "facadePixels": 72920,
+    "meanDelta": -6.3799713603949835,
+    "meanAbsoluteDelta": 8.48022068019765,
+    "p95Delta": 36,
+    "roofPixels": 69613,
+    "roofChanged": 47446,
+    "roofMoreThan20": 12255,
+    "equipmentInFrustum": {
+      "render": 61,
+      "skylight": 10,
+      "solar": 1
+    },
+    "changed": 84538,
+    "moreThan20": 24442,
+    "framePercent": 2.652126736111111,
+    "changedSurfaces": {
+      "32": 37946,
+      "96": 12,
+      "128": 46580
+    }
+  },
+  "setubal-bela-vista-estate-street": {
+    "facadePixels": 412332,
+    "meanDelta": -34.36524966348777,
+    "meanAbsoluteDelta": 41.12771055521638,
+    "p95Delta": 84,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 94,
+      "render": 53,
+      "bulkhead": 12,
+      "solar": 98,
+      "dish": 13,
+      "ac": 35,
+      "skylight": 11
+    },
+    "changed": 318428,
+    "moreThan20": 314269,
+    "framePercent": 34.100368923611114,
+    "changedSurfaces": {
+      "32": 318428
+    }
+  },
+  "feitosa-roofscape-150m": {
+    "facadePixels": 41585,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 135744,
+    "roofChanged": 57433,
+    "roofMoreThan20": 27356,
+    "equipmentInFrustum": {
+      "granite": 40,
+      "skylight": 8
+    },
+    "changed": 57433,
+    "moreThan20": 27356,
+    "framePercent": 2.9683159722222223,
+    "changedSurfaces": {
+      "128": 57433
+    }
+  },
+  "olhao-resident-roofs": {
+    "facadePixels": 282953,
+    "meanDelta": -0.0005442819125437771,
+    "meanAbsoluteDelta": 0.03694830802288719,
+    "p95Delta": 0,
+    "roofPixels": 520010,
+    "roofChanged": 398502,
+    "roofMoreThan20": 107243,
+    "equipmentInFrustum": {
+      "antenna": 33,
+      "solar": 143,
+      "ac": 2,
+      "tank": 673,
+      "algarve": 11,
+      "bulkhead": 4,
+      "skylight": 2
+    },
+    "changed": 398946,
+    "moreThan20": 107408,
+    "framePercent": 11.65451388888889,
+    "changedSurfaces": {
+      "32": 575,
+      "64": 397775,
+      "96": 5,
+      "128": 569,
+      "192": 22
+    }
+  }
+}

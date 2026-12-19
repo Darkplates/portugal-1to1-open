@@ -1,0 +1,115 @@
+{
+  "ovar-alexandre-herculano-street": {
+    "facadePixels": 534964,
+    "meanDelta": 1.7802092484727874,
+    "meanAbsoluteDelta": 2.580923487935911,
+    "p95Delta": 14,
+    "roofPixels": 3316,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 5,
+      "antenna": 82,
+      "solar": 44,
+      "dish": 8,
+      "ac": 27,
+      "render": 206,
+      "skylight": 15
+    },
+    "changed": 156668,
+    "moreThan20": 8495,
+    "framePercent": 0.9217664930555556,
+    "changedSurfaces": {
+      "32": 156668
+    }
+  },
+  "aveiro-beira-mar-street": {
+    "facadePixels": 361514,
+    "meanDelta": 9.265815698422083,
+    "meanAbsoluteDelta": 14.562278327255486,
+    "p95Delta": 106,
+    "roofPixels": 3965,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 7,
+      "skylight": 2
+    },
+    "changed": 95733,
+    "moreThan20": 69825,
+    "framePercent": 7.576497395833333,
+    "changedSurfaces": {
+      "32": 95733
+    }
+  },
+  "lisboa-graca-street": {
+    "facadePixels": 281870,
+    "meanDelta": 15.317623063116702,
+    "meanAbsoluteDelta": 17.978885568527645,
+    "p95Delta": 86,
+    "roofPixels": 11229,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "render": 24,
+      "skylight": 5,
+      "antenna": 8,
+      "solar": 2,
+      "ac": 1
+    },
+    "changed": 110577,
+    "moreThan20": 75260,
+    "framePercent": 8.16623263888889,
+    "changedSurfaces": {
+      "32": 110577
+    }
+  },
+  "guimaraes-rainha-maria-street": {
+    "facadePixels": 285141,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 153140,
+    "roofChanged": 88764,
+    "roofMoreThan20": 82296,
+    "equipmentInFrustum": {
+      "granite": 89,
+      "skylight": 20,
+      "antenna": 43,
+      "solar": 17,
+      "ac": 9,
+      "dish": 1,
+      "bulkhead": 1
+    },
+    "changed": 88764,
+    "moreThan20": 82296,
+    "framePercent": 8.9296875,
+    "changedSurfaces": {
+      "32": 88762,
+      "128": 2
+    }
+  },
+  "guimaraes-oliveira-arcade-close": {
+    "facadePixels": 433482,
+    "meanDelta": 0,
+    "meanAbsoluteDelta": 0,
+    "p95Delta": 0,
+    "roofPixels": 186782,
+    "roofChanged": 89764,
+    "roofMoreThan20": 85863,
+    "equipmentInFrustum": {
+      "antenna": 28,
+      "solar": 13,
+      "ac": 8,
+      "dish": 2,
+      "granite": 60,
+      "skylight": 11
+    },
+    "changed": 89764,
+    "moreThan20": 85863,
+    "framePercent": 9.316731770833334,
+    "changedSurfaces": {
+      "32": 89764
+    }
+  }
+}

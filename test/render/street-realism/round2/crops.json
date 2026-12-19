@@ -1,0 +1,35 @@
+{
+  "amorosa-street": {
+    "rect": [
+      54,
+      120,
+      397,
+      436
+    ],
+    "pixels": 173092,
+    "changed": 16313,
+    "contrast": 5030
+  },
+  "odivelas-facades-street": {
+    "rect": [
+      21,
+      119,
+      417,
+      552
+    ],
+    "pixels": 230184,
+    "changed": 38547,
+    "contrast": 13315
+  },
+  "porto-ramalde-facades-street": {
+    "rect": [
+      1012,
+      231,
+      268,
+      291
+    ],
+    "pixels": 77988,
+    "changed": 15068,
+    "contrast": 4592
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8067,
+      "p95": 2.3547
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8141,
+      "p95": 2.5357
+    },
+    "deltaP95": 0.181
+  },
+  "beja-25-abril-street": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.4221,
+      "p95": 0.7841
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.4241,
+      "p95": 0.8148
+    },
+    "deltaP95": 0.0307
+  },
+  "braga-picoto-street": {
+    "baseline": {
+      "draws": 67,
+      "frames": 120,
+      "p50": 0.4976,
+      "p95": 0.7493
+    },
+    "candidate": {
+      "draws": 67,
+      "frames": 120,
+      "p50": 0.5025,
+      "p95": 1.1701
+    },
+    "deltaP95": 0.4208
+  },
+  "leiria-quinta-santo-antonio-street": {
+    "baseline": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.3666,
+      "p95": 1.2848
+    },
+    "candidate": {
+      "draws": 33,
+      "frames": 120,
+      "p50": 0.3684,
+      "p95": 0.7265
+    },
+    "deltaP95": -0.5583
+  },
+  "odivelas-facades-street": {
+    "baseline": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.844,
+      "p95": 1.8841
+    },
+    "candidate": {
+      "draws": 54,
+      "frames": 120,
+      "p50": 0.8501,
+      "p95": 3.0628
+    },
+    "deltaP95": 1.1787
+  },
+  "viseu-marzovelos-street": {
+    "baseline": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.6666,
+      "p95": 1.3928
+    },
+    "candidate": {
+      "draws": 46,
+      "frames": 120,
+      "p50": 0.6752,
+      "p95": 2.4612
+    },
+    "deltaP95": 1.0684
+  }
+}

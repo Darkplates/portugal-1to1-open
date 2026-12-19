@@ -1,0 +1,10 @@
+[
+{"name":"alfama","lat":38.7108,"lon":-9.1300,"h":90,"yaw":3.14,"pitch":-0.25,"time":17,"wait":30},
+{"name":"porto-ribeira","lat":41.1395,"lon":-8.6110,"h":60,"yaw":0.3,"pitch":-0.15,"time":11,"wait":30},
+{"name":"pinhao-douro","lat":41.1900,"lon":-7.5460,"h":350,"yaw":0,"pitch":-0.25,"time":15,"wait":30},
+{"name":"evora","lat":38.5714,"lon":-7.9070,"h":330,"yaw":0.5,"pitch":-0.3,"time":11,"wait":30},
+{"name":"obidos","lat":39.3600,"lon":-9.1570,"h":130,"yaw":3.4,"pitch":-0.3,"time":16,"wait":30},
+{"name":"praia-marinha","lat":37.0880,"lon":-8.4110,"h":70,"yaw":-1.2,"pitch":-0.2,"time":14,"wait":30},
+{"name":"funchal","lat":32.6420,"lon":-16.9100,"h":250,"yaw":0,"pitch":-0.15,"time":10,"wait":30},
+{"name":"monsanto","lat":40.0390,"lon":-7.1150,"h":820,"yaw":3.14,"pitch":-0.3,"time":12,"wait":30}
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "se-de-silves-aerial",
+    "lat": 37.18963567,
+    "lon": -8.43931126,
+    "h": 90,
+    "yaw": -1.0049,
+    "pitch": -0.4526,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "se-de-silves-eye",
+    "lat": 37.1899586,
+    "lon": -8.4389684,
+    "h": 42.11,
+    "yaw": -1.3656,
+    "pitch": 0.4909,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "rochedos-da-praia-da-rocha-aerial",
+    "lat": 37.11736878,
+    "lon": -8.54785843,
+    "h": 55.04,
+    "yaw": -1.918,
+    "pitch": -0.7207,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "rochedos-da-praia-da-rocha-eye",
+    "lat": 37.11773081,
+    "lon": -8.54739909,
+    "h": 2.73,
+    "yaw": -1.6226,
+    "pitch": 0.1513,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "arribas-da-falesia-acoteias-aerial",
+    "lat": 37.08548212,
+    "lon": -8.16854308,
+    "h": 52.85,
+    "yaw": -0.1509,
+    "pitch": -0.3484,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  },
+  {
+    "name": "arribas-da-falesia-acoteias-eye",
+    "lat": 37.08625707,
+    "lon": -8.16844221,
+    "h": 4.34,
+    "yaw": -0.3079,
+    "pitch": 0.262,
+    "time": 14.5,
+    "date": "2026-06-21",
+    "weather": "clear_nortada",
+    "mode": "fly",
+    "wait": 32
+  }
+]

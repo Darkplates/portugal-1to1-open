@@ -1,0 +1,247 @@
+{
+  "setubal-bela-vista-estate-street": {
+    "facadePixels": 379749,
+    "meanDelta": -0.16480701779333068,
+    "meanAbsoluteDelta": 0.49460153048460775,
+    "p95Delta": 0,
+    "roofPixels": 33621,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 94,
+      "render": 50,
+      "bulkhead": 12,
+      "solar": 98,
+      "dish": 13,
+      "ac": 35,
+      "skylight": 11
+    },
+    "changed": 8681,
+    "moreThan20": 3893,
+    "framePercent": 0.4224175347222222,
+    "changedSurfaces": {
+      "32": 8681
+    }
+  },
+  "setubal-bela-vista-estate-150m": {
+    "facadePixels": 170595,
+    "meanDelta": 0.007974667487323764,
+    "meanAbsoluteDelta": 0.024279963656613578,
+    "p95Delta": 0,
+    "roofPixels": 250600,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 47,
+      "antenna": 189,
+      "solar": 181,
+      "dish": 20,
+      "ac": 58,
+      "skylight": 17,
+      "render": 68
+    },
+    "changed": 769,
+    "moreThan20": 60,
+    "framePercent": 0.006510416666666667,
+    "changedSurfaces": {
+      "32": 766,
+      "96": 3
+    }
+  },
+  "amadora-rua-macau-facades-street": {
+    "facadePixels": 360385,
+    "meanDelta": 0.9206356990438448,
+    "meanAbsoluteDelta": 3.8628076740157766,
+    "p95Delta": 16,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 314,
+      "solar": 154,
+      "bulkhead": 17,
+      "render": 11,
+      "dish": 7,
+      "ac": 12,
+      "skylight": 1
+    },
+    "changed": 29698,
+    "moreThan20": 16986,
+    "framePercent": 1.8430989583333333,
+    "changedSurfaces": {
+      "32": 29698
+    }
+  },
+  "odivelas-facades-street": {
+    "facadePixels": 542971,
+    "meanDelta": 0.10025847163107886,
+    "meanAbsoluteDelta": 0.8027567383893257,
+    "p95Delta": 0,
+    "roofPixels": 63,
+    "roofChanged": 1,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 25,
+      "antenna": 398,
+      "solar": 201,
+      "dish": 44,
+      "ac": 131,
+      "render": 39,
+      "skylight": 5
+    },
+    "changed": 19354,
+    "moreThan20": 8852,
+    "framePercent": 0.9605034722222222,
+    "changedSurfaces": {
+      "32": 19354
+    }
+  },
+  "benfica-facades-street": {
+    "facadePixels": 497069,
+    "meanDelta": 0.014812039374815004,
+    "meanAbsoluteDelta": 0.44208007982796155,
+    "p95Delta": 0,
+    "roofPixels": 3,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 28,
+      "antenna": 343,
+      "solar": 147,
+      "ac": 33,
+      "dish": 19,
+      "render": 42,
+      "skylight": 5
+    },
+    "changed": 13861,
+    "moreThan20": 3380,
+    "framePercent": 0.3667534722222222,
+    "changedSurfaces": {
+      "32": 13860,
+      "255": 1
+    }
+  },
+  "porto-ramalde-facades-street": {
+    "facadePixels": 157370,
+    "meanDelta": -0.4824531918408846,
+    "meanAbsoluteDelta": 0.6910437491262591,
+    "p95Delta": 0,
+    "roofPixels": 70,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 9,
+      "antenna": 293,
+      "solar": 143,
+      "ac": 50,
+      "dish": 15,
+      "render": 46,
+      "skylight": 9
+    },
+    "changed": 8379,
+    "moreThan20": 2582,
+    "framePercent": 0.2801649305555556,
+    "changedSurfaces": {
+      "32": 8379
+    }
+  },
+  "faro-alto-rodes-facades-street": {
+    "facadePixels": 309995,
+    "meanDelta": -0.0000050671785028788675,
+    "meanAbsoluteDelta": 0.000010147260439684424,
+    "p95Delta": 0,
+    "roofPixels": 241,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 10,
+      "antenna": 174,
+      "solar": 178,
+      "ac": 39,
+      "dish": 11,
+      "tank": 35,
+      "algarve": 21,
+      "skylight": 3
+    },
+    "changed": 6,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "changedSurfaces": {
+      "32": 6
+    }
+  },
+  "odivelas-bombeiros-pharmacy-street": {
+    "facadePixels": 204296,
+    "meanDelta": -0.0020722823745942713,
+    "meanAbsoluteDelta": 0.2964466822649405,
+    "p95Delta": 0,
+    "roofPixels": 14393,
+    "roofChanged": 1,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 17,
+      "antenna": 213,
+      "solar": 106,
+      "render": 30,
+      "skylight": 5,
+      "dish": 7,
+      "ac": 28
+    },
+    "changed": 8218,
+    "moreThan20": 1062,
+    "framePercent": 0.115234375,
+    "changedSurfaces": {
+      "32": 8218
+    }
+  },
+  "ramalde-exercito-libertador-cafe-street": {
+    "facadePixels": 343863,
+    "meanDelta": 0.003288424750554533,
+    "meanAbsoluteDelta": 0.5023957669188055,
+    "p95Delta": 0,
+    "roofPixels": 2964,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 38,
+      "antenna": 458,
+      "solar": 267,
+      "ac": 53,
+      "dish": 25,
+      "render": 100,
+      "skylight": 5
+    },
+    "changed": 10566,
+    "moreThan20": 3222,
+    "framePercent": 0.349609375,
+    "changedSurfaces": {
+      "32": 10551,
+      "96": 12,
+      "255": 3
+    }
+  },
+  "odivelas-amorosa-down-street": {
+    "facadePixels": 136085,
+    "meanDelta": 0.008574705514935539,
+    "meanAbsoluteDelta": 0.08844199434177494,
+    "p95Delta": 0,
+    "roofPixels": 1534,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 34,
+      "antenna": 236,
+      "solar": 164,
+      "ac": 33,
+      "dish": 14,
+      "skylight": 6,
+      "render": 41
+    },
+    "changed": 2053,
+    "moreThan20": 230,
+    "framePercent": 0.024956597222222224,
+    "changedSurfaces": {
+      "32": 2053
+    }
+  }
+}

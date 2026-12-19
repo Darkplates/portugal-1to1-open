@@ -1,0 +1,13 @@
+[
+  {"name":"nazare-winter-storm","lat":39.6063,"lon":-9.0759,"h":180,"yaw":2.87,"pitch":-0.28,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"storm"},
+  {"name":"braga-rain","lat":41.551,"lon":-8.428,"h":245,"yaw":1.48,"pitch":-0.36,"time":13,"wait":35,"mode":"fly","date":"2026-12-04","weather":"atlantic_front"},
+  {"name":"lisboa-rua-augusta-rain","lat":38.709703,"lon":-9.136801,"yaw":1.859,"pitch":0.02,"time":15,"date":"2026-12-21","weather":"atlantic_front","h":19.284970507658983,"mode":"fly","wait":40},
+  {"name":"nazare-praia-norte-storm","lat":39.6046,"lon":-9.085,"yaw":0.785,"pitch":-0.08,"time":15,"date":"2026-12-21","weather":"storm","h":20.675125382435432,"mode":"fly","wait":40},
+  {"name":"ponta-delgada-winter-front","lat":37.739618,"lon":-25.668623,"yaw":-0.932,"pitch":0.02,"time":15,"date":"2026-12-21","weather":"atlantic_front","h":10.388756973492804,"mode":"fly","wait":40},
+  {"name":"alfama-night-rain","lat":38.7118,"lon":-9.13,"h":120,"yaw":1.571,"pitch":-0.35,"time":23.25,"wait":40,"mode":"fly","date":"2026-06-21","weather":"atlantic_front"},
+  {"name":"serra-da-estrela-winter-storm","lat":40.323,"lon":-7.608,"h":2120,"yaw":1.84,"pitch":-0.23,"time":12.5,"wait":35,"mode":"fly","date":"2026-12-21","weather":"storm"},
+  {"name":"torre-eye-storm","lat":40.32312,"lon":-7.6112,"h":1990.55,"yaw":2.47,"pitch":-0.09,"time":12.5,"wait":35,"mode":"fly","date":"2027-01-15","weather":"storm"},
+  {"name":"baixa-noon","lat":38.7098,"lon":-9.1446,"h":155,"yaw":-1.35,"pitch":-0.29,"time":12.5,"wait":40,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"cabo-da-roca","lat":38.7827,"lon":-9.503,"h":175,"yaw":-1.75,"pitch":-0.18,"time":20.1,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"sintra-overcast","lat":38.786,"lon":-9.388,"h":540,"yaw":2.3562,"pitch":-0.25,"time":13,"wait":35,"mode":"fly","date":"2026-06-21","weather":"fog_sintra"}
+]

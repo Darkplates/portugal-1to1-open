@@ -1,0 +1,54 @@
+[
+  {
+    "name": "velas-eye",
+    "lat": 38.680474,
+    "lon": -28.208396,
+    "h": 20.34,
+    "yaw": 0.494,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "velas-aerial",
+    "lat": 38.6799,
+    "lon": -28.2081,
+    "h": 124.14,
+    "yaw": 0.35,
+    "pitch": -0.87,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "calheta-sao-jorge-eye",
+    "lat": 38.6021174,
+    "lon": -28.0168594,
+    "h": 30.55,
+    "yaw": 0.097,
+    "pitch": -0.04,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  },
+  {
+    "name": "sao-roque-do-pico-aerial",
+    "lat": 38.5139954,
+    "lon": -28.316835,
+    "h": 207.22,
+    "yaw": -0.65,
+    "pitch": -0.87,
+    "time": 11,
+    "date": "2026-06-21",
+    "wait": 70,
+    "weather": "clear_nortada",
+    "mode": "fly"
+  }
+]

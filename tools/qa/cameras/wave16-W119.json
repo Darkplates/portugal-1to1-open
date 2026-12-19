@@ -1,0 +1,9 @@
+[
+  {"name":"marinha-noon","date":"2026-06-21","lat":37.088,"lon":-8.411,"h":70,"yaw":-1.2,"pitch":0.20,"time":13,"wait":25,"mode":"fly"},
+  {"name":"lisbon-golden-facades","date":"2026-06-21","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-1.20,"pitch":-0.18,"time":20,"wait":25,"mode":"fly"},
+  {"name":"lisbon-sun-at-three-degrees","date":"2026-06-21","lat":38.7104,"lon":-9.1310,"h":110,"yaw":1.08,"pitch":0.04,"time":20.725,"wait":25,"mode":"fly"},
+  {"name":"lisbon-antisolar","date":"2026-06-21","lat":38.7104,"lon":-9.1310,"h":110,"yaw":-2.06,"pitch":0.15,"time":20.75,"wait":25,"mode":"fly"},
+  {"name":"lisbon-twilight-west","date":"2026-06-21","lat":38.7104,"lon":-9.1310,"h":110,"yaw":1.01,"pitch":0.02,"time":21.20,"wait":25,"mode":"fly"},
+  {"name":"lisbon-blue-hour","date":"2026-06-21","lat":38.7104,"lon":-9.1310,"h":110,"yaw":1.00,"pitch":-0.04,"time":21.50,"wait":25,"mode":"fly"},
+  {"name":"belem-night","date":"2026-06-21","lat":38.6908,"lon":-9.2146,"h":35,"yaw":0.93,"pitch":0.06,"time":23.25,"wait":25,"mode":"fly"}
+]

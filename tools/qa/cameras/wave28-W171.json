@@ -1,0 +1,6 @@
+[
+  {"name":"monsaraz-eye","lat":38.443014,"lon":-7.380729,"h":322.21,"yaw":-0.546,"pitch":-0.04,"time":11,"wait":70,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"monsaraz-aerial","lat":38.44215,"lon":-7.38144,"h":408.56,"yaw":-0.49,"pitch":-0.73,"time":11,"wait":70,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"almeida-eye","lat":40.725314781,"lon":-6.905172805,"h":749.56392,"yaw":-1.09388,"pitch":0.045,"time":11,"wait":70,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"vila-do-conde-valoura-eye","lat":41.605105282,"lon":-7.532763926,"h":414.22933,"yaw":1.73895,"pitch":0.045,"time":11,"wait":70,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

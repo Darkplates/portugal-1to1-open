@@ -1,0 +1,5 @@
+[
+  {"name":"giraldo-gallery-interior","lat":38.57084972,"lon":-7.90907355,"h":299.134,"yaw":-2.647,"pitch":-0.04,"time":15,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"guimaraes-sobrado-interior","lat":41.44311499,"lon":-8.29285640,"h":196.270,"yaw":-1.495,"pitch":0,"time":14.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"porto-lada-arcade-interior","lat":41.14081976,"lon":-8.61125968,"h":13.515,"yaw":-1.419,"pitch":-0.10,"time":12.5,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

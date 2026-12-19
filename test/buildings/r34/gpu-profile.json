@@ -1,0 +1,133 @@
+{
+  "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+  "width": 2560,
+  "height": 1440,
+  "views": {
+    "lisboa-campo-ourique-air": {
+      "meshSHA256": "e1834f41d41d768cce8dc1ce826263ff008f898c7cda1dba627405be2f0e49fd",
+      "R27": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 1.1397,
+        "p95": 1.1633
+      },
+      "R33": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 1.7525,
+        "p95": 1.7892
+      },
+      "R34": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 1.763,
+        "p95": 1.8017
+      }
+    },
+    "porto-bonfim-air": {
+      "meshSHA256": "9d7f2f81cbc6497ab10c9259e56f208c13a808f3ef955f15e5d1116d8a48cb00",
+      "R27": {
+        "draws": 54,
+        "frames": 120,
+        "p50": 1.0655,
+        "p95": 1.0958
+      },
+      "R33": {
+        "draws": 54,
+        "frames": 120,
+        "p50": 1.5824,
+        "p95": 1.6269
+      },
+      "R34": {
+        "draws": 54,
+        "frames": 120,
+        "p50": 1.5828,
+        "p95": 1.6191
+      }
+    },
+    "alfama-roofs": {
+      "meshSHA256": "25f705b7f8e7f54edeb6cc41104448cf5efd5a25f62ead4eb39121547a74c324",
+      "R27": {
+        "draws": 72,
+        "frames": 120,
+        "p50": 1.8976,
+        "p95": 1.9318
+      },
+      "R33": {
+        "draws": 72,
+        "frames": 120,
+        "p50": 2.7075,
+        "p95": 2.759
+      },
+      "R34": {
+        "draws": 72,
+        "frames": 120,
+        "p50": 2.7815,
+        "p95": 2.8332
+      }
+    },
+    "ribeira-roofs": {
+      "meshSHA256": "77a63d3d4bdf32465c8bf7cb58988ad52e93157afc5c9a1719dfda24cf7f4e2b",
+      "R27": {
+        "draws": 59,
+        "frames": 120,
+        "p50": 1.2804,
+        "p95": 1.3151
+      },
+      "R33": {
+        "draws": 59,
+        "frames": 120,
+        "p50": 1.687,
+        "p95": 1.7371
+      },
+      "R34": {
+        "draws": 59,
+        "frames": 120,
+        "p50": 1.7048,
+        "p95": 1.7587
+      }
+    },
+    "funchal-roofs": {
+      "meshSHA256": "13a23c7b86490137df074b6e6c8ee88e60f14d90a12d89247b0ea779f01b319e",
+      "R27": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 0.9304,
+        "p95": 0.9544
+      },
+      "R33": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 1.367,
+        "p95": 1.3979
+      },
+      "R34": {
+        "draws": 49,
+        "frames": 120,
+        "p50": 1.3646,
+        "p95": 1.3908
+      }
+    },
+    "lisboa-rua-augusta": {
+      "meshSHA256": "cdf787721f031bbddcd1339f29d93147d32fc8d2a5f35d430ca06893585dcb39",
+      "R27": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 2.7224,
+        "p95": 2.754
+      },
+      "R33": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 3.868,
+        "p95": 3.9085
+      },
+      "R34": {
+        "draws": 73,
+        "frames": 120,
+        "p50": 3.9243,
+        "p95": 3.9665
+      }
+    }
+  }
+}

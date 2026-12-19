@@ -1,0 +1,137 @@
+{
+  "timing": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)\r\nafter OK 5776 ms\r\nbefore OK 5089 ms\r\nalgarve-managed-june: GPU ms p50/p95 before 0.129/0.130, after 0.170/0.223, paired delta p50/p95 0.041/0.093\r\nalgarve-pasture-april: GPU ms p50/p95 before 0.140/0.144, after 0.184/0.225, paired delta p50/p95 0.044/0.086\r\nalgarve-pasture-june: GPU ms p50/p95 before 0.141/0.193, after 0.184/0.187, paired delta p50/p95 0.043/0.046\r\ncoimbra-botanico: GPU ms p50/p95 before 0.094/0.096, after 0.136/0.195, paired delta p50/p95 0.043/0.101\r\nlisboa-estrela-garden: GPU ms p50/p95 before 0.104/0.156, after 0.141/0.147, paired delta p50/p95 0.037/0.043\r\nporto-serralves: GPU ms p50/p95 before 0.080/0.082, after 0.115/0.117, paired delta p50/p95 0.035/0.037\r\n",
+  "frames": [
+    {
+      "name": "lisboa-estrela-garden",
+      "count": 307200,
+      "changed": 252741,
+      "changedFraction": 0.822724609375,
+      "lumaSD": 0.054250916532810986,
+      "redMinusGreen": -0.05328572273254394,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.3222827433299152,
+          "green": 0.05503499428431193,
+          "saturation": 0.4193503535725309
+        },
+        {
+          "light": 0.31203977862882565,
+          "green": 0.05328572273254394,
+          "saturation": 0.4193526393999327
+        }
+      ]
+    },
+    {
+      "name": "porto-serralves",
+      "count": 307200,
+      "changed": 138429,
+      "changedFraction": 0.450615234375,
+      "lumaSD": 0.052724588438320105,
+      "redMinusGreen": -0.05517082969347636,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.31794202720547715,
+          "green": 0.0562289281686147,
+          "saturation": 0.42574194052871334
+        },
+        {
+          "light": 0.3118710159217587,
+          "green": 0.05517082969347636,
+          "saturation": 0.42574538634935905
+        }
+      ]
+    },
+    {
+      "name": "coimbra-botanico",
+      "count": 307200,
+      "changed": 147167,
+      "changedFraction": 0.47905924479166667,
+      "lumaSD": 0.049417833333209975,
+      "redMinusGreen": -0.06037336746851603,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.3204877454246382,
+          "green": 0.06149625460306803,
+          "saturation": 0.42930801920881567
+        },
+        {
+          "light": 0.31446421330269914,
+          "green": 0.06037336746851603,
+          "saturation": 0.42931158270288144
+        }
+      ]
+    },
+    {
+      "name": "algarve-pasture-june",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.025362152556154073,
+      "redMinusGreen": 0.02736637274424235,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.34686123471142444,
+          "green": -0.001932235558827718,
+          "saturation": 0.3849218961351493
+        },
+        {
+          "light": 0.30276641266107657,
+          "green": -0.02736637274424235,
+          "saturation": 0.38203431780277086
+        }
+      ]
+    },
+    {
+      "name": "algarve-pasture-april",
+      "count": 307200,
+      "changed": 304114,
+      "changedFraction": 0.9899544270833334,
+      "lumaSD": 0.04526303121525433,
+      "redMinusGreen": -0.03275377710660299,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.3249058211655669,
+          "green": 0.03937463601430257,
+          "saturation": 0.40761403571960947
+        },
+        {
+          "light": 0.2853743927297683,
+          "green": 0.03275377710660299,
+          "saturation": 0.39816739476923674
+        }
+      ]
+    },
+    {
+      "name": "algarve-managed-june",
+      "count": 307200,
+      "changed": 307200,
+      "changedFraction": 1,
+      "lumaSD": 0.015199325828090362,
+      "redMinusGreen": -0.03258381446202596,
+      "orangeBefore": 0,
+      "orangeAfter": 0,
+      "tone": [
+        {
+          "light": 0.3431554823564755,
+          "green": -0.0023169374465942384,
+          "saturation": 0.3852428294276958
+        },
+        {
+          "light": 0.3283134994731206,
+          "green": 0.03258381446202596,
+          "saturation": 0.42706048869550217
+        }
+      ]
+    }
+  ]
+}

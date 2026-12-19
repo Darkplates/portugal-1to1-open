@@ -1,0 +1,358 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "facadePixels": 360129,
+    "meanDelta": 4.278351999423566,
+    "meanAbsoluteDelta": 6.48301334356229,
+    "p95Delta": 31,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 241082,
+    "moreThan20": 40238,
+    "framePercent": 4.366102430555555,
+    "changedSurfaces": {
+      "32": 241082
+    },
+    "surfacePatches": {
+      "courtyardRender": {
+        "rect": [
+          300,
+          417,
+          17,
+          29
+        ],
+        "baseline": {
+          "pixels": 493,
+          "mean": 115.25101622717986,
+          "range90": 1,
+          "edgeMean": 0.03899267241379287
+        },
+        "candidate": {
+          "pixels": 493,
+          "mean": 116.45591237322448,
+          "range90": 2,
+          "edgeMean": 0.08054094827586213
+        }
+      },
+      "windowFrame": {
+        "rect": [
+          119,
+          378,
+          74,
+          57
+        ],
+        "baseline": {
+          "pixels": 4218,
+          "mean": 79.09869540066205,
+          "range90": 94,
+          "edgeMean": 6.699587551069451
+        },
+        "candidate": {
+          "pixels": 4218,
+          "mean": 76.14882631578926,
+          "range90": 87,
+          "edgeMean": 6.907063350156208
+        }
+      },
+      "floorSlab": {
+        "rect": [
+          302,
+          451,
+          208,
+          15
+        ],
+        "baseline": {
+          "pixels": 3120,
+          "mean": 100.37180314102723,
+          "range90": 35,
+          "edgeMean": 2.1325686312399394
+        },
+        "candidate": {
+          "pixels": 3120,
+          "mean": 119.59806282051571,
+          "range90": 15,
+          "edgeMean": 1.2233322383252816
+        }
+      }
+    }
+  },
+  "odivelas-facades-street": {
+    "facadePixels": 540235,
+    "meanDelta": 2.2629887915435867,
+    "meanAbsoluteDelta": 3.7486361931350274,
+    "p95Delta": 19,
+    "roofPixels": 62,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 372458,
+    "moreThan20": 26290,
+    "framePercent": 2.8526475694444446,
+    "changedSurfaces": {
+      "32": 372458
+    },
+    "surfacePatches": {
+      "pinkRender": {
+        "rect": [
+          250,
+          402,
+          80,
+          57
+        ],
+        "baseline": {
+          "pixels": 4560,
+          "mean": 167.64561074561342,
+          "range90": 14,
+          "edgeMean": 1.308868620919374
+        },
+        "candidate": {
+          "pixels": 4560,
+          "mean": 164.8825523684153,
+          "range90": 4,
+          "edgeMean": 0.593271996446813
+        }
+      },
+      "pinkSill": {
+        "rect": [
+          157,
+          456,
+          79,
+          34
+        ],
+        "baseline": {
+          "pixels": 2686,
+          "mean": 151.94843387937328,
+          "range90": 55,
+          "edgeMean": 1.6357355203619832
+        },
+        "candidate": {
+          "pixels": 2686,
+          "mean": 160.8398543559211,
+          "range90": 31,
+          "edgeMean": 0.6224941176470616
+        }
+      }
+    }
+  },
+  "setubal-bela-vista-estate-street": {
+    "facadePixels": 372225,
+    "meanDelta": 0.5061050638727902,
+    "meanAbsoluteDelta": 1.7523493268860897,
+    "p95Delta": 8,
+    "roofPixels": 35049,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 242204,
+    "moreThan20": 2499,
+    "framePercent": 0.2711588541666667,
+    "changedSurfaces": {
+      "32": 242204
+    },
+    "surfacePatches": {
+      "whiteRender": {
+        "rect": [
+          959,
+          333,
+          63,
+          38
+        ],
+        "baseline": {
+          "pixels": 2394,
+          "mean": 160.22374519632024,
+          "range90": 0,
+          "edgeMean": 0.019858828522920223
+        },
+        "candidate": {
+          "pixels": 2394,
+          "mean": 158.62695505429988,
+          "range90": 3,
+          "edgeMean": 0.5758124787775902
+        }
+      },
+      "whiteSill": {
+        "rect": [
+          1009,
+          198,
+          62,
+          38
+        ],
+        "baseline": {
+          "pixels": 2356,
+          "mean": 157.96802648556493,
+          "range90": 14,
+          "edgeMean": 0.25130595340811057
+        },
+        "candidate": {
+          "pixels": 2356,
+          "mean": 158.98594889643212,
+          "range90": 2,
+          "edgeMean": 0.40113943054356954
+        }
+      }
+    }
+  },
+  "benfica-facades-street": {
+    "facadePixels": 490758,
+    "meanDelta": 2.501172226227178,
+    "meanAbsoluteDelta": 3.490629491109459,
+    "p95Delta": 18,
+    "roofPixels": 940,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 275088,
+    "moreThan20": 17362,
+    "framePercent": 1.8838975694444444,
+    "changedSurfaces": {
+      "32": 275088
+    }
+  },
+  "porto-ramalde-facades-street": {
+    "facadePixels": 157135,
+    "meanDelta": 4.682417150856723,
+    "meanAbsoluteDelta": 5.127094817830782,
+    "p95Delta": 27,
+    "roofPixels": 70,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 83523,
+    "moreThan20": 14663,
+    "framePercent": 1.5910373263888888,
+    "changedSurfaces": {
+      "32": 83523
+    }
+  },
+  "faro-alto-rodes-facades-street": {
+    "facadePixels": 303576,
+    "meanDelta": 1.1990162746726674,
+    "meanAbsoluteDelta": 1.8387573754184707,
+    "p95Delta": 10,
+    "roofPixels": 677,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 117384,
+    "moreThan20": 3677,
+    "framePercent": 0.3989800347222222,
+    "changedSurfaces": {
+      "32": 117384
+    }
+  },
+  "odivelas-bombeiros-pharmacy-street": {
+    "facadePixels": 203592,
+    "meanDelta": 3.2549080022788868,
+    "meanAbsoluteDelta": 3.714635221423007,
+    "p95Delta": 20,
+    "roofPixels": 14397,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 111525,
+    "moreThan20": 9091,
+    "framePercent": 0.9864366319444444,
+    "changedSurfaces": {
+      "32": 111525
+    }
+  },
+  "ramalde-exercito-libertador-cafe-street": {
+    "facadePixels": 342522,
+    "meanDelta": 1.2145227921128232,
+    "meanAbsoluteDelta": 1.8777014013693574,
+    "p95Delta": 11,
+    "roofPixels": 2964,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 186306,
+    "moreThan20": 3436,
+    "framePercent": 0.3728298611111111,
+    "changedSurfaces": {
+      "32": 186306
+    }
+  },
+  "ovar-alexandre-herculano-street": {
+    "facadePixels": 533678,
+    "meanDelta": 0.20184780073374997,
+    "meanAbsoluteDelta": 0.8861164091457109,
+    "p95Delta": 4,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 227791,
+    "moreThan20": 77,
+    "framePercent": 0.008355034722222222,
+    "changedSurfaces": {
+      "32": 227791
+    }
+  },
+  "aveiro-beira-mar-street": {
+    "facadePixels": 357726,
+    "meanDelta": -0.08841455751049491,
+    "meanAbsoluteDelta": 0.21367285240657602,
+    "p95Delta": 2,
+    "roofPixels": 4674,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 45542,
+    "moreThan20": 0,
+    "framePercent": 0,
+    "changedSurfaces": {
+      "32": 45542
+    }
+  },
+  "porto-bonfim-street": {
+    "facadePixels": 273268,
+    "meanDelta": 0.056086828315059144,
+    "meanAbsoluteDelta": 0.7615856002166861,
+    "p95Delta": 3,
+    "roofPixels": 10250,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 125157,
+    "moreThan20": 55,
+    "framePercent": 0.005967881944444444,
+    "changedSurfaces": {
+      "32": 125157
+    }
+  },
+  "lisboa-graca-street": {
+    "facadePixels": 280838,
+    "meanDelta": -0.028827378773532728,
+    "meanAbsoluteDelta": 0.47086706143754925,
+    "p95Delta": 2,
+    "roofPixels": 10563,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 106761,
+    "moreThan20": 18,
+    "framePercent": 0.001953125,
+    "changedSurfaces": {
+      "32": 106761
+    }
+  },
+  "guimaraes-rainha-maria-street": {
+    "facadePixels": 373766,
+    "meanDelta": 0.044064506669934646,
+    "meanAbsoluteDelta": 0.5016091672330139,
+    "p95Delta": 3,
+    "roofPixels": 64555,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 92981,
+    "moreThan20": 473,
+    "framePercent": 0.051323784722222224,
+    "changedSurfaces": {
+      "32": 92981
+    }
+  },
+  "tavira-candido-dos-reis-street": {
+    "facadePixels": 125769,
+    "meanDelta": 0.28079887412637144,
+    "meanAbsoluteDelta": 1.037100891316694,
+    "p95Delta": 4,
+    "roofPixels": 16791,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "changed": 68885,
+    "moreThan20": 32,
+    "framePercent": 0.003472222222222222,
+    "changedSurfaces": {
+      "32": 68885
+    }
+  }
+}

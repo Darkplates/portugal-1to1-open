@@ -1,0 +1,10 @@
+[
+  {"name":"castelo-de-santa-maria-da-feira-aerial","lat":40.9208422,"lon":-8.5437803,"h":219.239,"yaw":-1.4905,"pitch":-0.3569,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"castelo-de-santa-maria-da-feira-eye","lat":40.9210384,"lon":-8.5434329,"h":167.133,"yaw":-1.81,"pitch":0.2285,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"estadio-municipal-de-braga-aerial","lat":41.564083,"lon":-8.4299081,"h":161.138,"yaw":-3.1105,"pitch":-0.2513,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"estadio-municipal-de-braga-eye","lat":41.5635966,"lon":-8.4302658,"h":96.044,"yaw":-2.2174,"pitch":0.2153,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"citania-de-briteiros-aerial","lat":41.5274402,"lon":-8.3150343,"h":379.382,"yaw":0.8116,"pitch":-0.4786,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"citania-de-briteiros-eye","lat":41.5277981,"lon":-8.316069,"h":332.637,"yaw":-2.0193,"pitch":0.078,"time":14,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"livraria-lello-aerial","lat":41.1466682,"lon":-8.6152691,"h":137.888,"yaw":-1.1214,"pitch":-0.8129,"time":16,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"},
+  {"name":"livraria-lello-eye","lat":41.146734,"lon":-8.6149549,"h":91.375,"yaw":-0.654,"pitch":0.5118,"time":16,"wait":35,"mode":"fly","date":"2026-06-21","weather":"clear_nortada"}
+]

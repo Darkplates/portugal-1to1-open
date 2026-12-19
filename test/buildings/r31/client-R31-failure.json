@@ -1,0 +1,5 @@
+{
+  "message": "Headless browser startup failed while checking Windows process discovery: Cannot read Win32_Process: Access denied",
+  "phase": "checking Windows process discovery",
+  "profile": "R31"
+}

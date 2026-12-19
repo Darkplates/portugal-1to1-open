@@ -1,0 +1,58 @@
+[
+ {
+  "name": "l-albufeira-pescadores",
+  "lat": 37.08330506647503,
+  "lon": -8.249,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": -0.12,
+  "time": 15,
+  "eye": 30,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 40,
+  "mode": "fly",
+  "date": "2026-08-10"
+ },
+ {
+  "name": "l-rocha-portimao",
+  "lat": 37.114305066475026,
+  "lon": -8.537,
+  "yaw": 1.2246467991473532e-16,
+  "pitch": -0.12,
+  "time": 15,
+  "eye": 30,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 40,
+  "mode": "fly",
+  "date": "2026-08-10"
+ },
+ {
+  "name": "l-nazare-beach-aug",
+  "lat": 39.59988965904422,
+  "lon": -9.073996898471258,
+  "yaw": -0.34906585039886584,
+  "pitch": -0.12,
+  "time": 15,
+  "eye": 25,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 40,
+  "mode": "fly",
+  "date": "2026-08-10"
+ },
+ {
+  "name": "l-nazare-beach-jan",
+  "lat": 39.59988965904422,
+  "lon": -9.073996898471258,
+  "yaw": -0.34906585039886584,
+  "pitch": -0.12,
+  "time": 15,
+  "eye": 25,
+  "clear": 0,
+  "clearMargin": 1.7,
+  "wait": 40,
+  "mode": "fly",
+  "date": "2026-01-10"
+ }
+]

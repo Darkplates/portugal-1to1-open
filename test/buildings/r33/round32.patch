@@ -1,0 +1,278 @@
+diff --git a/facade-relief.js b/facade-relief.js
+index eac2768..dc10c03 100644
+--- a/facade-relief.js
++++ b/facade-relief.js
+@@ -8,7 +8,7 @@ import { PARTY_WALL_SHIFT, PORTO_BALCONY, PORTO_WALL, portoBayCount } from './po
+ import { MAX_TOWN_FRONT, MIN_TWO_TOWN_BAYS } from './town-roofs.js';
+ import { decodeRegionalRow, linearTrim, rowTrimLinear } from './regional-row-finishes.js';
+ import { southernBarraPigment } from './regional-finish.js';
+-import { RELIEF_FASCIA, shopFascia, shopFrontPoints } from './shopfronts.js';
++import { RELIEF_FASCIA, SHOP_DISPLAY_SHIFT, shopFascia, shopFrontPoints } from './shopfronts.js';
+ 
+ // The profile index occupies the low 14 bits. Front and back retain the
+ // existing profile and room grid. Only the returns and mouldings are solid.
+@@ -344,8 +344,10 @@ export function planFacadeRelief(f, wall, budget) {
+     ? Math.max(.035,Math.min(length*.30, (groundOpening?.x0 ?? length*.30)-.065)) : 0;
+   if (plinth) used += 8;
+   for (const opening of openings) {
+-    if (opening.kind !== 'shop' || !budget.shopPoints || budget.remaining-used < 2) continue;
+-    const { point, commerce } = budget.shopPoints(wall,opening,budget.ring);
++    if (opening.kind !== 'shop' || !budget.shopPoints) continue;
++    const { point, commerce, display } = budget.shopPoints(wall,opening,budget.ring);
++    opening.display = display;
++    if (budget.remaining-used < 2) continue;
+     opening.transom = true;
+     used += 2;
+     const title = point && !budget.signedPoints.has(point.id) && shopFascia(point);
+@@ -420,12 +422,12 @@ export function emitFacadeRelief(mesh, source, wall, plan, first) {
+     if (first===undefined) mesh.indexCount -= 6;
+     for (const [lo,hi,z,topL,topR] of panels) quad([point(lo,z),point(hi,z),point(hi,topR),point(lo,topL)]);
+   }
+-  for (const {x0:l,x1:r,z0:b,z1:t,kind,transom,board,fascia,awning} of openings) {
++  for (const {x0:l,x1:r,z0:b,z1:t,kind,transom,board,fascia,awning,display} of openings) {
+     const d = -reveal;
+     const lip=simple ? 0 : .035;
+     const a=point(l,b,lip), f=point(r,b,lip), c=point(r,t,lip), e=point(l,t,lip);
+     const j=point(l,b,d), k=point(r,b,d), n=point(r,t,d), m=point(l,t,d);
+-    quad([j,k,n,m],RELIEF_BACK);
++    quad([j,k,n,m],RELIEF_BACK | ((display ?? 0) << SHOP_DISPLAY_SHIFT));
+     quad([a,j,m,e],RELIEF_SOLID,.62);
+     quad([k,f,c,n],RELIEF_SOLID,.76);
+     quad([a,f,k,j],RELIEF_SOLID,.79);
+diff --git a/materials.js b/materials.js
+index 67260e2..d8e9b1b 100644
+--- a/materials.js
++++ b/materials.js
+@@ -37,7 +37,7 @@ import { northGLSL } from './north-fabric.js';
+ import { regionalGLSL } from './regional-finish.js';
+ import { facadeClimateGLSL, facadeSurfacesGLSL } from './facade-surfaces.js';
+ import { RELIEF_BACK, RELIEF_SHADED, RELIEF_SOLID } from './facade-relief.js';
+-import { RELIEF_FASCIA } from './shopfronts.js';
++import { RELIEF_FASCIA, SHOP_DISPLAY_SHIFT, SHOP_DISPLAY_MASK } from './shopfronts.js';
+ import { houseGLSL, houseOpeningGLSL } from './house-details.js';
+ import { modernFacadeGLSL } from './modern-frontage.js';
+ import { utilityFacadeGLSL, utilityRoofGLSL, utilityVertexGLSL } from './utility-archetypes.js';
+@@ -317,7 +317,7 @@ BldSurface bldFacade() {
+     }
+     return BldSurface(surface * bldNightAlbedo(uNight),vec3(0.0),0.0);
+   }
+-  int profile = profileWord & ${RELIEF_BACK-1};
++  int profile = profileWord & ${SHOP_DISPLAY_MASK};
+   int finish = int(vBldAppearance.y + 0.5);
+   bool hotel = arch == ${ARCH.HOTEL};
+   bool food = !hotel && (finish & ${FOOD_VENUE_FINISH}) != 0;
+@@ -441,8 +441,9 @@ BldSurface bldFacade() {
+       (porto && (wall & 7) != 0) || (!regionalRow && (finish & 256) != 0);
+     // Baixa paint covers the concrete or plaster substrate. Keep the
+     // profile's limestone mouldings and a restrained grade-based patina.
+-    bool maintainedPaint = style == ${STYLE.LISBOA_BAIXA_CHIADO} &&
+-      (wallMaterial == ${MAT.PLASTER} || wallMaterial == ${MAT.CONCRETE});
++    bool maintainedPaint = (style == ${STYLE.LISBOA_BAIXA_CHIADO} &&
++      (wallMaterial == ${MAT.PLASTER} || wallMaterial == ${MAT.CONCRETE})) ||
++      (style == ${STYLE.LISBOA_AVENIDAS} && wallMaterial == ${MAT.PLASTER});
+     if (wallMap >= 0 && !maintainedPaint && !ceramicField && islandHome != ${PICO} && (flags & ${BF.LANDMARK}) == 0) {
+       float exposed = metro && material == ${MAT.PLASTER} ? smoothstep(groundH-.12,groundH+.08,v) : 1.0;
+       limeField = wallMap == 0;
+@@ -615,6 +616,16 @@ BldSurface bldFacade() {
+   }
+   #ifdef BLD_MATERIAL_MAPS
+     float fieldWeight = wallMapWeight*wallField;
++    if (maintainedPaint && !ceramicField && surfaceDistance<36.0 && surfaceWeather>.001) {
++      // Broad, shallow trowel passes also remain visible on a shaded wall.
++      vec2 trowel = vBldMetres*vec2(11.0,12.6);
++      float repair = sin(trowel.x*.37-trowel.y*.23+seed*21.0);
++      float wash = sin(trowel.x+1.6+seed*17.0+1.45*repair)
++        * sin(trowel.y*.85+.70*repair+seed*13.0);
++      float patina = surfaceWeather*wallField*(1.0-smoothstep(21.0,36.0,surfaceDistance));
++      paint *= 1.0+patina*(.074*wash+.012*repair);
++      bldWallResponse.xy = patina*.018*vec2(wash,repair);
++    }
+     if (surfaceWeather > .001 && (abovePavement<1.3 || roofline-v<1.1)) {
+       float patina = surfaceWeather*wallField*(ceramicField ? .25 : 1.0);
+       paint *= bldAtlasPatina(vBldMetres,seed,abovePavement,roofline,patina,climate);
+@@ -838,27 +849,37 @@ BldSurface bldFacade() {
+     float boards = bldFineRepeat(center.x * width / 0.14, 0.055, footprint.x / 0.14, 0.35);
+     glazing = frame * (0.88 - 0.24 * boards);
+   }
+-  if (shop) {
+-    // Let the side displays occlude a pale rear wall below their shelving.
+-    // The centre door and the strip above the transom get a clearer view.
+-    float rearWall = bldLess(-center.y, halfSize.y*.10, px.y);
+-    float displayLight = abs(center.x) < halfSize.x*.29 ? .18+.48*rearWall : .24+.69*rearWall;
+-    glazing += vec3(.113,.087,.059)*displayLight;
++  if (shop && aperture > 0.0 && uNight < .99) {
++    vec2 pane = center/halfSize;
++    int display = (profileWord >> ${SHOP_DISPLAY_SHIFT}) & 7;
++    // The central door looks deeper than the lit shop window displays.
++    float lit = step(.29,abs(pane.x))*clamp(2.0-4.1*abs(pane.y+.40),0.0,1.0);
++    float slot = abs(fract(4.0*pane.x+.5)-.5);
++    float height = display==1 ? .33 : display==3 || food ? .12 : display==2 ? .18 : .23;
++    float silhouetteWidth = display==3 ? .39 : display==1 ? .19 : .28;
++    float product = step(slot,silhouetteWidth)*step(abs(pane.y+.33),height);
++    float stock = product*clamp(1.15-4.0*max(px.x,px.y),0.0,1.0);
++    float sky = clamp((footprint.x-footprint.y)*3.2,0.0,.38);
++    vec3 rack = vec3(.18,.13,.09)+stock*(display==4 ? vec3(.22,.31,.23) : display==2 ? vec3(.34,.20,.09) : vec3(.27,.19,.15));
++    glazing = mix(glazing,vec3(.135,.119,.10)+lit*rack+sky*vec3(.12,.22,.33),1.0-uNight);
+   }
+   if (arcade) {
+     float recess = bldLess(center.y, halfSize.y * 0.24, px.y);
+     glazing *= mix(0.25, 0.95, recess);
+   }
+-  float verticalMuntin = windowStyle.w == 2.0 ? 0.42 : 1.0;
+-  float horizontalMuntin = windowStyle.w == 4.0 ? 0.25 : 0.78;
+   vec2 openingSpan = 2.0 * halfSize;
+-  float stile = shop ? abs(center.x) - halfSize.x*.29 : center.x;
+-  float crossbar = shop ? halfSize.y*.68 : halfSize.y*.28;
+-  float muntin = bldOpeningLine(stile, 0.022, px.x, openingSpan.x) * verticalMuntin;
+-  muntin = mix(muntin, 1.0, horizontalMuntin * bldOpeningLine(center.y - crossbar, 0.017, px.y, openingSpan.y));
+-  muntin = mix(muntin, 1.0, enclosure * bldOpeningLine(abs(center.x) - halfSize.x * 0.58, 0.013, px.x, halfSize.x));
++  float muntin = 0.0;
++  if (aperture > 0.0) {
++    float verticalMuntin = windowStyle.w == 2.0 ? 0.42 : 1.0;
++    float horizontalMuntin = windowStyle.w == 4.0 ? 0.25 : 0.78;
++    float stile = shop ? abs(center.x) - halfSize.x*.29 : center.x;
++    float crossbar = shop ? halfSize.y*.68 : halfSize.y*.28;
++    muntin = bldOpeningLine(stile, 0.022, px.x, openingSpan.x) * verticalMuntin;
++    muntin = mix(muntin, 1.0, horizontalMuntin * bldOpeningLine(center.y - crossbar, 0.017, px.y, openingSpan.y));
++    muntin = mix(muntin, 1.0, enclosure * bldOpeningLine(abs(center.x) - halfSize.x * 0.58, 0.013, px.x, halfSize.x));
++  }
+   if (sash && !shop && !entry && !utility && !church) {
+-    muntin = bldTownSash(center, openingSpan, px, baySize, !alentejoTown && randomness > 0.42);
++    if (aperture > 0.0) muntin = bldTownSash(center, openingSpan, px, baySize, !alentejoTown && randomness > 0.42);
+     frame = mix(vec3(0.61, 0.58, 0.51), vec3(0.79, 0.77, 0.71), seed);
+   }
+   float shutterHalf = islandTown ? min(halfSize.x * 0.46, 0.23 / width) : 0.043;
+@@ -898,7 +919,7 @@ BldSurface bldFacade() {
+     sill *= bldLess(v, roofline - 0.08, footprint.y);
+   }
+   float depth = bldVisibility(max(footprint.x, footprint.y) / max(street.y * 4.0, 0.01));
+-  if (entry) muntin = 0.28 * bldOpeningLine(center.x, 0.012, px.x, openingSpan.x);
++  if (entry && aperture > 0.0) muntin = 0.28 * bldOpeningLine(center.x, 0.012, px.x, openingSpan.x);
+   if (entry && dryStoneSchist) muntin = 0.0;
+   vec3 surroundStone = graniteTrim ? vec3(0.28, 0.265, 0.237) * (0.89 + 0.22 * seed) : trim;
+   ${periodGLSL.openings}
+@@ -949,15 +970,18 @@ BldSurface bldFacade() {
+   float railY = center.y + halfSize.y + 0.01;
+   bool woodenSacada = minhoTown && windowStyle.z == 2.0;
+   float railHeight = islandTown || alentejoTown || minhoTown ? min(0.38, 0.87 / baySize.y) : 0.17;
+-  float bars = bldFineRepeat(bay * 14.0 - 0.5, woodenSacada ? 0.22 : islandTown ? 0.105 : 0.078, px.x * 14.0, 0.21);
+-  float rail = mix(bars, 1.0, bldLine(railY - railHeight, islandTown ? 0.016 : 0.010, px.y));
+-  if (islandTown || alentejoTown) {
+-    float scroll = bldFineRepeat(bay * 7.0 - 0.5, 0.16, px.x * 7.0);
+-    rail = max(rail, scroll * bldFineLine(railY - railHeight * 0.76, 0.029, px.y));
++  float rail=0.0, slab=0.0;
++  if (balcony > 0.0) {
++    float bars = bldFineRepeat(bay * 14.0 - 0.5, woodenSacada ? 0.22 : islandTown ? 0.105 : 0.078, px.x * 14.0, 0.21);
++    rail = mix(bars, 1.0, bldLine(railY - railHeight, islandTown ? 0.016 : 0.010, px.y));
++    if (islandTown || alentejoTown) {
++      float scroll = bldFineRepeat(bay * 7.0 - 0.5, 0.16, px.x * 7.0);
++      rail = max(rail, scroll * bldFineLine(railY - railHeight * 0.76, 0.029, px.y));
++    }
++    rail *= bldBox(vec2(center.x, railY - railHeight * 0.5),
++      vec2(balconyWidth, railHeight * 0.5 + (islandTown ? 0.013 : 0.010)), px) * balcony;
++    slab = bldBox(vec2(center.x, railY + 0.026), vec2(balconyWidth + 0.028, 0.019), px) * balcony;
+   }
+-  rail *= bldBox(vec2(center.x, railY - railHeight * 0.5),
+-    vec2(balconyWidth, railHeight * 0.5 + (islandTown ? 0.013 : 0.010)), px) * balcony;
+-  float slab = bldBox(vec2(center.x, railY + 0.026), vec2(balconyWidth + 0.028, 0.019), px) * balcony;
+   ${periodGLSL.rails}
+   ${regionalGLSL.rails}
+   ${northGLSL.rails}
+@@ -965,7 +989,7 @@ BldSurface bldFacade() {
+   ${districtGLSL.rails}
+   ${coastGLSL.rails}
+   ${metroGLSL.rails}
+-  result.color *= mix(1.0, 0.76, balcony * bldBox(vec2(center.x, railY + 0.055), vec2(balconyWidth + 0.035, 0.037), px));
++  if (balcony > 0.0) result.color *= mix(1.0, 0.76, balcony * bldBox(vec2(center.x, railY + 0.055), vec2(balconyWidth + 0.035, 0.037), px));
+   result.color = mix(mix(result.color, alentejoTown ? sillStone : trim, slab),
+     woodenSacada ? vec3(0.11, 0.056, 0.034) :
+     islandTown || alentejoTown || minhoTown ? vec3(0.022, 0.022, 0.023) : frame * 0.18, rail);
+@@ -980,8 +1004,12 @@ BldSurface bldFacade() {
+         smoothstep(.01,.12,below)*(1.0-smoothstep(.22,.91,below));
+       result.color *= 1.0-modernDepth*uBldWeather*.22*runoff*(1.0-max(casing,aperture));
+     }
+-    float visiblePaint = 1.0-clamp(max(max(casing,aperture),max(max(shutter,sill),max(slab,rail))),0.0,1.0);
+-    bldMapCoverage *= mix(1.0-mean.glazing,visiblePaint,visibility);
++    if (bldMapCoverage > .008) {
++      float visiblePaint = 1.0-clamp(max(max(casing,aperture),max(max(shutter,sill),max(slab,rail))),0.0,1.0);
++      bldMapCoverage *= mix(1.0-mean.glazing,visiblePaint,visibility);
++    } else if (maintainedPaint && aperture > 0.0) {
++      bldWallResponse.xy *= 1.0-aperture;
++    }
+   #endif
+   result.glazing = mix(aperture, min(aperture, inset), depth) * (1.0 - muntin) * (1.0 - grille) *
+     (1.0 - rail) * (1.0 - roller) * (entry ? 0.0 : 1.0);
+@@ -993,7 +1021,7 @@ BldSurface bldFacade() {
+       vec2 metres = (center + halfSize) * baySize;
+       result.emission = bldShopInterior(metres, openingSpan * baySize, footprint, randomness, food) * result.glazing * uNight * shopLight;
+     }
+-  } else {
++  } else if (uNight > 0.0) {
+     result.emission = vec3(1.0, 0.60 + randomness * 0.15, 0.29 + randomness * 0.22) *
+       result.glazing * step(bldRoomThreshold(uBldHour, false), randomness) * uNight * (0.58 + 0.68 * randomness);
+   }
+diff --git a/shopfronts.js b/shopfronts.js
+index 6defb31..7b42e77 100644
+--- a/shopfronts.js
++++ b/shopfronts.js
+@@ -42,6 +42,23 @@ export function shopFascia(point) {
+   return { title, glyphs };
+ }
+ 
++export const SHOP_DISPLAY_SHIFT = 11;
++export const SHOP_DISPLAY_MASK = (1 << SHOP_DISPLAY_SHIFT)-1;
++
++export function shopDisplay(point) {
++  const {kind,attr,tags}=point ?? {};
++  if (![PT.POI_SHOP,PT.POI_FOOD,PT.PHARMACY].includes(kind) || closed.has(tags?.shop)) return 0;
++  if (['clothes','fashion','boutique','shoes'].includes(tags?.shop)) return 1;
++  if (['bakery','pastry','confectionery'].includes(tags?.shop)) return 2;
++  if (tags?.shop==='pharmacy' || tags?.amenity==='pharmacy' || kind===PT.PHARMACY) return 4;
++  if (tags?.shop==='cafe' || ['cafe','restaurant'].includes(tags?.amenity)) return 3;
++  // Baked PTT1 subtypes use the commerce point registry.
++  if (attr===1) return 2;
++  if (attr===3) return 4;
++  if ([2,6,7].includes(attr) || kind===PT.POI_FOOD) return 3;
++  return 0;
++}
++
+ export function shopFrontPoints(points = []) {
+   const nearby = points.filter(p => Number.isFinite(p.x) && Number.isFinite(p.y) &&
+     (p.kind === PT.POI_SHOP || p.kind === PT.POI_FOOD || p.kind === PT.PHARMACY || p.kind === PT.ATM || p.kind === PT.KIOSK))
+@@ -54,23 +71,29 @@ export function shopFrontPoints(points = []) {
+     let first=0, end=nearby.length;
+     while (first<end) {
+       const mid=(first+end)>>>1;
+-      if (nearby[mid].x<x-10) first=mid+1;
++      if (nearby[mid].x<x-18) first=mid+1;
+       else end=mid;
+     }
+-    let point, score=.91, commerce=false;
+-    for (let i=first; i<nearby.length && nearby[i].x<=x+10; i++) {
++    let point, score=.91, display=0, displayScore=3.0, commerce=false;
++    for (let i=first; i<nearby.length && nearby[i].x<=x+18; i++) {
+       const p=nearby[i], dx=p.x-x, dy=p.y-y;
+-      if (dx*dx+dy*dy>100) continue;
+-      commerce=true;
++      const distance2=dx*dx+dy*dy;
++      if (distance2>324) continue;
++      if (distance2<=100) commerce=true;
+       const side=dx*nx-dy*nz, along=dx*ux+dy*uy;
+       // Only a shop point just inside its own bay may name the fascia.
+       // Across-road names and names from adjoining shopfronts are excluded.
+       const rank=Math.abs(along)+.12*Math.abs(side);
+-      if (side>.08 || side<-5.0 || Math.abs(along)>.55 || rank>=score ||
++      if (side<=.08 && rank<displayScore &&
++          (ring ? containsPoint(ring,p.x,p.y) : side>=-5.0 && Math.abs(along)<1.1)) {
++        const type=shopDisplay(p);
++        if (type) { display=type; displayScore=rank; }
++      }
++      if (distance2>100 || side>.08 || side<-5.0 || Math.abs(along)>.55 || rank>=score ||
+           p.kind!==PT.POI_SHOP || ring && !containsPoint(ring,p.x,p.y)) continue;
+       point=p;
+       score=rank;
+     }
+-    return { point, commerce };
++    return { point, commerce, display };
+   };
+ }

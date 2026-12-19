@@ -1,0 +1,144 @@
+{
+  "amadora-rua-macau-facades-street": {
+    "facadePixels": 360435,
+    "meanDelta": -0.6450921125860899,
+    "meanAbsoluteDelta": 2.7489580290482554,
+    "p95Delta": 10,
+    "roofPixels": 0,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 269,
+      "solar": 154,
+      "bulkhead": 17,
+      "render": 12,
+      "dish": 6,
+      "ac": 9
+    },
+    "changed": 49429,
+    "moreThan20": 11782,
+    "framePercent": 1.2784288194444444,
+    "changedSurfaces": {
+      "32": 49429
+    }
+  },
+  "odivelas-facades-street": {
+    "facadePixels": 542975,
+    "meanDelta": -0.7020172818268156,
+    "meanAbsoluteDelta": 1.2312378595698334,
+    "p95Delta": 6,
+    "roofPixels": 62,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "bulkhead": 25,
+      "antenna": 397,
+      "solar": 201,
+      "dish": 42,
+      "ac": 125,
+      "render": 37,
+      "skylight": 5
+    },
+    "changed": 60603,
+    "moreThan20": 9453,
+    "framePercent": 1.0257161458333333,
+    "changedSurfaces": {
+      "32": 60603
+    }
+  },
+  "viseu-marzovelos-street": {
+    "facadePixels": 336597,
+    "meanDelta": -0.3491292697202093,
+    "meanAbsoluteDelta": 0.9897693645517016,
+    "p95Delta": 3,
+    "roofPixels": 93,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "granite": 106,
+      "skylight": 12,
+      "bulkhead": 22,
+      "antenna": 141,
+      "solar": 66,
+      "ac": 17,
+      "dish": 6
+    },
+    "changed": 26585,
+    "moreThan20": 4666,
+    "framePercent": 0.5062934027777778,
+    "changedSurfaces": {
+      "32": 26585
+    }
+  },
+  "beja-25-abril-street": {
+    "facadePixels": 233706,
+    "meanDelta": -1.40845592667694,
+    "meanAbsoluteDelta": 1.993802389326584,
+    "p95Delta": 13,
+    "roofPixels": 12560,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "solar": 211,
+      "bulkhead": 45,
+      "antenna": 212,
+      "render": 89,
+      "ac": 46,
+      "dish": 18,
+      "skylight": 12
+    },
+    "changed": 29677,
+    "moreThan20": 6960,
+    "framePercent": 0.7552083333333334,
+    "changedSurfaces": {
+      "32": 29677
+    }
+  },
+  "leiria-quinta-santo-antonio-street": {
+    "facadePixels": 278363,
+    "meanDelta": -0.8600633201970459,
+    "meanAbsoluteDelta": 1.319339285752708,
+    "p95Delta": 6,
+    "roofPixels": 5534,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 32,
+      "solar": 16,
+      "dish": 3,
+      "ac": 9,
+      "render": 21,
+      "skylight": 1
+    },
+    "changed": 39466,
+    "moreThan20": 4861,
+    "framePercent": 0.5274522569444444,
+    "changedSurfaces": {
+      "32": 39466
+    }
+  },
+  "braga-picoto-street": {
+    "facadePixels": 475709,
+    "meanDelta": -0.32939459291291195,
+    "meanAbsoluteDelta": 0.7317144094394156,
+    "p95Delta": 3,
+    "roofPixels": 4526,
+    "roofChanged": 0,
+    "roofMoreThan20": 0,
+    "equipmentInFrustum": {
+      "antenna": 237,
+      "solar": 101,
+      "ac": 72,
+      "dish": 22,
+      "granite": 85,
+      "skylight": 15,
+      "bulkhead": 14
+    },
+    "changed": 32909,
+    "moreThan20": 5002,
+    "framePercent": 0.5427517361111112,
+    "changedSurfaces": {
+      "32": 32909
+    }
+  }
+}
