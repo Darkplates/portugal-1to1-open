@@ -1,3 +1,5 @@
+import { LOOKS } from '../render/looks.js';
+
 export const CREDITS = Object.freeze([
   '© OpenStreetMap contributors (ODbL).',
   'Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA.',
@@ -18,7 +20,20 @@ export function sourceCredits(manifests) {
   return credits;
 }
 
-export function createSettingsMenu({ update, setDate, setTime, settings, preferences, services }) {
+const LOOK_LABELS = Object.freeze({ current: 'Realistic', anime: 'Anime' });
+
+// Auto, Realistic and Anime first, then every other preset exported by looks.js under "More looks".
+export function lookOptions(looks = LOOKS) {
+  const option = (value, label) => ({ value, label });
+  const others = Object.keys(looks).filter(name => !Object.hasOwn(LOOK_LABELS, name));
+  return {
+    main: [option('auto', 'Auto'), ...Object.entries(LOOK_LABELS).filter(([name]) => Object.hasOwn(looks, name))
+      .map(([name, label]) => option(name, label))],
+    more: others.map(name => option(name, name)),
+  };
+}
+
+export function createSettingsMenu({ update, setDate, setTime, settings, preferences, services, getLook }) {
   const dialog = document.getElementById('settings');
   const credits = document.getElementById('source-credits');
   const form = dialog.querySelector('.settings-grid');
@@ -49,8 +64,24 @@ export function createSettingsMenu({ update, setDate, setTime, settings, prefere
     }
   }
 
+  function buildLooks() {
+    const { main, more } = lookOptions();
+    const make = ({ value, label }) => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = label;
+      return option;
+    };
+    const group = document.createElement('optgroup');
+    group.label = 'More looks';
+    group.replaceChildren(...more.map(make));
+    fields.look.replaceChildren(...main.map(make), group);
+  }
+  buildLooks();
+
   function sync() {
     fields.quality.value = settings.quality;
+    fields.look.value = getLook?.() ?? preferences.look ?? 'auto';
     fields.renderScale.value = Math.round(preferences.renderScale * 100);
     fields.fov.value = preferences.fov;
     fields.timeScale.value = settings.timeScale;
@@ -65,7 +96,7 @@ export function createSettingsMenu({ update, setDate, setTime, settings, prefere
       if (!target.value) return;
       const [hour, minute] = target.value.split(':').map(Number);
       setTime(hour + minute / 60);
-    } else if (target.name === 'quality' || target.name === 'weather') update(target.name, target.value);
+    } else if (target.name === 'quality' || target.name === 'weather' || target.name === 'look') update(target.name, target.value);
     else if (target.name === 'muted') update(target.name, target.checked);
     else if (target.name) update(target.name,
       target.name === 'renderScale' || target.name === 'volume' ? target.valueAsNumber / 100 : target.valueAsNumber);

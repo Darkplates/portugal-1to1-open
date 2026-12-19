@@ -1,4 +1,5 @@
 import { budgetTiers } from './quality-budgets.js';
+import { LOOKS } from '../render/looks.js';
 
 export const SETTINGS_KEY = 'portugal.settings.v2';
 export const QUALITY = Object.freeze({ low: 0.65, medium: 0.85, high: 1, ultra: 1 });
@@ -28,6 +29,8 @@ function normalize(value = {}) {
     weather: typeof value.weather === 'string' && value.weather.length <= 64 ? value.weather : null,
     volume: range(value.volume, 0, 1, 0.7),
     muted: value.muted === true,
+    // A pinned look preset name, or null for Auto (the per-quality default).
+    look: typeof value.look === 'string' && Object.hasOwn(LOOKS, value.look) ? value.look : null,
   };
 }
 

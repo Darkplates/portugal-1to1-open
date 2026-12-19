@@ -212,11 +212,17 @@ test('settings persistence survives corrupt data, unavailable storage and invali
   const records = new Map(), storage = { getItem: key => records.get(key), setItem: (key, value) => records.set(key, value) };
   assert.equal(loadSettings(storage).quality, null);
   const prefs = { quality: 'high', renderScale: 0.75, fov: 84, day: '2024-02-29',
-    hour: 18.5, timeScale: 60, weather: 'fog_sintra', volume: 0.45, muted: true };
+    hour: 18.5, timeScale: 60, weather: 'fog_sintra', volume: 0.45, muted: true, look: 'anime' };
   assert.equal(saveSettings(storage, prefs), true);
   assert.deepEqual(loadSettings(storage), prefs);
   records.set(SETTINGS_KEY, JSON.stringify({ ...prefs, quality: 'constructor', renderScale: 99, day: '2025-02-29' }));
   assert.deepEqual(loadSettings(storage), { ...prefs, quality: null, renderScale: 1.5, day: null });
+  for (const look of ['nope', 'toString', 7]) {
+    records.set(SETTINGS_KEY, JSON.stringify({ ...prefs, look }));
+    assert.equal(loadSettings(storage).look, null);
+  }
+  records.set(SETTINGS_KEY, JSON.stringify({ quality: 'high' }));
+  assert.equal(loadSettings(storage).look, null);
   records.set(SETTINGS_KEY, '{bad');
   assert.equal(loadSettings(storage).quality, null);
   assert.equal(saveSettings({ setItem() { throw new Error('blocked'); } }, prefs), false);

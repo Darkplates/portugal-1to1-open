@@ -18,7 +18,7 @@ import { createSky } from './engine/sky.js';
 import { civilTime, goldenHour, localTimeToUtc, timeZoneFor } from './engine/solar.js';
 import { World } from './engine/world.js';
 import { createProgramCompiler } from './render/programs.js';
-import { resolveLook, defaultLookFor } from './render/looks.js';
+import { LOOKS, resolveLook, defaultLookFor } from './render/looks.js';
 
 async function main() {
   const THREE = await import('three');
@@ -61,7 +61,7 @@ async function main() {
   services.programs = createProgramCompiler(ctx);
   const emit = (type, detail) => events.dispatchEvent(new CustomEvent(type, { detail }));
   const serviceWarnings = new Set();
-  let plugins, sky, currentLook = null, lookChosen = false;
+  let plugins, sky, currentLook = null, lookChosen = false, lookChoice = 'auto';
   let intro = firstRun && !manual ? 0 : null;
   const adapter = await createTileAdapter(ctx, mock, () => plugins);
   const world = new World({
@@ -106,7 +106,8 @@ async function main() {
     changeTime: setTime,
     changeDate: setDate,
   });
-  const menu = createSettingsMenu({ update: updatePreference, setDate, setTime, settings, preferences, services });
+  const menu = createSettingsMenu({ update: updatePreference, setDate, setTime, settings, preferences, services,
+    getLook: () => lookChoice });
   const map = createMap({
     mock, player, world, places: () => knownPlaces.values(),
     peers: () => multiplayer?.mapPlayers() ?? [], teleport,
@@ -216,6 +217,14 @@ async function main() {
       preferences.renderScale = QUALITY[value];
       world.cache.maxBytes = TILE_BUDGET_MB[value] * 1024 ** 2;
       if (!lookChosen) applyLook(defaultLookFor(value), false);
+    } else if (name === 'look') {
+      if (value !== 'auto' && !Object.hasOwn(LOOKS, value)) return;
+      if (value === 'auto') {
+        lookChosen = false;
+        lookChoice = 'auto';
+        applyLook(defaultLookFor(settings.quality), false);
+        value = null;
+      } else applyLook(value);
     } else if (name === 'timeScale') {
       if (!Number.isFinite(value)) return;
       settings.timeScale = Math.max(0, Math.min(600, value));
@@ -313,6 +322,10 @@ async function main() {
   if (lookParam) {
     try { applyLook(lookParam); } catch (error) { console.warn(error); }
   }
+  // Priority: URL ?look= (not saved) > saved choice > per-quality default.
+  if (!lookChosen && preferences.look) {
+    try { applyLook(preferences.look); } catch (error) { console.warn(error); }
+  }
   if (!lookChosen) applyLook(defaultLookFor(settings.quality), false);
   adapter.syncPlugins();
   if (preferences.weather) setWeather(preferences.weather);
@@ -343,7 +356,10 @@ async function main() {
   // An explicit look (URL ?look= or __game.setLook) pins it; the per-quality default passes chosen=false.
   function applyLook(nameOrObject, chosen = true) {
     const look = resolveLook(nameOrObject);
-    if (chosen) lookChosen = true;
+    if (chosen) {
+      lookChosen = true;
+      lookChoice = typeof nameOrObject === 'string' ? nameOrObject : '';
+    }
     const result = services.render?.setLook(look);
     currentLook = look;
     sky?.setLook(look, renderer);
