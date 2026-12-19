@@ -2,6 +2,7 @@ import { project, unproject, zoneForLonLat } from '../shared/geo.js';
 import { sampleBenchPath, tileAnchor, timingSummary } from './engine/bench.js';
 import { createFrameRenderer } from './engine/frame.js';
 import { createHud } from './engine/hud.js';
+import { admissionBudget, fullFrameDue, loadingModeActive } from './engine/loading-mode.js';
 import { createLoadingScreen } from './engine/loading-screen.js';
 import { createMap } from './engine/map.js';
 import { MOCK_PLACES, START } from './engine/mock.js';
@@ -78,10 +79,15 @@ async function main() {
       () => new Worker(new URL('./workers/tile-worker.js', import.meta.url),
         { type: 'module', ...(params.get('hero') === '1' && { name: 'portugal-tiles hero=1' }) }), receive,
       // A hero tile carries several million modelled triangles: allow its build far longer than a normal tile.
-      params.get('hero') === '1' ? { jobTimeoutMs: 45_000 } : undefined),
+      // The worker announces when its modules are imported; job clocks start only then.
+      { awaitReady: true, ...(params.get('hero') === '1' && { jobTimeoutMs: 45_000 }) }),
   });
   ctx.world = world;
-  const submitFrame = createFrameRenderer(ctx, adapter.visibleTiles);
+  // Until the area around a spawn is complete, frames count the nearby tiles' draws that the program gate
+  // still withholds or draws with a stand-in (frameStats.withheldNear, standInNear). Afterwards nothing is counted.
+  let watchNear = false, nearDrawnAt = null, nearCompleteAt = null;
+  const submitFrame = createFrameRenderer(ctx, adapter.visibleTiles,
+    { watchedTiles: () => watchNear ? world.nearTileKeys() : undefined });
   const drawScene = () => drawFrame(ctx, plugins);
   let bootProgramsPending = false, warmPrograms = Boolean(services.programs);
   function renderFrame(detailed = false) {
@@ -99,11 +105,31 @@ async function main() {
   let civil, civilKey, civilZone;
   let lat = START.lat, lon = START.lon;
   let fps = 0, frameStats = { draws: 0, tris: 0 }, elapsed = 0, hudAt = -Infinity;
-  let frame = 0, previousFrame;
+  let frame = 0, previousFrame, lastFullFrameAt;
+  // Set when the loading screen leaves before the area around the spawn is drawn complete (stats().nearDrawn,
+  // the signal the loading screen waits for); cleared once it is.
+  let loadingWasActive = loading.active, buildingArea = false;
+  // Loading mode: only while the loading screen is up, never in the QA modes (client/engine/loading-mode.js).
+  const loadingMode = () => loadingModeActive({ manual, loadingActive: loading.active });
   let debug = false, benchmarking = false;
   const stats = () => {
     const stream = world.stats();
-    return { fps, ...frameStats, ...stream, pending: stream.pending + (services.programs?.pending ?? 0),
+    // nearDrawn: the tiles around the spawn are fully built by every plugin and none of their draws is withheld
+    // by the program gate. nearComplete: in addition, none is drawn with a stand-in program (such as the facade
+    // without glazing). Both are latched per spawn, keyed by its nearReadyMs, so that frames can stop counting.
+    const startup = stream.startup;
+    let nearDrawn = false, nearComplete = false;
+    if (startup?.nearReady) {
+      const spawn = startup.nearReadyMs, gated = Boolean(services.programs);
+      nearComplete = nearCompleteAt === spawn || !gated ||
+        frameStats.withheldNear === 0 && frameStats.standInNear === 0;
+      nearDrawn = nearComplete || nearDrawnAt === spawn || frameStats.withheldNear === 0;
+      if (nearComplete) nearCompleteAt = spawn;
+      if (nearDrawn) nearDrawnAt = spawn;
+    }
+    // The QA modes keep their frames exactly as before: nothing is counted there.
+    watchNear = !manual && Boolean(startup) && !nearComplete;
+    return { fps, ...frameStats, ...stream, nearDrawn, nearComplete, pending: stream.pending + (services.programs?.pending ?? 0),
       ...(profile && { renderTimings: services.render?.timings?.() ?? null }) };
   };
   const hud = createHud({
@@ -150,6 +176,7 @@ async function main() {
     world.beginSpawn(e, n, now, starting ? 0 : now);
     if (starting && intro !== null) player.yaw = -0.65;
     multiplayer?.teleport();
+    buildingArea = false;
     hud.ready('Loading ground…');
     hudAt = -Infinity;
     if (civil) syncTime();
@@ -400,17 +427,23 @@ async function main() {
     camera.updateMatrixWorld();
   }
 
+  function streamWorld() {
+    const photo = services.render?.photo;
+    const streamTime = performance.now();
+    const { budgetMs, limit } = admissionBudget({ manual, loading: loadingMode() });
+    if (photo?.active) {
+      const [e, n] = tileAnchor(player, origin, photo);
+      world.update(e, n, civil.hour, streamTime, budgetMs, limit);
+    } else world.update(player.e, player.n, civil.hour, streamTime, budgetMs, limit);
+  }
+
   function simulate(dt, now = 0) {
     elapsed += dt;
     clock.advance(dt);
     syncTime();
     const photo = services.render?.photo;
     const worldStarted = profile?.mark();
-    const streamTime = performance.now(), budget = manual ? Infinity : undefined;
-    if (photo?.active) {
-      const [e, n] = tileAnchor(player, origin, photo);
-      world.update(e, n, civil.hour, streamTime, budget);
-    } else world.update(player.e, player.n, civil.hour, streamTime, budget);
+    streamWorld();
     profile?.record('world.update', worldStarted);
     const movementStarted = profile?.mark();
     if (player.keys.size || player.mode !== 'walk') intro = null;
@@ -419,7 +452,8 @@ async function main() {
     changeFlightZone(lat, lon);
     world.rebase(player.e, player.n);
     uniforms.uTime.value = elapsed;
-    if (intro !== null && !player.spawning) {
+    // The intro camera move waits for the reveal so that it is seen.
+    if (intro !== null && !player.spawning && !loadingMode()) {
       intro += dt;
       if (intro >= 3) intro = null;
     }
@@ -461,9 +495,16 @@ async function main() {
       }
     }
     hud.update({ lat, lon, name, player, metrics });
-    hud.ready(player.spawning ? (metrics.pending ? 'Loading ground…' : 'No dry ground here · F to change mode') : '');
+    if (loadingWasActive && !loading.active) {
+      loadingWasActive = false;
+      buildingArea = Boolean(metrics.startup) && !metrics.nearDrawn;
+    }
+    if (buildingArea && (metrics.nearDrawn || !metrics.startup)) buildingArea = false;
+    hud.ready(player.spawning ? (metrics.pending ? 'Loading ground…' : 'No dry ground here · F to change mode')
+      : buildingArea ? 'Building this area…' : '');
     if (loading.active) {
-      loading.update({ programsPending: bootProgramsPending, programs: services.programs?.pending, startup: metrics.startup });
+      loading.update({ programsPending: bootProgramsPending, programs: services.programs?.pending,
+        startup: metrics.startup && { ...metrics.startup, nearReady: metrics.nearDrawn } });
     }
     map.schedule();
     profile?.record('hud.update', started);
@@ -474,6 +515,16 @@ async function main() {
     const wallDt = previousFrame === undefined ? 1 / 60 : (now - previousFrame) / 1_000;
     previousFrame = now;
     if (wallDt > 0) fps = fps ? fps + (1 / wallDt - fps) * 0.08 : 1 / wallDt;
+    const loadingNow = loadingMode();
+    if (!fullFrameDue({ loading: loadingNow, now, lastFullFrameAt })) {
+      // Hidden behind the loading screen: spend this frame on the world only.
+      streamWorld();
+      frame = requestAnimationFrame(loop);
+      return;
+    }
+    lastFullFrameAt = now;
+    // Feed the loading screen on every full frame instead of the HUD's game-time cadence.
+    if (loadingNow) hudAt = -Infinity;
     profile?.begin(now);
     try {
       simulate(Math.min(0.06, wallDt), now);

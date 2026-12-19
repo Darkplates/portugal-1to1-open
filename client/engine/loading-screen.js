@@ -36,6 +36,8 @@ export function createLoadingScreen(doc = globalThis.document) {
   const progress = createLoadingProgress({ now: clock(), initial: fill ? paintedScale(view, fill) : 0 });
   const seen = {};
   let signals = null, failed = false, leaving = false, frame = 0, shownPercent = -1, shownStage = '';
+  // Clock time when the ground under the player first appeared; starts the nearby-build wait cap.
+  let groundShownAt;
   root.classList.add('is-live');
 
   function render(now) {
@@ -59,7 +61,7 @@ export function createLoadingScreen(doc = globalThis.document) {
     frame = 0;
     if (leaving) return;
     const now = clock();
-    if (!failed && signals && loadingReady(signals)) {
+    if (!failed && signals && loadingReady(signals, { now, groundShownAt })) {
       progress.complete();
       dismiss();
     }
@@ -91,6 +93,7 @@ export function createLoadingScreen(doc = globalThis.document) {
     // programsPending: shader warm-up in progress; programs: compiler queue length; startup: world.stats().startup.
     update({ programsPending = false, programs, startup } = {}) {
       signals = { programsPending, startup };
+      if (groundShownAt === undefined && startup?.firstVisibleL0Ms != null) groundShownAt = clock();
       if (progress.stage.id === 'shaders') {
         if (!programsPending) progress.enter('map', clock());
         else progress.measure(shaderFraction(programs, seen));

@@ -71,6 +71,17 @@ function loadPluginBuilder(id) {
   return pluginImports.get(id);
 }
 
+// Imports every builder a full tile build can need, through the same caches the builds use, so
+// a worker's first job does not pay for module loading. Never rejects.
+export function warmBuilders() {
+  return Promise.all([
+    groundImport ??= optional(import('../ground/build.js')),
+    buildingImport ??= optional(import('../buildings/build.js')),
+    propImport ??= optional(import('../props/build.js')),
+    ...PLUGIN_IDS.map(loadPluginBuilder),
+  ]).then(() => undefined, () => undefined);
+}
+
 async function loadPluginBuilders(pluginIds, baseOnly, extension) {
   return Promise.all(pluginIds.filter(id => PLUGIN_IDS.includes(id) &&
       (!extension || id !== 'ocean') && (!baseOnly || id === 'ocean' || id === 'landscape'))
@@ -410,4 +421,8 @@ export function listenForTiles(scope, load = loadTile) {
   });
 }
 
-if (typeof WorkerGlobalScope !== 'undefined' && self instanceof WorkerGlobalScope) listenForTiles(self);
+if (typeof WorkerGlobalScope !== 'undefined' && self instanceof WorkerGlobalScope) {
+  listenForTiles(self);
+  // The pool starts a job's clock only after this (client/engine/pool.js, awaitReady).
+  warmBuilders().then(() => self.postMessage({ type: 'ready' }));
+}

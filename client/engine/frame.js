@@ -27,7 +27,16 @@ function prefixOf(object, material, pass) {
   return key ? key.split(/[. /]/, 1)[0] : pass === 'Post' || pass === 'SSAO' ? 'render' : 'scene';
 }
 
-export function createFrameRenderer({ THREE, renderer, scene, profile, services }, visibleTiles) {
+function tileKeyOf(object) {
+  for (let node = object; node; node = node.parent) {
+    const key = node.userData?.tileKey;
+    if (key !== undefined) return key;
+  }
+}
+
+// watchedTiles() returns a set of tile keys, or nothing. Draws of those tiles that the program gate
+// withholds are counted in the frame's withheldNear, and those it draws with a stand-in in standInNear.
+export function createFrameRenderer({ THREE, renderer, scene, profile, services }, visibleTiles, { watchedTiles } = {}) {
   const projection = new THREE.Matrix4(), frustum = new THREE.Frustum(), bounds = new THREE.Box3();
   const shadowViews = [], singleView = [];
   const keep = () => null;
@@ -55,6 +64,9 @@ export function createFrameRenderer({ THREE, renderer, scene, profile, services 
     const passes = {}, byPrefix = Object.create(null), total = counts();
     const compiler = services?.programs;
     let activePass, mask, nestedMs = 0, worldPass, depthPass;
+    const watched = compiler ? watchedTiles?.() : undefined;
+    let withheldNear = 0, standInNear = 0;
+    const watches = object => Boolean(watched?.size) && watched.has(tileKeyOf(object));
 
     function flush() {
       if (!activePass) return;
@@ -155,7 +167,11 @@ export function createFrameRenderer({ THREE, renderer, scene, profile, services 
           if (pass && !compiler.accepts(object, geometry, material, pass)) {
             // Draw with the light stand-in while the full program links.
             const standIn = material.standIn;
-            if (!standIn || !compiler.accepts(object, geometry, standIn, pass)) return;
+            if (!standIn || !compiler.accepts(object, geometry, standIn, pass)) {
+              if (watches(object)) withheldNear++;
+              return;
+            }
+            if (watches(object)) standInNear++;
             material = standIn;
           }
         }
@@ -180,6 +196,6 @@ export function createFrameRenderer({ THREE, renderer, scene, profile, services 
       info.render.calls = total.draws;
       info.render.triangles = total.tris;
     }
-    return { ...total, passes, byPrefix };
+    return { ...total, passes, byPrefix, ...(watched && { withheldNear, standInNear }) };
   };
 }

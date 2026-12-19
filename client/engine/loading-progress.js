@@ -12,6 +12,9 @@ export const LOADING_STAGES = Object.freeze([
 ].map(Object.freeze));
 
 export const ESCAPE_AFTER_MS = 20_000;
+// Once the ground under the player is on screen, the screen waits for the nearby tiles to be fully built
+// (world.stats().startup.nearReady) for at most this long.
+export const NEAR_WAIT_CAP_MS = 45_000;
 export const FADE_MS = 600;
 // Time constant of the displayed bar chasing its target.
 export const EASE_MS = 420;
@@ -36,11 +39,20 @@ export function stageSpan(id) {
   return { start, end: start + LOADING_STAGES[index].weight };
 }
 
-// The tile under the player is on screen (or is known to be missing, so the HUD can say so) and the
-// shader warm-up has finished. firstVisible9Ms is deliberately not awaited: it can stay null.
-export function loadingReady({ startup, programsPending } = {}) {
+// The tile under the player is on screen (or is known to be missing, so the HUD can say so), the
+// shader warm-up has finished and the tiles around the player are fully built. firstVisible9Ms is
+// deliberately not awaited: it can stay null. A startup without the nearReady field is not waited on.
+// groundShownAt is the caller's clock time when the ground first appeared; the nearby wait ends
+// NEAR_WAIT_CAP_MS after it.
+export function loadingReady({ startup, programsPending } = {}, { now, groundShownAt } = {}) {
   if (programsPending || !startup) return false;
-  return startup.firstVisibleL0Ms != null || Boolean(startup.groundUnavailable);
+  if (startup.groundUnavailable) return true;
+  if (startup.firstVisibleL0Ms == null) return false;
+  return startup.nearReady !== false || nearWaitExpired(groundShownAt, now);
+}
+
+export function nearWaitExpired(groundShownAt, now) {
+  return Number.isFinite(groundShownAt) && Number.isFinite(now) && now - groundShownAt >= NEAR_WAIT_CAP_MS;
 }
 
 export function escapeAvailable(shownAt, now) {
@@ -58,7 +70,11 @@ function share(left, key, seen) {
 // Progress inside the map stage, from world.stats().startup.
 export function mapFraction(startup, seen = {}) {
   if (!startup) return 0;
-  if (startup.firstVisibleL0Ms != null) return 1;
+  if (startup.firstVisibleL0Ms != null) {
+    // The last part of the stage is the nearby tiles' full build.
+    if (startup.nearReady !== false || !Number.isFinite(startup.nearIncomplete)) return 1;
+    return 0.85 + 0.15 * share(startup.nearIncomplete, 'near', seen);
+  }
   const tiles = Math.max(share(startup.pending, 'pending', seen), share(startup.nearbyPending, 'nearby', seen));
   const fraction = 0.6 * tiles;
   return startup.firstL0Ms != null ? Math.max(fraction, 0.75) : fraction;

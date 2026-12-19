@@ -2,7 +2,12 @@ import { tileResultWeight } from './admissions.js';
 import { urbanNeighbourhood } from './urban-neighbours.js';
 
 const EMPTY_LANDMARKS = [];
-const TILE_JOB_TIMEOUT_MS = 8_000;
+// Safety net for a job that is genuinely stuck. The clock starts when a ready worker
+// begins the job, so module imports and queueing are not counted, but a busy machine
+// still slows real builds: urban level-0 tiles can take several seconds each.
+const TILE_JOB_TIMEOUT_MS = 30_000;
+// A worker that has not finished importing its modules by then is treated as hung.
+const WORKER_READY_TIMEOUT_MS = 60_000;
 
 function sameJob(a, b) {
   return a && a.revision === b.revision && Boolean(a.extension) === Boolean(b.extension);
@@ -27,10 +32,15 @@ export class TilePool {
   #urbanPlans = new Map();
   #retries = new Map();
 
-  constructor(count, createWorker, receive, { jobTimeoutMs = TILE_JOB_TIMEOUT_MS, warn = console.warn } = {}) {
+  // awaitReady: the worker posts { type: 'ready' } once its modules are imported, and a
+  // job's clock only starts after that. Without it a worker counts as ready at once.
+  constructor(count, createWorker, receive, { jobTimeoutMs = TILE_JOB_TIMEOUT_MS, warn = console.warn,
+    awaitReady = false, readyTimeoutMs = WORKER_READY_TIMEOUT_MS } = {}) {
     this.createWorker = createWorker;
     this.receive = receive;
     this.jobTimeoutMs = jobTimeoutMs;
+    this.awaitReady = awaitReady;
+    this.readyTimeoutMs = readyTimeoutMs;
     this.warn = warn;
     for (let i = 0; i < count; i++) this.#slots.push(this.#createSlot());
   }
@@ -75,9 +85,16 @@ export class TilePool {
 
   #createSlot() {
     const worker = this.createWorker();
-    const slot = { worker, job: null, cancelled: false };
+    const slot = { worker, job: null, cancelled: false, ready: !this.awaitReady };
     if (this.#urbanKeys.size) worker.postMessage({ type: 'urban-scope', keys: [...this.#urbanKeys] });
     worker.addEventListener('message', ({ data }) => {
+      if (data?.type === 'ready') {
+        if (slot.ready) return;
+        slot.ready = true;
+        // A job posted while the worker was importing starts now.
+        if (slot.job) this.#startClock(slot);
+        return;
+      }
       if (slot.job?.id !== data.id) {
         data.payload?.bitmap?.close();
         return;
@@ -118,6 +135,13 @@ export class TilePool {
     });
     worker.addEventListener('messageerror', () => this.#replaceSlot(slot, 'Tile worker reply could not be decoded'));
     return slot;
+  }
+
+  #startClock(slot) {
+    clearTimeout(slot.timer);
+    const limit = slot.ready ? this.jobTimeoutMs : this.readyTimeoutMs;
+    const message = slot.ready ? `No reply within ${limit} ms` : `Worker not ready within ${limit} ms`;
+    slot.timer = setTimeout(() => this.#replaceSlot(slot, message), limit);
   }
 
   #replaceSlot(slot, message) {
@@ -200,7 +224,7 @@ export class TilePool {
         urbanPlan = { houses: plan.owners.get(request.key), missing: plan.missing };
       }
       const workerMessage = { type: 'load', ...slot.job, ...(urbanPlan && { urbanPlan }) };
-      slot.timer = setTimeout(() => this.#replaceSlot(slot, `No reply within ${this.jobTimeoutMs} ms`), this.jobTimeoutMs);
+      this.#startClock(slot);
       try { slot.worker.postMessage(workerMessage); }
       catch (error) {
         // A synchronous transport failure invalidates this pump's idle list.

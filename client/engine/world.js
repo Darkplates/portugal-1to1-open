@@ -99,6 +99,7 @@ export class World {
     if (this.#startup) {
       const { e, n } = this.#startup;
       this.#startup.focus = spawnRefinement(selectTiles(this.zone, e, n, quality));
+      this.#startup.nearKeys = undefined;
     }
   }
 
@@ -112,8 +113,8 @@ export class World {
     const focus = spawnRefinement(selectTiles(this.zone, e, n, this.quality));
     this.#startup = { e, n, keys: new Map(nodes.map(node => [node.key, node])), started: now, measuredFrom,
       occupied: tileKey(this.zone, 0, ...tileOf(0, e, n)),
-      focus, firstL0Ms: null, firstVisibleL0Ms: null, firstVisible9Ms: null, ringMs: null,
-      pending: nodes.length, nearbyPending: focus.nearby.length };
+      focus, firstL0Ms: null, firstVisibleL0Ms: null, firstVisible9Ms: null, ringMs: null, nearReadyMs: null,
+      pending: nodes.length, nearbyPending: focus.nearby.length, nearIncomplete: focus.nearby.length, nearFailed: 0 };
     this.#dirty = true;
   }
 
@@ -181,6 +182,7 @@ export class World {
       }).length;
       if (!startup.nearbyPending && !missing) startup.firstVisible9Ms = elapsed;
     }
+    if (startup.nearReadyMs === null) this.#nearProgress(startup, elapsed);
     if (startup.ringMs === null) {
       let missing = 0;
       startup.pending = 0;
@@ -193,6 +195,22 @@ export class World {
     }
     return startup.nearbyPending > 0 && !this.#failed.has(startup.occupied) &&
       now - startup.started < SPAWN_BUDGET_MS;
+  }
+
+  // The nine level-0 tiles nearest the spawn are complete when each is on screen in its full build
+  // (the extension that adds plugin content has arrived) at the current quality, or has failed.
+  // Plugins build their per-tile content synchronously when a tile is shown, so this is the point
+  // at which nothing more is coming for the area around the player.
+  #nearProgress(startup, elapsed) {
+    let incomplete = 0, failed = 0;
+    for (const { key } of startup.focus.nearby) {
+      if (this.#failed.has(key)) { failed++; continue; }
+      const tile = this.#plan.visible.has(key) && this.cache.peek(key);
+      if (!tile || !(tile.sea || tile.quality === this.quality && !tile.baseOnly)) incomplete++;
+    }
+    startup.nearIncomplete = incomplete;
+    startup.nearFailed = failed;
+    if (!incomplete && startup.firstVisibleL0Ms !== null) startup.nearReadyMs = elapsed;
   }
 
   #extension(key, startupActive) {
@@ -285,7 +303,7 @@ export class World {
     });
   }
 
-  update(e, n, time, now, budgetMs = ADMISSION_BUDGET_MS) {
+  update(e, n, time, now, budgetMs = ADMISSION_BUDGET_MS, admissionLimit = ADMISSIONS_PER_FRAME) {
     let dirty = this.#dirty;
     this.#dirty = false;
     const currentL0 = this.#startup?.firstVisibleL0Ms === null
@@ -397,7 +415,7 @@ export class World {
       this.#plan.protectedKeys.add(tile.key);
       replan = true;
       if (old) (replaced ??= new Set()).add(tile.key);
-    }, { clock: this.admissionClock, budgetMs, limit: ADMISSIONS_PER_FRAME });
+    }, { clock: this.admissionClock, budgetMs, limit: admissionLimit });
     if (replan) this.#refresh(replaced);
     const active = this.#spawnProgress(now);
     if (this.#startup && active !== this.#startup.active) {
@@ -426,6 +444,13 @@ export class World {
       ? new Set([...this.#urbanKeys, occupiedUrban.key]) : this.#urbanKeys;
     this.pool.sync(requests, this.#results.weight + compiling, urbanKeys);
     this.profile?.record('lod.queue', at);
+  }
+
+  // Keys of the nine level-0 tiles nearest the current spawn (see #nearProgress), or an empty set.
+  nearTileKeys() {
+    const startup = this.#startup;
+    if (!startup) return new Set();
+    return startup.nearKeys ??= new Set(startup.focus.nearby.map(node => node.key));
   }
 
   get terrainRevision() { return this.#terrainReady; }
@@ -503,6 +528,8 @@ export class World {
         budgetMs: SPAWN_BUDGET_MS, pending: this.#startup.pending, firstL0Ms: this.#startup.firstL0Ms,
         firstVisibleL0Ms: this.#startup.firstVisibleL0Ms, ringMs: this.#startup.ringMs,
         firstVisible9Ms: this.#startup.firstVisible9Ms, nearbyPending: this.#startup.nearbyPending,
+        nearReady: this.#startup.nearReadyMs !== null, nearReadyMs: this.#startup.nearReadyMs,
+        nearIncomplete: this.#startup.nearIncomplete, nearFailed: this.#startup.nearFailed,
         groundUnavailable: this.#failed.has(this.#startup.occupied) && !this.cache.has(this.#startup.occupied),
       } };
   }
