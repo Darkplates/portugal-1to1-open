@@ -22,6 +22,9 @@ import { World } from './engine/world.js';
 import { createProgramCompiler } from './render/programs.js';
 import { LOOKS, resolveLook, defaultLookFor } from './render/looks.js';
 
+// Metres above the ground for a flying arrival from the map.
+const FLY_ARRIVAL_HEIGHT = 220;
+
 // Takes over the static loading screen as soon as the game code has arrived.
 const loading = createLoadingScreen();
 
@@ -142,7 +145,7 @@ async function main() {
     getLook: () => lookChoice });
   const map = createMap({
     mock, player, world, places: () => knownPlaces.values(),
-    peers: () => multiplayer?.mapPlayers() ?? [], teleport,
+    peers: () => multiplayer?.mapPlayers() ?? [], teleport: travel,
   });
   menu.credits(CREDITS);
 
@@ -183,6 +186,16 @@ async function main() {
     map.schedule();
     emit('teleport', { lat, lon, zone, e, n });
     return true;
+  }
+
+  // Fast travel from the map. On foot is the plain teleport; flying asks the teleport service (client/engine/teleport.js,
+  // published as __game.teleport) for a flight arrival above the ground, looking slightly down at the destination.
+  function travel(lat, lon, arrival = 'walk') {
+    const service = window.__game?.teleport;
+    if (arrival !== 'fly' || typeof service !== 'function' || service === teleport) return teleport(lat, lon);
+    const accepted = service(lat, lon, { mode: 'fly', h: 0, above: FLY_ARRIVAL_HEIGHT });
+    if (accepted) player.pitch = -0.3;
+    return accepted;
   }
 
   function syncTime(force = false) {
@@ -306,7 +319,7 @@ async function main() {
       event.preventDefault();
       openPanel(menu);
     } else if (event.code === 'KeyM' && !event.ctrlKey && !event.altKey && !event.metaKey) {
-      if (map.dialog.open) map.dialog.close();
+      if (map.dialog.open) { if (!event.target?.matches?.('input, select, textarea')) map.dialog.close(); }
       else if (!dialogOpen() && !event.target?.matches?.('input, select, textarea')) openPanel(map);
     }
   });

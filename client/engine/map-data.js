@@ -70,18 +70,49 @@ export class MapPlaceStore {
   }
 }
 
-export function mapTileRequests(view, width, height) {
+/**
+ * The map tiles that cover the view, nearest to its centre first.
+ * `bounds` (optional) holds the tile index range that exists per level ({ [level]: { minX, maxX, minY, maxY } }, as
+ * tileBoundsFor reads it from /api/status): cells outside it are open sea and never requested. `limit` caps the count
+ * so that a far zoom-out cannot ask for more tiles than the store keeps.
+ */
+export function mapTileRequests(view, width, height, { bounds, limit = Infinity } = {}) {
   const level = view.scale <= 48 ? 2 : 3;
   const size = TILE_SIZE[level];
   const { west, east, south, north } = mapBounds(view, width, height);
+  const range = bounds?.[level];
+  let x0 = Math.floor(west / size), x1 = Math.ceil(east / size) - 1;
+  let y0 = Math.floor(south / size), y1 = Math.ceil(north / size) - 1;
+  if (range) {
+    x0 = Math.max(x0, range.minX); x1 = Math.min(x1, range.maxX);
+    y0 = Math.max(y0, range.minY); y1 = Math.min(y1, range.maxY);
+  }
   const requests = [];
-  for (let y = Math.floor(south / size); y < Math.ceil(north / size); y++) {
-    for (let x = Math.floor(west / size); x < Math.ceil(east / size); x++) {
+  for (let y = y0; y <= y1; y++) {
+    for (let x = x0; x <= x1; x++) {
       requests.push({ key: tileKey(view.zone, level, x, y), zone: view.zone, level, x, y });
     }
   }
   const distance = ({ x, y }) => Math.hypot((x + 0.5) * size - view.e, (y + 0.5) * size - view.n);
-  return requests.sort((a, b) => distance(a) - distance(b));
+  requests.sort((a, b) => distance(a) - distance(b));
+  return requests.length > limit ? requests.slice(0, limit) : requests;
+}
+
+/** The tile index range per level of `zone` across every tile source in a /api/status reply, or undefined. */
+export function tileBoundsFor(status, zone) {
+  let bounds;
+  for (const source of status?.tiles?.sources ?? []) {
+    for (const [level, range] of Object.entries(source?.zones?.[zone]?.levels ?? {})) {
+      if (![range?.minX, range?.maxX, range?.minY, range?.maxY].every(Number.isFinite)) continue;
+      bounds ??= {};
+      const known = bounds[level];
+      bounds[level] = known ? {
+        minX: Math.min(known.minX, range.minX), maxX: Math.max(known.maxX, range.maxX),
+        minY: Math.min(known.minY, range.minY), maxY: Math.max(known.maxY, range.maxY),
+      } : { minX: range.minX, maxX: range.maxX, minY: range.minY, maxY: range.maxY };
+    }
+  }
+  return bounds;
 }
 
 export function mapPoint({ e, n, scale }, width, height, x, y) {

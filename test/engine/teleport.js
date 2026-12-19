@@ -147,6 +147,15 @@ test('flight preserves horizontal position and clears stacked roofs only when ne
   }
 });
 
+test('a flying arrival can ask for a clearance above the ground (the map fast travel)', () => {
+  const tile = land();
+  const low = findTeleportSpot(target, [tile], { flightHeight: 0 });
+  const high = findTeleportSpot(target, [tile], { flightHeight: 0, flightClearance: 220 });
+  assert.equal(high.mode, 'fly');
+  assert.equal(high.h - low.h, 219, 'the default clearance stays one metre');
+  assert.equal(findTeleportSpot(target, [tile], { flightHeight: 5_000, flightClearance: 220 }).h, 5_000);
+});
+
 test('raster water in a diagonal cell or across a tile edge rules out a landing', () => {
   const west = land(-1, 0), east = land();
   east.landcover.cls[65 * east.landcover.n] = LC.WATER;

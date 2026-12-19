@@ -104,11 +104,12 @@
           <span class="movement-divider" aria-hidden="true"></span>
           <span id="speed">0.0 km/h</span>
         </div>
-        <div class="controls"><kbd>W A S D</kbd> Move <span>·</span> Click to look <span>·</span> <kbd>F3</kbd> Tiles</div>
       </div>
-      <button id="open-map" class="map-trigger" type="button" aria-haspopup="dialog" aria-label="Open map (M)">
+      <ul id="key-bar" class="key-bar" aria-label="Key bindings"></ul>
+      <button id="open-map" class="map-trigger" type="button" aria-haspopup="dialog" aria-label="Open the map to explore and travel (M). Scroll to zoom the mini-map." title="Open the map · scroll to zoom">
         <canvas id="mini-map" aria-hidden="true"></canvas>
-        <span>Map <kbd>M</kbd></span>
+        <span class="map-trigger-expand" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-6.5 6.5M10 20H4v-6M4 20l6.5-6.5"/></svg></span>
+        <span class="map-trigger-foot"><span class="map-trigger-label">Map <kbd>M</kbd></span><span id="mini-map-scale" class="map-trigger-scale" aria-hidden="true"></span></span>
       </button>
       <div class="credits">© OpenStreetMap contributors (ODbL) · Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA.</div>
     </div>
@@ -192,20 +193,56 @@
       <ul id="source-credits"></ul>
     </details>
   </dialog>
-  <dialog id="map" aria-labelledby="map-title">
-    <form method="dialog" class="search-head">
-      <h1 id="map-title">Map</h1>
-      <button type="submit" class="close" aria-label="Close map">×</button>
-    </form>
-    <div class="map-toolbar">
-      <select id="map-zone" aria-label="Region"></select>
-      <button id="map-center" type="button">My location</button>
-      <button id="map-in" type="button" aria-label="Zoom in">+</button>
-      <button id="map-out" type="button" aria-label="Zoom out">−</button>
-      <span class="map-scale"><span id="map-scale"></span></span>
+  <dialog id="map" class="map-dialog" aria-labelledby="map-title">
+    <div class="map-layout">
+      <form method="dialog" class="search-head map-head">
+        <div>
+          <h1 id="map-title">Explore Portugal</h1>
+          <p class="map-subtitle">Choose a spot on the map, then travel there.</p>
+        </div>
+        <button type="submit" class="close" aria-label="Close map">×</button>
+      </form>
+      <aside class="map-panel" aria-label="Destinations">
+        <label class="map-search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <span class="visually-hidden">Search places</span>
+          <input id="map-query" type="search" placeholder="Search cities, towns and landmarks" autocomplete="off" spellcheck="false">
+        </label>
+        <div id="map-search-status" class="map-search-status" aria-live="polite"></div>
+        <ul id="map-results" class="map-results" aria-label="Search results"></ul>
+        <div id="map-featured" class="map-featured"></div>
+      </aside>
+      <section class="map-stage" aria-label="Map">
+        <canvas id="full-map" tabindex="0" aria-label="Map of Portugal. Arrow keys pan, plus and minus zoom, Enter picks the centre and Enter again travels." aria-describedby="map-help"></canvas>
+        <div class="map-toolbar map-top">
+          <div id="map-regions" class="map-regions" role="group" aria-label="Regions"></div>
+          <select id="map-zone" class="visually-hidden" aria-label="Region" tabindex="-1"></select>
+        </div>
+        <div class="map-controls" role="group" aria-label="Zoom">
+          <button id="map-in" type="button" aria-label="Zoom in" title="Zoom in (+)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button id="map-out" type="button" aria-label="Zoom out" title="Zoom out (−)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <button id="map-center" type="button" aria-label="My location" title="My location"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg></button>
+        </div>
+        <div class="map-scale" aria-hidden="true"><span id="map-scale"></span><i id="map-scale-bar" class="map-scale-bar"></i></div>
+        <p id="map-help" class="map-help"><span><kbd>Click</kbd> choose a spot</span><span><kbd>Enter</kbd> or double-click the pin to travel</span><span><kbd>Drag</kbd> pan</span><span><kbd>Scroll</kbd> zoom</span></p>
+        <div id="map-card" class="map-card" role="group" aria-labelledby="map-card-title" hidden>
+          <div class="map-card-head">
+            <div class="map-card-text">
+              <h2 id="map-card-title">Unnamed spot</h2>
+              <p id="map-card-meta" class="map-card-meta"></p>
+              <p id="map-card-distance" class="map-card-distance"></p>
+            </div>
+            <button id="map-card-close" type="button" class="close" aria-label="Clear the chosen spot">×</button>
+          </div>
+          <fieldset class="map-arrival">
+            <legend class="visually-hidden">Arrive</legend>
+            <label><input type="radio" name="arrival" value="walk" checked><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 8v6.5M12 14.5 9 21M12 14.5l3 6.5M8 11.5l4-2.5 4 2.5"/></svg>On foot</label>
+            <label><input type="radio" name="arrival" value="fly"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.5 21 6l-4.5 13-4-5.5z"/><path d="M12.5 13.5 21 6"/></svg>Flying</label>
+          </fieldset>
+          <button id="map-travel" type="button" class="map-travel">Travel here <kbd>Enter</kbd></button>
+        </div>
+      </section>
     </div>
-    <canvas id="full-map" tabindex="0" aria-label="Terrain map. Use the arrow keys to pan and Enter to teleport to the centre."></canvas>
-    <p class="map-help">Drag to pan · Scroll to zoom · Click to travel</p>
   </dialog>
   <script type="module" src="/client/main.js"></script>
   <script>

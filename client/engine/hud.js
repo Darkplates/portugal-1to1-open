@@ -1,3 +1,4 @@
+import { createKeyBar } from './key-bar.js';
 import { MOCK_PLACES } from './mock.js';
 
 const byId = id => document.getElementById(id);
@@ -36,6 +37,8 @@ export function createHud({ mock, selectPlace, changeTime, changeDate }) {
   const statsText = byId('stats');
   const clockGlyph = byId('clock-glyph');
   const passes = byId('frame-stats');
+  // The bottom key bar follows the movement mode; it is rebuilt only when the mode changes.
+  const keyBar = createKeyBar(byId('key-bar'));
   let pending = null, timer = null, current = [], groundMessage;
 
   async function search() {
@@ -128,6 +131,7 @@ export function createHud({ mock, selectPlace, changeTime, changeDate }) {
       location.textContent = name || 'Portugal';
       coordinates.textContent = `${coord(lat, 'N', 'S')} · ${coord(lon, 'E', 'W')} · ${Math.round(player.h)} m`;
       modeName.textContent = player.mode[0].toUpperCase() + player.mode.slice(1);
+      keyBar.show(player.mode);
       speedName.textContent = `${(player.speed * 3.6).toFixed(1)} km/h`;
       statsText.textContent = `${metrics.fps.toFixed(1)} FPS · ${metrics.draws} draws\n${metrics.tris.toLocaleString('en-GB')} triangles\n` +
         `Tiles  ${Object.values(metrics.tiles).join(' / ')}\n${metrics.pending} pending · ${metrics.memMB.toFixed(1)} MiB`;

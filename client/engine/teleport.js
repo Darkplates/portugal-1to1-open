@@ -242,7 +242,8 @@ function lookAt(location, target) {
 }
 
 export function findTeleportSpot(target, tiles, {
-  exact = false, landmark, flightHeight, faceTarget = false, buildingRequest, styleRuralBuildings, urbanBuildingInputs,
+  exact = false, landmark, flightHeight, flightClearance = 1, faceTarget = false, buildingRequest, styleRuralBuildings,
+  urbanBuildingInputs,
 } = {}) {
   const { zone, e, n } = target;
   const { world, paths, pavements, plazas, water, barriers, traffic, ceiling } =
@@ -275,7 +276,7 @@ export function findTeleportSpot(target, tiles, {
   }
 
   if (Number.isFinite(flightHeight)) {
-    const minimum = (targetGround?.water ? Math.max(0, targetGround.h) : targetGround?.h ?? 0) + 1;
+    const minimum = (targetGround?.water ? Math.max(0, targetGround.h) : targetGround?.h ?? 0) + flightClearance;
     const h = world.clearFlightHeight(zone, e, n, Math.max(minimum, flightHeight));
     return { e, n, h, mode: 'fly', surface: 'flight' };
   }
@@ -392,6 +393,8 @@ export function connectTeleport(ctx, landmarks, mock, {
       options = {
         exact: settings?.exact === true,
         flightHeight: flying ? (Number.isFinite(settings?.h) ? settings.h : player.h) : undefined,
+        // settings.above: the least height above the ground for a flying arrival (the map's fast travel uses it).
+        flightClearance: flying && Number.isFinite(settings?.above) ? Math.max(1, settings.above) : 1,
       };
       try {
         return originalTeleport(lat, lon) ? active?.done ?? true : false;
@@ -409,7 +412,7 @@ export function connectTeleport(ctx, landmarks, mock, {
     active?.controller.abort();
     const controller = new AbortController();
     const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(timeoutMs)]);
-    const { exact = false, flightHeight } = options ?? {};
+    const { exact = false, flightHeight, flightClearance } = options ?? {};
     const faceTarget = !options;
     let landmark;
     if (!exact && flightHeight === undefined) {
@@ -444,7 +447,7 @@ export function connectTeleport(ctx, landmarks, mock, {
         ]);
         signal.throwIfAborted();
         location = findTeleportSpot(target, tiles, {
-          exact, landmark, flightHeight, faceTarget, buildingRequest, urbanBuildingInputs,
+          exact, landmark, flightHeight, flightClearance, faceTarget, buildingRequest, urbanBuildingInputs,
           styleRuralBuildings: landscape?.styleRuralBuildings,
         });
       } catch {
