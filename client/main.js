@@ -72,6 +72,10 @@ async function main() {
   const serviceWarnings = new Set();
   let plugins, sky, currentLook = null, lookChosen = false, lookChoice = 'auto';
   let intro = firstRun && !manual ? 0 : null;
+  // Where a player first stands and looks: the south edge of the square, down the street with the tram rails,
+  // the monument and the square to the right. The square's centre (START) is beside the monument, which fills
+  // the first view. The mock world and the QA modes keep START and the direction the teleport service picks.
+  const spawn = mock || manual ? START : { ...START, lat: 38.71045, lon: -9.14318, yaw: 1.15 };
   loading.enter('modules');
   const adapter = await createTileAdapter(ctx, mock, () => plugins);
   const world = new World({
@@ -177,14 +181,14 @@ async function main() {
     world.rebase(e, n, true);
     const now = performance.now();
     world.beginSpawn(e, n, now, starting ? 0 : now);
-    if (starting && intro !== null) player.yaw = -0.65;
+    if (starting && (intro !== null || spawn.yaw !== undefined)) player.yaw = spawn.yaw ?? -0.65;
     multiplayer?.teleport();
     buildingArea = false;
     hud.ready('Loading ground…');
     hudAt = -Infinity;
     if (civil) syncTime();
     map.schedule();
-    emit('teleport', { lat, lon, zone, e, n });
+    emit('teleport', { lat, lon, zone, e, n, ...(starting && spawn.yaw !== undefined && { yaw: spawn.yaw }) });
     return true;
   }
 
@@ -352,7 +356,7 @@ async function main() {
   }
   window.addEventListener('resize', resize);
   resize();
-  const [startE, startN] = project(0, START.lon, START.lat);
+  const [startE, startN] = project(0, spawn.lon, spawn.lat);
   player.teleport(0, startE, startN);
   world.rebase(startE, startN, true);
   camera.position.set(...origin.local(startE, startN, player.eye));
@@ -378,7 +382,7 @@ async function main() {
   applyService('audio', 'setVolume', preferences.volume);
   applyService('audio', 'setMuted', preferences.muted);
   syncTime(true);
-  teleport(START.lat, START.lon, true);
+  teleport(spawn.lat, spawn.lon, true);
   bootProgramsPending = warmPrograms && Boolean(services.render?.hdr);
   loading.enter(bootProgramsPending ? 'shaders' : 'map');
 

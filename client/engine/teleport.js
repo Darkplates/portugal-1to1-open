@@ -450,6 +450,9 @@ export function connectTeleport(ctx, landmarks, mock, {
           exact, landmark, flightHeight, flightClearance, faceTarget, buildingRequest, urbanBuildingInputs,
           styleRuralBuildings: landscape?.styleRuralBuildings,
         });
+        // A request that names the direction to face (the first spawn) keeps it when the player lands on foot nearby.
+        if (Number.isFinite(target.yaw) && location?.mode === 'walk' &&
+            Math.hypot(location.e - target.e, location.n - target.n) < 15) location = { ...location, yaw: target.yaw, pitch: 0 };
       } catch {
         location = { e: target.e, n: target.n, h: Math.max(flightHeight ?? 0, UNVERIFIED_ALTITUDE),
           mode: 'fly', ...(flightHeight === undefined && { pitch: -1.25 }) };
