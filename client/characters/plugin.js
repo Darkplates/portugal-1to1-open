@@ -188,6 +188,8 @@ export function createCharactersService(ctx) {
     removeTile(key) { probe.remove(key); encounters.removeTile(key); shopping.remove(key); },
     placeCamera() {
       if ((!thirdPerson && !dialog?.isOpen()) || player.spawning) return false;
+      // The car has its own camera (engine/chase-camera.js).
+      if (player.mode === 'drive' && !dialog?.isOpen()) return false;
       const yaw = player.yaw, pitch = safe(player.pitch);
       const base = player.h + (player.mode === 'fly' ? 0.66 : local.height * (player.mode === 'drive' ? 0.68 : 0.79));
       const horizontal = 3.8 * Math.cos(pitch);
@@ -234,8 +236,9 @@ export function createCharactersService(ctx) {
   function onKey(event) {
     if (event.defaultPrevented || event.repeat || event.ctrlKey || event.altKey || event.metaKey ||
       dialog?.isOpen() || dialog?.document.querySelector('dialog[open]') ||
-      event.target?.matches?.('input, button, select, textarea, [contenteditable=true]')) return;
-    if (event.code === 'KeyV') service.setThirdPerson(!thirdPerson);
+      event.target?.matches?.('input, select, textarea, [contenteditable=true]')) return;
+    if (event.code === 'KeyV' && player.mode === 'drive') player.chase = !player.chase;
+    else if (event.code === 'KeyV') service.setThirdPerson(!thirdPerson);
     else if (event.code === 'KeyB') service.openCreator();
     else if (event.code === 'KeyG' || event.code === 'KeyH') local.emote(event.code === 'KeyG' ? 'wave' : 'point');
     else return;

@@ -776,7 +776,12 @@ export class LifeSimulation {
   update(dt, player, options = {}) {
     const { quality, clock, hour, weather } = options;
     if (!player || !Number.isFinite(player.e) || !Number.isFinite(player.n) || !Number.isFinite(player.zone)) return;
-    const preset = QUALITY[quality] ?? QUALITY.high;
+    const full = QUALITY[quality] ?? QUALITY.high;
+    // Every agent costs time, seen or not. A smaller share keeps the density of the street on a smaller radius: the
+    // agents that go are the far ones, a pixel or two high.
+    const share = clamp(finite(options.share, 1), 0.1, 1);
+    const preset = share === 1 ? full : { ...full, vehicles: Math.round(full.vehicles * share),
+      walkers: Math.round(full.walkers * share), radius: full.radius * Math.sqrt(share) };
     if (player.zone !== this.zone || Math.hypot(player.e - this.e, player.n - this.n) > preset.radius * 0.9) {
       this.reset();
       this.zone = player.zone;

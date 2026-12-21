@@ -44,11 +44,11 @@ The first start compiles large shaders and can sit on a simplified facade for a 
 
 ### In the game
 
-- `W A S D` to move, click to look, `F` to fly, `T` to find a place, `M` for the map, `Esc` for settings.
+- `W A S D` to move, `Shift` to run, `Space` to jump, click to look, `F` to drive and then fly, `T` to find a place, `M` for the map, `Esc` for settings.
 - Quality (Low, Medium, High, Ultra) is in the settings menu.
-- The look is chosen with a URL parameter: `?look=anime` (the default on High and Ultra) or
-  `?look=current` (the default on Low and Medium). Other presets include `forza`, `golden` and
-  `cinematic`; the full list is in `client/render/looks.js`.
+- The look is chosen in the settings menu or with a URL parameter: `?look=natural` (the default on High and
+  Ultra) or `?look=current` (the default on Low and Medium). Other presets include `forza`, `golden`, `anime`
+  and `cinematic`; the full list is in `client/render/looks.js`.
 
 ## Map data
 

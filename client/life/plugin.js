@@ -29,6 +29,8 @@ import { collectTransit, createService, decodePath, localServiceSeconds } from '
 import { MountedRailCorridors } from './rail-corridors.js';
 import { WalkerSpace } from './walker-space.js';
 
+// Body and paint of the car the player drives.
+const PLAYER_CAR = 18;
 const TRAMS = new Set(['tram', 'portoTram', 'articulatedCab', 'articulatedCoach', 'funicular']);
 const zoneClock = (instant, zone) => localServiceSeconds(instant,
   zone >= ZONE.AZORES_W ? 'Atlantic/Azores' : 'Europe/Lisbon');
@@ -260,7 +262,7 @@ export class LifeRuntime {
     const outdoor = outdoorDiningWeather(ctx);
     if (this.outdoor.tiles.size) this.beachActive = beachTurnout(this.month, hour, ctx.uniforms,
       ctx.services.weather?.getState?.(), weather);
-    this.simulation.update(step, player, { ...this.density, quality, clock: this.elapsed, hour,
+    this.simulation.update(step, player, { ...this.density, share: ctx.load?.crowd, quality, clock: this.elapsed, hour,
       dry: (hour <= 20 && hour >= 1.12) || outdoor, outdoor: outdoor && (ctx.uniforms?.uWetness?.value ?? 0) < .35,
       benchClear: ctx.services.streetFurniture?.benchClear, weather, weekday: this.weekday, month: this.month });
     this.looks.begin(ctx.services.characters, player.zone, clock, ctx.uniforms);
@@ -367,6 +369,11 @@ export class LifeRuntime {
       day:this.civilDay,hour:this.activityHour,time:this.elapsed,
     }, remainingOutdoor - (this.rural.tiles.size ? this.rural.triangles : 0) -
        (this.coastal.tiles.size ? this.coastal.triangles : 0), this.ctx.settings?.lifeDiagnostics);
+    const driver = this.ctx.player;
+    if (driver.mode === 'drive' && driver.chase && !driver.spawning && this.ctx.services.carPose) {
+      const pose = this.ctx.services.carPose();
+      models.put('car', pose, pose.yaw, pose.grade, PLAYER_CAR);
+    }
     for (const car of vehicles) {
       const skin = roadSkin(car);
       if (!car.lane.live || car.ended || !this.visible(car.at, car.size * 0.65 + 1)) continue;

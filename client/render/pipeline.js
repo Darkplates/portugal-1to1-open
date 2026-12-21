@@ -134,8 +134,11 @@ export class RenderPipeline {
     const map = renderer.shadowMap;
     const drawShadows = map.render;
     const layers = camera.layers.mask, background = scene.background, override = scene.overrideMaterial;
-    // No light is on this layer, so the pass has no shadow map to draw.
+    // The cascades are drawn by the colour pass; this one reads no shadows.
     map.render = () => {};
+    // The lights join the pass although nothing in it is lit. A pass that saw none would change the light state of
+    // the scene, and three.js would then look up the program of every lit mesh again on every frame.
+    for (const child of scene.children) if (child.isLight) child.layers.enable(DEPTH_PREPASS_LAYER);
     camera.layers.set(DEPTH_PREPASS_LAYER);
     scene.background = null;
     scene.overrideMaterial = material;
@@ -661,7 +664,7 @@ export class RenderPipeline {
 
   drawScene(hdr, camera, cascadeCount, prepass = null) {
     const { renderer, scene } = this.ctx;
-    const clearDepth = renderer.autoClearDepth;
+    const clearDepth = renderer.autoClearDepth, matrixUpdate = scene.matrixWorldAutoUpdate;
     if (prepass) this.drawPrepass(hdr, camera, prepass);
     const map = renderer.shadowMap;
     const drawShadows = map.render;
@@ -679,9 +682,14 @@ export class RenderPipeline {
     try {
       renderer.setRenderTarget(hdr);
       // Keep the depth the pre-pass laid; the colour is still cleared.
-      if (prepass) renderer.autoClearDepth = false;
+      if (prepass) {
+        renderer.autoClearDepth = false;
+        // The pre-pass has just brought every world matrix up to date.
+        scene.matrixWorldAutoUpdate = false;
+      }
       renderer.render(scene, camera);
     } finally {
+      if (prepass) scene.matrixWorldAutoUpdate = matrixUpdate;
       if (prepass) renderer.autoClearDepth = clearDepth;
       map.render = drawShadows;
       finishScene?.();
@@ -701,7 +709,7 @@ export class RenderPipeline {
     const screen = renderer.getDrawingBufferSize(this.drawingSize);
     const limit = renderer.capabilities.maxTextureSize;
     const [outputWidth, outputHeight] = targetSize(screen.x, screen.y, 1, limit);
-    const scale = Number.isFinite(settings?.renderScale) ? clamp(settings.renderScale, 0.35, 1) : 1;
+    const scale = clamp((Number.isFinite(settings?.renderScale) ? settings.renderScale : 1) * (ctx.load?.scale ?? 1), 0.35, 1);
     const [width, height] = targetSize(outputWidth, outputHeight, scale, limit);
     const taa = this.passes.aa && preset.aa === 'TAA' && camera.isPerspectiveCamera &&
       renderer.capabilities.logarithmicDepthBuffer !== true;

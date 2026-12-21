@@ -7,7 +7,7 @@ const RANGE_SQUARED = RANGE ** 2;
 const UPDATE_MS = 100;
 const MOVEMENT_BURST_SECONDS = 0.35;
 const MAX_GROUND_SLOPE = 2;
-const SPEED = new Map([['walk', 6], ['drive', 120 / 3.6], ['fly', 2000]]);
+const SPEED = new Map([['walk', 8], ['drive', 120 / 3.6], ['fly', 2000]]);
 const ZONES = new Set(Object.values(ZONE));
 
 function nameFor(value, id) {

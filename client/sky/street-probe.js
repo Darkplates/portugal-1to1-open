@@ -5,14 +5,15 @@
 
 export const STREET_PROBE = Object.freeze({
   size: Object.freeze({ high: 256, ultra: 512 }),
-  // Frames from one face to the next while a cube is being drawn.
-  stride: 4,
+  // Frames from one face to the next while a cube is being drawn. A face draws the whole surroundings again (about
+  // 900 draws in Lisbon), so a short stride is felt as a stutter on every walk.
+  stride: 12,
   // Frames a finished cube is kept while the camera stays where it was drawn.
-  rest: 90,
+  rest: 600,
   // Metres the camera may cover in one frame and still have a cube started (about 130 km/h at 60 frames a second).
   fast: 0.6,
   // Metres the camera may move from a finished cube before the next one is started at once.
-  move: 3,
+  move: 9,
   // Metres from a finished cube beyond which panes stop reading it.
   lose: 45,
 });

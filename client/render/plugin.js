@@ -21,6 +21,22 @@ function joinPrepass(object) {
   if (object.isMesh && object.material?.depthVertex) object.layers?.enable(DEPTH_PREPASS_LAYER);
 }
 
+// three.js draws every plain shadow caster with one shared depth material and looks its program up again each time
+// it alternates between single, instanced and tinted instanced meshes. One material per kind keeps the lookups away.
+// The pixels are the same: the renderer copies side, wireframe and visibility from the drawn material.
+function createDepthKinds(THREE) {
+  if (!THREE.MeshDepthMaterial) return () => {};
+  const kinds = [false, true].map(() => new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking }));
+  // Marks them as replaceable by a material that deforms the shadow of its mesh.
+  for (const kind of kinds) kind.userData = { plain: true };
+  return object => {
+    const { material } = object;
+    if (!object.isInstancedMesh || object.morphTexture || object.customDepthMaterial || !material ||
+        Array.isArray(material) || material.displacementMap || material.alphaTest > 0 || material.clipShadows) return;
+    object.customDepthMaterial = kinds[Number(Boolean(object.instanceColor))];
+  };
+}
+
 function materialsIn(group, visit) {
   const materials = new Set();
   group.traverse(object => {
@@ -35,12 +51,17 @@ function materialsIn(group, visit) {
 
 export function createRenderPlugin() {
   let pipeline, gloss, photo, service, context, timingPanel, ownsPanel, hudElapsed;
-  let eye, localEye, streetNight;
+  let eye, localEye, streetNight, splitDepth;
   const attachments = new Map();
   const streetTiles = new Map();
   const references = new Map();
   const permanent = new WeakSet();
   const eventHandlers = [];
+
+  function joinPasses(object) {
+    joinPrepass(object);
+    splitDepth(object);
+  }
 
   function bindEvent(type, handler) {
     context.events?.addEventListener(type, handler);
@@ -80,6 +101,7 @@ export function createRenderPlugin() {
       eye = new ctx.THREE.Vector3();
       localEye = new ctx.THREE.Vector3();
       streetNight = ctx.uniforms?.uNight ?? { value: 0 };
+      splitDepth = createDepthKinds(ctx.THREE);
       pipeline = new RenderPipeline(ctx, SMAAPass);
       // Before any program compiles: patches the physical shader chunks and shares the gloss/specular uniforms.
       gloss = createGloss(ctx.THREE);
@@ -96,7 +118,7 @@ export function createRenderPlugin() {
         compiledSun: view => view.isPerspectiveCamera && ctx.renderer.shadowMap.type !== ctx.THREE.VSMShadowMap
           ? pipeline.shadows?.findSun() : undefined,
         prepareTile(group) {
-          for (const material of materialsIn(group, joinPrepass)) registerMaterial(material);
+          for (const material of materialsIn(group, joinPasses)) registerMaterial(material);
         },
         warmPrograms: () => pipeline.warmPrograms(),
         timings: () => pipeline.timers.snapshot(),
@@ -136,7 +158,7 @@ export function createRenderPlugin() {
       };
       ctx.services.render = service;
       if (!pipeline.hdr) return;
-      for (const material of materialsIn(ctx.scene, joinPrepass)) registerMaterial(material);
+      for (const material of materialsIn(ctx.scene, joinPasses)) registerMaterial(material);
       ctx.renderer.domElement?.addEventListener?.('webglcontextrestored', restoreContext);
       bindEvent('teleport', () => { photo.setActive(false); pipeline.resetHistory(); });
       bindEvent('qualitychange', () => {

@@ -6,7 +6,7 @@ import { AREA, BF, LC, RF, ROAD } from '../../shared/enums.js';
 import { project, zoneForLonLat } from '../../shared/geo.js';
 import { decodeTile, emptyTile } from '../../shared/tilecodec.js';
 import { buildingColliders, CollisionWorld } from '../../client/engine/collision.js';
-import { Player, WALK_RADIUS } from '../../client/engine/player.js';
+import { Player, WALK_RADIUS, WALK_SPEED } from '../../client/engine/player.js';
 import { connectTeleport, findTeleportSpot, teleportTileRequests } from '../../client/engine/teleport.js';
 
 const ring = (w, s, e, n) => Float32Array.of(w, s, e, s, e, n, w, n);
@@ -307,7 +307,8 @@ test('the existing player pose exposes authoritative ground contact and vertical
   player.keys.add('KeyW');
   player.update(1, surface);
   assert.equal(player.grounded, true);
-  assert.ok(Math.abs(player.verticalSpeed - 1.4) < 1e-10);
+  player.update(1, surface);
+  assert.ok(Math.abs(player.verticalSpeed - WALK_SPEED) < 1e-4);
   player.cycle();
   player.cycle();
   assert.equal(player.grounded, false);

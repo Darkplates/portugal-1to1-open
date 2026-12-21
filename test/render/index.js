@@ -335,8 +335,8 @@ test('only the far High and Ultra cascades are time-sliced', () => {
     const interval = preset.shadowInterval;
     if (name === 'low' || name === 'medium') { assert.equal(interval, undefined, name); continue; }
     assert.equal(interval.length, preset.maps.length, name);
-    assert.deepEqual(interval.slice(0, 2), [1, 1], `${name}: the two nearest cascades render every frame`);
-    assert.ok(interval.every(value => Number.isInteger(value) && value >= 1 && value <= 6), name);
+    assert.ok(interval[0] === 1 && interval[1] <= 2, `${name}: the nearest cascade renders every frame`);
+    assert.ok(interval.every(value => Number.isInteger(value) && value >= 1 && value <= 8), name);
     assert.ok(interval.at(-1) > 1, name);
   }
 });

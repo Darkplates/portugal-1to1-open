@@ -307,7 +307,16 @@ function planting(x, y, tile, season, seed, patch, rural, wall = false, urban = 
     pineFloor: kind === P.SHADE && cover === COVER.PINE };
 }
 
-export function planGreenery(tiles, eye, qualityName, season, { rural = true, clearance = true, urban = true, shrubs = true } = {}) {
+export function planGreenery(...input) {
+  const plan = greeneryPlan(...input);
+  for (;;) {
+    const { done, value } = plan.next();
+    if (done) return value;
+  }
+}
+
+/** The same plan in short steps: it yields after every row of roots so that a caller can spread it over frames. */
+export function* greeneryPlan(tiles, eye, qualityName, season, { rural = true, clearance = true, urban = true, shrubs = true } = {}) {
   const quality = GREENERY_QUALITY[qualityName] ?? GREENERY_QUALITY.high;
   const radius = quality.far + GREENERY_REFRESH;
   // Extra independent roots preserve the density ratio between cover types.
@@ -335,6 +344,7 @@ export function planGreenery(tiles, eye, qualityName, season, { rural = true, cl
       for (let layer = 0; layer < layers; layer++) {
         for (let pass = 0; pass <= quality.fine; pass++) addRoot(col, row, pass, layer);
       }
+      if ((col - minX) % 16 === 15) yield;
     }
     if (leonte) carpet();
     if (rural && tile.walls?.length) for (const wall of tile.walls) adornWall(wall);

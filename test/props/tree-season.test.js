@@ -95,11 +95,16 @@ test('the first tile attachment binds depth and point shadow passes to the same 
   const atlas = { name: 'leaf atlas' };
   const patch = crownSeasonPatch(ctx), material = createCrownMaterial(THREE, patch, uTime, atlas);
   bindCrownShadows(ctx, material, patch, atlas);
-  const mesh = { material }, other = { material: {} };
-  const child = { userData: { tileKey: '0/0/1/1' }, children: [mesh, other] };
+  // The renderer may have given a crown its plain depth material first; a material with its own shape is left alone.
+  const own = {};
+  const mesh = { material, customDepthMaterial: { userData: { plain: true } } }, other = { material: {} };
+  const shaped = { material, customDepthMaterial: own };
+  const child = { userData: { tileKey: '0/0/1/1' }, children: [mesh, other, shaped] };
   const showTile = () => scene.dispatchEvent(Object.assign(new Event('childadded'), { child }));
   showTile();
   assert.ok(mesh.customDepthMaterial && mesh.customDistanceMaterial);
+  assert.ok(!mesh.customDepthMaterial.userData?.plain);
+  assert.equal(shaped.customDepthMaterial, own);
   assert.equal(other.customDepthMaterial, undefined);
   const makeShader = () => ({ vertexShader: '#include <begin_vertex>', fragmentShader: '#include <alphatest_fragment>' });
   const shaders = [material, mesh.customDepthMaterial, mesh.customDistanceMaterial].map(mat => {

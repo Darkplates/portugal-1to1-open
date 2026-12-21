@@ -387,7 +387,9 @@ export class CascadedShadows {
       }
       this.uniforms.w13SliceEnds.value[i] = end;
       this.uniforms.w13SliceFades.value[i] = fade;
-      if (this.chooseRefresh(i, preset.shadowInterval?.[i] ?? 1, exact || (street && i === 0), light, radius, resolution, street)) {
+      const interval = preset.shadowInterval?.[i] ?? 1;
+      const stride = i > 0 ? this.ctx.load?.shadowStride ?? 1 : 1;
+      if (this.chooseRefresh(i, preset.shadowInterval ? Math.round(interval * stride) : interval, exact || (street && i === 0), light, radius, resolution, street)) {
         // A cached cascade keeps the bias terms of the render that produced its map.
         const depthPerMetre = 1 / (far - shadow.camera.near);
         this.uniforms.w13ShadowParams.value[i].set(1 / resolution, texel * depthPerMetre, depthPerMetre);

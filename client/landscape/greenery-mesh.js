@@ -1,4 +1,4 @@
-import { GREENERY_FADE, GREENERY_QUALITY, GREENERY_REFRESH, PALETTES, planGreenery } from './greenery.js';
+import { GREENERY_FADE, GREENERY_QUALITY, GREENERY_REFRESH, PALETTES, greeneryPlan } from './greenery.js';
 import { gardenSurface } from './rural-gardens.js';
 import { groundCoverEnabled } from './ground-cover.js';
 
@@ -439,6 +439,8 @@ export function createGreenery(ctx) {
   const { THREE } = ctx;
   const tiles = new Map(), batches = [];
   let root, material, leafMaterial, beds, soilMaterial, anchor, lastQuality, lastSeason, dirty = true;
+  let seen, job;
+  const distance2 = (a, b) => (a.e - b.e) ** 2 + (a.n - b.n) ** 2 + (a.h - b.h) ** 2;
   const totals = () => ({ plants: 0, draws: 0, triangles: 0 });
   let stats = totals();
   const uniforms = {
@@ -555,18 +557,35 @@ export function createGreenery(ctx) {
     remove(key) {
       if (tiles.delete(key)) dirty = true;
     },
-    update(eye, quality, season, origin) {
-      if (dirty || quality !== lastQuality || Math.abs(season - lastSeason) > .005 ||
-          eye.zone !== anchor?.zone || (eye.e - anchor.e) ** 2 + (eye.n - anchor.n) ** 2 +
-            (eye.h - anchor.h) ** 2 >= GREENERY_REFRESH ** 2) {
-        const { limits } = GREENERY_QUALITY[quality] ?? GREENERY_QUALITY.high;
-        const plans = planGreenery(tiles.values(), eye, quality, season, { shrubs: !groundCoverEnabled(quality) });
-        anchor = eye;
-        lastQuality = quality;
-        lastSeason = season;
+    // `budgetMs` spreads a new plan over several frames; without it the plan is complete when this returns. The plan
+    // starts early enough to be ready before the eye leaves the margin of the previous one.
+    update(eye, quality, season, origin, budgetMs = Infinity) {
+      const jumped = !seen || seen.zone !== eye.zone || distance2(seen, eye) > 40 ** 2;
+      seen = eye;
+      const urgent = budgetMs === Infinity || jumped || !anchor || quality !== lastQuality;
+      if (urgent) job = undefined;
+      const reach = urgent ? GREENERY_REFRESH : GREENERY_REFRESH / 2;
+      if (!job && (dirty || quality !== lastQuality || Math.abs(season - lastSeason) > .005 ||
+          eye.zone !== anchor?.zone || distance2(eye, anchor) >= reach ** 2)) {
+        job = { eye, season, plan: greeneryPlan(tiles.values(), eye, quality, season, { shrubs: !groundCoverEnabled(quality) }) };
         dirty = false;
+      }
+      let plans;
+      if (job) {
+        const until = urgent ? Infinity : performance.now() + budgetMs;
+        do {
+          const { done, value } = job.plan.next();
+          if (done) plans = value;
+        } while (!plans && performance.now() < until);
+      }
+      if (plans) {
+        const { limits } = GREENERY_QUALITY[quality] ?? GREENERY_QUALITY.high;
+        anchor = job.eye;
+        lastQuality = quality;
+        lastSeason = job.season;
+        job = undefined;
         stats = totals();
-        populateBeds(eye);
+        populateBeds(anchor);
         for (const [i, plan] of plans.entries()) {
           if (!plan.length) {
             if (batches[i]) batches[i].mesh.count = 0;

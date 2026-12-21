@@ -75,6 +75,9 @@ test('the car stops outside a Giraldo gallery and switching to drive inside relo
   const player = new Player();
   player.teleport(0, 101.5, 96);
   player.cycle();
+  player.update(0, world);
+  // Entering the car turns it to the open road; face the gallery again.
+  player.azimuth = player.yaw = 0;
   move(player, world, 'KeyW', 3);
   assert.ok(Math.abs(player.n - 99.05) < .02, player.n);
   player.teleport(0, 101.5, 101.5);

@@ -1,7 +1,7 @@
 import { terrainSampler } from '../ground/terrain.js';
 
-const CELL = 8;
-const STRIDE = 128;
+const CELL = 4;
+const STRIDE = 256;
 const index = (x, y) => Math.floor(x / CELL) + STRIDE * Math.floor(y / CELL);
 
 // Index the pavement triangles transferred by Ground, including junction and

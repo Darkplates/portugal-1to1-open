@@ -76,7 +76,8 @@ export function bindCrownShadows({ THREE, scene, camera, uniforms }, material, p
     if (!child.userData?.tileKey) return;
     for (const mesh of child.children) {
       if (mesh.material !== material) continue;
-      mesh.customDepthMaterial ??= depth;
+      // The renderer may already have given the mesh its plain depth material (createDepthKinds in render/plugin.js).
+      if (!mesh.customDepthMaterial || mesh.customDepthMaterial.userData?.plain) mesh.customDepthMaterial = depth;
       mesh.customDistanceMaterial ??= distance;
     }
   };

@@ -46,6 +46,8 @@ export const QUALITY = scaleProfiles({
 }, ['budget']);
 
 // [full density radius, last instance radius, relative priority]
+// Main-thread time per frame for planning the grass around a moving eye.
+const GREENERY_BUDGET_MS = 1.5;
 const RANGE = [
   [180, 640, 1.4], [150, 415, 2], [125, 365, 1], [180, 440, 1.1],
   [100, 260, 0.85], [240, 680, 1], [190, 500, 1], [365, 850, 1.1],
@@ -1206,7 +1208,7 @@ export function createLandscapePlugin({ regionalData } = {}) {
       if (![e, n, h].every(Number.isFinite)) return;
       const name = QUALITY[ctx.settings?.quality] ? ctx.settings.quality : 'high';
       const zone = player.zone;
-      greenery.update({ zone, e, n, h }, name, ctx.uniforms?.uSeason?.value ?? .47, origin);
+      greenery.update({ zone, e, n, h }, name, ctx.uniforms?.uSeason?.value ?? .47, origin, GREENERY_BUDGET_MS);
       groundCover.update({ zone, e, n, h }, name, ctx.uniforms?.uSeason?.value ?? .47, origin);
       const heritage = ctx.services.heritage, wallRevision = heritage?.revision;
       quality.value = QUALITY[name].index;

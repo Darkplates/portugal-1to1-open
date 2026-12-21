@@ -129,7 +129,7 @@ test('the key bar only shows bindings that exist, follows the mode and keeps the
   assert.deepEqual(keyHints('fly').find(hint => hint.keys?.[0] === 'F').label, 'Walk');
   assert.ok(keyHints('fly').some(hint => hint.keys?.includes('Space') && hint.keys.includes('C')));
   assert.ok(keyHints('fly').some(hint => hint.mouse === 'wheel'), 'the wheel changes flight speed');
-  assert.ok(!keyHints('walk').some(hint => hint.keys?.includes('Space')), 'Space does nothing on foot');
+  assert.ok(keyHints('walk').some(hint => hint.keys?.includes('Space')), 'Space jumps on foot');
   assert.deepEqual(keyHints('nonsense'), keyHints('walk'));
 });
 

@@ -20,9 +20,9 @@ export function sourceCredits(manifests) {
   return credits;
 }
 
-const LOOK_LABELS = Object.freeze({ current: 'Realistic', anime: 'Anime' });
+const LOOK_LABELS = Object.freeze({ natural: 'Natural', current: 'Plain', anime: 'Anime' });
 
-// Auto, Realistic and Anime first, then every other preset exported by looks.js under "More looks".
+// Auto, Natural, Plain and Anime first, then every other preset exported by looks.js under "More looks".
 export function lookOptions(looks = LOOKS) {
   const option = (value, label) => ({ value, label });
   const others = Object.keys(looks).filter(name => !Object.hasOwn(LOOK_LABELS, name));

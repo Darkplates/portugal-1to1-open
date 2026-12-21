@@ -17,8 +17,15 @@ test('drawn-style fields are neutral by default and in the default look of the l
   assert.deepEqual(resolveLook('forza').outlineInk, [0, 0, 0]);
 });
 
-test('the rich tiers open in the anime style and the lean tiers keep their plain look', () => {
-  assert.deepEqual({ ...DEFAULT_LOOKS }, { low: 'current', medium: 'current', high: 'anime', ultra: 'anime' });
+test('the rich tiers open in the natural look, which draws no line and no brush', () => {
+  assert.deepEqual({ ...DEFAULT_LOOKS }, { low: 'current', medium: 'current', high: 'natural', ultra: 'natural' });
+  const natural = resolveLook('natural');
+  for (const key of ['outline', 'paint', 'bands', 'halftone', 'misprint', 'shadowTintStrength', 'highlightTintStrength']) {
+    assert.equal(natural[key], 0, key);
+  }
+});
+
+test('the anime style draws over the forza lighting', () => {
   const anime = resolveLook('anime'), forza = resolveLook('forza');
   assert.ok(FORZA_LOOKS.includes('anime'));
   assert.ok(anime.outline > 0 && anime.paint > 0, 'a drawn line and a brushed surface');
@@ -44,7 +51,9 @@ test('only the forza family carries a drawn style, and it keeps the forza lighti
       continue;
     }
     const look = resolveLook(name);
-    for (const key of SHARED) assert.equal(look[key], forza[key], `${name}: ${key}`);
+    // The natural look has its own daylight fill; the sun, the clouds and the night are the shared ones.
+    const shared = name === 'natural' ? SHARED.filter(key => !['ibl', 'fillScale', 'fogSunTint', 'ambientWarmth'].includes(key)) : SHARED;
+    for (const key of shared) assert.equal(look[key], forza[key], `${name}: ${key}`);
   }
   for (const name of FORZA_LOOKS) assert.ok(Object.hasOwn(LOOKS, name), name);
   const drawn = FORZA_LOOKS.filter(name => name !== 'forza').map(resolveLook);

@@ -9,17 +9,20 @@ const NEXT_MODE = { walk: 'Drive', drive: 'Fly', fly: 'Walk' };
 const MODE_HINTS = {
   walk: [
     { keys: ['W', 'A', 'S', 'D'], label: 'Walk', tier: 1 },
-    { keys: ['Shift'], label: 'Sprint', tier: 2 },
+    { keys: ['Shift'], label: 'Run', tier: 2 },
+    { keys: ['Space'], label: 'Jump', tier: 3 },
     { mouse: 'click', label: 'Look', tier: 2 },
   ],
   drive: [
     { keys: ['W'], label: 'Accelerate', tier: 1 },
     { keys: ['S'], label: 'Brake', tier: 2 },
     { keys: ['A', 'D'], label: 'Steer', tier: 1 },
+    { keys: ['Space'], label: 'Handbrake', tier: 3 },
   ],
   fly: [
     { keys: ['W', 'A', 'S', 'D'], label: 'Fly', tier: 1 },
     { keys: ['Space', 'C'], label: 'Climb / descend', tier: 1 },
+    { keys: ['Shift'], label: 'Faster', tier: 2 },
     { mouse: 'wheel', label: 'Speed', tier: 2 },
   ],
 };

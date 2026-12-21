@@ -7,7 +7,7 @@ import { FloatingOrigin } from '../../client/engine/origin.js';
 import { interpolatePose } from '../../client/engine/multiplayer.js';
 import { localTimeToUtc, solarPosition, timeZoneFor } from '../../client/engine/solar.js';
 import { makeMockTile, START } from '../../client/engine/mock.js';
-import { Player } from '../../client/engine/player.js';
+import { Player, RUN_SPEED, WALK_SPEED } from '../../client/engine/player.js';
 import { TileCache } from '../../client/engine/cache.js';
 import { TilePool, workerCount } from '../../client/engine/pool.js';
 import { World } from '../../client/engine/world.js';
@@ -277,6 +277,10 @@ test('worker prioritizes by distance and discards cancelled responses', () => {
   pool.close();
 });
 
+const openWorld = {
+  ground: () => ({ h: 0, water: false }), spawn: (e, n) => ({ e, n, h: 0 }), collideCircle: (e, n) => ({ e, n, hit: false }),
+};
+
 test('walk, sprint, drive and flight use fixed progression on terrain', () => {
   const ground = (east, north) => ({ h: 12 + north / 30, water: false });
   const world = {
@@ -286,31 +290,95 @@ test('walk, sprint, drive and flight use fixed progression on terrain', () => {
   const player = new Player();
   player.teleport(0, 5, 0);
   player.keys.add('KeyW');
-  for (let i = 0; i < 10; i++) player.update(0.1, world);
-  assert.ok(Math.abs(player.n - 1.4) < 1e-8);
+  for (let i = 0; i < 20; i++) player.update(0.1, world);
+  assert.ok(Math.abs(player.speed - WALK_SPEED) < 1e-8);
   assert.equal(player.h, ground(player.e, player.n).h);
   player.keys.add('ShiftLeft');
-  player.update(0.1, world);
-  assert.ok(Math.abs(player.speed - 6) < 1e-8);
+  for (let i = 0; i < 20; i++) player.update(0.1, world);
+  assert.ok(Math.abs(player.speed - RUN_SPEED) < 1e-8);
+  player.keys.delete('ShiftLeft');
   player.cycle();
-  for (let i = 0; i < 100; i++) player.update(0.1, world);
+  for (let i = 0; i < 200; i++) player.update(0.1, world);
   assert.equal(player.mode, 'drive');
   assert.ok(Math.abs(player.speed * 3.6 - 120) < 1e-7);
   player.cycle();
   player.zoomSpeed(-10_000);
-  player.update(0.1, world);
+  for (let i = 0; i < 60; i++) player.update(0.1, world);
   assert.equal(player.mode, 'fly');
   assert.ok(Math.abs(player.speed - 2_000) < 1e-8);
   player.pitch = 1.4;
   player.keys.add('Space');
-  player.update(0.1, world);
+  for (let i = 0; i < 60; i++) player.update(0.1, world);
   assert.ok(Math.abs(player.speed - 2_000) < 1e-8);
   player.zoomSpeed(10_000);
   assert.equal(player.flySpeed, 10);
+  player.keys.clear();
   player.cycle();
   player.update(0, world);
   assert.equal(player.mode, 'walk');
   assert.equal(player.h, ground(player.e, player.n).h);
+});
+
+test('A and D strafe at a right angle to the view for every heading', () => {
+  for (let i = 0; i < 16; i++) {
+    const yaw = i * Math.PI / 8;
+    for (const [key, side] of [['KeyD', 1], ['KeyA', -1]]) for (const mode of ['walk', 'fly']) {
+      const player = Object.assign(new Player(), { yaw, mode, spawning: false });
+      player.keys.add(key);
+      for (let k = 0; k < 30; k++) player.update(1 / 60, openWorld);
+      const ahead = -Math.sin(yaw) * player.e + Math.cos(yaw) * player.n;
+      const right = Math.cos(yaw) * player.e + Math.sin(yaw) * player.n;
+      assert.ok(Math.abs(ahead) < 1e-9 && right * side > 0.5, `${mode} ${key} at ${yaw}: ${ahead}, ${right}`);
+    }
+  }
+});
+
+test('walking distance does not depend on the frame rate', () => {
+  const run = fps => {
+    const player = Object.assign(new Player(), { spawning: false });
+    player.keys.add('KeyW');
+    for (let i = 0; i < 2 * fps; i++) player.update(1 / fps, openWorld);
+    return player.n;
+  };
+  assert.ok(Math.abs(run(120) - run(10)) < 1e-9);
+});
+
+test('a jump leaves the ground once and lands on it, also against a wall', () => {
+  const walled = { ...openWorld, collideCircle: (e, n) => n > 1 ? { e, n: n - 9, hit: true } : { e, n, hit: false } };
+  for (const world of [openWorld, walled]) {
+    const player = Object.assign(new Player(), { spawning: false });
+    player.keys = new Set(['KeyW', 'Space']);
+    player.update(1 / 60, world);
+    player.keys.delete('Space');
+    let top = 0, airborne = 0;
+    for (let i = 0; i < 120; i++) {
+      player.update(1 / 60, world);
+      top = Math.max(top, player.h);
+      airborne += Number(!player.grounded);
+    }
+    assert.ok(top > 0.6 && top < 1.2, String(top));
+    assert.ok(airborne > 20 && player.grounded && player.h === 0);
+  }
+});
+
+test('a car set down facing a wall turns to the open road and scrapes along walls instead of stopping', () => {
+  // A street along east with façades at n = 4 and n = -4.
+  const street = {
+    ...openWorld,
+    collideCircle(e, n, radius) {
+      const y = Math.max(-4 + radius, Math.min(4 - radius, n));
+      return { e, n: y, hit: y !== n };
+    },
+  };
+  const player = Object.assign(new Player(), { mode: 'walk', spawning: false, yaw: 0.2 });
+  player.cycle();
+  player.keys.add('KeyW');
+  player.update(1 / 60, street);
+  assert.ok(Math.abs(Math.cos(player.azimuth)) < 0.45, String(player.azimuth));
+  player.azimuth = player.yaw = Math.PI / 2 - 0.5;
+  for (let i = 0; i < 180; i++) player.update(1 / 60, street);
+  assert.ok(player.e < -20, String(player.e));
+  assert.ok(player.speed > 12, String(player.speed));
 });
 
 test('remote pose interpolation takes the short yaw path and snaps on zone changes', () => {

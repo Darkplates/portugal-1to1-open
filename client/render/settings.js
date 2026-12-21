@@ -18,13 +18,13 @@ export const PRESETS = Object.freeze({
     ssrScale: 0, ssrSteps: 0, ssrDistance: 0,
     giScale: 0, giRays: 0, giSteps: 0,
     scatterScale: 0, scatterSteps: 0, scatterRange: 0 }),
-  high: definePreset({ scale: 1, maps: [2048, 1024, 1024], splits: [40, 145, 520], shadowInterval: [1, 1, 3],
+  high: definePreset({ scale: 1, maps: [2048, 1024, 1024], splits: [40, 145, 520], shadowInterval: [1, 2, 4],
     aoScale: 0.5, aoSamples: 12, contactSteps: 8, wideAoScale: 0.35, wideAoRange: 900, wideAoDirections: 2, wideAoSteps: 4, bloomLevels: 4, meterSize: 64, aa: 'TAA',
     smaaSteps: 12, dofSamples: 20, sharpen: 0.09,
     ssrScale: 0.5, ssrSteps: 24, ssrDistance: 120,
     giScale: 0.5, giRays: 4, giSteps: 8,
     scatterScale: 0.25, scatterSteps: 12, scatterRange: 220, depthPrepass: true }),
-  ultra: definePreset({ scale: 1, maps: [2048, 2048, 2048, 1024], splits: [42, 145, 440, 1050], shadowInterval: [1, 1, 3, 6],
+  ultra: definePreset({ scale: 1, maps: [2048, 2048, 2048, 1024], splits: [42, 145, 440, 1050], shadowInterval: [1, 2, 4, 8],
     aoScale: 0.67, aoSamples: 18, contactSteps: 12, wideAoScale: 0.4, wideAoRange: 1500, wideAoDirections: 3, wideAoSteps: 4, bloomLevels: 5, meterSize: 64, aa: 'TAA',
     smaaSteps: 16, dofSamples: 28, sharpen: 0.08,
     ssrScale: 0.5, ssrSteps: 40, ssrDistance: 220,
@@ -188,7 +188,7 @@ export function distantShadowFade(sunUp) {
 // Far cascades re-render only every Nth frame (`shadowInterval`; a missing entry means every frame). A cached map keeps
 // the matrix it was rendered with, so it stays registered with the world. It is refreshed early when the camera has
 // drifted far enough to uncover the slice edge, when the sun has turned, or when the cache is older than maxAgeMs.
-export const SHADOW_CACHE = Object.freeze({ driftScale: 0.01, sunCosine: Math.cos(0.5 * Math.PI / 180), maxAgeMs: 100 });
+export const SHADOW_CACHE = Object.freeze({ driftScale: 0.03, sunCosine: Math.cos(0.5 * Math.PI / 180), maxAgeMs: 250 });
 
 // `age` counts the frames since the cached map was drawn (1 on the frame after it).
 export function shadowRefreshDue({ interval, age, ageMs, drift, radius, sunCosine }) {

@@ -28,14 +28,14 @@ function fakeMenu({ getLook, preferences = { renderScale: 1, fov: 67, volume: 0.
   return { menu, fields, calls, change: target => listeners.change({ target }) };
 }
 
-test('look select lists Auto, Realistic, Anime, then every other preset under More looks', () => {
+test('look select lists Auto, Natural, Plain, Anime, then every other preset under More looks', () => {
   const { fields } = fakeMenu();
-  const [auto, realistic, anime, group] = fields.look.children;
-  assert.deepEqual([auto, realistic, anime].map(o => [o.value, o.textContent]),
-    [['auto', 'Auto'], ['current', 'Realistic'], ['anime', 'Anime']]);
+  const [auto, natural, plain, anime, group] = fields.look.children;
+  assert.deepEqual([auto, natural, plain, anime].map(o => [o.value, o.textContent]),
+    [['auto', 'Auto'], ['natural', 'Natural'], ['current', 'Plain'], ['anime', 'Anime']]);
   assert.equal(group.tag, 'optgroup');
   assert.equal(group.label, 'More looks');
-  const rest = Object.keys(LOOKS).filter(name => name !== 'current' && name !== 'anime');
+  const rest = Object.keys(LOOKS).filter(name => !['natural', 'current', 'anime'].includes(name));
   assert.deepEqual(group.children.map(o => o.value), rest);
   assert.deepEqual(group.children.map(o => o.textContent), rest);
 });

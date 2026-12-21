@@ -9,6 +9,8 @@ import { MOCK_PLACES, START } from './engine/mock.js';
 import { Multiplayer } from './engine/multiplayer.js';
 import { FloatingOrigin } from './engine/origin.js';
 import { Player, bindPlayerInput } from './engine/player.js';
+import { carPose, placeChaseCamera } from './engine/chase-camera.js';
+import { createLoadGovernor } from './engine/load-governor.js';
 import { createMaterialRegistry, createUniforms, drawFrame, loadPlugins } from './engine/plugins.js';
 import { TilePool, workerCount } from './engine/pool.js';
 import { createFrameProfile } from './engine/profile.js';
@@ -66,7 +68,8 @@ async function main() {
   const initialHour = preferences.hour ?? goldenHour(initialDay, START.lat, START.lon, player.zone);
   const clock = createClock(settings, localTimeToUtc(initialDay, initialHour, timeZoneFor(player.zone)));
   const events = new EventTarget(), services = { materials: createMaterialRegistry() };
-  const ctx = { THREE, renderer, scene, camera, world: null, player, origin, settings, events, uniforms, services, profile };
+  const governor = createLoadGovernor();
+  const ctx = { load: governor.load, THREE, renderer, scene, camera, world: null, player, origin, settings, events, uniforms, services, profile };
   services.programs = createProgramCompiler(ctx);
   const emit = (type, detail) => events.dispatchEvent(new CustomEvent(type, { detail }));
   const serviceWarnings = new Set();
@@ -300,6 +303,8 @@ async function main() {
     if (name === 'timeScale') syncTime(true);
   }
 
+  // The traffic models draw the car of the player (client/life/plugin.js).
+  services.carPose = () => carPose(player, world);
   const dialogOpen = () => Boolean(document.querySelector('dialog[open]'));
   function openPanel(panel) {
     if (dialogOpen()) return;
@@ -430,9 +435,10 @@ async function main() {
     sky.update(view, player, skyLat, skyLon, settings.date.getTime(), settings.quality !== 'low');
   }
 
-  function placeCamera() {
+  function placeCamera(dt) {
     camera.position.set(player.e - origin.e, player.h + player.eye, origin.n - player.n);
     camera.rotation.set(player.pitch, player.yaw, 0);
+    placeChaseCamera(camera, player, world, (e, n, h) => origin.local(e, n, h), dt);
     if (intro !== null) {
       const t = 1 - intro / 3;
       const offset = t * t * (3 - 2 * t);
@@ -454,7 +460,8 @@ async function main() {
     } else world.update(player.e, player.n, civil.hour, streamTime, budgetMs, limit);
   }
 
-  function simulate(dt, now = 0) {
+  // `playerDt` is the real time of the frame: a slow frame must not slow the player down.
+  function simulate(dt, now = 0, playerDt = dt) {
     elapsed += dt;
     clock.advance(dt);
     syncTime();
@@ -464,7 +471,7 @@ async function main() {
     profile?.record('world.update', worldStarted);
     const movementStarted = profile?.mark();
     if (player.keys.size || player.mode !== 'walk') intro = null;
-    if (!photo?.active) player.update(dialogOpen() ? 0 : dt, world);
+    if (!photo?.active) player.update(dialogOpen() ? 0 : playerDt, world);
     [lon, lat] = unproject(player.zone, player.e, player.n);
     changeFlightZone(lat, lon);
     world.rebase(player.e, player.n);
@@ -474,7 +481,7 @@ async function main() {
       intro += dt;
       if (intro >= 3) intro = null;
     }
-    placeCamera();
+    placeCamera(playerDt);
     if (!manual) multiplayer?.tick(now, player, origin);
     profile?.record('playerAndCamera', movementStarted);
     const hasSky = plugins.has('sky');
@@ -543,10 +550,14 @@ async function main() {
     // Feed the loading screen on every full frame instead of the HUD's game-time cadence.
     if (loadingNow) hudAt = -Infinity;
     profile?.begin(now);
+    const started = performance.now();
     try {
-      simulate(Math.min(0.06, wallDt), now);
+      simulate(Math.min(0.06, wallDt), now, Math.min(0.25, wallDt));
       draw();
     } finally { profile?.end(); }
+    if (!loadingNow && !dialogOpen() && !services.render?.photo?.active) {
+      governor.sample(wallDt * 1000, performance.now() - started);
+    }
     frame = requestAnimationFrame(loop);
   }
 
@@ -554,6 +565,7 @@ async function main() {
     if (benchmarking) throw new Error('The benchmark is running.');
     if (!Number.isInteger(n) || n < 0 || !Number.isFinite(dt) || dt < 0 || dt > 1) throw new RangeError('Invalid simulation step');
     manual = true;
+    governor.reset();
     intro = null;
     cancelAnimationFrame(frame);
     profile?.begin(performance.now());
@@ -580,6 +592,7 @@ async function main() {
     const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
     const samples = [], timeouts = [];
     manual = benchmarking = true;
+    governor.reset();
     intro = null;
     cancelAnimationFrame(frame);
     player.keys.clear();
@@ -653,6 +666,7 @@ async function main() {
   }
 
   window.__game = {
+    governor,
     world, scene, camera, player, teleport, setTime, step, stats, bench,
     setLook: applyLook,
     ...(profile && { profile: { start: profile.start, stop: profile.stop } }),

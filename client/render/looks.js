@@ -157,6 +157,16 @@ const FORZA = Object.freeze({
   nightExposure: 1.0, nightFill: 1.3, nightBloom: 2.0, nightLights: 1.0,
 });
 
+// User direction (2026-12-21): the drawn default was ugly in play. Natural daylight on clean walls: soft contrast,
+// open shade with a warm bounce, no ink, no brush and only a light vignette. It keeps the sky and night fields of
+// the forza look. Chosen from an A/B sheet at the first view in Lisbon.
+const NATURAL = Object.freeze({
+  ...FORZA,
+  bloomStrength: 1.6, bloomThreshold: 0.6, bloomRadius: 0, saturation: 1.14, contrast: 1.1, warmth: 0.06, exposureEV: 0.2,
+  highlightTintStrength: 0, shadowTintStrength: 0, vignette: 0.08, ibl: 0.8, fillScale: 0.7, fogScale: 1.1,
+  fogSunTint: 0.4, gloss: 0.45, specular: 1.3, aoStrength: 1.3, ambientWarmth: 0.45, wallDetail: 1,
+});
+
 export const LOOKS = Object.freeze({
   'current': Object.freeze({}),
   'golden': Object.freeze({
@@ -189,6 +199,7 @@ export const LOOKS = Object.freeze({
     gloss: 0.5, specular: 1.8, exposureEV: -0.15, aoStrength: 1.4,
   }),
   'forza': FORZA,
+  'natural': NATURAL,
   // Drawn styles over the forza lighting, for side-by-side trials on one block. None is a default.
   // Thin black ink on the rendered image.
   'ink': Object.freeze({ ...FORZA, outline: 0.9, outlineWidth: 1.5 }),
@@ -218,12 +229,11 @@ export const LOOKS = Object.freeze({
   }),
 });
 
-// Looks that are the forza preset with a drawn style on top: they share its lighting, sky and night fields.
-export const FORZA_LOOKS = Object.freeze(['forza', 'ink', 'clean', 'toon', 'comic', 'painted', 'anime']);
+// Looks built on the forza preset, most of them with a drawn style on top: they share its sun, sky and night fields.
+export const FORZA_LOOKS = Object.freeze(['forza', 'natural', 'ink', 'clean', 'toon', 'comic', 'painted', 'anime']);
 
-// Look applied when no explicit look was chosen (URL ?look= or __game.setLook). The rich tiers open in the
-// drawn anime style over the forza lighting; ?look=forza gives the plain photographic grade back.
-export const DEFAULT_LOOKS = Object.freeze({ low: 'current', medium: 'current', high: 'anime', ultra: 'anime' });
+// Look applied when no explicit look was chosen (Settings, URL ?look= or __game.setLook).
+export const DEFAULT_LOOKS = Object.freeze({ low: 'current', medium: 'current', high: 'natural', ultra: 'natural' });
 export const defaultLookFor = quality => DEFAULT_LOOKS[quality] ?? 'current';
 
 export const LOOK_FIELDS = Object.freeze(Object.keys(NEUTRAL_LOOK));
